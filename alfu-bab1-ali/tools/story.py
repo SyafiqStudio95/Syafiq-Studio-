@@ -368,14 +368,14 @@ def make(E, T, fr, scene, esc, total):
     F = E.get("frame", {})
     bg_body = f"""    <div class="board"></div>
     <div class="frame"></div>
-    <div id="pill" class="pill">{esc(F.get("pill", ""))}</div>
+    <div id="pill" class="pill" style="{F.get("pillStyle", "")}">{"<br>".join(esc(x) for x in F.get("pill", "").split("|"))}</div>
     <div class="ground"></div>"""
     bg_css = f"""
     .board {{ position: absolute; inset: 0; background: radial-gradient(110% 70% at 50% 40%, #1d4a38 0%, #143728 55%, #0b2219 100%); }}
     .frame {{ position: absolute; left: 44px; right: 44px; top: 44px; bottom: 44px; border: 2px solid rgba(217,165,63,.55); border-radius: 8px; }}
     .frame::after {{ content: ""; position: absolute; inset: 10px; border: 1px solid rgba(217,165,63,.22); border-radius: 4px; }}
-    .pill {{ position: absolute; left: 50%; top: 238px; transform: translateX(-50%); white-space: nowrap; padding: 15px 38px 14px; border-radius: 999px;
-             background: linear-gradient(180deg, #dcae4c, #b8862c); color: #20160a; font: 800 30px/1 Poppins, sans-serif; letter-spacing: .05em; text-transform: uppercase;
+    .pill {{ position: absolute; left: 50%; top: var(--pill-top, 238px); transform: translateX(-50%); white-space: nowrap; padding: 15px 38px 14px; border-radius: var(--pill-r, 999px);
+             background: linear-gradient(180deg, #dcae4c, #b8862c); color: #20160a; font: 800 30px/1 Poppins, sans-serif; letter-spacing: .05em; text-transform: uppercase; text-align: center; line-height: 1.3;
              box-shadow: 0 6px 20px rgba(0,0,0,.3); }}
     .ground {{ position: absolute; left: 120px; right: 120px; top: {GROUND}px; height: 3px; background: rgba(160,200,180,.22); border-radius: 2px; }}
 """

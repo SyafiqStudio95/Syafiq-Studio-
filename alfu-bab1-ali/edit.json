@@ -37,8 +37,9 @@
  },
  "captionStyle": "headline",
  "frame": {
-  "pill": "BAB 1 · ALI VS MUAWIYAH",
-  "watermark": "SYAFIQ STUDIO"
+  "pill": "BAB 1 · ALI VS MUAWIYAH|& KEMUNCULAN KHAWARIJ",
+  "watermark": "SYAFIQ STUDIO",
+  "pillStyle": "--pill-top: 192px; --pill-r: 28px; font-size: 28px; padding: 14px 36px 13px"
  },
  "grade": {
   "base": {},
