@@ -133,17 +133,17 @@
    {
     "src": "c12",
     "in": 7.0,
-    "out": 7.7
+    "out": 7.87
    },
    {
     "src": "c13",
     "in": 0.5,
-    "out": 1.2
+    "out": 1.37
    },
    {
     "src": "c22",
     "in": 3.0,
-    "out": 3.7
+    "out": 3.87
    }
   ],
   "lines": [
@@ -152,21 +152,21 @@
     "style": "kicker",
     "y": 600,
     "in": 0.05,
-    "out": 2.1
+    "out": 2.6
    },
    {
     "text": "nak ambil gambar makro",
     "style": "question",
     "y": 680,
     "in": 0.12,
-    "out": 1.1
+    "out": 1.8
    },
    {
     "text": "yang detail?",
     "style": "slam",
     "y": 700,
-    "in": 1.15,
-    "out": 2.1
+    "in": 1.85,
+    "out": 2.6
    }
   ]
  },
@@ -174,9 +174,9 @@
   {
    "src": "c27",
    "in": 0.73,
-   "out": 2.98,
+   "out": 3.43,
    "a": 0.78,
-   "b": 2.9,
+   "b": 3.35,
    "z": 1.0,
    "note": "Pernah tak nak ambil gambar makro yang detail,",
    "cap": "Pernah tak nak ambil|gambar *makro* yang detail,"
@@ -815,7 +815,7 @@
   },
   {
    "file": "impact-bass-1.mp3",
-   "at": 1.15,
+   "at": 1.85,
    "lead": 0.04,
    "dur": 2.1,
    "vol": 0.3

@@ -1,7 +1,7 @@
 # Ulanzi Super Macro Lens (VO). c27 = voice-over (black), c1-c26 = unboxing + macro sample b-roll as full overlays.
 # Dropped: trailing "tapi kamera telefon..." of the first line (said again at 5.84), retakes at 11.90, 32.12, 38.52, 52.24,
 # "Lensa 75mm ini" tail of the 25.00 chunk (cut at the pause 29.15, said again at 40.20), Whisper "Terima kasih" at 4.76.
-c27 0.78 2.90 | Pernah tak nak ambil|gambar *makro* yang detail,
+c27 0.78 3.35 | Pernah tak nak ambil|gambar *makro* yang detail,
 c27 5.84 7.84 . | tapi kamera telefon|tak cukup *dekat*?
 c27 8.40 11.18 . | Kenalkan,|*Ulanzi Super Macro Lens*.
 c27 17.42 22.10 . | Cuma klip pada telefon|dan terus nampak detail|yang mata kita sendiri|tak *perasan*.
