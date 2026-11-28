@@ -1,0 +1,1176 @@
+{
+ "c1": [
+  {
+   "start": 0.0,
+   "end": 8.62,
+   "text": " Dia seorang guru Al-Quran, waraq, kuat beribadah tapi tangan dia jugalah yang menikam Sayyidina Ali ketika beliau sedang solat subuh.",
+   "words": [
+    {
+     "w": " Dia",
+     "s": 0.0,
+     "e": 0.96
+    },
+    {
+     "w": " seorang",
+     "s": 0.96,
+     "e": 1.38
+    },
+    {
+     "w": " guru",
+     "s": 1.38,
+     "e": 1.64
+    },
+    {
+     "w": " Al",
+     "s": 1.64,
+     "e": 1.86
+    },
+    {
+     "w": "-Quran,",
+     "s": 1.86,
+     "e": 2.24
+    },
+    {
+     "w": " waraq,",
+     "s": 2.3,
+     "e": 2.86
+    },
+    {
+     "w": " kuat",
+     "s": 3.0,
+     "e": 3.52
+    },
+    {
+     "w": " beribadah",
+     "s": 3.52,
+     "e": 4.12
+    },
+    {
+     "w": " tapi",
+     "s": 4.12,
+     "e": 4.44
+    },
+    {
+     "w": " tangan",
+     "s": 4.44,
+     "e": 4.96
+    },
+    {
+     "w": " dia",
+     "s": 4.96,
+     "e": 5.1
+    },
+    {
+     "w": " jugalah",
+     "s": 5.1,
+     "e": 5.54
+    },
+    {
+     "w": " yang",
+     "s": 5.54,
+     "e": 5.84
+    },
+    {
+     "w": " menikam",
+     "s": 5.84,
+     "e": 6.3
+    },
+    {
+     "w": " Sayyidina",
+     "s": 6.3,
+     "e": 6.62
+    },
+    {
+     "w": " Ali",
+     "s": 6.62,
+     "e": 6.78
+    },
+    {
+     "w": " ketika",
+     "s": 6.78,
+     "e": 7.36
+    },
+    {
+     "w": " beliau",
+     "s": 7.36,
+     "e": 7.68
+    },
+    {
+     "w": " sedang",
+     "s": 7.68,
+     "e": 7.96
+    },
+    {
+     "w": " solat",
+     "s": 7.96,
+     "e": 8.24
+    },
+    {
+     "w": " subuh.",
+     "s": 8.24,
+     "e": 8.62
+    }
+   ]
+  },
+  {
+   "start": 8.9,
+   "end": 11.76,
+   "text": " Bagaimana umat Islam boleh bertempur bersama sendiri?",
+   "words": [
+    {
+     "w": " Bagaimana",
+     "s": 8.9,
+     "e": 9.66
+    },
+    {
+     "w": " umat",
+     "s": 9.66,
+     "e": 9.94
+    },
+    {
+     "w": " Islam",
+     "s": 9.94,
+     "e": 10.24
+    },
+    {
+     "w": " boleh",
+     "s": 10.24,
+     "e": 10.5
+    },
+    {
+     "w": " bertempur",
+     "s": 10.5,
+     "e": 11.1
+    },
+    {
+     "w": " bersama",
+     "s": 11.1,
+     "e": 11.36
+    },
+    {
+     "w": " sendiri?",
+     "s": 11.36,
+     "e": 11.76
+    }
+   ]
+  },
+  {
+   "start": 12.12,
+   "end": 19.74,
+   "text": " Tahun 36 Hijrah, diwarnai darah, ribuan nyawa terkorban dalam perselisihan antara Sayyidina Ali dan Muawiyah",
+   "words": [
+    {
+     "w": " Tahun",
+     "s": 12.12,
+     "e": 12.78
+    },
+    {
+     "w": " 36",
+     "s": 12.78,
+     "e": 13.12
+    },
+    {
+     "w": " Hijrah,",
+     "s": 13.12,
+     "e": 13.76
+    },
+    {
+     "w": " diwarnai",
+     "s": 13.9,
+     "e": 14.72
+    },
+    {
+     "w": " darah,",
+     "s": 14.72,
+     "e": 15.26
+    },
+    {
+     "w": " ribuan",
+     "s": 15.28,
+     "e": 15.96
+    },
+    {
+     "w": " nyawa",
+     "s": 15.96,
+     "e": 16.26
+    },
+    {
+     "w": " terkorban",
+     "s": 16.26,
+     "e": 16.9
+    },
+    {
+     "w": " dalam",
+     "s": 16.9,
+     "e": 17.14
+    },
+    {
+     "w": " perselisihan",
+     "s": 17.14,
+     "e": 17.88
+    },
+    {
+     "w": " antara",
+     "s": 17.88,
+     "e": 18.34
+    },
+    {
+     "w": " Sayyidina",
+     "s": 18.34,
+     "e": 18.74
+    },
+    {
+     "w": " Ali",
+     "s": 18.74,
+     "e": 19.0
+    },
+    {
+     "w": " dan",
+     "s": 19.0,
+     "e": 19.26
+    },
+    {
+     "w": " Muawiyah",
+     "s": 19.26,
+     "e": 19.74
+    }
+   ]
+  },
+  {
+   "start": 19.74,
+   "end": 23.04,
+   "text": " tapi kasih sayang dua sahabat Nabi ini masih terikat.",
+   "words": [
+    {
+     "w": " tapi",
+     "s": 19.74,
+     "e": 20.42
+    },
+    {
+     "w": " kasih",
+     "s": 20.42,
+     "e": 20.82
+    },
+    {
+     "w": " sayang",
+     "s": 20.82,
+     "e": 21.28
+    },
+    {
+     "w": " dua",
+     "s": 21.28,
+     "e": 21.42
+    },
+    {
+     "w": " sahabat",
+     "s": 21.42,
+     "e": 21.86
+    },
+    {
+     "w": " Nabi",
+     "s": 21.86,
+     "e": 22.08
+    },
+    {
+     "w": " ini",
+     "s": 22.08,
+     "e": 22.28
+    },
+    {
+     "w": " masih",
+     "s": 22.28,
+     "e": 22.62
+    },
+    {
+     "w": " terikat.",
+     "s": 22.62,
+     "e": 23.04
+    }
+   ]
+  },
+  {
+   "start": 23.26,
+   "end": 28.64,
+   "text": " Ada riwayat yang menyebut, apabila Rom menawarkan tentera untuk membawa kepala Ali,",
+   "words": [
+    {
+     "w": " Ada",
+     "s": 23.26,
+     "e": 23.92
+    },
+    {
+     "w": " riwayat",
+     "s": 23.92,
+     "e": 24.46
+    },
+    {
+     "w": " yang",
+     "s": 24.46,
+     "e": 24.54
+    },
+    {
+     "w": " menyebut,",
+     "s": 24.54,
+     "e": 25.0
+    },
+    {
+     "w": " apabila",
+     "s": 25.1,
+     "e": 26.0
+    },
+    {
+     "w": " Rom",
+     "s": 26.0,
+     "e": 26.2
+    },
+    {
+     "w": " menawarkan",
+     "s": 26.2,
+     "e": 26.72
+    },
+    {
+     "w": " tentera",
+     "s": 26.72,
+     "e": 27.22
+    },
+    {
+     "w": " untuk",
+     "s": 27.22,
+     "e": 27.48
+    },
+    {
+     "w": " membawa",
+     "s": 27.48,
+     "e": 28.0
+    },
+    {
+     "w": " kepala",
+     "s": 28.0,
+     "e": 28.38
+    },
+    {
+     "w": " Ali,",
+     "s": 28.38,
+     "e": 28.64
+    }
+   ]
+  },
+  {
+   "start": 28.64,
+   "end": 30.16,
+   "text": " Ali, Muawiyah membalas.",
+   "words": [
+    {
+     "w": " Ali,",
+     "s": 28.64,
+     "e": 28.64
+    },
+    {
+     "w": " Muawiyah",
+     "s": 28.78,
+     "e": 29.56
+    },
+    {
+     "w": " membalas.",
+     "s": 29.56,
+     "e": 30.16
+    }
+   ]
+  },
+  {
+   "start": 30.7,
+   "end": 33.92,
+   "text": " Dua saudara berterlingkah, siapa kamu untuk masuk campur?",
+   "words": [
+    {
+     "w": " Dua",
+     "s": 30.46,
+     "e": 30.84
+    },
+    {
+     "w": " saudara",
+     "s": 30.84,
+     "e": 31.34
+    },
+    {
+     "w": " berterlingkah,",
+     "s": 31.34,
+     "e": 31.92
+    },
+    {
+     "w": " siapa",
+     "s": 32.06,
+     "e": 32.5
+    },
+    {
+     "w": " kamu",
+     "s": 32.5,
+     "e": 32.86
+    },
+    {
+     "w": " untuk",
+     "s": 32.86,
+     "e": 33.2
+    },
+    {
+     "w": " masuk",
+     "s": 33.2,
+     "e": 33.44
+    },
+    {
+     "w": " campur?",
+     "s": 33.44,
+     "e": 33.92
+    }
+   ]
+  },
+  {
+   "start": 34.3,
+   "end": 41.7,
+   "text": " Namun, dari celah perbalahan itu lahir golongan yang lebih parah, Khawarij.",
+   "words": [
+    {
+     "w": " Namun,",
+     "s": 34.3,
+     "e": 35.06
+    },
+    {
+     "w": " dari",
+     "s": 35.06,
+     "e": 35.46
+    },
+    {
+     "w": " celah",
+     "s": 35.46,
+     "e": 35.9
+    },
+    {
+     "w": " perbalahan",
+     "s": 35.9,
+     "e": 38.46
+    },
+    {
+     "w": " itu",
+     "s": 38.46,
+     "e": 38.82
+    },
+    {
+     "w": " lahir",
+     "s": 38.82,
+     "e": 39.5
+    },
+    {
+     "w": " golongan",
+     "s": 39.5,
+     "e": 39.98
+    },
+    {
+     "w": " yang",
+     "s": 39.98,
+     "e": 40.1
+    },
+    {
+     "w": " lebih",
+     "s": 40.1,
+     "e": 40.34
+    },
+    {
+     "w": " parah,",
+     "s": 40.34,
+     "e": 40.78
+    },
+    {
+     "w": " Khawarij.",
+     "s": 40.8,
+     "e": 41.7
+    }
+   ]
+  },
+  {
+   "start": 42.7,
+   "end": 44.18,
+   "text": " Bagi mereka, semua orang salah.",
+   "words": [
+    {
+     "w": " Bagi",
+     "s": 42.480000000000004,
+     "e": 42.86
+    },
+    {
+     "w": " mereka,",
+     "s": 42.86,
+     "e": 43.1
+    },
+    {
+     "w": " semua",
+     "s": 43.34,
+     "e": 43.64
+    },
+    {
+     "w": " orang",
+     "s": 43.64,
+     "e": 43.94
+    },
+    {
+     "w": " salah.",
+     "s": 43.94,
+     "e": 44.18
+    }
+   ]
+  },
+  {
+   "start": 44.44,
+   "end": 48.6,
+   "text": " Hanya mereka yang benar, mereka merancang membunuh tiga sahabat serentak.",
+   "words": [
+    {
+     "w": " Hanya",
+     "s": 44.44,
+     "e": 45.0
+    },
+    {
+     "w": " mereka",
+     "s": 45.0,
+     "e": 45.24
+    },
+    {
+     "w": " yang",
+     "s": 45.24,
+     "e": 45.5
+    },
+    {
+     "w": " benar,",
+     "s": 45.5,
+     "e": 45.8
+    },
+    {
+     "w": " mereka",
+     "s": 45.92,
+     "e": 46.48
+    },
+    {
+     "w": " merancang",
+     "s": 46.48,
+     "e": 47.12
+    },
+    {
+     "w": " membunuh",
+     "s": 47.12,
+     "e": 47.52
+    },
+    {
+     "w": " tiga",
+     "s": 47.52,
+     "e": 47.74
+    },
+    {
+     "w": " sahabat",
+     "s": 47.74,
+     "e": 48.12
+    },
+    {
+     "w": " serentak.",
+     "s": 48.12,
+     "e": 48.6
+    }
+   ]
+  },
+  {
+   "start": 48.74,
+   "end": 53.56,
+   "text": " Abdul Rahman bin Muljam fokus Sayyidina Ali,",
+   "words": [
+    {
+     "w": " Abdul",
+     "s": 48.74,
+     "e": 49.3
+    },
+    {
+     "w": " Rahman",
+     "s": 49.3,
+     "e": 51.6
+    },
+    {
+     "w": " bin",
+     "s": 51.6,
+     "e": 51.82
+    },
+    {
+     "w": " Muljam",
+     "s": 51.82,
+     "e": 52.3
+    },
+    {
+     "w": " fokus",
+     "s": 52.3,
+     "e": 52.76
+    },
+    {
+     "w": " Sayyidina",
+     "s": 52.76,
+     "e": 53.32
+    },
+    {
+     "w": " Ali,",
+     "s": 53.32,
+     "e": 53.56
+    }
+   ]
+  },
+  {
+   "start": 53.74,
+   "end": 56.04,
+   "text": " Burak bin Abdullah fokus Muawiyah,",
+   "words": [
+    {
+     "w": " Burak",
+     "s": 53.74,
+     "e": 54.28
+    },
+    {
+     "w": " bin",
+     "s": 54.28,
+     "e": 54.44
+    },
+    {
+     "w": " Abdullah",
+     "s": 54.44,
+     "e": 54.76
+    },
+    {
+     "w": " fokus",
+     "s": 54.76,
+     "e": 55.34
+    },
+    {
+     "w": " Muawiyah,",
+     "s": 55.34,
+     "e": 56.04
+    }
+   ]
+  },
+  {
+   "start": 56.14,
+   "end": 57.76,
+   "text": " Ibnu Bakar al-Tamimi,",
+   "words": [
+    {
+     "w": " Ibnu",
+     "s": 56.14,
+     "e": 56.78
+    },
+    {
+     "w": " Bakar",
+     "s": 56.78,
+     "e": 57.24
+    },
+    {
+     "w": " al",
+     "s": 57.24,
+     "e": 57.38
+    },
+    {
+     "w": "-Tamimi,",
+     "s": 57.38,
+     "e": 57.76
+    }
+   ]
+  },
+  {
+   "start": 57.76,
+   "end": 59.88,
+   "text": " Fokus Amru bin Al-As.",
+   "words": [
+    {
+     "w": " Fokus",
+     "s": 57.76,
+     "e": 58.68
+    },
+    {
+     "w": " Amru",
+     "s": 58.68,
+     "e": 59.08
+    },
+    {
+     "w": " bin",
+     "s": 59.08,
+     "e": 59.26
+    },
+    {
+     "w": " Al",
+     "s": 59.26,
+     "e": 59.48
+    },
+    {
+     "w": "-As.",
+     "s": 59.48,
+     "e": 59.88
+    }
+   ]
+  },
+  {
+   "start": 60.58,
+   "end": 61.22,
+   "text": " Dua gagal.",
+   "words": [
+    {
+     "w": " Dua",
+     "s": 60.28,
+     "e": 60.68
+    },
+    {
+     "w": " gagal.",
+     "s": 60.68,
+     "e": 61.22
+    }
+   ]
+  },
+  {
+   "start": 61.24,
+   "end": 64.04,
+   "text": " Tetapi, Abdul Rahman bin Muljam berjaya.",
+   "words": [
+    {
+     "w": " Tetapi,",
+     "s": 61.24,
+     "e": 62.0
+    },
+    {
+     "w": " Abdul",
+     "s": 62.0,
+     "e": 62.48
+    },
+    {
+     "w": " Rahman",
+     "s": 62.48,
+     "e": 62.98
+    },
+    {
+     "w": " bin",
+     "s": 62.98,
+     "e": 63.14
+    },
+    {
+     "w": " Muljam",
+     "s": 63.14,
+     "e": 63.6
+    },
+    {
+     "w": " berjaya.",
+     "s": 63.6,
+     "e": 64.04
+    }
+   ]
+  },
+  {
+   "start": 64.78,
+   "end": 67.84,
+   "text": " Sehingga ke akhir hayatnya, dia yakin perbuatannya mulia.",
+   "words": [
+    {
+     "w": " Sehingga",
+     "s": 64.64,
+     "e": 65.04
+    },
+    {
+     "w": " ke",
+     "s": 65.04,
+     "e": 65.2
+    },
+    {
+     "w": " akhir",
+     "s": 65.2,
+     "e": 65.52
+    },
+    {
+     "w": " hayatnya,",
+     "s": 65.52,
+     "e": 66.08
+    },
+    {
+     "w": " dia",
+     "s": 66.12,
+     "e": 66.28
+    },
+    {
+     "w": " yakin",
+     "s": 66.28,
+     "e": 66.72
+    },
+    {
+     "w": " perbuatannya",
+     "s": 66.72,
+     "e": 67.36
+    },
+    {
+     "w": " mulia.",
+     "s": 67.36,
+     "e": 67.84
+    }
+   ]
+  },
+  {
+   "start": 67.88,
+   "end": 70.86,
+   "text": " Dan penyakit ini masih wujud hingga hari ini.",
+   "words": [
+    {
+     "w": " Dan",
+     "s": 67.88,
+     "e": 68.3
+    },
+    {
+     "w": " penyakit",
+     "s": 68.3,
+     "e": 68.84
+    },
+    {
+     "w": " ini",
+     "s": 68.84,
+     "e": 69.04
+    },
+    {
+     "w": " masih",
+     "s": 69.04,
+     "e": 69.64
+    },
+    {
+     "w": " wujud",
+     "s": 69.64,
+     "e": 70.16
+    },
+    {
+     "w": " hingga",
+     "s": 70.16,
+     "e": 70.42
+    },
+    {
+     "w": " hari",
+     "s": 70.42,
+     "e": 70.58
+    },
+    {
+     "w": " ini.",
+     "s": 70.58,
+     "e": 70.86
+    }
+   ]
+  },
+  {
+   "start": 71.3,
+   "end": 74.98,
+   "text": " Semua ini dikupas dalam bab satu buku Al-Fusanatin,",
+   "words": [
+    {
+     "w": " Semua",
+     "s": 71.3,
+     "e": 72.1
+    },
+    {
+     "w": " ini",
+     "s": 72.1,
+     "e": 72.26
+    },
+    {
+     "w": " dikupas",
+     "s": 72.26,
+     "e": 72.82
+    },
+    {
+     "w": " dalam",
+     "s": 72.82,
+     "e": 73.02
+    },
+    {
+     "w": " bab",
+     "s": 73.02,
+     "e": 73.28
+    },
+    {
+     "w": " satu",
+     "s": 73.28,
+     "e": 73.54
+    },
+    {
+     "w": " buku",
+     "s": 73.54,
+     "e": 74.12
+    },
+    {
+     "w": " Al",
+     "s": 74.12,
+     "e": 74.3
+    },
+    {
+     "w": "-Fusanatin,",
+     "s": 74.3,
+     "e": 74.98
+    }
+   ]
+  },
+  {
+   "start": 75.7,
+   "end": 78.74,
+   "text": " Garis masa dari Khalifah Osman ke Khalifah Osmaniyah,",
+   "words": [
+    {
+     "w": " Garis",
+     "s": 75.58,
+     "e": 75.98
+    },
+    {
+     "w": " masa",
+     "s": 75.98,
+     "e": 76.12
+    },
+    {
+     "w": " dari",
+     "s": 76.12,
+     "e": 76.52
+    },
+    {
+     "w": " Khalifah",
+     "s": 76.52,
+     "e": 77.06
+    },
+    {
+     "w": " Osman",
+     "s": 77.06,
+     "e": 77.34
+    },
+    {
+     "w": " ke",
+     "s": 77.34,
+     "e": 77.68
+    },
+    {
+     "w": " Khalifah",
+     "s": 77.68,
+     "e": 78.14
+    },
+    {
+     "w": " Osmaniyah,",
+     "s": 78.14,
+     "e": 78.74
+    }
+   ]
+  },
+  {
+   "start": 79.34,
+   "end": 80.28,
+   "text": " karya Ibnu Rijal.",
+   "words": [
+    {
+     "w": " karya",
+     "s": 79.05999999999999,
+     "e": 79.46
+    },
+    {
+     "w": " Ibnu",
+     "s": 79.46,
+     "e": 79.94
+    },
+    {
+     "w": " Rijal.",
+     "s": 79.94,
+     "e": 80.28
+    }
+   ]
+  },
+  {
+   "start": 81.06,
+   "end": 84.28,
+   "text": " Fahami sejarah, supaya kita tidak mengulangi kesilapannya.",
+   "words": [
+    {
+     "w": " Fahami",
+     "s": 80.89999999999999,
+     "e": 81.3
+    },
+    {
+     "w": " sejarah,",
+     "s": 81.3,
+     "e": 81.82
+    },
+    {
+     "w": " supaya",
+     "s": 81.84,
+     "e": 82.6
+    },
+    {
+     "w": " kita",
+     "s": 82.6,
+     "e": 82.78
+    },
+    {
+     "w": " tidak",
+     "s": 82.78,
+     "e": 83.08
+    },
+    {
+     "w": " mengulangi",
+     "s": 83.08,
+     "e": 83.62
+    },
+    {
+     "w": " kesilapannya.",
+     "s": 83.62,
+     "e": 84.28
+    }
+   ]
+  },
+  {
+   "start": 84.56,
+   "end": 87.52,
+   "text": " Tekan bek kuning beli sekarang untuk dapatkan bahan.",
+   "words": [
+    {
+     "w": " Tekan",
+     "s": 84.56,
+     "e": 85.24
+    },
+    {
+     "w": " bek",
+     "s": 85.24,
+     "e": 85.34
+    },
+    {
+     "w": " kuning",
+     "s": 85.34,
+     "e": 85.72
+    },
+    {
+     "w": " beli",
+     "s": 85.72,
+     "e": 86.1
+    },
+    {
+     "w": " sekarang",
+     "s": 86.1,
+     "e": 86.32
+    },
+    {
+     "w": " untuk",
+     "s": 86.32,
+     "e": 86.74
+    },
+    {
+     "w": " dapatkan",
+     "s": 86.74,
+     "e": 87.26
+    },
+    {
+     "w": " bahan.",
+     "s": 87.26,
+     "e": 87.52
+    }
+   ]
+  },
+  {
+   "start": 87.76,
+   "end": 88.98,
+   "text": " Bacaan sejarah.",
+   "words": [
+    {
+     "w": " Bacaan",
+     "s": 87.76,
+     "e": 88.2
+    },
+    {
+     "w": " sejarah.",
+     "s": 88.2,
+     "e": 88.98
+    }
+   ]
+  },
+  {
+   "start": 89.7,
+   "end": 94.14,
+   "text": " Tekan bek kuning beli sekarang untuk dapatkan bahan bacaan sejarah Islam.",
+   "words": [
+    {
+     "w": " Tekan",
+     "s": 89.7,
+     "e": 90.5
+    },
+    {
+     "w": " bek",
+     "s": 90.5,
+     "e": 90.6
+    },
+    {
+     "w": " kuning",
+     "s": 90.6,
+     "e": 90.94
+    },
+    {
+     "w": " beli",
+     "s": 90.94,
+     "e": 91.48
+    },
+    {
+     "w": " sekarang",
+     "s": 91.48,
+     "e": 91.68
+    },
+    {
+     "w": " untuk",
+     "s": 91.68,
+     "e": 92.08
+    },
+    {
+     "w": " dapatkan",
+     "s": 92.08,
+     "e": 92.66
+    },
+    {
+     "w": " bahan",
+     "s": 92.66,
+     "e": 93.02
+    },
+    {
+     "w": " bacaan",
+     "s": 93.02,
+     "e": 93.52
+    },
+    {
+     "w": " sejarah",
+     "s": 93.52,
+     "e": 93.92
+    },
+    {
+     "w": " Islam.",
+     "s": 93.92,
+     "e": 94.14
+    }
+   ]
+  },
+  {
+   "start": 94.5,
+   "end": 95.3,
+   "text": " Terima kasih kerana menonton!",
+   "words": [
+    {
+     "w": " Terima",
+     "s": 94.5,
+     "e": 95.3
+    },
+    {
+     "w": " kasih",
+     "s": 95.3,
+     "e": 95.3
+    },
+    {
+     "w": " kerana",
+     "s": 95.3,
+     "e": 95.3
+    },
+    {
+     "w": " menonton!",
+     "s": 95.3,
+     "e": 95.3
+    }
+   ]
+  }
+ ]
+}
