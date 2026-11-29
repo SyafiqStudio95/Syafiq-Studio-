@@ -7,6 +7,7 @@ Dalam Claude Code, taip **`/edit-video`** dan kongsi link folder Google Drive â€
 | Langkah | Skrip |
 | --- | --- |
 | 1. Projek baru | `toolkit/new_project.sh <nama>` |
+| 1b. Gaya Syafiq Gold (hitam & emas, animasi voice-over, logo) | `toolkit/apply_style.sh <nama> syafiq-gold c2` |
 | 2. Muat turun folder Drive | `python3 -I toolkit/fetch_drive.py <link folder> <folder muat turun>` |
 | 3. Normalisasi klip (1080Ã—1920, 30 fps) | `toolkit/prep.sh <folder muat turun> <nama>` |
 | 4. Transcribe + kesan jeda | `python3 -I toolkit/transcribe.py <nama> --lang ms --prompt "nama, istilah"` |
@@ -16,6 +17,8 @@ Dalam Claude Code, taip **`/edit-video`** dan kongsi link folder Google Drive â€
 | 8. Render akhir + versi media sosial | `toolkit/finish.sh <nama> <nama-fail>` |
 
 Rujukan lengkap: `alfu-sanatin/edit.json` (hook, kad, caption, SFX, grade) dan `alfu-sanatin/EDIT.md`.
+
+**Gaya tersimpan:** `toolkit/styles/syafiq-gold/` â€” gaya video "Edit Guna Claude" (Nov 2026). Baca `STYLE.md` di situ.
 
 **Gaya hook:** suara bermula dari saat pertama; footage hook (2â€“3 shot, ~2 saat) dimainkan di atas ayat pembuka dan teks hook ikut ayat tu (`"overVoice": true`, lalai).
 

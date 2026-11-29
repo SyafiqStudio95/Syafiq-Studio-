@@ -380,8 +380,9 @@ cap_dur = fr(AROLL_END - cap_start)
 # each edl cut carries "cap": "group one|group two" (*word* = emphasis).
 # Group times are spread across the cut's speech by character count.
 cap_groups = []
+VO_SRC = set(E.get("voSources", []))  # voice-over sources: captions go to the animated VO layer (tools/vo_scenes.py)
 for s in segs:
-    if not s.get("cap"):
+    if not s.get("cap") or s["src"] in VO_SRC:
         continue
     parts = [p.strip() for p in s["cap"].split("|") if p.strip()]
     sp_a = s["start"] + (s["a"] - fr(s["in"]))
@@ -425,6 +426,10 @@ css = """
     .w.em { font: var(--em-style, italic) 700 70px/1.0 var(--serif); color: var(--gold); letter-spacing: 0; }
 """
 scenes["captions"] = (cap_start, cap_dur, scene("captions", css, "\n".join(groups), "\n".join(cjs), cap_dur))
+
+# ---------------------------------------------------------------- animated voice-over scenes
+if VO_SRC:
+    exec(open(os.path.join(ROOT, "tools", "vo_scenes.py"), encoding="utf8").read())
 
 # ---------------------------------------------------------------- write scenes
 os.makedirs(os.path.join(ROOT, "compositions"), exist_ok=True)
@@ -552,6 +557,12 @@ index = f"""<!doctype html>
                 background: var(--pip-tag-bg, #ffd23f); color: var(--pip-tag-ink, #1d1400); font: 800 32px/1 "Poppins", Arial, sans-serif;
                 box-shadow: 0 10px 24px rgba(0,0,0,.3); }}
       #captions {{ z-index: 20; }}
+      #vo-bg {{ z-index: 8; }}
+      #vo-caps {{ z-index: 21; }}
+      #brand {{ z-index: 22; }}
+      #vo-fx {{ z-index: 19; }}
+      #hookfx {{ z-index: 18; }}
+      #lower3 {{ z-index: 21; }}
     </style>
   </head>
   <body>
@@ -575,7 +586,7 @@ open(os.path.join(ROOT, "index.html"), "w", encoding="utf8").write(index)
 
 # a readable cut sheet
 with open(os.path.join(ROOT, "EDIT.md"), "w", encoding="utf8") as f:
-    f.write(f"# Alfu Sanatin — edit sheet\n\nFilm length: {TOTAL:.2f}s ({len(segs)} cuts)\n\n")
+    f.write(f"# Edit sheet\n\nFilm length: {TOTAL:.2f}s ({len(segs)} cuts)\n\n")
     f.write("| # | film in | dur | source | src in | src out | note |\n|---|---|---|---|---|---|---|\n")
     for s in segs:
         f.write(f"| {s['i']} | {s['start']:.2f} | {s['dur']:.2f} | {s['src']} | {s['in']:.2f} | {s['out']:.2f} | {s.get('note','')} |\n")

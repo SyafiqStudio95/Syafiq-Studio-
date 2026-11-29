@@ -1,0 +1,158 @@
+{
+ "name": "syafiq-gold",
+ "about": "Syafiq Studio: hitam & emas, premium, tema fotografer/editor profesional. Hook muka + animasi voice-over.",
+ "theme": {
+  "fonts": [
+   [
+    "Poppins",
+    "assets/fonts/Poppins-600.woff2",
+    600
+   ],
+   [
+    "Poppins",
+    "assets/fonts/Poppins-800.woff2",
+    800
+   ],
+   [
+    "Inter",
+    "assets/fonts/Inter-400.woff2",
+    400
+   ],
+   [
+    "Inter",
+    "assets/fonts/Inter-700.woff2",
+    700
+   ]
+  ],
+  "tokens": {
+   "--ink": "#0b0b0d",
+   "--paper": "#f6efe0",
+   "--gold": "#e2bf5a",
+   "--gold-deep": "#a8842c",
+   "--gold-hi": "#f3d98b",
+   "--btn-ink": "#141108",
+   "--ember": "#a8842c",
+   "--serif": "\"Poppins\", Arial, sans-serif",
+   "--sans": "\"Inter\", Arial, sans-serif",
+   "--em-style": "normal",
+   "--cap-right": "192px",
+   "--title-size": "104px",
+   "--cta-size": "104px",
+   "--slam-size": "170px",
+   "--hook-scrim": ".5",
+   "--btn-size": "38px",
+   "--vol-w": "205px",
+   "--row-shift": "80px"
+  }
+ },
+ "grade": {
+  "note": "Face clip: darker, warm gold-leaning grade with a strong vignette so it sits with the black/gold animated section.",
+  "base": {
+   "intensity": 1,
+   "adjust": {
+    "contrast": 0.16,
+    "highlights": -0.26,
+    "shadows": 0.06,
+    "whites": -0.06,
+    "blacks": -0.03,
+    "vibrance": 0.06,
+    "saturation": -0.04
+   },
+   "wheels": {
+    "shadows": {
+     "hue": 30,
+     "amount": 0.06,
+     "level": -0.03
+    },
+    "highlights": {
+     "hue": 42,
+     "amount": 0.08,
+     "level": 0
+    }
+   },
+   "details": {
+    "vignette": 0.42,
+    "vignetteFeather": 0.7,
+    "grain": 0.03
+   }
+  },
+  "exposure": {
+   "c1": -0.08,
+   "c2": 0.0
+  },
+  "bakedLut": "grading/teal-amber.cube"
+ },
+ "hookExample": {
+  "overVoice": true,
+  "clips": [
+   {
+    "src": "c1",
+    "in": 0.18,
+    "out": 0.88,
+    "z": 1.0
+   },
+   {
+    "src": "c1",
+    "in": 0.88,
+    "out": 1.58,
+    "z": 1.15
+   },
+   {
+    "src": "c1",
+    "in": 1.58,
+    "out": 2.28,
+    "z": 1.3
+   }
+  ],
+  "lines": [
+   {
+    "text": "EDIT VIDEO GUNA",
+    "style": "kicker",
+    "y": 820,
+    "in": 0.05,
+    "out": 1.1
+   },
+   {
+    "text": "Claude",
+    "style": "question",
+    "y": 890,
+    "in": 0.12,
+    "out": 1.1
+   },
+   {
+    "text": "TREND?",
+    "style": "slam",
+    "y": 860,
+    "in": 1.12,
+    "out": 2.1
+   }
+  ]
+ },
+ "style": {
+  "name": "syafiq-gold",
+  "lower3": {
+   "in": [
+    "c1",
+    5.95
+   ],
+   "out": [
+    "c1",
+    8.34
+   ],
+   "name": "SYAFIQ STUDIO",
+   "role": "Video Editor"
+  }
+ },
+ "voSources": [
+  "c2"
+ ],
+ "vo": {
+  "src": "c2",
+  "in": 0.05
+ },
+ "tail": {
+  "src": "c2",
+  "in": 0.2,
+  "dur": 3.0
+ }
+}

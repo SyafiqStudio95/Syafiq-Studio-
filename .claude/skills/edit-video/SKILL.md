@@ -17,6 +17,16 @@ That project is the reference: copy its decisions, read its `edit.json`, `EDIT.m
 - **TikTok affiliate = commercial**: tell them to deliver without music and add a track from TikTok's
   Commercial Music Library in the app (original sound ~100%, added sound ~15-20%). Do not bake in songs.
 
+## Saved house style: Syafiq Gold (default for Syafiq Studio videos)
+
+The user asked to keep the `claude-edit/` style for future videos ("Simpan style editing ni"). Use it by default
+for their own talking-head / voice-over videos unless they ask for another look:
+`toolkit/apply_style.sh <name> syafiq-gold <vo-src>` right after `new_project.sh` (omit `<vo-src>` when there is
+no voice-over-without-picture clip). Read `toolkit/styles/syafiq-gold/STYLE.md` first: black & gold premium theme,
+real Syafiq Studio logos, gold-dust VO background, top captions with gold keyword boxes, one animated beat per idea
+in `tools/beats.py` (rewrite from `beats.example.py`), lower-third "SYAFIQ STUDIO / Video Editor", watermark,
+Follow/Like/Comment/Share/Save CTA + logo end card, black/gold thumbnail template. Reference project: `claude-edit/`.
+
 ## Pipeline (scripts in `toolkit/`, run from the repo root)
 
 1. **Environment.** Needs hosts: drive.google.com, drive.usercontent.google.com, docs.google.com,

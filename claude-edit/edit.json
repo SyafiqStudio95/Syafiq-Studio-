@@ -753,5 +753,20 @@
    "dur": 0.57,
    "vol": 0.25
   }
- ]
+ ],
+ "style": {
+  "name": "syafiq-gold",
+  "lower3": {
+   "in": [
+    "c1",
+    5.95
+   ],
+   "out": [
+    "c1",
+    8.34
+   ],
+   "name": "SYAFIQ STUDIO",
+   "role": "Video Editor"
+  }
+ }
 }
