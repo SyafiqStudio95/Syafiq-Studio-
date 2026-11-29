@@ -1,6 +1,6 @@
 # Alfu Sanatin — edit sheet
 
-Film length: 66.90s (20 cuts)
+Film length: 65.17s (21 cuts)
 
 | # | film in | dur | source | src in | src out | note |
 |---|---|---|---|---|---|---|
@@ -16,11 +16,12 @@ Film length: 66.90s (20 cuts)
 | 9 | 18.07 | 5.07 | c17 | 40.43 | 45.50 | Dah disertakan manual untuk pasang kaki meja. Siap dengan screwdriver sekali. |
 | 10 | 23.13 | 2.93 | c17 | 45.69 | 48.62 | Saya guna cordless drill, lagi cepat dan mudah. |
 | 11 | 26.07 | 1.43 | c17 | 50.05 | 51.50 | Bila dah siap pasang, |
-| 12 | 27.50 | 4.17 | c17 | 51.73 | 55.90 | memang boleh nampak kualitinya. Mejanya kukuh. |
-| 13 | 31.67 | 1.63 | c17 | 55.91 | 57.54 | Tak goyang langsung. |
-| 14 | 33.30 | 4.13 | c17 | 57.55 | 61.68 | Kerusi plastiknya pula berkualiti dan tahan lasak. |
-| 15 | 37.43 | 2.30 | c17 | 61.81 | 64.10 | Sesuai untuk rumah yang ramai anak. |
-| 16 | 39.73 | 6.83 | c17 | 64.19 | 71.04 | Rekaannya minimalis moden dengan sentuhan rotan. Jadi ruang makan terus nampak lebih kemas dan cantik. |
-| 17 | 46.57 | 1.37 | c17 | 71.31 | 72.66 | Muat 6 orang. |
-| 18 | 47.93 | 9.53 | c17 | 72.67 | 82.20 | Jadi makan bersama keluarga atau jamu tamu tak perlu bersempit lagi. Bukan untuk rumah sahaja. Set ni juga sesuai untuk restoran, kafe dan pejabat. |
-| 19 | 57.47 | 7.03 | c17 | 82.23 | 89.26 | Kalau awak tengah cari meja makan yang cantik, kukuh dan senang dipasang, saya memang rekomen. Tekan beg kuning sekarang! |
+| 12 | 27.50 | 1.87 | c17 | 51.73 | 53.60 | memang boleh nampak kualitinya, |
+| 13 | 29.37 | 1.47 | c17 | 54.42 | 55.90 | mejanya kukuh. |
+| 14 | 30.83 | 1.63 | c17 | 55.91 | 57.54 | Tak goyang langsung. |
+| 15 | 32.47 | 3.23 | c17 | 58.42 | 61.68 | Kerusi plastiknya pula berkualiti dan tahan lasak. |
+| 16 | 35.70 | 2.30 | c17 | 61.81 | 64.10 | Sesuai untuk rumah yang ramai anak. |
+| 17 | 38.00 | 6.83 | c17 | 64.19 | 71.04 | Rekaannya minimalis moden dengan sentuhan rotan. Jadi ruang makan terus nampak lebih kemas dan cantik. |
+| 18 | 44.83 | 1.37 | c17 | 71.31 | 72.66 | Muat 6 orang. |
+| 19 | 46.20 | 9.53 | c17 | 72.67 | 82.20 | Jadi makan bersama keluarga atau jamu tamu tak perlu bersempit lagi. Bukan untuk rumah sahaja. Set ni juga sesuai untuk restoran, kafe dan pejabat. |
+| 20 | 55.73 | 7.03 | c17 | 82.23 | 89.26 | Kalau awak tengah cari meja makan yang cantik, kukuh dan senang dipasang, saya memang rekomen. Tekan beg kuning sekarang! |

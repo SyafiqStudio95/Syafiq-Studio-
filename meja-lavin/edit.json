@@ -274,12 +274,22 @@
   {
    "src": "c17",
    "in": 51.73,
-   "out": 55.9,
+   "out": 53.6,
    "a": 51.78,
-   "b": 55.74,
+   "b": 53.52,
    "z": 1.0,
-   "note": "memang boleh nampak kualitinya. Mejanya kukuh.",
-   "cap": "memang boleh nampak|kualitinya.|Mejanya *kukuh*."
+   "note": "memang boleh nampak kualitinya,",
+   "cap": "memang boleh nampak|kualitinya,"
+  },
+  {
+   "src": "c17",
+   "in": 54.42,
+   "out": 55.9,
+   "a": 54.47,
+   "b": 55.74,
+   "z": 1.08,
+   "note": "mejanya kukuh.",
+   "cap": "mejanya *kukuh*."
   },
   {
    "src": "c17",
@@ -293,11 +303,11 @@
   },
   {
    "src": "c17",
-   "in": 57.55,
+   "in": 58.42,
    "out": 61.68,
-   "a": 57.6,
+   "a": 58.47,
    "b": 61.52,
-   "z": 1.0,
+   "z": 1.14,
    "note": "Kerusi plastiknya pula berkualiti dan tahan lasak.",
    "cap": "Kerusi plastiknya pula|berkualiti dan|*tahan lasak*."
   },
@@ -492,7 +502,7 @@
    "mode": "full",
    "src": "c13",
    "in": 8.5,
-   "dur": 2.35,
+   "dur": 1.51,
    "at": [
     "c17",
     53.6
@@ -502,7 +512,7 @@
    "mode": "full",
    "src": "c15",
    "in": 5.5,
-   "dur": 1.63,
+   "dur": 1.58,
    "at": [
     "c17",
     55.96
@@ -512,7 +522,7 @@
    "mode": "full",
    "src": "c15",
    "in": 17.0,
-   "dur": 2.0,
+   "dur": 1.18,
    "at": [
     "c17",
     57.6
@@ -522,7 +532,7 @@
    "mode": "full",
    "src": "c16",
    "in": 7.0,
-   "dur": 2.13,
+   "dur": 2.1,
    "at": [
     "c17",
     59.6
