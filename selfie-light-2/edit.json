@@ -47,9 +47,9 @@
   "tokens": {
    "--ink": "#06121a",
    "--paper": "#ffffff",
-   "--gold": "#86e3ff",
-   "--gold-deep": "#2fb3e0",
-   "--gold-hi": "#c8f4ff",
+   "--gold": "#ffd23f",
+   "--gold-deep": "#e0a800",
+   "--gold-hi": "#ffe680",
    "--btn-ink": "#1d1400",
    "--ember": "#ff5a5f",
    "--serif": "\"Poppins\", Arial, sans-serif",
