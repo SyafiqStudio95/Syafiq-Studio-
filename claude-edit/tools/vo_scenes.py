@@ -818,7 +818,10 @@ beat("b-trend", 186.70, 196.49, f"""
 """, _b)
 
 
-# ---- 18. Your turn: old app or Claude? comment + follow
+# ---- 18. Your turn: old app or Claude? comment, then Follow / Like / Comment / Share / Save
+SOC = [("Follow", I_FOLLOW), ("Like", I_HEART), ("Comment", I_CHAT),
+       ("Share", svg('<path d="M14 5l7 7-7 7M21 12H9a6 6 0 0 0-6 6"/>')), ("Save", svg('<path d="M6 3h12v18l-6-4-6 4z"/>'))]
+SOC_T = [214.95, 216.02, 216.45, 216.95, 217.75]
 def _b(L):
     j = [j_pop("#ct-q", L(197.15), 0.5, 1.3),
          j_to("#ct-q", L(198.7), "y: -30, scale: 0.7, opacity: 0", 0.35, "power3.in"),
@@ -826,15 +829,20 @@ def _b(L):
          j_to("#ct-opts", L(202.6), "y: -40, opacity: 0", 0.35, "power2.in"),
          j_up("#ct-box", L(202.75), 0.5, 60),
          '    tl.fromTo("#ct-type", {width: 0}, {width: 470, duration: 1.4, ease: "steps(24)"}, %s);' % fr(L(202.75) + 0.4),
-         j_to("#ct-box", L(206.1), "y: -40, opacity: 0", 0.3, "power2.in"),
-         j_pop("#ct-follow", L(206.4), 0.6, 0.5),
-         j_up("#ct-tips", L(208.6), 0.45, 30),
-         j_to("#ct-follow, #ct-tips", L(211.5), "y: -80, opacity: 0", 0.35, "power2.in"),
-         j_pop("#ct-brand", L(211.75), 0.7, 0.4),
-         '    tl.fromTo("#ct-shine", {x: -700}, {x: 700, duration: 1.1, ease: "power2.inOut"}, %s);' % fr(L(211.75) + 0.4)]
-    j.append('    tl.to("#ct-follow", {scale: 1.08, duration: 0.3, yoyo: true, repeat: 7, ease: "sine.inOut"}, %s);' % fr(L(206.4) + 0.7))
-    for t_, k in [(197.15, "impact"), (199.6, "pop"), (201.3, "pop"), (202.75, "whoosh"), (206.4, "impact"), (208.6, "pop"), (211.75, "sparkle")]:
+         j_to("#ct-box", fr(L(213.75) - 0.3), "y: -40, opacity: 0", 0.3, "power2.in"),
+         j_pop("#ct-jl", L(213.8), 0.5, 1.3)]
+    end_t = fr(T(C(219.88)) - T(C(197.12)) + 0.15)
+    for i, t_ in enumerate(SOC_T):
+        j.append(j_pop(f"#ct-s{i}", L(t_), 0.45, 0.4))
+        j.append(j_to(f"#ct-s{i} .si", fr(L(t_) + 0.45), "boxShadow: '0 0 0 6px rgba(212,175,55,.35), 0 20px 50px rgba(0,0,0,.5)'", 0.3, "power2.out"))
+        sfx("pop", t_, 0.26)
+    j += [j_up("#ct-tag", L(218.3), 0.5, 30),
+          j_to("#ct-jl, #ct-soc, #ct-tag", end_t, "y: -80, opacity: 0", 0.35, "power2.in"),
+          j_pop("#ct-brand", fr(end_t + 0.25), 0.7, 0.4),
+          '    tl.fromTo("#ct-shine", {x: -700}, {x: 700, duration: 1.1, ease: "power2.inOut"}, %s);' % fr(end_t + 0.65)]
+    for t_, k in [(197.15, "impact"), (199.6, "pop"), (201.3, "pop"), (202.75, "whoosh"), (213.8, "impact")]:
         sfx(k, t_)
+    SFX_ADD.append({"file": "sparkle.mp3", "at": T(C(197.12)) + end_t + 0.25, "lead": 0.0, "dur": 1.8, "vol": 0.22})
     return j
 
 
@@ -848,8 +856,11 @@ beat("b-cta", 197.12, None, f"""
         <div class="ch2">{I_CHAT}<span>Komen</span></div>
         <div class="in"><div id="ct-type" class="type2">Saya dah cuba Claude!</div></div>
       </div>
-      <div id="ct-follow" class="fol a">{I_FOLLOW}<span>Follow</span></div>
-      <div id="ct-tips" class="lbl a" style="position:absolute; left:0; right:0; top:520px">Tips video editing</div>
+      <div id="ct-jl" class="big a" style="position:absolute; left:0; right:0; top:60px; font-size:88px">Jangan <span class="bx">lupa!</span></div>
+      <div id="ct-soc" class="soc">
+        {"".join(f'<div id="ct-s{i}" class="sc a"><div class="si">{ic}</div><div class="sl">{n}</div></div>' for i, (n, ic) in enumerate(SOC))}
+      </div>
+      <div id="ct-tag" class="tag2 a">agar tidak terlepas tips<br>yang <b>bermanfaat</b> ini</div>
       <div id="ct-brand" class="endb a"><img id="ct-logo" src="assets/images/logo-full.png" alt="Syafiq Studio"><div id="ct-shine" class="shine"></div></div>""", """
     .opt { display: flex; align-items: center; gap: 24px; width: 100%; padding: 32px 34px; font: 700 42px/1.1 "Poppins", Arial, sans-serif; }
     .opt.on { border: 4px solid #fff; background: linear-gradient(135deg, #f3d98b 0%, #d4af37 45%, #a8842c 100%); color: #141108; box-shadow: 0 0 0 8px rgba(255,255,255,.3), 0 30px 80px rgba(0,0,0,.4); }
@@ -864,6 +875,14 @@ beat("b-cta", 197.12, None, f"""
            padding: 34px 0; border-radius: 999px; background: linear-gradient(135deg, #f3d98b 0%, #d4af37 45%, #a8842c 100%); color: #141108; font: 800 72px/1 "Poppins", Arial, sans-serif; text-transform: uppercase;
            box-shadow: 0 0 0 10px rgba(255,255,255,.3), 0 30px 80px rgba(0,0,0,.45); }
     .fol svg { width: 80px; height: 80px; }
+    .soc { position: absolute; left: 0; right: 0; top: 270px; display: flex; justify-content: center; gap: 16px; }
+    .sc { display: flex; flex-direction: column; align-items: center; gap: 14px; }
+    .si { width: 132px; height: 132px; border-radius: 36px; padding: 32px; color: #141108;
+          background: linear-gradient(135deg, #f3d98b 0%, #d4af37 45%, #a8842c 100%); box-shadow: 0 20px 50px rgba(0,0,0,.5); }
+    .si svg { width: 100%; height: 100%; }
+    .sl { font: 800 28px/1 "Poppins", Arial, sans-serif; color: #f3ead7; letter-spacing: .04em; }
+    .tag2 { position: absolute; left: 0; right: 0; top: 520px; text-align: center; font: 700 46px/1.25 "Poppins", Arial, sans-serif; color: #f3ead7; }
+    .tag2 b { color: #e2bf5a; }
     .endb { position: absolute; left: 84px; width: 600px; top: -60px; height: 668px; overflow: hidden; }
     .endb img { width: 600px; display: block; }
     .shine { position: absolute; top: -100px; left: 150px; width: 160px; height: 900px; transform: rotate(18deg);

@@ -139,7 +139,7 @@
  },
  "tail": {
   "src": "c2",
-  "in": 212.0,
+  "in": 0.2,
   "dur": 3.0
  },
  "edl": [
@@ -675,23 +675,23 @@
   },
   {
    "src": "c2",
-   "in": 206.21,
-   "out": 210.51,
-   "a": 206.26,
-   "b": 210.43,
+   "in": 213.7,
+   "out": 215.38,
+   "a": 213.75,
+   "b": 215.3,
    "z": 1.14,
-   "note": "Jangan lupa follow saya untuk lebih banyak tips berkenaan",
-   "cap": "Jangan lupa *follow* saya|untuk lebih banyak|*tips* berkenaan"
+   "note": "Jangan lupa, Follow,",
+   "cap": "Jangan lupa,|*Follow,*"
   },
   {
    "src": "c2",
-   "in": 210.6,
-   "out": 211.76,
-   "a": 210.65,
-   "b": 211.6,
+   "in": 215.93,
+   "out": 220.04,
+   "a": 215.98,
+   "b": 219.88,
    "z": 1.0,
-   "note": "video editing.",
-   "cap": "*video editing.*"
+   "note": "Like, Comment, Share & Save agar tidak terlepas tips yang bermanfaat ini.",
+   "cap": "*Like,* *Comment,*|*Share* & *Save*|agar tidak terlepas|tips yang *bermanfaat* ini."
   }
  ],
  "cards": [

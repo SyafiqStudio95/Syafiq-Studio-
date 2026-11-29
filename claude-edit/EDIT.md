@@ -1,6 +1,6 @@
 # Edit sheet
 
-Film length: 151.40s (55 cuts)
+Film length: 151.70s (55 cuts)
 
 | # | film in | dur | source | src in | src out | note |
 |---|---|---|---|---|---|---|
@@ -57,5 +57,5 @@ Film length: 151.40s (55 cuts)
 | 50 | 135.47 | 1.30 | c2 | 197.07 | 198.36 | Jadi anda bagaimana pula? |
 | 51 | 136.77 | 3.83 | c2 | 198.81 | 202.64 | Anda masih pakai aplikasi lama, atau dah cuba Claude ni? |
 | 52 | 140.60 | 2.33 | c2 | 202.65 | 205.00 | Boleh komen kat bawah, sama-sama kita bincangkan. |
-| 53 | 142.93 | 4.30 | c2 | 206.21 | 210.51 | Jangan lupa follow saya untuk lebih banyak tips berkenaan |
-| 54 | 147.23 | 1.17 | c2 | 210.60 | 211.76 | video editing. |
+| 53 | 142.93 | 1.67 | c2 | 213.70 | 215.38 | Jangan lupa, Follow, |
+| 54 | 144.60 | 4.10 | c2 | 215.93 | 220.04 | Like, Comment, Share & Save agar tidak terlepas tips yang bermanfaat ini. |

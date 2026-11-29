@@ -53,5 +53,5 @@ c2 193.93 196.49 . | Dan buat masa ni,|saya rasa *Claude*|lah *jawapannya.*
 c2 197.12 198.20 . | Jadi anda|bagaimana *pula?*
 c2 198.86 202.48 . | Anda masih pakai|aplikasi *lama,*|atau dah cuba|*Claude* ni?
 c2 202.70 204.84 . | Boleh *komen* kat bawah,|sama-sama kita *bincangkan.*
-c2 206.26 210.43 | Jangan lupa *follow* saya|untuk lebih banyak|*tips* berkenaan
-c2 210.65 211.60 . | *video editing.*
+c2 213.75 215.30 | Jangan lupa,|*Follow,*
+c2 215.98 219.88 . | *Like,* *Comment,*|*Share* & *Save*|agar tidak terlepas|tips yang *bermanfaat* ini.
