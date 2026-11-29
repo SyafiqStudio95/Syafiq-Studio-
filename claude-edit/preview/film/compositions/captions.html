@@ -1,0 +1,68 @@
+<template>
+  <style>
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-600.woff2") format("woff2"); font-weight: 600; }
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-800.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-400.woff2") format("woff2"); font-weight: 400; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-700.woff2") format("woff2"); font-weight: 700; }
+      :root {
+        --ink: #0a1240;
+        --paper: #ffffff;
+        --gold: #ffffff;
+        --gold-deep: #1645f0;
+        --gold-hi: #4a86ff;
+        --btn-ink: #ffffff;
+        --ember: #1645f0;
+        --serif: "Poppins", Arial, sans-serif;
+        --sans: "Inter", Arial, sans-serif;
+        --em-style: normal;
+        --cap-right: 192px;
+        --title-size: 104px;
+        --cta-size: 104px;
+        --slam-size: 170px;
+        --hook-scrim: .35;
+        --btn-size: 38px;
+        --vol-w: 205px;
+        --row-shift: 80px;
+      }
+    #root { position: absolute; inset: 0; overflow: visible; pointer-events: none; }
+
+    .grp { position: absolute; left: 120px; right: var(--cap-right, 200px); bottom: 690px; text-align: center; opacity: 0; }
+    .line { display: inline-flex; flex-wrap: wrap; justify-content: center; align-items: baseline; column-gap: 17px;
+            padding: 14px 26px 18px; border-radius: 18px; background: rgba(6,12,14,.38); }
+    .w { display: inline-block; font: 700 58px/1.18 var(--sans); color: #fffaf0; letter-spacing: -.01em;
+         text-shadow: 0 3px 18px rgba(0,0,0,.55); }
+    .w.em { font: var(--em-style, italic) 700 70px/1.0 var(--serif); color: var(--gold); letter-spacing: 0; }
+
+  </style>
+  <div id="root" data-composition-id="captions" data-start="0" data-duration="149.3" data-width="1080" data-height="1920">
+    <div id="cap-0" class="grp"><div class="line"><span class="w em">trend</span> <span class="w">atau</span> <span class="w">memang</span></div></div>
+    <div id="cap-1" class="grp"><div class="line"><span class="w">sesuatu</span> <span class="w">yang</span> <span class="w em">lebih</span> <span class="w em">baik?</span></div></div>
+    <div id="cap-2" class="grp"><div class="line"><span class="w">Jom</span> <span class="w">kita</span> <span class="w em">bincangkan.</span></div></div>
+    <div id="cap-3" class="grp"><div class="line"><span class="w">Ni</span> <span class="w">pengalaman</span> <span class="w">saya</span></div></div>
+    <div id="cap-4" class="grp"><div class="line"><span class="w">sebagai</span> <span class="w em">video</span> <span class="w em">editor.</span></div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#cap-0", {opacity: 0}, {opacity: 1, duration: 0.01}, 0.0);
+    tl.fromTo("#cap-0 .w", {opacity: 0, y: 18, filter: "blur(6px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.18, ease: "power4.out", stagger: 0.06}, 0.0);
+    tl.to("#cap-0", {opacity: 0, duration: 0.1, ease: "power2.in"}, 0.6333);
+    tl.set("#cap-0", {opacity: 0, visibility: "hidden"}, 0.7333);
+    tl.fromTo("#cap-1", {opacity: 0}, {opacity: 1, duration: 0.01}, 0.7333);
+    tl.fromTo("#cap-1 .w", {opacity: 0, y: 18, filter: "blur(6px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.18, ease: "power4.out", stagger: 0.06}, 0.7333);
+    tl.to("#cap-1", {opacity: 0, duration: 0.1, ease: "power2.in"}, 2.4);
+    tl.set("#cap-1", {opacity: 0, visibility: "hidden"}, 2.5);
+    tl.fromTo("#cap-2", {opacity: 0}, {opacity: 1, duration: 0.01}, 2.5);
+    tl.fromTo("#cap-2 .w", {opacity: 0, y: 18, filter: "blur(6px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.18, ease: "power4.out", stagger: 0.06}, 2.5);
+    tl.to("#cap-2", {opacity: 0, duration: 0.1, ease: "power2.in"}, 3.5667);
+    tl.set("#cap-2", {opacity: 0, visibility: "hidden"}, 3.6667);
+    tl.fromTo("#cap-3", {opacity: 0}, {opacity: 1, duration: 0.01}, 3.6667);
+    tl.fromTo("#cap-3 .w", {opacity: 0, y: 18, filter: "blur(6px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.18, ease: "power4.out", stagger: 0.06}, 3.6667);
+    tl.to("#cap-3", {opacity: 0, duration: 0.1, ease: "power2.in"}, 4.5333);
+    tl.set("#cap-3", {opacity: 0, visibility: "hidden"}, 4.6333);
+    tl.fromTo("#cap-4", {opacity: 0}, {opacity: 1, duration: 0.01}, 4.6333);
+    tl.fromTo("#cap-4 .w", {opacity: 0, y: 18, filter: "blur(6px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.18, ease: "power4.out", stagger: 0.06}, 4.6333);
+    tl.to("#cap-4", {opacity: 0, duration: 0.1, ease: "power2.in"}, 6.1667);
+    tl.set("#cap-4", {opacity: 0, visibility: "hidden"}, 6.2667);
+    window.__timelines["captions"] = tl;
+  </script>
+</template>

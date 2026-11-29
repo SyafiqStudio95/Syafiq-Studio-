@@ -1,0 +1,96 @@
+<template>
+  <style>
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-600.woff2") format("woff2"); font-weight: 600; }
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-800.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-400.woff2") format("woff2"); font-weight: 400; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-700.woff2") format("woff2"); font-weight: 700; }
+      :root {
+        --ink: #0a1240;
+        --paper: #ffffff;
+        --gold: #ffffff;
+        --gold-deep: #1645f0;
+        --gold-hi: #4a86ff;
+        --btn-ink: #ffffff;
+        --ember: #1645f0;
+        --serif: "Poppins", Arial, sans-serif;
+        --sans: "Inter", Arial, sans-serif;
+        --em-style: normal;
+        --cap-right: 192px;
+        --title-size: 104px;
+        --cta-size: 104px;
+        --slam-size: 170px;
+        --hook-scrim: .35;
+        --btn-size: 38px;
+        --vol-w: 205px;
+        --row-shift: 80px;
+      }
+    #root { position: absolute; inset: 0; overflow: visible; pointer-events: none; }
+
+    .st { position: absolute; left: 120px; width: 768px; top: 510px; height: 820px; }
+    .a { opacity: 0; }
+    .row { display: flex; justify-content: center; align-items: center; gap: 22px; }
+    .col { display: flex; flex-direction: column; align-items: center; gap: 22px; }
+    .pill { display: inline-block; padding: 12px 28px; border-radius: 999px; background: #fff; color: #1645f0;
+            font: 800 30px/1 "Poppins", Arial, sans-serif; letter-spacing: .12em; text-transform: uppercase;
+            box-shadow: 0 12px 30px rgba(4,20,110,.30); white-space: nowrap; }
+    .big { font: 800 92px/1.0 "Poppins", Arial, sans-serif; color: #fff; text-transform: uppercase; text-align: center;
+           letter-spacing: -.01em; text-shadow: 0 10px 40px rgba(4,20,110,.35); }
+    .big .bx { display: inline-block; background: #fff; color: #1645f0; border-radius: 16px; padding: 0 16px 4px; }
+    .card { background: rgba(255,255,255,.95); border-radius: 34px; box-shadow: 0 30px 80px rgba(4,20,110,.38);
+            color: #16213e; font: 600 32px/1.25 "Inter", Arial, sans-serif; }
+    .glass { background: rgba(255,255,255,.14); border: 2px solid rgba(255,255,255,.38); border-radius: 28px;
+             box-shadow: 0 20px 60px rgba(4,20,110,.25); }
+    .chip { display: inline-flex; align-items: center; gap: 14px; padding: 16px 28px; border-radius: 999px;
+            background: rgba(255,255,255,.16); border: 2px solid rgba(255,255,255,.45); color: #fff;
+            font: 700 36px/1 "Poppins", Arial, sans-serif; white-space: nowrap; box-shadow: 0 14px 36px rgba(4,20,110,.25); }
+    .chip.on { background: #fff; color: #1645f0; border-color: #fff; }
+    .chip.bad { background: #ff4d5e; border-color: #ff8a95; color: #fff; }
+    .chip svg { width: 38px; height: 38px; flex: none; }
+    .lbl { font: 800 34px/1 "Poppins", Arial, sans-serif; color: #fff; letter-spacing: .08em; text-transform: uppercase;
+           text-align: center; text-shadow: 0 6px 20px rgba(4,20,110,.35); }
+    .icon { width: 230px; height: 230px; border-radius: 52px; overflow: hidden; background: #fff;
+            box-shadow: 0 30px 70px rgba(4,20,110,.45), 0 0 0 4px rgba(255,255,255,.5); }
+    .icon img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .shot { border-radius: 26px; overflow: hidden; border: 5px solid rgba(255,255,255,.9); box-shadow: 0 30px 80px rgba(4,20,110,.45); background: #000; }
+    .shot img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .num { display: inline-flex; align-items: center; justify-content: center; width: 120px; height: 120px; border-radius: 30px;
+           background: #fff; color: #1645f0; font: 800 84px/1 "Poppins", Arial, sans-serif; box-shadow: 0 20px 50px rgba(4,20,110,.35); }
+
+    .jrail { position: absolute; left: 150px; top: 110px; width: 500px; height: 560px; }
+    .jt, .jf { position: absolute; left: 56px; top: 60px; width: 8px; border-radius: 4px; }
+    .jt { height: 450px; background: rgba(255,255,255,.3); }
+    .jf { height: 0; background: #fff; box-shadow: 0 0 18px rgba(255,255,255,.7); }
+    .jn { position: absolute; left: 0; display: flex; align-items: center; gap: 30px; transform-origin: 60px 60px; }
+    .ji { width: 120px; height: 120px; border-radius: 32px; overflow: hidden; background: #fff; box-shadow: 0 16px 40px rgba(4,20,110,.4); }
+    .ji img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .ji.cj { display: flex; align-items: center; justify-content: center; }
+    .jl { font: 800 48px/1 "Poppins", Arial, sans-serif; color: #fff; text-shadow: 0 6px 20px rgba(4,20,110,.35); }
+
+  </style>
+  <div id="root" data-composition-id="b-journey" data-start="0" data-duration="6.8333" data-width="1080" data-height="1920">
+    <div id="b-journey-st" class="st">
+
+      <div class="row"><div id="jr-tag" class="pill a">Kesimpulannya</div></div>
+      <div id="jr-rail" class="jrail a"><div class="jt"></div><div id="jr-fill" class="jf"></div>
+        <div id="jr-n0" class="jn a" style="top:0px"><div class="ji"><img src="assets/images/icon-pr.png" alt=""></div><div class="jl">Premiere</div></div><div id="jr-n1" class="jn a" style="top:150px"><div class="ji"><img src="assets/images/icon-kinemaster.png" alt=""></div><div class="jl">KineMaster</div></div><div id="jr-n2" class="jn a" style="top:300px"><div class="ji"><img src="assets/images/icon-capcut.png" alt=""></div><div class="jl">CapCut</div></div><div id="jr-n3" class="jn a" style="top:450px"><div class="ji cj"><svg viewBox="0 0 100 100" width="78" height="78" fill="#d97757"><rect x="46" y="6" width="8" height="40" rx="4" transform="rotate(0 50 50)"/><rect x="46" y="6" width="8" height="40" rx="4" transform="rotate(30 50 50)"/><rect x="46" y="6" width="8" height="40" rx="4" transform="rotate(60 50 50)"/><rect x="46" y="6" width="8" height="40" rx="4" transform="rotate(90 50 50)"/><rect x="46" y="6" width="8" height="40" rx="4" transform="rotate(120 50 50)"/><rect x="46" y="6" width="8" height="40" rx="4" transform="rotate(150 50 50)"/><rect x="46" y="6" width="8" height="40" rx="4" transform="rotate(180 50 50)"/><rect x="46" y="6" width="8" height="40" rx="4" transform="rotate(210 50 50)"/><rect x="46" y="6" width="8" height="40" rx="4" transform="rotate(240 50 50)"/><rect x="46" y="6" width="8" height="40" rx="4" transform="rotate(270 50 50)"/><rect x="46" y="6" width="8" height="40" rx="4" transform="rotate(300 50 50)"/><rect x="46" y="6" width="8" height="40" rx="4" transform="rotate(330 50 50)"/></svg></div><div class="jl">Claude</div></div>
+      </div>
+      <div id="jr-one" class="pill a" style="position:absolute; left:50%; top:760px; transform:translateX(-50%); font-size:34px">1 pelajaran</div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#jr-tag", {opacity: 0, scale: 0.6, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.5, ease: "back.out(1.7)"}, 0.0667);
+    tl.fromTo("#jr-rail", {opacity: 0}, {opacity: 1, duration: 0.2, ease: "power2.out"}, 0.8333);
+    tl.fromTo("#jr-n0", {opacity: 0, scale: 0.6, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.5, ease: "back.out(1.7)"}, 1.1333);
+    tl.fromTo("#jr-n1", {opacity: 0, scale: 0.6, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.5, ease: "back.out(1.7)"}, 2.6333);
+    tl.to("#jr-fill", {height: 150, duration: 0.35, ease: "power2.out"}, 2.3667);
+    tl.fromTo("#jr-n2", {opacity: 0, scale: 0.6, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.5, ease: "back.out(1.7)"}, 3.6333);
+    tl.to("#jr-fill", {height: 300, duration: 0.35, ease: "power2.out"}, 3.3667);
+    tl.fromTo("#jr-n3", {opacity: 0, scale: 0.6, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.5, ease: "back.out(1.7)"}, 4.6333);
+    tl.to("#jr-fill", {height: 450, duration: 0.35, ease: "power2.out"}, 4.3667);
+    tl.to("#jr-n3", {scale: 1.12, duration: 0.4, ease: "back.out(2)"}, 5.1333);
+    tl.fromTo("#jr-one", {opacity: 0, scale: 0.6, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.45, ease: "back.out(1.7)"}, 5.9333);
+    tl.to("#b-journey-st", {opacity: 0, y: -24, filter: "blur(8px)", duration: 0.22, ease: "power2.in"}, 6.6);
+    window.__timelines["b-journey"] = tl;
+  </script>
+</template>

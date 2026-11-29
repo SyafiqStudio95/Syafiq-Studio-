@@ -1,0 +1,125 @@
+<template>
+  <style>
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-600.woff2") format("woff2"); font-weight: 600; }
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-800.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-400.woff2") format("woff2"); font-weight: 400; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-700.woff2") format("woff2"); font-weight: 700; }
+      :root {
+        --ink: #0a1240;
+        --paper: #ffffff;
+        --gold: #ffffff;
+        --gold-deep: #1645f0;
+        --gold-hi: #4a86ff;
+        --btn-ink: #ffffff;
+        --ember: #1645f0;
+        --serif: "Poppins", Arial, sans-serif;
+        --sans: "Inter", Arial, sans-serif;
+        --em-style: normal;
+        --cap-right: 192px;
+        --title-size: 104px;
+        --cta-size: 104px;
+        --slam-size: 170px;
+        --hook-scrim: .35;
+        --btn-size: 38px;
+        --vol-w: 205px;
+        --row-shift: 80px;
+      }
+    #root { position: absolute; inset: 0; overflow: visible; pointer-events: none; }
+
+    .st { position: absolute; left: 120px; width: 768px; top: 510px; height: 820px; }
+    .a { opacity: 0; }
+    .row { display: flex; justify-content: center; align-items: center; gap: 22px; }
+    .col { display: flex; flex-direction: column; align-items: center; gap: 22px; }
+    .pill { display: inline-block; padding: 12px 28px; border-radius: 999px; background: #fff; color: #1645f0;
+            font: 800 30px/1 "Poppins", Arial, sans-serif; letter-spacing: .12em; text-transform: uppercase;
+            box-shadow: 0 12px 30px rgba(4,20,110,.30); white-space: nowrap; }
+    .big { font: 800 92px/1.0 "Poppins", Arial, sans-serif; color: #fff; text-transform: uppercase; text-align: center;
+           letter-spacing: -.01em; text-shadow: 0 10px 40px rgba(4,20,110,.35); }
+    .big .bx { display: inline-block; background: #fff; color: #1645f0; border-radius: 16px; padding: 0 16px 4px; }
+    .card { background: rgba(255,255,255,.95); border-radius: 34px; box-shadow: 0 30px 80px rgba(4,20,110,.38);
+            color: #16213e; font: 600 32px/1.25 "Inter", Arial, sans-serif; }
+    .glass { background: rgba(255,255,255,.14); border: 2px solid rgba(255,255,255,.38); border-radius: 28px;
+             box-shadow: 0 20px 60px rgba(4,20,110,.25); }
+    .chip { display: inline-flex; align-items: center; gap: 14px; padding: 16px 28px; border-radius: 999px;
+            background: rgba(255,255,255,.16); border: 2px solid rgba(255,255,255,.45); color: #fff;
+            font: 700 36px/1 "Poppins", Arial, sans-serif; white-space: nowrap; box-shadow: 0 14px 36px rgba(4,20,110,.25); }
+    .chip.on { background: #fff; color: #1645f0; border-color: #fff; }
+    .chip.bad { background: #ff4d5e; border-color: #ff8a95; color: #fff; }
+    .chip svg { width: 38px; height: 38px; flex: none; }
+    .lbl { font: 800 34px/1 "Poppins", Arial, sans-serif; color: #fff; letter-spacing: .08em; text-transform: uppercase;
+           text-align: center; text-shadow: 0 6px 20px rgba(4,20,110,.35); }
+    .icon { width: 230px; height: 230px; border-radius: 52px; overflow: hidden; background: #fff;
+            box-shadow: 0 30px 70px rgba(4,20,110,.45), 0 0 0 4px rgba(255,255,255,.5); }
+    .icon img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .shot { border-radius: 26px; overflow: hidden; border: 5px solid rgba(255,255,255,.9); box-shadow: 0 30px 80px rgba(4,20,110,.45); background: #000; }
+    .shot img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .num { display: inline-flex; align-items: center; justify-content: center; width: 120px; height: 120px; border-radius: 30px;
+           background: #fff; color: #1645f0; font: 800 84px/1 "Poppins", Arial, sans-serif; box-shadow: 0 20px 50px rgba(4,20,110,.35); }
+
+    .tpl { position: absolute; left: 34px; right: 34px; top: 20px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .tp { height: 250px; border-radius: 24px; position: relative; box-shadow: 0 18px 44px rgba(4,20,110,.32); border: 4px solid rgba(255,255,255,.85); }
+    .tp .tl { position: absolute; left: 20px; right: 50px; bottom: 44px; height: 16px; border-radius: 8px; background: rgba(255,255,255,.9); }
+    .tp .tl.s { right: 100px; bottom: 20px; height: 12px; opacity: .7; }
+    .chips { position: absolute; left: 0; right: 0; top: 600px; display: flex; flex-wrap: wrap; justify-content: center; gap: 18px; }
+    .heart { position: absolute; left: 50%; top: 40px; margin-left: -130px; width: 260px; height: 260px; color: #ff4d6d;
+             filter: drop-shadow(0 20px 40px rgba(120,0,40,.4)); }
+    .heart svg { width: 100%; height: 100%; }
+    .sub { position: absolute; left: 70px; right: 70px; top: 360px; display: flex; align-items: center; gap: 26px; padding: 30px 34px; }
+    .sub img { width: 110px; height: 110px; border-radius: 26px; }
+    .sub .t1 { font: 800 44px/1.1 "Poppins", Arial, sans-serif; color: #16213e; }
+    .sub .t2 { font: 600 30px/1.3 "Inter", Arial, sans-serif; color: #5a6789; }
+    .sub .ok { margin-left: auto; width: 76px; height: 76px; border-radius: 50%; background: #1645f0; color: #fff; padding: 14px; }
+    .best { position: absolute; left: 50%; top: 600px; margin-left: -200px; width: 400px; display: flex; align-items: center; justify-content: center;
+            gap: 14px; padding: 22px 0; border-radius: 999px; background: #ffd23f; color: #1a1200; font: 800 54px/1 "Poppins", Arial, sans-serif;
+            text-transform: uppercase; box-shadow: 0 18px 44px rgba(90,60,0,.35); }
+    .best svg { width: 56px; height: 56px; }
+
+  </style>
+  <div id="root" data-composition-id="b-capcut" data-start="0" data-duration="11.9" data-width="1080" data-height="1920">
+    <div id="b-capcut-st" class="st">
+
+      <div id="cc-head" class="col" style="position:absolute; left:0; right:0; top:60px">
+        <div id="cc-icon" class="icon a"><img src="assets/images/icon-capcut.png" alt=""></div>
+        <div id="cc-name" class="lbl a">CapCut</div>
+      </div>
+      <div id="cc-tpl" class="tpl a">
+        <div id="cc-p0" class="tp a" style="background:linear-gradient(150deg,#ff7a59,#ffb36b)"><div class="tl"></div><div class="tl s"></div></div><div id="cc-p1" class="tp a" style="background:linear-gradient(150deg,#7b5cff,#c77dff)"><div class="tl"></div><div class="tl s"></div></div><div id="cc-p2" class="tp a" style="background:linear-gradient(150deg,#11c5a5,#62e6ff)"><div class="tl"></div><div class="tl s"></div></div><div id="cc-p3" class="tp a" style="background:linear-gradient(150deg,#ff4f8b,#ff9fb8)"><div class="tl"></div><div class="tl s"></div></div><div id="cc-p4" class="tp a" style="background:linear-gradient(150deg,#ffcc33,#ff8a3d)"><div class="tl"></div><div class="tl s"></div></div><div id="cc-p5" class="tp a" style="background:linear-gradient(150deg,#3aa0ff,#9dd1ff)"><div class="tl"></div><div class="tl s"></div></div>
+      </div>
+      <div id="cc-chips" class="chips">
+        <div id="cc-c0" class="chip on a">Grafik</div><div id="cc-c1" class="chip on a">Efek</div>
+        <div id="cc-c2" class="chip on a">Filter</div><div id="cc-c3" class="chip on a">Font</div>
+      </div>
+      <div id="cc-heart" class="heart a"><svg viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z"/></svg></div>
+      <div id="cc-sub" class="card sub a">
+        <img src="assets/images/icon-capcut.png" alt="">
+        <div><div class="t1">CapCut Pro</div><div class="t2">Langganan 12 bulan</div></div>
+        <div class="ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></div>
+      </div>
+      <div id="cc-best" class="best a"><svg viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.3l-5.6 2.9 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><span>Terbaik</span></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#cc-icon", {opacity: 0, scale: 0.6, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.6, ease: "back.out(1.7)"}, 1.0667);
+    tl.fromTo("#cc-name", {opacity: 0, y: 60, filter: "blur(8px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.5, ease: "expo.out"}, 1.3667);
+    tl.to("#cc-head", {y: -30, scale: 0.6, opacity: 0, duration: 0.4, ease: "power3.inOut"}, 2.3);
+    tl.fromTo("#cc-tpl", {opacity: 0}, {opacity: 1, duration: 0.2, ease: "power2.out"}, 2.3667);
+    tl.fromTo("#cc-p0", {opacity: 0, scale: 0.6, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.4, ease: "back.out(1.7)"}, 2.4);
+    tl.fromTo("#cc-p1", {opacity: 0, scale: 0.6, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.4, ease: "back.out(1.7)"}, 2.4667);
+    tl.fromTo("#cc-p2", {opacity: 0, scale: 0.6, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.4, ease: "back.out(1.7)"}, 2.5667);
+    tl.fromTo("#cc-p3", {opacity: 0, scale: 0.6, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.4, ease: "back.out(1.7)"}, 2.6333);
+    tl.fromTo("#cc-p4", {opacity: 0, scale: 0.6, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.4, ease: "back.out(1.7)"}, 2.7333);
+    tl.fromTo("#cc-p5", {opacity: 0, scale: 0.6, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.4, ease: "back.out(1.7)"}, 2.8);
+    tl.fromTo("#cc-c0", {opacity: 0, scale: 0.6, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.5, ease: "back.out(1.7)"}, 4.0);
+    tl.fromTo("#cc-c1", {opacity: 0, scale: 0.6, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.5, ease: "back.out(1.7)"}, 4.6);
+    tl.fromTo("#cc-c2", {opacity: 0, scale: 0.6, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.5, ease: "back.out(1.7)"}, 5.2);
+    tl.fromTo("#cc-c3", {opacity: 0, scale: 0.6, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.5, ease: "back.out(1.7)"}, 6.0);
+    tl.to("#cc-tpl, #cc-chips", {opacity: 0, y: -40, duration: 0.35, ease: "power2.in"}, 7.1);
+    tl.fromTo("#cc-heart", {opacity: 0, scale: 0.2, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.6, ease: "back.out(1.7)"}, 7.8);
+    tl.to("#cc-heart svg", {scale: 1.15, duration: 0.25, yoyo: true, repeat: 3, ease: "sine.inOut"}, 8.3);
+    tl.fromTo("#cc-sub", {opacity: 0, y: 60, filter: "blur(8px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.5, ease: "expo.out"}, 8.6);
+    tl.fromTo("#cc-best", {opacity: 0, scale: 1.4, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.5, ease: "back.out(1.7)"}, 10.9);
+    tl.to("#b-capcut-st", {opacity: 0, y: -24, filter: "blur(8px)", duration: 0.22, ease: "power2.in"}, 11.6667);
+    window.__timelines["b-capcut"] = tl;
+  </script>
+</template>

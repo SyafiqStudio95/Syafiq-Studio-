@@ -1,0 +1,117 @@
+<template>
+  <style>
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-600.woff2") format("woff2"); font-weight: 600; }
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-800.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-400.woff2") format("woff2"); font-weight: 400; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-700.woff2") format("woff2"); font-weight: 700; }
+      :root {
+        --ink: #0a1240;
+        --paper: #ffffff;
+        --gold: #ffffff;
+        --gold-deep: #1645f0;
+        --gold-hi: #4a86ff;
+        --btn-ink: #ffffff;
+        --ember: #1645f0;
+        --serif: "Poppins", Arial, sans-serif;
+        --sans: "Inter", Arial, sans-serif;
+        --em-style: normal;
+        --cap-right: 192px;
+        --title-size: 104px;
+        --cta-size: 104px;
+        --slam-size: 170px;
+        --hook-scrim: .35;
+        --btn-size: 38px;
+        --vol-w: 205px;
+        --row-shift: 80px;
+      }
+    #root { position: absolute; inset: 0; overflow: visible; pointer-events: none; }
+
+    .st { position: absolute; left: 120px; width: 768px; top: 510px; height: 820px; }
+    .a { opacity: 0; }
+    .row { display: flex; justify-content: center; align-items: center; gap: 22px; }
+    .col { display: flex; flex-direction: column; align-items: center; gap: 22px; }
+    .pill { display: inline-block; padding: 12px 28px; border-radius: 999px; background: #fff; color: #1645f0;
+            font: 800 30px/1 "Poppins", Arial, sans-serif; letter-spacing: .12em; text-transform: uppercase;
+            box-shadow: 0 12px 30px rgba(4,20,110,.30); white-space: nowrap; }
+    .big { font: 800 92px/1.0 "Poppins", Arial, sans-serif; color: #fff; text-transform: uppercase; text-align: center;
+           letter-spacing: -.01em; text-shadow: 0 10px 40px rgba(4,20,110,.35); }
+    .big .bx { display: inline-block; background: #fff; color: #1645f0; border-radius: 16px; padding: 0 16px 4px; }
+    .card { background: rgba(255,255,255,.95); border-radius: 34px; box-shadow: 0 30px 80px rgba(4,20,110,.38);
+            color: #16213e; font: 600 32px/1.25 "Inter", Arial, sans-serif; }
+    .glass { background: rgba(255,255,255,.14); border: 2px solid rgba(255,255,255,.38); border-radius: 28px;
+             box-shadow: 0 20px 60px rgba(4,20,110,.25); }
+    .chip { display: inline-flex; align-items: center; gap: 14px; padding: 16px 28px; border-radius: 999px;
+            background: rgba(255,255,255,.16); border: 2px solid rgba(255,255,255,.45); color: #fff;
+            font: 700 36px/1 "Poppins", Arial, sans-serif; white-space: nowrap; box-shadow: 0 14px 36px rgba(4,20,110,.25); }
+    .chip.on { background: #fff; color: #1645f0; border-color: #fff; }
+    .chip.bad { background: #ff4d5e; border-color: #ff8a95; color: #fff; }
+    .chip svg { width: 38px; height: 38px; flex: none; }
+    .lbl { font: 800 34px/1 "Poppins", Arial, sans-serif; color: #fff; letter-spacing: .08em; text-transform: uppercase;
+           text-align: center; text-shadow: 0 6px 20px rgba(4,20,110,.35); }
+    .icon { width: 230px; height: 230px; border-radius: 52px; overflow: hidden; background: #fff;
+            box-shadow: 0 30px 70px rgba(4,20,110,.45), 0 0 0 4px rgba(255,255,255,.5); }
+    .icon img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .shot { border-radius: 26px; overflow: hidden; border: 5px solid rgba(255,255,255,.9); box-shadow: 0 30px 80px rgba(4,20,110,.45); background: #000; }
+    .shot img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .num { display: inline-flex; align-items: center; justify-content: center; width: 120px; height: 120px; border-radius: 30px;
+           background: #fff; color: #1645f0; font: 800 84px/1 "Poppins", Arial, sans-serif; box-shadow: 0 20px 50px rgba(4,20,110,.35); }
+
+    .lap { position: absolute; left: 24px; right: 24px; top: 40px; }
+    .lap .scr { position: relative; height: 420px; border-radius: 24px 24px 6px 6px; overflow: hidden; border: 14px solid #10172e; background: #000;
+                box-shadow: 0 30px 80px rgba(4,20,110,.45); }
+    .lap .scr img { width: 100%; height: 100%; object-fit: cover; display: block; filter: brightness(.7); }
+    .lap .base { height: 26px; margin: 0 -40px; border-radius: 0 0 26px 26px; background: linear-gradient(#cfd8ec, #8e9bbb); }
+    .bar { position: absolute; left: 60px; right: 60px; bottom: 50px; padding: 22px 26px; border-radius: 20px; background: rgba(255,255,255,.95); }
+    .bt { font: 700 30px/1 "Inter", Arial, sans-serif; color: #16213e; margin-bottom: 14px; }
+    .track { height: 16px; border-radius: 8px; background: #dfe5f3; overflow: hidden; }
+    .fill { width: 2%; height: 100%; background: #1645f0; border-radius: 8px; }
+    .hang { position: absolute; left: 50%; top: 40px; transform: translateX(-50%); padding: 14px 26px; border-radius: 14px;
+            background: #fff; color: #16213e; font: 700 32px/1 "Inter", Arial, sans-serif; white-space: nowrap; box-shadow: 0 10px 30px rgba(0,0,0,.35); }
+    .crash { position: absolute; left: 50%; top: 150px; margin-left: -170px; width: 340px; text-align: center; padding: 14px 0; border-radius: 18px;
+             background: #ff3b4e; color: #fff; font: 800 76px/1 "Poppins", Arial, sans-serif; letter-spacing: .06em; transform: rotate(-8deg);
+             box-shadow: 0 16px 40px rgba(120,0,10,.45); }
+    .lap .row { justify-content: center; }
+
+  </style>
+  <div id="root" data-composition-id="b-premiere" data-start="0" data-duration="13.1" data-width="1080" data-height="1920">
+    <div id="b-premiere-st" class="st">
+
+      <div id="pr-top" class="col" style="position:absolute; left:0; right:0; top:0">
+        <div id="pr-tag" class="pill a">Dulu</div>
+        <div id="pr-icon" class="icon a"><img src="assets/images/icon-pr.png" alt=""></div>
+        <div id="pr-name" class="lbl a">Adobe Premiere Pro</div>
+        <div class="row"><div id="pr-c1" class="chip on a"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Hebat</div><div id="pr-c2" class="chip on a"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Profesional</div></div>
+      </div>
+      <div id="pr-lap" class="lap a">
+        <div class="scr"><img src="assets/images/premiere-ui.jpg" alt="">
+          <div id="pr-bar" class="bar a"><div class="bt">Rendering…</div><div class="track"><div id="pr-fill" class="fill"></div></div></div>
+          <div id="pr-hang" class="hang a">Not Responding</div>
+          <div id="pr-crash" class="crash a">CRASH</div>
+        </div>
+        <div class="base"></div>
+        <div class="row" style="margin-top:46px"><div id="pr-p1" class="chip bad a"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12M6 21h12M7 3c0 5 10 5 10 9s-10 4-10 9M17 3c0 5-10 5-10 9"/></svg>Penat menunggu</div></div>
+        <div class="row" style="margin-top:18px"><div id="pr-p2" class="chip bad a"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 0 1 14-5.3L20 9M20 4v5h-5M20 12a8 8 0 0 1-14 5.3L4 15M4 20v-5h5"/></svg>Penat mengulang</div></div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#pr-tag", {opacity: 0, scale: 0.6, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.5, ease: "back.out(1.7)"}, 0.2333);
+    tl.fromTo("#pr-icon", {opacity: 0, scale: 0.6, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.6, ease: "back.out(1.7)"}, 1.5333);
+    tl.fromTo("#pr-name", {opacity: 0, y: 60, filter: "blur(8px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.5, ease: "expo.out"}, 1.9333);
+    tl.fromTo("#pr-c1", {opacity: 0, scale: 0.6, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.5, ease: "back.out(1.7)"}, 3.6333);
+    tl.fromTo("#pr-c2", {opacity: 0, scale: 0.6, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.5, ease: "back.out(1.7)"}, 4.3333);
+    tl.to("#pr-top", {y: -40, scale: 0.62, opacity: 0.0, duration: 0.45, ease: "power3.inOut"}, 5.1333);
+    tl.fromTo("#pr-lap", {opacity: 0, y: 120, filter: "blur(8px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.55, ease: "expo.out"}, 5.5333);
+    tl.fromTo("#pr-bar", {opacity: 0}, {opacity: 1, duration: 0.35, ease: "power2.out"}, 7.8);
+    tl.to("#pr-fill", {width: '23%', duration: 1.0, ease: "power1.out"}, 7.8);
+    tl.fromTo("#pr-hang", {opacity: 0, scale: 0.6, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.5, ease: "back.out(1.7)"}, 8.8333);
+    tl.fromTo("#pr-crash", {opacity: 0, scale: 1.6, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.4, ease: "back.out(1.7)"}, 9.8333);
+    tl.fromTo("#pr-lap", {x: -14}, {x: 14, duration: 0.06, repeat: 5, yoyo: true, ease: "none", immediateRender: false}, 9.8667);
+    tl.to("#pr-lap", {x: 0, duration: 0.1, ease: "none"}, 10.3333);
+    tl.fromTo("#pr-p1", {opacity: 0, scale: 0.6, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.5, ease: "back.out(1.7)"}, 10.9333);
+    tl.fromTo("#pr-p2", {opacity: 0, scale: 0.6, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.5, ease: "back.out(1.7)"}, 11.9333);
+    tl.to("#b-premiere-st", {opacity: 0, y: -24, filter: "blur(8px)", duration: 0.22, ease: "power2.in"}, 12.8667);
+    window.__timelines["b-premiere"] = tl;
+  </script>
+</template>

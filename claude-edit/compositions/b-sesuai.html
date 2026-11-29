@@ -1,0 +1,104 @@
+<template>
+  <style>
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-600.woff2") format("woff2"); font-weight: 600; }
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-800.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-400.woff2") format("woff2"); font-weight: 400; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-700.woff2") format("woff2"); font-weight: 700; }
+      :root {
+        --ink: #0a1240;
+        --paper: #ffffff;
+        --gold: #ffffff;
+        --gold-deep: #1645f0;
+        --gold-hi: #4a86ff;
+        --btn-ink: #ffffff;
+        --ember: #1645f0;
+        --serif: "Poppins", Arial, sans-serif;
+        --sans: "Inter", Arial, sans-serif;
+        --em-style: normal;
+        --cap-right: 192px;
+        --title-size: 104px;
+        --cta-size: 104px;
+        --slam-size: 170px;
+        --hook-scrim: .35;
+        --btn-size: 38px;
+        --vol-w: 205px;
+        --row-shift: 80px;
+      }
+    #root { position: absolute; inset: 0; overflow: visible; pointer-events: none; }
+
+    .st { position: absolute; left: 120px; width: 768px; top: 510px; height: 820px; }
+    .a { opacity: 0; }
+    .row { display: flex; justify-content: center; align-items: center; gap: 22px; }
+    .col { display: flex; flex-direction: column; align-items: center; gap: 22px; }
+    .pill { display: inline-block; padding: 12px 28px; border-radius: 999px; background: #fff; color: #1645f0;
+            font: 800 30px/1 "Poppins", Arial, sans-serif; letter-spacing: .12em; text-transform: uppercase;
+            box-shadow: 0 12px 30px rgba(4,20,110,.30); white-space: nowrap; }
+    .big { font: 800 92px/1.0 "Poppins", Arial, sans-serif; color: #fff; text-transform: uppercase; text-align: center;
+           letter-spacing: -.01em; text-shadow: 0 10px 40px rgba(4,20,110,.35); }
+    .big .bx { display: inline-block; background: #fff; color: #1645f0; border-radius: 16px; padding: 0 16px 4px; }
+    .card { background: rgba(255,255,255,.95); border-radius: 34px; box-shadow: 0 30px 80px rgba(4,20,110,.38);
+            color: #16213e; font: 600 32px/1.25 "Inter", Arial, sans-serif; }
+    .glass { background: rgba(255,255,255,.14); border: 2px solid rgba(255,255,255,.38); border-radius: 28px;
+             box-shadow: 0 20px 60px rgba(4,20,110,.25); }
+    .chip { display: inline-flex; align-items: center; gap: 14px; padding: 16px 28px; border-radius: 999px;
+            background: rgba(255,255,255,.16); border: 2px solid rgba(255,255,255,.45); color: #fff;
+            font: 700 36px/1 "Poppins", Arial, sans-serif; white-space: nowrap; box-shadow: 0 14px 36px rgba(4,20,110,.25); }
+    .chip.on { background: #fff; color: #1645f0; border-color: #fff; }
+    .chip.bad { background: #ff4d5e; border-color: #ff8a95; color: #fff; }
+    .chip svg { width: 38px; height: 38px; flex: none; }
+    .lbl { font: 800 34px/1 "Poppins", Arial, sans-serif; color: #fff; letter-spacing: .08em; text-transform: uppercase;
+           text-align: center; text-shadow: 0 6px 20px rgba(4,20,110,.35); }
+    .icon { width: 230px; height: 230px; border-radius: 52px; overflow: hidden; background: #fff;
+            box-shadow: 0 30px 70px rgba(4,20,110,.45), 0 0 0 4px rgba(255,255,255,.5); }
+    .icon img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .shot { border-radius: 26px; overflow: hidden; border: 5px solid rgba(255,255,255,.9); box-shadow: 0 30px 80px rgba(4,20,110,.45); background: #000; }
+    .shot img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .num { display: inline-flex; align-items: center; justify-content: center; width: 120px; height: 120px; border-radius: 30px;
+           background: #fff; color: #1645f0; font: 800 84px/1 "Poppins", Arial, sans-serif; box-shadow: 0 20px 50px rgba(4,20,110,.35); }
+
+    .blk { width: 150px; height: 110px; border-radius: 20px; background: rgba(255,255,255,.2); border: 2px solid rgba(255,255,255,.5); }
+    .rail { position: absolute; left: 80px; width: 608px; top: 250px; height: 300px; }
+    .rail .tr, .rail .fl { position: absolute; left: 0; top: 68px; height: 8px; border-radius: 4px; }
+    .rail .tr { width: 608px; background: rgba(255,255,255,.3); }
+    .rail .fl { width: 0; background: #fff; box-shadow: 0 0 20px rgba(255,255,255,.7); }
+    .nd { position: absolute; top: 0; width: 0; }
+    .cir { position: absolute; left: -72px; width: 144px; height: 144px; border-radius: 40px; background: #fff; color: #1645f0; padding: 34px;
+           box-shadow: 0 20px 50px rgba(4,20,110,.4); }
+    .cir svg { width: 100%; height: 100%; }
+    .nl { position: absolute; left: -110px; width: 220px; top: 170px; text-align: center; font: 800 36px/1 "Poppins", Arial, sans-serif; color: #fff; }
+
+  </style>
+  <div id="root" data-composition-id="b-sesuai" data-start="0" data-duration="8.7667" data-width="1080" data-height="1920">
+    <div id="b-sesuai-st" class="st">
+
+      <div id="ps-top" style="position:absolute; left:0; right:0; top:60px">
+        <div id="ps-t" class="big a">Sangat<br><span class="bx">sesuai</span></div>
+        <div id="ps-sub" class="lbl a" style="margin-top:34px">Projek video banyak bahagian</div>
+        <div class="row" style="margin-top:34px"><div id="ps-blk0" class="blk a"></div><div id="ps-blk1" class="blk a"></div><div id="ps-blk2" class="blk a"></div><div id="ps-blk3" class="blk a"></div></div>
+      </div>
+      <div id="ps-rail" class="rail a"><div class="tr"></div><div id="ps-fill" class="fl"></div>
+        <div id="ps-n0" class="nd a" style="left:0px"><div class="cir"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg></div><div class="nl">Idea</div></div><div id="ps-n1" class="nd a" style="left:202px"><div class="cir"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h6M10 17h6"/></svg></div><div class="nl">Skrip</div></div><div id="ps-n2" class="nd a" style="left:405px"><div class="cir"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18M3 15h18M8 5v4M16 5v4M8 15v4M16 15v4"/></svg></div><div class="nl">Babak</div></div><div id="ps-n3" class="nd a" style="left:608px"><div class="cir"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M10 10.5a2 2 0 1 0 0 3M17 10.5a2 2 0 1 0 0 3"/></svg></div><div class="nl">Subtitle</div></div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#ps-t", {opacity: 0, scale: 1.3, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.5, ease: "back.out(1.7)"}, 1.2667);
+    tl.fromTo("#ps-sub", {opacity: 0}, {opacity: 1, duration: 0.35, ease: "power2.out"}, 3.2667);
+    tl.fromTo("#ps-blk0", {opacity: 0, scale: 0.6, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.4, ease: "back.out(1.7)"}, 3.4667);
+    tl.fromTo("#ps-blk1", {opacity: 0, scale: 0.6, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.4, ease: "back.out(1.7)"}, 3.5667);
+    tl.fromTo("#ps-blk2", {opacity: 0, scale: 0.6, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.4, ease: "back.out(1.7)"}, 3.6667);
+    tl.fromTo("#ps-blk3", {opacity: 0, scale: 0.6, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.4, ease: "back.out(1.7)"}, 3.7667);
+    tl.to("#ps-top", {y: -40, opacity: 0, duration: 0.35, ease: "power2.in"}, 4.8);
+    tl.fromTo("#ps-rail", {opacity: 0}, {opacity: 1, duration: 0.2, ease: "power2.out"}, 4.8333);
+    tl.fromTo("#ps-n0", {opacity: 0, scale: 0.6, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.45, ease: "back.out(1.7)"}, 4.9333);
+    tl.fromTo("#ps-n1", {opacity: 0, scale: 0.6, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.45, ease: "back.out(1.7)"}, 5.5333);
+    tl.to("#ps-fill", {width: 202, duration: 0.35, ease: "power2.out"}, 5.3333);
+    tl.fromTo("#ps-n2", {opacity: 0, scale: 0.6, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.45, ease: "back.out(1.7)"}, 6.4);
+    tl.to("#ps-fill", {width: 405, duration: 0.35, ease: "power2.out"}, 6.2);
+    tl.fromTo("#ps-n3", {opacity: 0, scale: 0.6, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.45, ease: "back.out(1.7)"}, 8.1);
+    tl.to("#ps-fill", {width: 608, duration: 0.35, ease: "power2.out"}, 7.9);
+    tl.to("#b-sesuai-st", {opacity: 0, y: -24, filter: "blur(8px)", duration: 0.22, ease: "power2.in"}, 8.5333);
+    window.__timelines["b-sesuai"] = tl;
+  </script>
+</template>

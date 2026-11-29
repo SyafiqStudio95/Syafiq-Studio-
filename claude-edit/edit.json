@@ -1,0 +1,707 @@
+{
+ "sources": {
+  "c1": "assets/video/c1.mp4",
+  "c2": "assets/video/c2.mp4"
+ },
+ "theme": {
+  "fonts": [
+   [
+    "Poppins",
+    "assets/fonts/Poppins-600.woff2",
+    600
+   ],
+   [
+    "Poppins",
+    "assets/fonts/Poppins-800.woff2",
+    800
+   ],
+   [
+    "Inter",
+    "assets/fonts/Inter-400.woff2",
+    400
+   ],
+   [
+    "Inter",
+    "assets/fonts/Inter-700.woff2",
+    700
+   ]
+  ],
+  "tokens": {
+   "--ink": "#0a1240",
+   "--paper": "#ffffff",
+   "--gold": "#ffffff",
+   "--gold-deep": "#1645f0",
+   "--gold-hi": "#4a86ff",
+   "--btn-ink": "#ffffff",
+   "--ember": "#1645f0",
+   "--serif": "\"Poppins\", Arial, sans-serif",
+   "--sans": "\"Inter\", Arial, sans-serif",
+   "--em-style": "normal",
+   "--cap-right": "192px",
+   "--title-size": "104px",
+   "--cta-size": "104px",
+   "--slam-size": "170px",
+   "--hook-scrim": ".35",
+   "--btn-size": "38px",
+   "--vol-w": "205px",
+   "--row-shift": "80px"
+  }
+ },
+ "grade": {
+  "note": "Face clip on a white wall: gentle contrast, cool shadows / warm skin, light vignette. The VO clip is black and fully covered by the animated scenes.",
+  "base": {
+   "intensity": 1,
+   "adjust": {
+    "contrast": 0.1,
+    "highlights": -0.12,
+    "shadows": 0.06,
+    "whites": -0.03,
+    "blacks": -0.03,
+    "vibrance": 0.06,
+    "saturation": 0.0
+   },
+   "wheels": {
+    "shadows": {
+     "hue": 220,
+     "amount": 0.08,
+     "level": -0.02
+    },
+    "highlights": {
+     "hue": 36,
+     "amount": 0.05,
+     "level": 0
+    }
+   },
+   "details": {
+    "vignette": 0.22,
+    "vignetteFeather": 0.7,
+    "grain": 0.03
+   }
+  },
+  "exposure": {
+   "c1": 0.05,
+   "c2": 0.0
+  },
+  "bakedLut": "grading/teal-amber.cube"
+ },
+ "hook": {
+  "overVoice": true,
+  "clips": [
+   {
+    "src": "c1",
+    "in": 0.18,
+    "out": 0.88,
+    "z": 1.0
+   },
+   {
+    "src": "c1",
+    "in": 0.88,
+    "out": 1.58,
+    "z": 1.15
+   },
+   {
+    "src": "c1",
+    "in": 1.58,
+    "out": 2.28,
+    "z": 1.3
+   }
+  ],
+  "lines": [
+   {
+    "text": "EDIT VIDEO GUNA",
+    "style": "kicker",
+    "y": 820,
+    "in": 0.05,
+    "out": 1.1
+   },
+   {
+    "text": "Claude",
+    "style": "question",
+    "y": 890,
+    "in": 0.12,
+    "out": 1.1
+   },
+   {
+    "text": "TREND?",
+    "style": "slam",
+    "y": 860,
+    "in": 1.12,
+    "out": 2.1
+   }
+  ]
+ },
+ "voSources": [
+  "c2"
+ ],
+ "vo": {
+  "src": "c2",
+  "in": 0.05
+ },
+ "tail": {
+  "src": "c2",
+  "in": 212.0,
+  "dur": 1.6
+ },
+ "edl": [
+  {
+   "src": "c1",
+   "in": 0.18,
+   "out": 4.78,
+   "a": 0.23,
+   "b": 4.62,
+   "z": 1.0,
+   "note": "Edit video guna Claude ni, trend atau memang sesuatu yang lebih baik?",
+   "cap": "Edit video guna *Claude* ni,|*trend* atau memang|sesuatu yang *lebih baik?*"
+  },
+  {
+   "src": "c1",
+   "in": 4.89,
+   "out": 8.5,
+   "a": 4.94,
+   "b": 8.34,
+   "z": 1.08,
+   "note": "Jom kita bincangkan. Ni pengalaman saya sebagai video editor.",
+   "cap": "Jom kita *bincangkan.*|Ni pengalaman saya|sebagai *video editor.*"
+  },
+  {
+   "src": "c2",
+   "in": 0.0,
+   "out": 3.57,
+   "a": 0.05,
+   "b": 3.41,
+   "z": 1.0,
+   "note": "Dulu, saya mula edit guna Adobe Premiere Pro.",
+   "cap": "Dulu, saya mula edit|guna *Adobe Premiere Pro.*"
+  },
+  {
+   "src": "c2",
+   "in": 3.57,
+   "out": 7.81,
+   "a": 3.62,
+   "b": 7.65,
+   "z": 1.08,
+   "note": "Memang hebat. Memang profesional. Tapi masalahnya, laptop saya tak cukup padu.",
+   "cap": "Memang *hebat.*|Memang *profesional.*|Tapi masalahnya,|laptop saya|tak cukup *padu.*"
+  },
+  {
+   "src": "c2",
+   "in": 7.81,
+   "out": 13.33,
+   "a": 7.86,
+   "b": 13.17,
+   "z": 1.0,
+   "note": "Render lambat. Selalu hang. Kadang-kadang crash di tengah jalan. Penat menunggu. Penat mengulang.",
+   "cap": "Render *lambat.*|Selalu *hang.*|Kadang-kadang *crash*|di tengah jalan.|Penat *menunggu.*|Penat *mengulang.*"
+  },
+  {
+   "src": "c2",
+   "in": 13.33,
+   "out": 21.49,
+   "a": 13.38,
+   "b": 21.41,
+   "z": 1.14,
+   "note": "Jadi saya cari jalan lain. Saya belajar edit guna KineMaster di telefon. Senang. Boleh edit di mana-mana sahaja. Tapi lama-kelamaan saya perasan,",
+   "cap": "Jadi saya cari|jalan *lain.*|Saya belajar edit|guna *KineMaster*|di *telefon.*|*Senang.* Boleh edit|di *mana-mana* sahaja.|Tapi lama-kelamaan|saya *perasan,*"
+  },
+  {
+   "src": "c2",
+   "in": 21.64,
+   "out": 22.69,
+   "a": 21.69,
+   "b": 22.53,
+   "z": 1.0,
+   "note": "tools dia terhad.",
+   "cap": "tools dia *terhad.*"
+  },
+  {
+   "src": "c2",
+   "in": 22.7,
+   "out": 24.76,
+   "a": 22.75,
+   "b": 24.6,
+   "z": 1.08,
+   "note": "Ada benda saya nak buat tapi tak boleh.",
+   "cap": "Ada benda saya nak buat|tapi *tak boleh.*"
+  },
+  {
+   "src": "c2",
+   "in": 24.81,
+   "out": 27.15,
+   "a": 24.86,
+   "b": 26.99,
+   "z": 1.0,
+   "note": "Kemudian muncul pula CapCut.",
+   "cap": "Kemudian muncul pula|*CapCut.*"
+  },
+  {
+   "src": "c2",
+   "in": 27.2,
+   "out": 28.44,
+   "a": 27.25,
+   "b": 28.36,
+   "z": 1.14,
+   "note": "Template banyak,",
+   "cap": "*Template* banyak,"
+  },
+  {
+   "src": "c2",
+   "in": 28.63,
+   "out": 37.16,
+   "a": 28.68,
+   "b": 37.0,
+   "z": 1.0,
+   "note": "pilihan grafik, efek, filter dan font pun berlambak. Saya cuba. Terus jatuh hati, saya langgan setahun. Masa tu saya rasa itulah yang terbaik.",
+   "cap": "pilihan *grafik,*|*efek,* *filter*|dan *font*|pun *berlambak.*|Saya cuba.|Terus *jatuh hati,*|saya langgan *setahun.*|Masa tu saya rasa|itulah yang *terbaik.*"
+  },
+  {
+   "src": "c2",
+   "in": 41.85,
+   "out": 46.25,
+   "a": 41.9,
+   "b": 46.09,
+   "z": 1.08,
+   "note": "Lepas tu, muncul Claude. Saya cuba, dan jujur saya tak sangka.",
+   "cap": "Lepas tu,|muncul *Claude.*|Saya cuba, dan jujur|saya *tak sangka.*"
+  },
+  {
+   "src": "c2",
+   "in": 46.33,
+   "out": 48.36,
+   "a": 46.38,
+   "b": 48.2,
+   "z": 1.0,
+   "note": "Lebih laju, lebih mudah.",
+   "cap": "Lebih *laju,*|lebih *mudah.*"
+  },
+  {
+   "src": "c2",
+   "in": 49.78,
+   "out": 52.0,
+   "a": 49.83,
+   "b": 51.92,
+   "z": 1.14,
+   "note": "Saya cuma terangkan video apa yang saya nak,",
+   "cap": "Saya cuma terangkan|video apa yang *saya nak,*"
+  },
+  {
+   "src": "c2",
+   "in": 52.09,
+   "out": 54.53,
+   "a": 52.14,
+   "b": 54.37,
+   "z": 1.0,
+   "note": "dan Claude bantu dari awal hingga akhir.",
+   "cap": "dan Claude bantu|dari *awal* hingga *akhir.*"
+  },
+  {
+   "src": "c2",
+   "in": 54.73,
+   "out": 55.53,
+   "a": 54.78,
+   "b": 55.45,
+   "z": 1.08,
+   "note": "Dia tulis skrip,",
+   "cap": "Dia tulis *skrip,*"
+  },
+  {
+   "src": "c2",
+   "in": 55.59,
+   "out": 57.87,
+   "a": 55.64,
+   "b": 57.79,
+   "z": 1.0,
+   "note": "susun babak, cadangkan potongan,",
+   "cap": "susun *babak,*|cadangkan *potongan,*"
+  },
+  {
+   "src": "c2",
+   "in": 59.85,
+   "out": 61.66,
+   "a": 59.9,
+   "b": 61.5,
+   "z": 1.14,
+   "note": "buat subtitle.",
+   "cap": "buat *subtitle.*"
+  },
+  {
+   "src": "c2",
+   "in": 62.25,
+   "out": 66.41,
+   "a": 62.3,
+   "b": 66.25,
+   "z": 1.0,
+   "note": "Malah boleh hasilkan video animasi ringkas menggunakan kod sahaja.",
+   "cap": "Malah boleh hasilkan|video *animasi* ringkas|menggunakan *kod* sahaja."
+  },
+  {
+   "src": "c2",
+   "in": 66.57,
+   "out": 73.31,
+   "a": 66.62,
+   "b": 73.15,
+   "z": 1.08,
+   "note": "Kerja yang dulu ambil masa berjam-jam, sekarang siap dalam masa yang jauh lebih singkat.",
+   "cap": "Kerja yang dulu|ambil masa *berjam-jam,*|sekarang siap dalam masa|yang jauh lebih *singkat.*"
+  },
+  {
+   "src": "c2",
+   "in": 74.62,
+   "out": 76.32,
+   "a": 74.67,
+   "b": 76.16,
+   "z": 1.0,
+   "note": "Apa sebenarnya Opus?",
+   "cap": "Apa sebenarnya *Opus?*"
+  },
+  {
+   "src": "c2",
+   "in": 76.33,
+   "out": 80.51,
+   "a": 76.38,
+   "b": 80.35,
+   "z": 1.14,
+   "note": "Opus ialah model Claude yang direka untuk kerja yang kompleks dan berperingkat.",
+   "cap": "Opus ialah model *Claude*|yang direka untuk kerja|yang *kompleks*|dan *berperingkat.*"
+  },
+  {
+   "src": "c2",
+   "in": 81.21,
+   "out": 83.57,
+   "a": 81.26,
+   "b": 83.49,
+   "z": 1.0,
+   "note": "Versi yang saya guna sekarang ni adalah Claude Opus",
+   "cap": "Versi yang saya guna|sekarang ni adalah|*Claude Opus*"
+  },
+  {
+   "src": "c2",
+   "in": 83.94,
+   "out": 85.39,
+   "a": 83.99,
+   "b": 85.23,
+   "z": 1.08,
+   "note": "5.5",
+   "cap": "*5.5*"
+  },
+  {
+   "src": "c2",
+   "in": 85.89,
+   "out": 87.94,
+   "a": 85.94,
+   "b": 87.86,
+   "z": 1.0,
+   "note": "Opus boleh faham arahan yang panjang,",
+   "cap": "Opus boleh faham|arahan yang *panjang,*"
+  },
+  {
+   "src": "c2",
+   "in": 88.1,
+   "out": 89.73,
+   "a": 88.15,
+   "b": 89.65,
+   "z": 1.14,
+   "note": "berfikir langkah demi langkah,",
+   "cap": "berfikir *langkah*|demi *langkah,*"
+  },
+  {
+   "src": "c2",
+   "in": 89.89,
+   "out": 94.43,
+   "a": 89.94,
+   "b": 94.27,
+   "z": 1.0,
+   "note": "dan siapkan kerja dari mula hingga habis tanpa saya perlu pantau setiap masa.",
+   "cap": "dan siapkan kerja|dari *mula* hingga *habis*|tanpa saya perlu|*pantau* setiap masa."
+  },
+  {
+   "src": "c2",
+   "in": 100.08,
+   "out": 104.94,
+   "a": 100.13,
+   "b": 104.78,
+   "z": 1.08,
+   "note": "Sebab itulah saya rasa Opus sangat sesuai untuk projek video yang ada banyak bahagian.",
+   "cap": "Sebab itulah saya rasa|Opus sangat *sesuai*|untuk projek video|yang ada *banyak bahagian.*"
+  },
+  {
+   "src": "c2",
+   "in": 112.27,
+   "out": 113.65,
+   "a": 112.32,
+   "b": 113.57,
+   "z": 1.0,
+   "note": "Daripada idea, skrip,",
+   "cap": "Daripada *idea,* *skrip,*"
+  },
+  {
+   "src": "c2",
+   "in": 114.09,
+   "out": 116.82,
+   "a": 114.14,
+   "b": 116.66,
+   "z": 1.14,
+   "note": "susunan babak dan akhirlah kepada subtitle.",
+   "cap": "susunan *babak*|dan akhirlah|kepada *subtitle.*"
+  },
+  {
+   "src": "c2",
+   "in": 116.96,
+   "out": 118.23,
+   "a": 117.01,
+   "b": 118.07,
+   "z": 1.0,
+   "note": "Apa kelebihan Claude?",
+   "cap": "Apa *kelebihan* Claude?"
+  },
+  {
+   "src": "c2",
+   "in": 118.8,
+   "out": 123.58,
+   "a": 118.85,
+   "b": 123.42,
+   "z": 1.08,
+   "note": "Pertama, kita tak perlu laptop mahal, sebab kerja berat boleh dibuat di cloud.",
+   "cap": "*Pertama,* kita tak perlu|*laptop mahal,*|sebab kerja berat|boleh dibuat di *cloud.*"
+  },
+  {
+   "src": "c2",
+   "in": 123.69,
+   "out": 124.69,
+   "a": 123.74,
+   "b": 124.61,
+   "z": 1.0,
+   "note": "Yang kedua,",
+   "cap": "Yang *kedua,*"
+  },
+  {
+   "src": "c2",
+   "in": 125.15,
+   "out": 127.06,
+   "a": 125.2,
+   "b": 126.98,
+   "z": 1.14,
+   "note": "guna bahasa biasa, cakap je,",
+   "cap": "guna *bahasa biasa,*|cakap je,"
+  },
+  {
+   "src": "c2",
+   "in": 127.55,
+   "out": 128.35,
+   "a": 127.6,
+   "b": 128.27,
+   "z": 1.0,
+   "note": "anda nak apa,",
+   "cap": "anda nak apa,"
+  },
+  {
+   "src": "c2",
+   "in": 128.84,
+   "out": 129.54,
+   "a": 128.89,
+   "b": 129.38,
+   "z": 1.08,
+   "note": "dia akan buat.",
+   "cap": "dia akan *buat.*"
+  },
+  {
+   "src": "c2",
+   "in": 152.35,
+   "out": 154.37,
+   "a": 152.4,
+   "b": 154.21,
+   "z": 1.0,
+   "note": "Ketiga, dia bukan sekadar alat.",
+   "cap": "*Ketiga,* dia bukan|sekadar *alat.*"
+  },
+  {
+   "src": "c2",
+   "in": 154.46,
+   "out": 159.46,
+   "a": 154.51,
+   "b": 159.3,
+   "z": 1.14,
+   "note": "Tapi macam rakan sekerja yang bantu fikirkan idea, skrip dan struktur video yang anda hendak.",
+   "cap": "Tapi macam|*rakan sekerja*|yang bantu fikirkan|*idea,* *skrip*|dan *struktur* video|yang anda hendak."
+  },
+  {
+   "src": "c2",
+   "in": 168.96,
+   "out": 169.67,
+   "a": 169.01,
+   "b": 169.59,
+   "z": 1.0,
+   "note": "Keempat,",
+   "cap": "*Keempat,*"
+  },
+  {
+   "src": "c2",
+   "in": 169.78,
+   "out": 172.44,
+   "a": 169.83,
+   "b": 172.36,
+   "z": 1.08,
+   "note": "lebih jimat masa. Yang dulu ambil masa sehari,",
+   "cap": "lebih *jimat masa.*|Yang dulu ambil masa|*sehari,*"
+  },
+  {
+   "src": "c2",
+   "in": 172.62,
+   "out": 175.0,
+   "a": 172.67,
+   "b": 174.84,
+   "z": 1.0,
+   "note": "sekarang mungkin siap dalam sejam.",
+   "cap": "sekarang mungkin|siap dalam *sejam.*"
+  },
+  {
+   "src": "c2",
+   "in": 178.78,
+   "out": 179.64,
+   "a": 178.83,
+   "b": 179.56,
+   "z": 1.14,
+   "note": "Kesimpulannya,",
+   "cap": "*Kesimpulannya,*"
+  },
+  {
+   "src": "c2",
+   "in": 180.46,
+   "out": 186.64,
+   "a": 180.51,
+   "b": 186.48,
+   "z": 1.0,
+   "note": "dari Adobe Premiere Pro, ke KineMaster, ke CapCut, dan sekarang ke Claude, saya belajar satu perkara.",
+   "cap": "dari *Adobe Premiere Pro,*|ke *KineMaster,*|ke *CapCut,*|dan sekarang ke *Claude,*|saya belajar|*satu perkara.*"
+  },
+  {
+   "src": "c2",
+   "in": 186.65,
+   "out": 188.53,
+   "a": 186.7,
+   "b": 188.37,
+   "z": 1.08,
+   "note": "Edit ni bukan ikut trend.",
+   "cap": "Edit ni *bukan*|ikut *trend.*"
+  },
+  {
+   "src": "c2",
+   "in": 188.91,
+   "out": 193.76,
+   "a": 188.96,
+   "b": 193.6,
+   "z": 1.0,
+   "note": "Ia berkenaan dengan apa yang paling mudah, paling cepat, dan hasil yang paling bagus.",
+   "cap": "Ia berkenaan dengan|apa yang paling *mudah,*|paling *cepat,*|dan hasil yang|paling *bagus.*"
+  },
+  {
+   "src": "c2",
+   "in": 193.88,
+   "out": 196.65,
+   "a": 193.93,
+   "b": 196.49,
+   "z": 1.14,
+   "note": "Dan buat masa ni, saya rasa Claude lah jawapannya.",
+   "cap": "Dan buat masa ni,|saya rasa *Claude*|lah *jawapannya.*"
+  },
+  {
+   "src": "c2",
+   "in": 197.07,
+   "out": 198.36,
+   "a": 197.12,
+   "b": 198.2,
+   "z": 1.0,
+   "note": "Jadi anda bagaimana pula?",
+   "cap": "Jadi anda|bagaimana *pula?*"
+  },
+  {
+   "src": "c2",
+   "in": 198.81,
+   "out": 202.64,
+   "a": 198.86,
+   "b": 202.48,
+   "z": 1.08,
+   "note": "Anda masih pakai aplikasi lama, atau dah cuba Claude ni?",
+   "cap": "Anda masih pakai|aplikasi *lama,*|atau dah cuba|*Claude* ni?"
+  },
+  {
+   "src": "c2",
+   "in": 202.65,
+   "out": 205.0,
+   "a": 202.7,
+   "b": 204.84,
+   "z": 1.0,
+   "note": "Boleh komen kat bawah, sama-sama kita bincangkan.",
+   "cap": "Boleh *komen* kat bawah,|sama-sama kita *bincangkan.*"
+  },
+  {
+   "src": "c2",
+   "in": 206.21,
+   "out": 210.51,
+   "a": 206.26,
+   "b": 210.43,
+   "z": 1.14,
+   "note": "Jangan lupa follow saya untuk lebih banyak tips berkenaan",
+   "cap": "Jangan lupa *follow* saya|untuk lebih banyak|*tips* berkenaan"
+  },
+  {
+   "src": "c2",
+   "in": 210.6,
+   "out": 211.76,
+   "a": 210.65,
+   "b": 211.6,
+   "z": 1.0,
+   "note": "video editing.",
+   "cap": "*video editing.*"
+  }
+ ],
+ "cards": [
+  {
+   "id": "t-trend",
+   "kind": "title",
+   "in": [
+    "c1",
+    2.3
+   ],
+   "out": [
+    "c1",
+    4.62
+   ],
+   "kicker": "Trend semata-mata",
+   "title": "atau Lebih Baik?",
+   "sub": "pengalaman seorang video editor",
+   "y": 330
+  }
+ ],
+ "sfx": [
+  {
+   "file": "whoosh.mp3",
+   "at": 0.0,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "pop.mp3",
+   "at": 0.1,
+   "lead": 0.0,
+   "dur": 0.72,
+   "vol": 0.25
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": 1.12,
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.3
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    2.3
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  }
+ ]
+}
