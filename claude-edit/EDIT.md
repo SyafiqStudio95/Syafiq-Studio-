@@ -1,6 +1,6 @@
 # Edit sheet
 
-Film length: 151.70s (55 cuts)
+Film length: 152.47s (56 cuts)
 
 | # | film in | dur | source | src in | src out | note |
 |---|---|---|---|---|---|---|
@@ -43,19 +43,20 @@ Film length: 151.70s (55 cuts)
 | 36 | 105.13 | 0.80 | c2 | 127.55 | 128.35 | anda nak apa, |
 | 37 | 105.93 | 0.70 | c2 | 128.84 | 129.54 | dia akan buat. |
 | 38 | 106.63 | 2.03 | c2 | 152.35 | 154.37 | Ketiga, dia bukan sekadar alat. |
-| 39 | 108.67 | 5.00 | c2 | 154.46 | 159.46 | Tapi macam rakan sekerja yang bantu fikirkan idea, skrip dan struktur video yang anda hendak. |
-| 40 | 113.67 | 0.70 | c2 | 168.96 | 169.67 | Keempat, |
-| 41 | 114.37 | 2.67 | c2 | 169.78 | 172.44 | lebih jimat masa. Yang dulu ambil masa sehari, |
-| 42 | 117.03 | 2.37 | c2 | 172.62 | 175.00 | sekarang mungkin siap dalam sejam. |
-| 43 | 119.40 | 0.87 | c2 | 178.78 | 179.64 | Kesimpulannya, |
-| 44 | 120.27 | 0.93 | c2 | 180.46 | 181.41 | dari Adobe, |
-| 45 | 121.20 | 3.53 | c2 | 181.58 | 185.10 | ke KineMaster, ke CapCut, dan sekarang ke Claude, saya |
-| 46 | 124.73 | 1.20 | c2 | 185.42 | 186.64 | belajar satu perkara. |
-| 47 | 125.93 | 1.87 | c2 | 186.65 | 188.53 | Edit ni bukan ikut trend. |
-| 48 | 127.80 | 4.87 | c2 | 188.91 | 193.76 | Ia berkenaan dengan apa yang paling mudah, paling cepat, dan hasil yang paling bagus. |
-| 49 | 132.67 | 2.80 | c2 | 193.88 | 196.65 | Dan buat masa ni, saya rasa Claude lah jawapannya. |
-| 50 | 135.47 | 1.30 | c2 | 197.07 | 198.36 | Jadi anda bagaimana pula? |
-| 51 | 136.77 | 3.83 | c2 | 198.81 | 202.64 | Anda masih pakai aplikasi lama, atau dah cuba Claude ni? |
-| 52 | 140.60 | 2.33 | c2 | 202.65 | 205.00 | Boleh komen kat bawah, sama-sama kita bincangkan. |
-| 53 | 142.93 | 1.67 | c2 | 213.70 | 215.38 | Jangan lupa, Follow, |
-| 54 | 144.60 | 4.10 | c2 | 215.93 | 220.04 | Like, Comment, Share & Save agar tidak terlepas tips yang bermanfaat ini. |
+| 39 | 108.67 | 3.53 | c2 | 154.46 | 158.01 | Tapi macam rakan sekerja yang bantu fikirkan idea, skrip dan |
+| 40 | 112.20 | 2.23 | c2 | 166.15 | 168.36 | struktur video yang anda nak. |
+| 41 | 114.43 | 0.70 | c2 | 168.96 | 169.67 | Keempat, |
+| 42 | 115.13 | 2.67 | c2 | 169.78 | 172.44 | lebih jimat masa. Yang dulu ambil masa sehari, |
+| 43 | 117.80 | 2.37 | c2 | 172.62 | 175.00 | sekarang mungkin siap dalam sejam. |
+| 44 | 120.17 | 0.87 | c2 | 178.78 | 179.64 | Kesimpulannya, |
+| 45 | 121.03 | 0.93 | c2 | 180.46 | 181.41 | dari Adobe, |
+| 46 | 121.97 | 3.53 | c2 | 181.58 | 185.10 | ke KineMaster, ke CapCut, dan sekarang ke Claude, saya |
+| 47 | 125.50 | 1.20 | c2 | 185.42 | 186.64 | belajar satu perkara. |
+| 48 | 126.70 | 1.87 | c2 | 186.65 | 188.53 | Edit ni bukan ikut trend. |
+| 49 | 128.57 | 4.87 | c2 | 188.91 | 193.76 | Ia berkenaan dengan apa yang paling mudah, paling cepat, dan hasil yang paling bagus. |
+| 50 | 133.43 | 2.80 | c2 | 193.88 | 196.65 | Dan buat masa ni, saya rasa Claude lah jawapannya. |
+| 51 | 136.23 | 1.30 | c2 | 197.07 | 198.36 | Jadi anda bagaimana pula? |
+| 52 | 137.53 | 3.83 | c2 | 198.81 | 202.64 | Anda masih pakai aplikasi lama, atau dah cuba Claude ni? |
+| 53 | 141.37 | 2.33 | c2 | 202.65 | 205.00 | Boleh komen kat bawah, sama-sama kita bincangkan. |
+| 54 | 143.70 | 1.67 | c2 | 213.70 | 215.38 | Jangan lupa, Follow, |
+| 55 | 145.37 | 4.10 | c2 | 215.93 | 220.04 | Like, Comment, Share & Save agar tidak terlepas tips yang bermanfaat ini. |

@@ -39,7 +39,8 @@ c2 125.20 126.98 | guna *bahasa biasa,*|cakap je,
 c2 127.60 128.27 | anda nak apa,
 c2 128.89 129.38 . | dia akan *buat.*
 c2 152.40 154.21 . | *Ketiga,* dia bukan|sekadar *alat.*
-c2 154.51 159.30 . | Tapi macam|*rakan sekerja*|yang bantu fikirkan|*idea,* *skrip*|dan *struktur* video|yang anda hendak.
+c2 154.51 157.93 | Tapi macam|*rakan sekerja*|yang bantu fikirkan|*idea,* *skrip* dan
+c2 166.20 168.20 . | *struktur video*|yang anda nak.
 c2 169.01 169.59 | *Keempat,*
 c2 169.83 172.36 | lebih *jimat masa.*|Yang dulu ambil masa|*sehari,*
 c2 172.67 174.84 . | sekarang mungkin|siap dalam *sejam.*

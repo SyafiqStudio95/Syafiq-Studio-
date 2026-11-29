@@ -88,7 +88,7 @@
     .ebt b { font-weight: 800; }
 
   </style>
-  <div id="root" data-composition-id="b-cta" data-start="0" data-duration="16.1667" data-width="1080" data-height="1920">
+  <div id="root" data-composition-id="b-cta" data-start="0" data-duration="16.2" data-width="1080" data-height="1920">
     <div id="b-cta-st" class="st">
 
       <div id="ct-q" class="big a" style="position:absolute; left:0; right:0; top:180px">Anda<br><span class="bx">pula?</span></div>
@@ -111,30 +111,30 @@
   <script>
     const tl = gsap.timeline({ paused: true });
     tl.fromTo("#b-cta-st", {opacity: 0, scale: 1.05, filter: "blur(12px)"}, {opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.42, ease: "expo.out"}, 0);
-    tl.fromTo("#ct-q", {opacity: 0, scale: 1.3, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.5, ease: "back.out(1.7)"}, 0.0);
-    tl.to("#ct-q", {y: -30, scale: 0.7, opacity: 0, duration: 0.35, ease: "power3.in"}, 1.2333);
-    tl.fromTo("#ct-o0", {opacity: 0, y: 40, filter: "blur(8px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.45, ease: "expo.out"}, 2.0333);
-    tl.fromTo("#ct-o1", {opacity: 0, y: 40, filter: "blur(8px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.45, ease: "expo.out"}, 3.7333);
-    tl.to("#ct-opts", {y: -40, opacity: 0, duration: 0.35, ease: "power2.in"}, 5.0333);
-    tl.fromTo("#ct-box", {opacity: 0, y: 60, filter: "blur(8px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.5, ease: "expo.out"}, 5.1667);
-    tl.fromTo("#ct-type", {width: 0}, {width: 470, duration: 1.4, ease: "steps(24)"}, 5.5667);
-    tl.to("#ct-box", {y: -40, opacity: 0, duration: 0.3, ease: "power2.in"}, 7.1333);
-    tl.fromTo("#ct-jl", {opacity: 0, scale: 1.3, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.5, ease: "back.out(1.7)"}, 7.5);
-    tl.fromTo("#ct-s0", {opacity: 0, scale: 0.4, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.45, ease: "back.out(1.7)"}, 8.6333);
-    tl.to("#ct-s0 .si", {boxShadow: '0 0 0 6px rgba(212,175,55,.35), 0 20px 50px rgba(0,0,0,.5)', duration: 0.3, ease: "power2.out"}, 9.0667);
-    tl.fromTo("#ct-s1", {opacity: 0, scale: 0.4, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.45, ease: "back.out(1.7)"}, 9.1667);
+    tl.fromTo("#ct-q", {opacity: 0, scale: 1.3, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.5, ease: "back.out(1.7)"}, 0.0333);
+    tl.to("#ct-q", {y: -30, scale: 0.7, opacity: 0, duration: 0.35, ease: "power3.in"}, 1.2667);
+    tl.fromTo("#ct-o0", {opacity: 0, y: 40, filter: "blur(8px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.45, ease: "expo.out"}, 2.0667);
+    tl.fromTo("#ct-o1", {opacity: 0, y: 40, filter: "blur(8px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.45, ease: "expo.out"}, 3.7667);
+    tl.to("#ct-opts", {y: -40, opacity: 0, duration: 0.35, ease: "power2.in"}, 5.0667);
+    tl.fromTo("#ct-box", {opacity: 0, y: 60, filter: "blur(8px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.5, ease: "expo.out"}, 5.2);
+    tl.fromTo("#ct-type", {width: 0}, {width: 470, duration: 1.4, ease: "steps(24)"}, 5.6);
+    tl.to("#ct-box", {y: -40, opacity: 0, duration: 0.3, ease: "power2.in"}, 7.1667);
+    tl.fromTo("#ct-jl", {opacity: 0, scale: 1.3, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.5, ease: "back.out(1.7)"}, 7.5333);
+    tl.fromTo("#ct-s0", {opacity: 0, scale: 0.4, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.45, ease: "back.out(1.7)"}, 8.6667);
+    tl.to("#ct-s0 .si", {boxShadow: '0 0 0 6px rgba(212,175,55,.35), 0 20px 50px rgba(0,0,0,.5)', duration: 0.3, ease: "power2.out"}, 9.1333);
+    tl.fromTo("#ct-s1", {opacity: 0, scale: 0.4, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.45, ease: "back.out(1.7)"}, 9.2);
     tl.to("#ct-s1 .si", {boxShadow: '0 0 0 6px rgba(212,175,55,.35), 0 20px 50px rgba(0,0,0,.5)', duration: 0.3, ease: "power2.out"}, 9.6333);
-    tl.fromTo("#ct-s2", {opacity: 0, scale: 0.4, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.45, ease: "back.out(1.7)"}, 9.6);
-    tl.to("#ct-s2 .si", {boxShadow: '0 0 0 6px rgba(212,175,55,.35), 0 20px 50px rgba(0,0,0,.5)', duration: 0.3, ease: "power2.out"}, 10.0333);
-    tl.fromTo("#ct-s3", {opacity: 0, scale: 0.4, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.45, ease: "back.out(1.7)"}, 10.1);
-    tl.to("#ct-s3 .si", {boxShadow: '0 0 0 6px rgba(212,175,55,.35), 0 20px 50px rgba(0,0,0,.5)', duration: 0.3, ease: "power2.out"}, 10.5333);
-    tl.fromTo("#ct-s4", {opacity: 0, scale: 0.4, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.45, ease: "back.out(1.7)"}, 10.9);
-    tl.to("#ct-s4 .si", {boxShadow: '0 0 0 6px rgba(212,175,55,.35), 0 20px 50px rgba(0,0,0,.5)', duration: 0.3, ease: "power2.out"}, 11.3333);
-    tl.fromTo("#ct-tag", {opacity: 0, y: 30, filter: "blur(8px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.5, ease: "expo.out"}, 11.4333);
-    tl.to("#ct-jl, #ct-soc, #ct-tag", {y: -80, opacity: 0, duration: 0.35, ease: "power2.in"}, 13.1333);
-    tl.fromTo("#ct-brand", {opacity: 0, scale: 0.4, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.7, ease: "back.out(1.7)"}, 13.3667);
-    tl.fromTo("#ct-shine", {x: -700}, {x: 700, duration: 1.1, ease: "power2.inOut"}, 13.7667);
-    tl.to("#b-cta-st", {opacity: 0, y: -24, filter: "blur(8px)", duration: 0.22, ease: "power2.in"}, 15.9333);
+    tl.fromTo("#ct-s2", {opacity: 0, scale: 0.4, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.45, ease: "back.out(1.7)"}, 9.6333);
+    tl.to("#ct-s2 .si", {boxShadow: '0 0 0 6px rgba(212,175,55,.35), 0 20px 50px rgba(0,0,0,.5)', duration: 0.3, ease: "power2.out"}, 10.0667);
+    tl.fromTo("#ct-s3", {opacity: 0, scale: 0.4, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.45, ease: "back.out(1.7)"}, 10.1333);
+    tl.to("#ct-s3 .si", {boxShadow: '0 0 0 6px rgba(212,175,55,.35), 0 20px 50px rgba(0,0,0,.5)', duration: 0.3, ease: "power2.out"}, 10.5667);
+    tl.fromTo("#ct-s4", {opacity: 0, scale: 0.4, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.45, ease: "back.out(1.7)"}, 10.9333);
+    tl.to("#ct-s4 .si", {boxShadow: '0 0 0 6px rgba(212,175,55,.35), 0 20px 50px rgba(0,0,0,.5)', duration: 0.3, ease: "power2.out"}, 11.3667);
+    tl.fromTo("#ct-tag", {opacity: 0, y: 30, filter: "blur(8px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.5, ease: "expo.out"}, 11.4667);
+    tl.to("#ct-jl, #ct-soc, #ct-tag", {y: -80, opacity: 0, duration: 0.35, ease: "power2.in"}, 13.2);
+    tl.fromTo("#ct-brand", {opacity: 0, scale: 0.4, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.7, ease: "back.out(1.7)"}, 13.4667);
+    tl.fromTo("#ct-shine", {x: -700}, {x: 700, duration: 1.1, ease: "power2.inOut"}, 13.8667);
+    tl.to("#b-cta-st", {opacity: 0, y: -24, filter: "blur(8px)", duration: 0.22, ease: "power2.in"}, 15.9667);
     window.__timelines["b-cta"] = tl;
   </script>
 </template>

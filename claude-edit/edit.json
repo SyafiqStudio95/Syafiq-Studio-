@@ -536,12 +536,22 @@
   {
    "src": "c2",
    "in": 154.46,
-   "out": 159.46,
+   "out": 158.01,
    "a": 154.51,
-   "b": 159.3,
+   "b": 157.93,
    "z": 1.14,
-   "note": "Tapi macam rakan sekerja yang bantu fikirkan idea, skrip dan struktur video yang anda hendak.",
-   "cap": "Tapi macam|*rakan sekerja*|yang bantu fikirkan|*idea,* *skrip*|dan *struktur* video|yang anda hendak."
+   "note": "Tapi macam rakan sekerja yang bantu fikirkan idea, skrip dan",
+   "cap": "Tapi macam|*rakan sekerja*|yang bantu fikirkan|*idea,* *skrip* dan"
+  },
+  {
+   "src": "c2",
+   "in": 166.15,
+   "out": 168.36,
+   "a": 166.2,
+   "b": 168.2,
+   "z": 1.0,
+   "note": "struktur video yang anda nak.",
+   "cap": "*struktur video*|yang anda nak."
   },
   {
    "src": "c2",

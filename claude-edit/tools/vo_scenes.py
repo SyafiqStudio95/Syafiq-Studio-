@@ -706,13 +706,13 @@ adv("b-adv2", 123.74, 129.38, "2", "Guna bahasa<br>biasa", f"""
 
 # ---- 14. 3: a co-worker, not just a tool
 def _x(L):
-    for t_ in (155.3, 157.0, 157.5, 158.2):
+    for t_ in (155.3, 157.0, 157.5, 166.3):
         sfx("pop", t_)
     return [j_pop("#a3-p", L(155.3), 0.5), j_pop("#a3-plus", L(155.6), 0.4), j_pop("#a3-c", L(155.8), 0.5),
-            j_pop("#a3-i0", L(157.0)), j_pop("#a3-i1", L(157.5)), j_pop("#a3-i2", L(158.2))]
+            j_pop("#a3-i0", L(157.0)), j_pop("#a3-i1", L(157.5)), j_pop("#a3-i2", L(166.3))]
 
 
-adv("b-adv3", 152.40, 159.30, "3", "Rakan<br>sekerja", f"""
+adv("b-adv3", 152.40, 168.20, "3", "Rakan<br>sekerja", f"""
       <div class="row" style="position:absolute; left:0; right:0; top:290px; gap:40px">
         <div id="a3-p" class="av a">{I_USER}</div><div id="a3-plus" class="pl a">{I_PLUS}</div><div id="a3-c" class="av cv a">{claude_mark(120)}</div>
       </div>
