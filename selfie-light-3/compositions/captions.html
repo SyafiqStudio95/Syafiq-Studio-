@@ -10,7 +10,7 @@
         --gold: #ff86c8;
         --gold-deep: #d94a98;
         --gold-hi: #ffc2e2;
-        --btn-ink: #2a0018;
+        --btn-ink: #1d1400;
         --ember: #ff5a5f;
         --serif: "Poppins", Arial, sans-serif;
         --sans: "Inter", Arial, sans-serif;
@@ -21,6 +21,9 @@
         --slam-size: 140px;
         --hook-scrim: .45;
         --panel: 440px;
+        --btn-hi: #ffe45c;
+        --btn-deep: #ffb400;
+        --yellow: #ffd23f;
       }
     #root { position: absolute; inset: 0; overflow: visible; pointer-events: none; }
 
@@ -30,6 +33,7 @@
     .w { display: inline-block; font: 700 58px/1.18 var(--sans); color: #fffaf0; letter-spacing: -.01em;
          text-shadow: 0 3px 18px rgba(0,0,0,.55); }
     .w.em { font: var(--em-style, italic) 700 70px/1.0 var(--serif); color: var(--gold); letter-spacing: 0; }
+    .w.em.yel { color: var(--yellow, #ffd23f); }
 
   </style>
   <div id="root" data-composition-id="captions" data-start="0" data-duration="60.4667" data-width="1080" data-height="1920">
@@ -81,7 +85,7 @@
     <div id="cap-45" class="grp"><div class="line"><span class="w">produk</span> <span class="w em">jelas,</span></div></div>
     <div id="cap-46" class="grp"><div class="line"><span class="w">penonton</span> <span class="w">pun</span> <span class="w em">melekat!</span></div></div>
     <div id="cap-47" class="grp"><div class="line"><span class="w em">GOOJODOQ</span> <span class="w">Klip</span> <span class="w">Lampu</span> <span class="w">Selfie.</span></div></div>
-    <div id="cap-48" class="grp"><div class="line"><span class="w">Tekan</span> <span class="w em">beg</span> <span class="w em">kuning</span></div></div>
+    <div id="cap-48" class="grp"><div class="line"><span class="w">Tekan</span> <span class="w em yel">beg</span> <span class="w em yel">kuning</span></div></div>
     <div id="cap-49" class="grp"><div class="line"><span class="w">dan</span> <span class="w">beli</span> <span class="w">sekarang!</span></div></div>
   </div>
   <script>
@@ -276,14 +280,14 @@
     tl.set("#cap-46", {opacity: 0, visibility: "hidden"}, 57.2);
     tl.fromTo("#cap-47", {opacity: 0}, {opacity: 1, duration: 0.01}, 57.2);
     tl.fromTo("#cap-47 .w", {opacity: 0, y: 18, filter: "blur(6px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.18, ease: "power4.out", stagger: 0.06}, 57.2);
-    tl.to("#cap-47", {opacity: 0, duration: 0.1, ease: "power2.in"}, 58.4667);
-    tl.set("#cap-47", {opacity: 0, visibility: "hidden"}, 58.5667);
-    tl.fromTo("#cap-48", {opacity: 0}, {opacity: 1, duration: 0.01}, 58.5667);
-    tl.fromTo("#cap-48 .w", {opacity: 0, y: 18, filter: "blur(6px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.18, ease: "power4.out", stagger: 0.06}, 58.5667);
-    tl.to("#cap-48", {opacity: 0, duration: 0.1, ease: "power2.in"}, 59.3);
-    tl.set("#cap-48", {opacity: 0, visibility: "hidden"}, 59.4);
-    tl.fromTo("#cap-49", {opacity: 0}, {opacity: 1, duration: 0.01}, 59.4);
-    tl.fromTo("#cap-49 .w", {opacity: 0, y: 18, filter: "blur(6px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.18, ease: "power4.out", stagger: 0.06}, 59.4);
+    tl.to("#cap-47", {opacity: 0, duration: 0.1, ease: "power2.in"}, 58.4333);
+    tl.set("#cap-47", {opacity: 0, visibility: "hidden"}, 58.5333);
+    tl.fromTo("#cap-48", {opacity: 0}, {opacity: 1, duration: 0.01}, 58.5333);
+    tl.fromTo("#cap-48 .w", {opacity: 0, y: 18, filter: "blur(6px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.18, ease: "power4.out", stagger: 0.06}, 58.5333);
+    tl.to("#cap-48", {opacity: 0, duration: 0.1, ease: "power2.in"}, 59.3333);
+    tl.set("#cap-48", {opacity: 0, visibility: "hidden"}, 59.4333);
+    tl.fromTo("#cap-49", {opacity: 0}, {opacity: 1, duration: 0.01}, 59.4333);
+    tl.fromTo("#cap-49 .w", {opacity: 0, y: 18, filter: "blur(6px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.18, ease: "power4.out", stagger: 0.06}, 59.4333);
     tl.to("#cap-49", {opacity: 0, duration: 0.1, ease: "power2.in"}, 60.3667);
     tl.set("#cap-49", {opacity: 0, visibility: "hidden"}, 60.4667);
     window.__timelines["captions"] = tl;

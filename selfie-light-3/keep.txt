@@ -25,4 +25,4 @@ c20 66.22 67.56 | *kamera DSLR*,
 c20 67.80 68.58 . | malah *camping*.
 c20 69.00 69.72 | Muka *terang*,
 c20 70.08 72.02 . | produk *jelas*,|penonton pun *melekat*!
-c20 73.62 76.68 . | *GOOJODOQ* Klip Lampu Selfie.|Tekan *beg kuning*|dan beli sekarang!
+c20 73.62 76.68 . | *GOOJODOQ* Klip Lampu Selfie.|Tekan ^beg^ ^kuning^|dan beli sekarang!

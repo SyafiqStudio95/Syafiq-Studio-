@@ -19,4 +19,4 @@ c20 61.94 63.22 | *kamera DSLR*,
 c20 63.52 65.48 . | malah lampu outdoor|masa *camping*.
 c20 65.88 67.84 . | Kualiti konten *naik*,|jualan pun *naik*!
 c20 68.28 68.82 | *GOOJODOQ*
-c20 69.14 72.20 . | Klip Lampu Selfie.|Tekan *beg kuning*|dan beli sekarang!
+c20 69.14 72.20 . | Klip Lampu Selfie.|Tekan ^beg^ ^kuning^|dan beli sekarang!

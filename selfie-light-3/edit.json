@@ -50,7 +50,7 @@
    "--gold": "#ff86c8",
    "--gold-deep": "#d94a98",
    "--gold-hi": "#ffc2e2",
-   "--btn-ink": "#2a0018",
+   "--btn-ink": "#1d1400",
    "--ember": "#ff5a5f",
    "--serif": "\"Poppins\", Arial, sans-serif",
    "--sans": "\"Inter\", Arial, sans-serif",
@@ -60,7 +60,10 @@
    "--title-size": "112px",
    "--slam-size": "140px",
    "--hook-scrim": ".45",
-   "--panel": "440px"
+   "--panel": "440px",
+   "--btn-hi": "#ffe45c",
+   "--btn-deep": "#ffb400",
+   "--yellow": "#ffd23f"
   }
  },
  "grade": {
@@ -398,7 +401,7 @@
    "b": 76.68,
    "z": 1.0,
    "note": "GOOJODOQ Klip Lampu Selfie. Tekan beg kuning dan beli sekarang!",
-   "cap": "*GOOJODOQ* Klip Lampu Selfie.|Tekan *beg kuning*|dan beli sekarang!"
+   "cap": "*GOOJODOQ* Klip Lampu Selfie.|Tekan ^beg^ ^kuning^|dan beli sekarang!"
   }
  ],
  "tail": {

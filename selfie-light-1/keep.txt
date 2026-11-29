@@ -18,4 +18,4 @@ c20 51.04 53.52 . | Saiznya kecil,|mudah dibawa|ke mana-mana.
 c20 53.82 58.22 . | Sesuai untuk *live TikTok*,|vlog, video call|dan kelas online.
 c20 58.68 60.92 . | Kualiti konten *naik*,|jualan pun *naik*!
 c20 61.62 62.18 | *GOOJODOQ*
-c20 62.62 65.82 . | Klip Lampu Selfie.|Tekan *beg kuning*|dan beli sekarang!
+c20 62.62 65.82 . | Klip Lampu Selfie.|Tekan ^beg^ ^kuning^|dan beli sekarang!

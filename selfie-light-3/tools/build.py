@@ -308,7 +308,7 @@ def cta_scene(cid, c):
     .ttl { font: 700 var(--cta-size, 150px)/0.95 var(--serif); color: var(--paper); margin-top: 22px; text-shadow: 0 10px 44px rgba(0,0,0,.6); }
     .by { font: var(--em-style, italic) 400 50px/1.1 var(--serif); color: var(--paper); margin-top: 14px; }
     .btn { display: inline-flex; align-items: center; gap: 18px; white-space: nowrap; margin-top: 110px; padding: 30px 56px; border-radius: 999px;
-           background: linear-gradient(180deg, var(--gold-hi, #f0c470), var(--gold-deep)); color: var(--btn-ink, var(--ink));
+           background: linear-gradient(180deg, var(--btn-hi, var(--gold-hi, #f0c470)), var(--btn-deep, var(--gold-deep))); color: var(--btn-ink, var(--ink));
            font: 700 var(--btn-size, 46px)/1 var(--sans); letter-spacing: .1em; text-transform: uppercase;
            box-shadow: 0 18px 50px rgba(0,0,0,.45), 0 0 0 2px rgba(255,236,190,.5) inset; }
 """
@@ -408,8 +408,9 @@ for gi, (ga, gb, text) in enumerate(cap_groups):
     spans = []
     for w in text.split(" "):
         is_em = "*" in w          # *word*, *word*, *word*. all mark emphasis
-        w = w.replace("*", "")
-        spans.append(f'<span class="{"w em" if is_em else "w"}">{esc(w)}</span>')
+        is_y = "^" in w           # ^word^ = emphasis in the CTA yellow (e.g. ^beg^ ^kuning^)
+        w = w.replace("*", "").replace("^", "")
+        spans.append(f'<span class="{"w em yel" if is_y else "w em" if is_em else "w"}">{esc(w)}</span>')
     gid = f"cap-{gi}"
     groups.append(f'    <div id="{gid}" class="grp"><div class="line">{" ".join(spans)}</div></div>')
     cjs.append(f'    tl.fromTo("#{gid}", {{opacity: 0}}, {{opacity: 1, duration: 0.01}}, {a});')
@@ -423,6 +424,7 @@ css = """
     .w { display: inline-block; font: 700 58px/1.18 var(--sans); color: #fffaf0; letter-spacing: -.01em;
          text-shadow: 0 3px 18px rgba(0,0,0,.55); }
     .w.em { font: var(--em-style, italic) 700 70px/1.0 var(--serif); color: var(--gold); letter-spacing: 0; }
+    .w.em.yel { color: var(--yellow, #ffd23f); }
 """
 scenes["captions"] = (cap_start, cap_dur, scene("captions", css, "\n".join(groups), "\n".join(cjs), cap_dur))
 

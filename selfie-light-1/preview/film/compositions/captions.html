@@ -10,7 +10,7 @@
         --gold: #ffcf6e;
         --gold-deep: #e3a33a;
         --gold-hi: #ffe3a6;
-        --btn-ink: #2a1800;
+        --btn-ink: #1d1400;
         --ember: #ff5a5f;
         --serif: "Poppins", Arial, sans-serif;
         --sans: "Inter", Arial, sans-serif;
@@ -21,6 +21,9 @@
         --slam-size: 140px;
         --hook-scrim: .45;
         --panel: 440px;
+        --btn-hi: #ffe45c;
+        --btn-deep: #ffb400;
+        --yellow: #ffd23f;
       }
     #root { position: absolute; inset: 0; overflow: visible; pointer-events: none; }
 
@@ -30,6 +33,7 @@
     .w { display: inline-block; font: 700 58px/1.18 var(--sans); color: #fffaf0; letter-spacing: -.01em;
          text-shadow: 0 3px 18px rgba(0,0,0,.55); }
     .w.em { font: var(--em-style, italic) 700 70px/1.0 var(--serif); color: var(--gold); letter-spacing: 0; }
+    .w.em.yel { color: var(--yellow, #ffd23f); }
 
   </style>
   <div id="root" data-composition-id="captions" data-start="0" data-duration="58.1" data-width="1080" data-height="1920">
@@ -78,7 +82,7 @@
     <div id="cap-42" class="grp"><div class="line"><span class="w">jualan</span> <span class="w">pun</span> <span class="w em">naik!</span></div></div>
     <div id="cap-43" class="grp"><div class="line"><span class="w em">GOOJODOQ</span></div></div>
     <div id="cap-44" class="grp"><div class="line"><span class="w">Klip</span> <span class="w">Lampu</span> <span class="w">Selfie.</span></div></div>
-    <div id="cap-45" class="grp"><div class="line"><span class="w">Tekan</span> <span class="w em">beg</span> <span class="w em">kuning</span></div></div>
+    <div id="cap-45" class="grp"><div class="line"><span class="w">Tekan</span> <span class="w em yel">beg</span> <span class="w em yel">kuning</span></div></div>
     <div id="cap-46" class="grp"><div class="line"><span class="w">dan</span> <span class="w">beli</span> <span class="w">sekarang!</span></div></div>
   </div>
   <script>
@@ -261,14 +265,14 @@
     tl.set("#cap-43", {opacity: 0, visibility: "hidden"}, 54.7);
     tl.fromTo("#cap-44", {opacity: 0}, {opacity: 1, duration: 0.01}, 54.7);
     tl.fromTo("#cap-44 .w", {opacity: 0, y: 18, filter: "blur(6px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.18, ease: "power4.out", stagger: 0.06}, 54.7);
-    tl.to("#cap-44", {opacity: 0, duration: 0.1, ease: "power2.in"}, 55.6667);
-    tl.set("#cap-44", {opacity: 0, visibility: "hidden"}, 55.7667);
-    tl.fromTo("#cap-45", {opacity: 0}, {opacity: 1, duration: 0.01}, 55.7667);
-    tl.fromTo("#cap-45 .w", {opacity: 0, y: 18, filter: "blur(6px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.18, ease: "power4.out", stagger: 0.06}, 55.7667);
-    tl.to("#cap-45", {opacity: 0, duration: 0.1, ease: "power2.in"}, 56.7333);
-    tl.set("#cap-45", {opacity: 0, visibility: "hidden"}, 56.8333);
-    tl.fromTo("#cap-46", {opacity: 0}, {opacity: 1, duration: 0.01}, 56.8333);
-    tl.fromTo("#cap-46 .w", {opacity: 0, y: 18, filter: "blur(6px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.18, ease: "power4.out", stagger: 0.06}, 56.8333);
+    tl.to("#cap-44", {opacity: 0, duration: 0.1, ease: "power2.in"}, 55.6333);
+    tl.set("#cap-44", {opacity: 0, visibility: "hidden"}, 55.7333);
+    tl.fromTo("#cap-45", {opacity: 0}, {opacity: 1, duration: 0.01}, 55.7333);
+    tl.fromTo("#cap-45 .w", {opacity: 0, y: 18, filter: "blur(6px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.18, ease: "power4.out", stagger: 0.06}, 55.7333);
+    tl.to("#cap-45", {opacity: 0, duration: 0.1, ease: "power2.in"}, 56.7667);
+    tl.set("#cap-45", {opacity: 0, visibility: "hidden"}, 56.8667);
+    tl.fromTo("#cap-46", {opacity: 0}, {opacity: 1, duration: 0.01}, 56.8667);
+    tl.fromTo("#cap-46 .w", {opacity: 0, y: 18, filter: "blur(6px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.18, ease: "power4.out", stagger: 0.06}, 56.8667);
     tl.to("#cap-46", {opacity: 0, duration: 0.1, ease: "power2.in"}, 58.0);
     tl.set("#cap-46", {opacity: 0, visibility: "hidden"}, 58.1);
     window.__timelines["captions"] = tl;
