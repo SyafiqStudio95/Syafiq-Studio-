@@ -198,6 +198,27 @@ cap_css = """
 scenes["vo-caps"] = (va, cap_d, scene("vo-caps", cap_css, "\n".join(cb), "\n".join(cj), cap_d))
 
 
+
+# ---------------------------------------------------------------- Syafiq Studio brand (watermark + end card)
+BRAND_MARK = ('<span class="bm"><svg viewBox="0 0 24 24" fill="#fff"><path d="M9 7.5v9l7.5-4.5z"/></svg></span>'
+              '<span class="bt2">SYAFIQ <b>STUDIO</b></span>')
+BRAND_CSS = """
+    .brand { position: absolute; display: inline-flex; align-items: center; gap: 12px; padding: 8px 20px 8px 8px; border-radius: 999px;
+             background: rgba(8,18,70,.42); border: 1.5px solid rgba(255,255,255,.35); }
+    .bm { width: 44px; height: 44px; border-radius: 13px; background: linear-gradient(150deg, #4a86ff, #1645f0); display: flex;
+          align-items: center; justify-content: center; box-shadow: 0 4px 12px rgba(4,20,110,.4); }
+    .bm svg { width: 30px; height: 30px; }
+    .bt2 { font: 700 28px/1 "Poppins", Arial, sans-serif; color: #fff; letter-spacing: .14em; white-space: nowrap; }
+    .bt2 b { font-weight: 800; color: #9fc0ff; }
+"""
+br_a = HOOK_DUR
+br_d = fr(TOTAL - br_a)
+scenes["brand"] = (br_a, br_d, scene("brand", BRAND_CSS + """
+    #wm { left: 50%; top: 1282px; transform: translateX(-50%); opacity: 0; }
+""", f'    <div id="wm" class="brand">{BRAND_MARK}</div>',
+    f'    tl.fromTo("#wm", {{opacity: 0, y: 12}}, {{opacity: 0.92, y: 0, duration: 0.5, ease: "power2.out"}}, 0.3);\n'
+    f'    tl.to("#wm", {{opacity: 0, duration: 0.3}}, {fr(br_d - 4.2)});', br_d))
+
 # ================================================================ BEATS
 # ---- 1. Premiere Pro: hebat, but the laptop can't keep up
 def _b(L):
@@ -255,7 +276,7 @@ def _b(L):
     j = [j_pop("#km-tag", L(13.4)), j_up("#km-phone", L(14.9), 0.6, 120), j_pop("#km-icon", L(15.4)),
          j_pop("#km-c1", L(16.8)), j_pop("#km-c2", L(17.6)),
          j_to("#km-c1, #km-c2", L(19.2), "opacity: 0.35", 0.4, "power2.out"),
-         j_to("#km-top", L(21.5), "y: -60, opacity: 0", 0.4, "power3.in"),
+         j_to("#km-top", L(21.2), "y: -60, opacity: 0", 0.3, "power3.in"),
          j_fade("#km-grid", L(21.6), 0.2)]
     for i in range(6):
         j.append(j_pop(f"#km-t{i}", fr(L(21.69) + 0.07 * i), 0.4))
@@ -790,9 +811,12 @@ def _b(L):
          '    tl.fromTo("#ct-type", {width: 0}, {width: 470, duration: 1.4, ease: "steps(24)"}, %s);' % fr(L(202.75) + 0.4),
          j_to("#ct-box", L(206.1), "y: -40, opacity: 0", 0.3, "power2.in"),
          j_pop("#ct-follow", L(206.4), 0.6, 0.5),
-         j_up("#ct-tips", L(208.6), 0.45, 30)]
+         j_up("#ct-tips", L(208.6), 0.45, 30),
+         j_to("#ct-follow, #ct-tips", L(211.5), "y: -80, opacity: 0", 0.35, "power2.in"),
+         j_pop("#ct-brand", L(211.75), 0.7, 0.4),
+         '    tl.fromTo("#ct-brand .ebm", {rotation: -90}, {rotation: 0, duration: 0.9, ease: "expo.out"}, %s);' % L(211.75)]
     j.append('    tl.to("#ct-follow", {scale: 1.08, duration: 0.3, yoyo: true, repeat: 7, ease: "sine.inOut"}, %s);' % fr(L(206.4) + 0.7))
-    for t_, k in [(197.15, "impact"), (199.6, "pop"), (201.3, "pop"), (202.75, "whoosh"), (206.4, "impact"), (208.6, "pop")]:
+    for t_, k in [(197.15, "impact"), (199.6, "pop"), (201.3, "pop"), (202.75, "whoosh"), (206.4, "impact"), (208.6, "pop"), (211.75, "sparkle")]:
         sfx(k, t_)
     return j
 
@@ -808,7 +832,8 @@ beat("b-cta", 197.12, None, f"""
         <div class="in"><div id="ct-type" class="type2">Saya dah cuba Claude!</div></div>
       </div>
       <div id="ct-follow" class="fol a">{I_FOLLOW}<span>Follow</span></div>
-      <div id="ct-tips" class="lbl a" style="position:absolute; left:0; right:0; top:520px">Tips video editing</div>""", """
+      <div id="ct-tips" class="lbl a" style="position:absolute; left:0; right:0; top:520px">Tips video editing</div>
+      <div id="ct-brand" class="endb a"><div class="ebm"><svg viewBox="0 0 24 24" fill="#fff"><path d="M9 7.5v9l7.5-4.5z"/></svg></div><div class="ebt">SYAFIQ <b>STUDIO</b></div></div>""", """
     .opt { display: flex; align-items: center; gap: 24px; width: 100%; padding: 32px 34px; font: 700 42px/1.1 "Poppins", Arial, sans-serif; }
     .opt.on { border: 4px solid #fff; background: #fff; color: #1645f0; box-shadow: 0 0 0 8px rgba(255,255,255,.3), 0 30px 80px rgba(4,20,110,.4); }
     .rb { width: 56px; height: 56px; flex: none; border-radius: 50%; border: 4px solid #b6c0dc; padding: 6px; }
@@ -822,6 +847,12 @@ beat("b-cta", 197.12, None, f"""
            padding: 34px 0; border-radius: 999px; background: #fff; color: #1645f0; font: 800 72px/1 "Poppins", Arial, sans-serif; text-transform: uppercase;
            box-shadow: 0 0 0 10px rgba(255,255,255,.3), 0 30px 80px rgba(4,20,110,.45); }
     .fol svg { width: 80px; height: 80px; }
+    .endb { position: absolute; left: 0; right: 0; top: 120px; display: flex; flex-direction: column; align-items: center; gap: 30px; }
+    .ebm { width: 220px; height: 220px; border-radius: 60px; background: #fff; display: flex; align-items: center; justify-content: center;
+           box-shadow: 0 30px 80px rgba(4,20,110,.5); }
+    .ebm svg { width: 150px; height: 150px; fill: #1645f0; }
+    .ebt { font: 700 64px/1 "Poppins", Arial, sans-serif; color: #fff; letter-spacing: .16em; text-shadow: 0 8px 30px rgba(4,20,110,.4); }
+    .ebt b { font-weight: 800; }
 """, _b)
 
 E["sfx"] = list(E["sfx"]) + SFX_ADD

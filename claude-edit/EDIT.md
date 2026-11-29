@@ -1,6 +1,6 @@
 # Edit sheet
 
-Film length: 153.00s (51 cuts)
+Film length: 154.40s (51 cuts)
 
 | # | film in | dur | source | src in | src out | note |
 |---|---|---|---|---|---|---|
