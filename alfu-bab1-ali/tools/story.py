@@ -351,7 +351,7 @@ def make(E, T, fr, scene, esc, total):
                     js.append(f'    tl.to("#{iid}-btn", {{scale: 1.08, duration: 0.18, ease: "power2.out", yoyo: true, repeat: 3}}, {tp});')
             else:
                 raise SystemExit(f"unknown item {t}")
-            if pop:
+            if pop and not it.get("still"):
                 js.append(f'    tl.fromTo("#{iid}", {{opacity: 0, y: 40, scale: 0.85}}, {{opacity: 1, y: 0, scale: 1, duration: 0.45, ease: "back.out(1.7)"}}, {at});')
             if it.get("outAt") is not None:
                 to = rel(it["outAt"], a)
@@ -370,6 +370,17 @@ def make(E, T, fr, scene, esc, total):
     <div class="frame"></div>
     <div id="pill" class="pill" style="{F.get("pillStyle", "")}">{"<br>".join(esc(x) for x in F.get("pill", "").split("|"))}</div>
     <div class="ground"></div>"""
+    BT = F.get("bigTitle")
+    bjs = ['    tl.fromTo("#pill", {opacity: 0, y: -20}, {opacity: 1, y: 0, duration: 0.5, ease: "expo.out"}, 0.05);']
+    if BT:
+        lines = "".join(f'<div class="bt-l">{x}</div>' for x in BT["lines"])
+        bg_body += f"""
+    <div id="bigtitle" class="bt"><div class="bt-k">{esc(BT.get("kicker", ""))}</div>{lines}<div class="bt-s">{esc(BT.get("sub", ""))}</div></div>"""
+        u = BT.get("until", 2.0)
+        bjs = [f'    tl.set("#pill", {{opacity: 0}}, 0);',
+               f'    tl.fromTo("#bigtitle .bt-l", {{scale: 1.0}}, {{scale: 1.04, duration: {u}, ease: "none"}}, 0);',
+               f'    tl.to("#bigtitle", {{y: -170, scale: 0.42, opacity: 0, duration: 0.45, ease: "power3.in"}}, {u});',
+               f'    tl.fromTo("#pill", {{opacity: 0, scale: 1.3}}, {{opacity: 1, scale: 1, duration: 0.4, ease: "back.out(1.8)"}}, {u + 0.3});']
     bg_css = f"""
     .board {{ position: absolute; inset: 0; background: radial-gradient(110% 70% at 50% 40%, #1d4a38 0%, #143728 55%, #0b2219 100%); }}
     .frame {{ position: absolute; left: 44px; right: 44px; top: 44px; bottom: 44px; border: 2px solid rgba(217,165,63,.55); border-radius: 8px; }}
@@ -379,7 +390,17 @@ def make(E, T, fr, scene, esc, total):
              box-shadow: 0 6px 20px rgba(0,0,0,.3); }}
     .ground {{ position: absolute; left: 120px; right: 120px; top: {GROUND}px; height: 3px; background: rgba(160,200,180,.22); border-radius: 2px; }}
 """
-    out["bg"] = (0, total, scene("bg", bg_css, bg_body, '    tl.fromTo("#pill", {opacity: 0, y: -20}, {opacity: 1, y: 0, duration: 0.5, ease: "expo.out"}, 0.05);', total))
+    bg_css += """
+    .bt { position: absolute; left: 60px; right: 60px; top: 250px; text-align: center; transform-origin: 50% 0%; }
+    .bt-k { display: inline-block; padding: 12px 30px; border-radius: 999px; background: linear-gradient(180deg, #dcae4c, #b8862c); color: #20160a;
+            font: 800 32px/1 Poppins, sans-serif; letter-spacing: .08em; text-transform: uppercase; margin-bottom: 18px; }
+    .bt-l { font: 800 150px/0.98 Poppins, sans-serif; color: #f4ead2; text-transform: uppercase; letter-spacing: -.02em;
+            text-shadow: 0 10px 0 rgba(0,0,0,.25), 0 18px 40px rgba(0,0,0,.45); transform-origin: 50% 50%; }
+    .bt-l em { font-style: normal; color: #e2ad45; }
+    .bt-s { margin-top: 18px; font: 800 58px/1.05 Poppins, sans-serif; color: #e2ad45; text-transform: uppercase; letter-spacing: .01em;
+            text-shadow: 0 6px 24px rgba(0,0,0,.45); }
+"""
+    out["bg"] = (0, total, scene("bg", bg_css, bg_body, "\n".join(bjs), total))
     wm_body = f'    <div id="wm" class="wm"><span class="mk">SS</span><span class="nm">{esc(F.get("watermark", "SYAFIQ STUDIO"))}</span></div>'
     wm_css = """
     .wm { position: absolute; left: 0; right: 0; top: 1420px; display: flex; justify-content: center; align-items: center; gap: 14px; opacity: .8; }

@@ -1,7 +1,7 @@
 # Alfu Sanatin Bab 1 · Ali vs Muawiyah (voice only). Dropped: 12.56-15.32 "Tahun 39 Hijrah, diwarnai darah" (heard as 39, script says 36),
 # 34.38-36.32 "Namun, dari celahan" (restart), 49.10 "Abdullah bin Rahman" (slip before Abdul Rahman bin Muljam),
 # 85.02-89.36 "Tekan beg kuning... bahan bacaan. Sejarah." (stumble, retaken 90.18)
-c1 0.84 2.92 . | Dia seorang / *GURU* *AL-QURAN*
+c1 0.84 2.92 . |
 c1 3.34 12.12 . | *WARAK*, kuat / *BERIBADAH*|tapi dia yang / *MENIKAM* Sayidina Ali|ketika *SOLAT* *SUBUH*|umat Islam / *BERTEMPUR*|*SESAMA* *SENDIRI?*
 c1 15.64 23.56 . | *RIBUAN* nyawa / terkorban|Sayidina Ali / & *MUAWIYAH*|tapi *KASIH* *SAYANG*|dua sahabat Nabi / masih *TERIKAT*
 c1 23.82 25.08   | ada *RIWAYAT* / menyebut

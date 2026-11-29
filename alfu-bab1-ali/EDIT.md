@@ -4,7 +4,7 @@ Film length: 79.13s (25 cuts)
 
 | # | film in | dur | source | src in | src out | note |
 |---|---|---|---|---|---|---|
-| 0 | 0.00 | 2.27 | c1 | 0.79 | 3.08 | Dia seorang / GURU AL-QURAN |
+| 0 | 0.00 | 2.27 | c1 | 0.79 | 3.08 |  |
 | 1 | 2.27 | 8.97 | c1 | 3.29 | 12.28 | WARAK, kuat / BERIBADAH tapi dia yang / MENIKAM Sayidina Ali ketika SOLAT SUBUH umat Islam / BERTEMPUR SESAMA SENDIRI? |
 | 2 | 11.23 | 8.13 | c1 | 15.59 | 23.72 | RIBUAN nyawa / terkorban Sayidina Ali / & MUAWIYAH tapi KASIH SAYANG dua sahabat Nabi / masih TERIKAT |
 | 3 | 19.37 | 1.40 | c1 | 23.77 | 25.16 | ada RIWAYAT / menyebut |

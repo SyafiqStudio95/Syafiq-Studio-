@@ -6,7 +6,7 @@ LIGHT = lambda x, y, at=None, label="Sayidina Uthman r.a.", s=0.7, **k: dict(t="
 L = lambda x, y, name, at=None, s=0.6, **k: dict(t="light", x=x, y=y, s=s, at=at, label=name, labelStyle="solid", **k)
 K = lambda x, face="angry", at=None, **k: dict(t="person", kind="khawarij", x=x, face=face, at=at, **k)
 P = [
- ("guru", c(0.79), c(3.2), [K(330, "smile", c(0.8), label="Guru al-Quran", arm="down"), dict(t="mushaf", x=760, s=0.9, at=c(1.2))]),
+ ("guru", c(0.79), c(3.2), [K(330, "smile", None, label="Guru al-Quran", arm="down", s=0.8, still=True), dict(t="mushaf", x=760, s=0.8, still=True)]),
  ("subuh", c(3.2), c(9.3), [dict(t="mosque", x=680, s=1.05, at=c(3.3)), L(680, 1240, "Sayidina Ali r.a.", c(3.6), s=0.45),
      dict(t="moon", x=860, y=760, s=0.7, at=c(6.9)), dict(t="tag", text="solat subuh", style="solid", x=680, y=560, at=c(7.0)),
      K(220, "sly", c(4.2), s=0.85, arm="point"), dict(t="tag", text="menikam", style="red", x=260, y=640, at=c(5.4), shake=c(5.6))]),

@@ -39,7 +39,16 @@
  "frame": {
   "pill": "BAB 1 · ALI VS MUAWIYAH|& KEMUNCULAN KHAWARIJ",
   "watermark": "SYAFIQ STUDIO",
-  "pillStyle": "--pill-top: 192px; --pill-r: 28px; font-size: 28px; padding: 14px 36px 13px"
+  "pillStyle": "--pill-top: 186px; --pill-r: 30px; font-size: 34px; padding: 16px 40px 15px",
+  "bigTitle": {
+   "kicker": "Bab 1 · Alfu Sanatin",
+   "lines": [
+    "Ali <em>vs</em>",
+    "Muawiyah"
+   ],
+   "sub": "& Kemunculan Khawarij",
+   "until": 2.0
+  }
  },
  "grade": {
   "base": {},
@@ -58,8 +67,8 @@
    "a": 0.84,
    "b": 2.92,
    "z": 1.0,
-   "note": "Dia seorang / GURU AL-QURAN",
-   "cap": "Dia seorang / *GURU* *AL-QURAN*"
+   "note": "",
+   "cap": ""
   },
   {
    "src": "c1",
@@ -657,21 +666,16 @@
      "kind": "khawarij",
      "x": 330,
      "face": "smile",
-     "at": [
-      "c1",
-      0.8
-     ],
      "label": "Guru al-Quran",
-     "arm": "down"
+     "arm": "down",
+     "s": 0.8,
+     "still": true
     },
     {
      "t": "mushaf",
      "x": 760,
-     "s": 0.9,
-     "at": [
-      "c1",
-      1.2
-     ]
+     "s": 0.8,
+     "still": true
     }
    ]
   },
