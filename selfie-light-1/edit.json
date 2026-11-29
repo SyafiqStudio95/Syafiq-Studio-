@@ -1,0 +1,1065 @@
+{
+ "sources": {
+  "c1": "assets/video/c1.mp4",
+  "c2": "assets/video/c2.mp4",
+  "c3": "assets/video/c3.mp4",
+  "c4": "assets/video/c4.mp4",
+  "c5": "assets/video/c5.mp4",
+  "c6": "assets/video/c6.mp4",
+  "c7": "assets/video/c7.mp4",
+  "c8": "assets/video/c8.mp4",
+  "c9": "assets/video/c9.mp4",
+  "c10": "assets/video/c10.mp4",
+  "c11": "assets/video/c11.mp4",
+  "c12": "assets/video/c12.mp4",
+  "c13": "assets/video/c13.mp4",
+  "c14": "assets/video/c14.mp4",
+  "c15": "assets/video/c15.mp4",
+  "c16": "assets/video/c16.mp4",
+  "c17": "assets/video/c17.mp4",
+  "c18": "assets/video/c18.mp4",
+  "c19": "assets/video/c19.mp4",
+  "c20": "assets/video/c20.mp4"
+ },
+ "theme": {
+  "fonts": [
+   [
+    "Poppins",
+    "assets/fonts/Poppins-600.woff2",
+    600
+   ],
+   [
+    "Poppins",
+    "assets/fonts/Poppins-800.woff2",
+    800
+   ],
+   [
+    "Inter",
+    "assets/fonts/Inter-400.woff2",
+    400
+   ],
+   [
+    "Inter",
+    "assets/fonts/Inter-700.woff2",
+    700
+   ]
+  ],
+  "tokens": {
+   "--ink": "#120d06",
+   "--paper": "#ffffff",
+   "--gold": "#ffcf6e",
+   "--gold-deep": "#e3a33a",
+   "--gold-hi": "#ffe3a6",
+   "--btn-ink": "#2a1800",
+   "--ember": "#ff5a5f",
+   "--serif": "\"Poppins\", Arial, sans-serif",
+   "--sans": "\"Inter\", Arial, sans-serif",
+   "--em-style": "normal",
+   "--cap-right": "300px",
+   "--cta-size": "112px",
+   "--title-size": "112px",
+   "--slam-size": "140px",
+   "--hook-scrim": ".45",
+   "--panel": "440px"
+  }
+ },
+ "grade": {
+  "note": "Warm ring-light look: teal-amber LUT, darker clips lifted.",
+  "base": {
+   "intensity": 1,
+   "adjust": {
+    "contrast": 0.1,
+    "highlights": -0.14,
+    "shadows": 0.08,
+    "whites": 0.02,
+    "blacks": -0.03,
+    "temperature": 0.02,
+    "vibrance": 0.12,
+    "saturation": 0.03
+   },
+   "wheels": {
+    "highlights": {
+     "hue": 45,
+     "amount": 0.04,
+     "level": 0
+    }
+   },
+   "details": {
+    "vignette": 0.08,
+    "vignetteFeather": 0.75
+   }
+  },
+  "exposure": {
+   "c1": 0.1,
+   "c2": -0.05,
+   "c3": 0.0,
+   "c4": -0.05,
+   "c5": -0.05,
+   "c6": -0.05,
+   "c7": 0.06,
+   "c8": -0.05,
+   "c9": -0.05,
+   "c10": 0.07,
+   "c11": 0.06,
+   "c12": -0.05,
+   "c13": -0.05,
+   "c14": 0.0,
+   "c15": 0.05,
+   "c16": -0.05,
+   "c17": 0.03,
+   "c18": 0.12,
+   "c19": 0.18,
+   "c20": 0.0
+  },
+  "bakedLut": "grading/teal-amber.cube"
+ },
+ "hook": {
+  "overVoice": true,
+  "clips": [
+   {
+    "src": "c13",
+    "in": 1.0,
+    "out": 1.85
+   },
+   {
+    "src": "c7",
+    "in": 2.0,
+    "out": 2.85
+   },
+   {
+    "src": "c4",
+    "in": 1.0,
+    "out": 1.85
+   }
+  ],
+  "lines": [
+   {
+    "text": "ANDA KONTEN CREATOR",
+    "style": "kicker",
+    "y": 600,
+    "in": 0.05,
+    "out": 2.55
+   },
+   {
+    "text": "atau affiliate?",
+    "style": "slam",
+    "y": 680,
+    "in": 1.0,
+    "out": 2.55
+   }
+  ]
+ },
+ "edl": [
+  {
+   "src": "c20",
+   "in": 0.0,
+   "out": 2.68,
+   "a": 0.0,
+   "b": 2.52,
+   "z": 1.0,
+   "note": "Anda konten creator atau affiliate?",
+   "cap": "Anda *konten creator*|atau *affiliate*?"
+  },
+  {
+   "src": "c20",
+   "in": 2.99,
+   "out": 6.7,
+   "a": 3.04,
+   "b": 6.54,
+   "z": 1.08,
+   "note": "Biasanya ada masalah bila shoot guna kamera selfie telefon.",
+   "cap": "Biasanya ada masalah|bila shoot guna|kamera *selfie* telefon."
+  },
+  {
+   "src": "c20",
+   "in": 6.87,
+   "out": 16.08,
+   "a": 6.92,
+   "b": 15.92,
+   "z": 1.0,
+   "note": "Gambar kurang jelas dan kurang terang, sebab kualiti lens kamera selfie tak sebagus kamera belakang. Jangan risau, anda boleh guna GOOJODOQ",
+   "cap": "Gambar kurang *jelas*|dan kurang *terang*,|sebab kualiti lens|kamera selfie tak sebagus|kamera belakang.|Jangan risau,|anda boleh guna *GOOJODOQ*"
+  },
+  {
+   "src": "c20",
+   "in": 16.31,
+   "out": 17.72,
+   "a": 16.36,
+   "b": 17.56,
+   "z": 1.14,
+   "note": "Klip Lampu Selfie.",
+   "cap": "*Klip Lampu Selfie*."
+  },
+  {
+   "src": "c20",
+   "in": 17.73,
+   "out": 19.58,
+   "a": 17.78,
+   "b": 19.5,
+   "z": 1.0,
+   "note": "Ia bukan sekadar lampu selfie,",
+   "cap": "Ia bukan sekadar|lampu selfie,"
+  },
+  {
+   "src": "c20",
+   "in": 19.73,
+   "out": 30.66,
+   "a": 19.78,
+   "b": 30.58,
+   "z": 1.08,
+   "note": "tapi juga sebagai cermin selfie untuk bantu anda view diri sendiri ketika live atau recording. Maksudnya, anda boleh shoot guna kamera belakang yang lebih jelas,",
+   "cap": "tapi juga sebagai|*cermin selfie*|untuk bantu anda|view diri sendiri|ketika live atau recording.|Maksudnya, anda boleh|shoot guna *kamera belakang*|yang lebih jelas,"
+  },
+  {
+   "src": "c20",
+   "in": 30.85,
+   "out": 34.36,
+   "a": 30.9,
+   "b": 34.2,
+   "z": 1.0,
+   "note": "dan masih nampak wajah sendiri melalui cermin.",
+   "cap": "dan masih nampak|wajah sendiri|melalui *cermin*."
+  },
+  {
+   "src": "c20",
+   "in": 34.83,
+   "out": 37.32,
+   "a": 34.88,
+   "b": 37.16,
+   "z": 1.14,
+   "note": "Video lebih tajam, wajah lebih terang.",
+   "cap": "Video lebih *tajam*,|wajah lebih *terang*."
+  },
+  {
+   "src": "c20",
+   "in": 37.41,
+   "out": 39.4,
+   "a": 37.46,
+   "b": 39.32,
+   "z": 1.0,
+   "note": "Ada 3 suhu warna untuk dipilih:",
+   "cap": "Ada *3 suhu warna*|untuk dipilih:"
+  },
+  {
+   "src": "c20",
+   "in": 39.53,
+   "out": 41.36,
+   "a": 39.58,
+   "b": 41.28,
+   "z": 1.08,
+   "note": "putih untuk rupa yang cerah,",
+   "cap": "*putih* untuk rupa yang cerah,"
+  },
+  {
+   "src": "c20",
+   "in": 41.57,
+   "out": 43.58,
+   "a": 41.62,
+   "b": 43.5,
+   "z": 1.0,
+   "note": "kuning untuk suasana yang hangat,",
+   "cap": "*kuning* untuk suasana yang hangat,"
+  },
+  {
+   "src": "c20",
+   "in": 43.85,
+   "out": 48.24,
+   "a": 43.9,
+   "b": 48.08,
+   "z": 1.14,
+   "note": "dan neutral untuk rupa yang semula jadi. Klip pada telefon,",
+   "cap": "dan *neutral* untuk|rupa yang semula jadi.|Klip pada *telefon*,"
+  },
+  {
+   "src": "c20",
+   "in": 48.33,
+   "out": 49.0,
+   "a": 48.38,
+   "b": 48.92,
+   "z": 1.0,
+   "note": "laptop,",
+   "cap": "*laptop*,"
+  },
+  {
+   "src": "c20",
+   "in": 49.15,
+   "out": 50.68,
+   "a": 49.2,
+   "b": 50.52,
+   "z": 1.08,
+   "note": "iPad atau tablet.",
+   "cap": "*iPad* atau *tablet*."
+  },
+  {
+   "src": "c20",
+   "in": 50.99,
+   "out": 53.68,
+   "a": 51.04,
+   "b": 53.52,
+   "z": 1.0,
+   "note": "Saiznya kecil, mudah dibawa ke mana-mana.",
+   "cap": "Saiznya kecil,|mudah dibawa|ke mana-mana."
+  },
+  {
+   "src": "c20",
+   "in": 53.77,
+   "out": 58.38,
+   "a": 53.82,
+   "b": 58.22,
+   "z": 1.14,
+   "note": "Sesuai untuk live TikTok, vlog, video call dan kelas online.",
+   "cap": "Sesuai untuk *live TikTok*,|vlog, video call|dan kelas online."
+  },
+  {
+   "src": "c20",
+   "in": 58.63,
+   "out": 61.08,
+   "a": 58.68,
+   "b": 60.92,
+   "z": 1.0,
+   "note": "Kualiti konten naik, jualan pun naik!",
+   "cap": "Kualiti konten *naik*,|jualan pun *naik*!"
+  },
+  {
+   "src": "c20",
+   "in": 61.57,
+   "out": 62.26,
+   "a": 61.62,
+   "b": 62.18,
+   "z": 1.08,
+   "note": "GOOJODOQ",
+   "cap": "*GOOJODOQ*"
+  },
+  {
+   "src": "c20",
+   "in": 62.57,
+   "out": 65.98,
+   "a": 62.62,
+   "b": 65.82,
+   "z": 1.0,
+   "note": "Klip Lampu Selfie. Tekan beg kuning dan beli sekarang!",
+   "cap": "Klip Lampu Selfie.|Tekan *beg kuning*|dan beli sekarang!"
+  }
+ ],
+ "tail": {
+  "src": "c12",
+  "in": 9.0,
+  "dur": 2.4
+ },
+ "overlays": [
+  {
+   "mode": "full",
+   "src": "c14",
+   "in": 0.9,
+   "dur": 3.7,
+   "at": [
+    "c20",
+    3.04
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c13",
+   "in": 5.0,
+   "dur": 2.48,
+   "at": [
+    "c20",
+    6.92
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c6",
+   "in": 0.0,
+   "dur": 3.6,
+   "at": [
+    "c20",
+    9.4
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c12",
+   "in": 0.0,
+   "dur": 3.12,
+   "at": [
+    "c20",
+    13.0
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c12",
+   "in": 2.0,
+   "dur": 1.43,
+   "at": [
+    "c20",
+    16.36
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c2",
+   "in": 24.0,
+   "dur": 4.05,
+   "at": [
+    "c20",
+    17.78
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c7",
+   "in": 4.0,
+   "dur": 3.0,
+   "at": [
+    "c20",
+    22.0
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c4",
+   "in": 0.0,
+   "dur": 3.4,
+   "at": [
+    "c20",
+    25.0
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c5",
+   "in": 0.0,
+   "dur": 2.31,
+   "at": [
+    "c20",
+    28.4
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c7",
+   "in": 6.0,
+   "dur": 3.5,
+   "at": [
+    "c20",
+    30.9
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c14",
+   "in": 1.6,
+   "dur": 2.5,
+   "at": [
+    "c20",
+    34.88
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c8",
+   "in": 0.0,
+   "dur": 2.0,
+   "at": [
+    "c20",
+    37.46
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c8",
+   "in": 7.0,
+   "dur": 1.83,
+   "at": [
+    "c20",
+    39.58
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c8",
+   "in": 2.5,
+   "dur": 2.0,
+   "at": [
+    "c20",
+    41.62
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c9",
+   "in": 2.0,
+   "dur": 2.8,
+   "at": [
+    "c20",
+    43.9
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c5",
+   "in": 0.5,
+   "dur": 1.57,
+   "at": [
+    "c20",
+    46.7
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c17",
+   "in": 1.0,
+   "dur": 2.2,
+   "at": [
+    "c20",
+    48.38
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c18",
+   "in": 0.0,
+   "dur": 1.96,
+   "at": [
+    "c20",
+    51.04
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c19",
+   "in": 0.0,
+   "dur": 0.71,
+   "at": [
+    "c20",
+    53.0
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c7",
+   "in": 0.0,
+   "dur": 2.18,
+   "at": [
+    "c20",
+    53.82
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c13",
+   "in": 10.0,
+   "dur": 2.42,
+   "at": [
+    "c20",
+    56.0
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c3",
+   "in": 0.5,
+   "dur": 2.43,
+   "at": [
+    "c20",
+    58.68
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c12",
+   "in": 8.0,
+   "dur": 2.08,
+   "at": [
+    "c20",
+    61.62
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c15",
+   "in": 4.0,
+   "dur": 1.97,
+   "at": [
+    "c20",
+    64.0
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "title-main",
+   "kind": "title",
+   "in": [
+    "c20",
+    13.0
+   ],
+   "out": [
+    "c20",
+    17.56
+   ],
+   "kicker": "Jangan risau",
+   "title": "GOOJODOQ",
+   "sub": "Klip Lampu Selfie",
+   "y": 330
+  },
+  {
+   "id": "t-cermin",
+   "kind": "title",
+   "in": [
+    "c20",
+    17.78
+   ],
+   "out": [
+    "c20",
+    24.8
+   ],
+   "kicker": "Bukan sekadar lampu",
+   "title": "+ Cermin Selfie",
+   "sub": "nampak diri masa live",
+   "y": 330
+  },
+  {
+   "id": "t-belakang",
+   "kind": "title",
+   "in": [
+    "c20",
+    25.0
+   ],
+   "out": [
+    "c20",
+    30.58
+   ],
+   "kicker": "Kamera belakang",
+   "title": "Lebih Jelas",
+   "sub": "wajah nampak di cermin",
+   "y": 330
+  },
+  {
+   "id": "f-warna",
+   "kind": "feature",
+   "in": [
+    "c20",
+    37.46
+   ],
+   "out": [
+    "c20",
+    46.6
+   ],
+   "image": "assets/images/mod-warna.jpg",
+   "pos": "50% 45%",
+   "stat": "3 warna",
+   "statSize": 104,
+   "label": "putih · kuning · neutral"
+  },
+  {
+   "id": "f-klip",
+   "kind": "feature",
+   "in": [
+    "c20",
+    46.7
+   ],
+   "out": [
+    "c20",
+    50.52
+   ],
+   "image": "assets/images/klip.jpg",
+   "pos": "50% 55%",
+   "stat": "Klip je",
+   "statSize": 104,
+   "label": "telefon · laptop · tablet"
+  },
+  {
+   "id": "t-mudah",
+   "kind": "title",
+   "in": [
+    "c20",
+    51.04
+   ],
+   "out": [
+    "c20",
+    53.52
+   ],
+   "kicker": "Saiz kecil",
+   "title": "Mudah Dibawa",
+   "sub": "ke mana-mana",
+   "y": 330
+  },
+  {
+   "id": "guna",
+   "kind": "trilogy",
+   "in": [
+    "c20",
+    53.82
+   ],
+   "out": [
+    "c20",
+    58.22
+   ],
+   "head": "Sesuai untuk",
+   "items": [
+    {
+     "at": [
+      "c20",
+      54.5
+     ],
+     "num": "1",
+     "label": "Live TikTok"
+    },
+    {
+     "at": [
+      "c20",
+      55.6
+     ],
+     "num": "2",
+     "label": "Vlog"
+    },
+    {
+     "at": [
+      "c20",
+      56.5
+     ],
+     "num": "3",
+     "label": "Video call"
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "kind": "cta",
+   "in": [
+    "c20",
+    58.68
+   ],
+   "buttonAt": [
+    "c20",
+    63.9
+   ],
+   "pulseAt": [
+    "c20",
+    65.0
+   ],
+   "kicker": "Jualan pun naik",
+   "title": "GOOJODOQ",
+   "by": "Klip Lampu Selfie",
+   "button": "Tekan beg kuning"
+  }
+ ],
+ "sfx": [
+  {
+   "file": "whoosh.mp3",
+   "at": 0.0,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": 1.0,
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.3
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c20",
+    3.04
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c20",
+    9.4
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": [
+    "c20",
+    13.0
+   ],
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.3
+  },
+  {
+   "file": "sparkle.mp3",
+   "at": [
+    "c20",
+    16.4
+   ],
+   "dur": 1.8,
+   "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c20",
+    17.78
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c20",
+    25.0
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "sparkle.mp3",
+   "at": [
+    "c20",
+    34.9
+   ],
+   "dur": 1.8,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c20",
+    37.46
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c20",
+    39.58
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c20",
+    41.62
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c20",
+    43.9
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c20",
+    46.7
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c20",
+    51.04
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c20",
+    54.5
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c20",
+    55.6
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c20",
+    56.5
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": [
+    "c20",
+    58.68
+   ],
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c20",
+    63.9
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  }
+ ],
+ "_ovplan": [
+  [
+   3.04,
+   "c14",
+   0.9
+  ],
+  [
+   6.92,
+   "c13",
+   5.0
+  ],
+  [
+   9.4,
+   "c6",
+   0.0
+  ],
+  [
+   13.0,
+   "c12",
+   0.0
+  ],
+  [
+   16.36,
+   "c12",
+   2.0
+  ],
+  [
+   17.78,
+   "c2",
+   24.0
+  ],
+  [
+   22.0,
+   "c7",
+   4.0
+  ],
+  [
+   25.0,
+   "c4",
+   0.0
+  ],
+  [
+   28.4,
+   "c5",
+   0.0
+  ],
+  [
+   30.9,
+   "c7",
+   6.0
+  ],
+  [
+   34.88,
+   "c14",
+   1.6
+  ],
+  [
+   37.46,
+   "c8",
+   0.0
+  ],
+  [
+   39.58,
+   "c8",
+   7.0
+  ],
+  [
+   41.62,
+   "c8",
+   2.5
+  ],
+  [
+   43.9,
+   "c9",
+   2.0
+  ],
+  [
+   46.7,
+   "c5",
+   0.5
+  ],
+  [
+   48.38,
+   "c17",
+   1.0
+  ],
+  [
+   51.04,
+   "c18",
+   0.0
+  ],
+  [
+   53.0,
+   "c19",
+   0.0
+  ],
+  [
+   53.82,
+   "c7",
+   0.0
+  ],
+  [
+   56.0,
+   "c13",
+   10.0
+  ],
+  [
+   58.68,
+   "c3",
+   0.5
+  ],
+  [
+   61.62,
+   "c12",
+   8.0
+  ],
+  [
+   64.0,
+   "c15",
+   4.0
+  ]
+ ]
+}

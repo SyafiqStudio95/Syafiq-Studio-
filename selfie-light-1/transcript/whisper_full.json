@@ -1,0 +1,813 @@
+{
+ "c20": [
+  {
+   "start": 0.0,
+   "end": 6.12,
+   "text": " Anda konten creator atau affiliate? Biasanya ada masalah bila shoot guna kamera selfie telefon.",
+   "words": [
+    {
+     "w": " Anda",
+     "s": 0.0,
+     "e": 0.6
+    },
+    {
+     "w": " konten",
+     "s": 0.6,
+     "e": 1.16
+    },
+    {
+     "w": " creator",
+     "s": 1.16,
+     "e": 1.36
+    },
+    {
+     "w": " atau",
+     "s": 1.36,
+     "e": 1.9
+    },
+    {
+     "w": " affiliate?",
+     "s": 1.9,
+     "e": 2.24
+    },
+    {
+     "w": " Biasanya",
+     "s": 2.58,
+     "e": 3.34
+    },
+    {
+     "w": " ada",
+     "s": 3.34,
+     "e": 3.54
+    },
+    {
+     "w": " masalah",
+     "s": 3.54,
+     "e": 4.06
+    },
+    {
+     "w": " bila",
+     "s": 4.06,
+     "e": 4.34
+    },
+    {
+     "w": " shoot",
+     "s": 4.34,
+     "e": 4.66
+    },
+    {
+     "w": " guna",
+     "s": 4.66,
+     "e": 5.06
+    },
+    {
+     "w": " kamera",
+     "s": 5.06,
+     "e": 5.26
+    },
+    {
+     "w": " selfie",
+     "s": 5.26,
+     "e": 5.66
+    },
+    {
+     "w": " telefon.",
+     "s": 5.66,
+     "e": 6.12
+    }
+   ]
+  },
+  {
+   "start": 6.5,
+   "end": 12.6,
+   "text": " Kambar kurang jelas dan kurang terang sebab kualiti lens kamera selfie tak sebagus kamera belakang.",
+   "words": [
+    {
+     "w": " Kambar",
+     "s": 6.5,
+     "e": 7.16
+    },
+    {
+     "w": " kurang",
+     "s": 7.16,
+     "e": 7.46
+    },
+    {
+     "w": " jelas",
+     "s": 7.46,
+     "e": 7.94
+    },
+    {
+     "w": " dan",
+     "s": 7.94,
+     "e": 8.18
+    },
+    {
+     "w": " kurang",
+     "s": 8.18,
+     "e": 8.56
+    },
+    {
+     "w": " terang",
+     "s": 8.56,
+     "e": 8.9
+    },
+    {
+     "w": " sebab",
+     "s": 8.9,
+     "e": 9.38
+    },
+    {
+     "w": " kualiti",
+     "s": 9.38,
+     "e": 9.86
+    },
+    {
+     "w": " lens",
+     "s": 9.86,
+     "e": 10.12
+    },
+    {
+     "w": " kamera",
+     "s": 10.12,
+     "e": 10.4
+    },
+    {
+     "w": " selfie",
+     "s": 10.4,
+     "e": 10.8
+    },
+    {
+     "w": " tak",
+     "s": 10.8,
+     "e": 11.16
+    },
+    {
+     "w": " sebagus",
+     "s": 11.16,
+     "e": 11.76
+    },
+    {
+     "w": " kamera",
+     "s": 11.76,
+     "e": 11.92
+    },
+    {
+     "w": " belakang.",
+     "s": 11.92,
+     "e": 12.6
+    }
+   ]
+  },
+  {
+   "start": 13.280000000000001,
+   "end": 17.16,
+   "text": " Jangan risau, anda boleh guna GoJODOQ, klip lampu selfie.",
+   "words": [
+    {
+     "w": " Jangan",
+     "s": 12.959999999999999,
+     "e": 13.34
+    },
+    {
+     "w": " risau,",
+     "s": 13.34,
+     "e": 13.78
+    },
+    {
+     "w": " anda",
+     "s": 13.82,
+     "e": 14.3
+    },
+    {
+     "w": " boleh",
+     "s": 14.3,
+     "e": 14.66
+    },
+    {
+     "w": " guna",
+     "s": 14.66,
+     "e": 15.16
+    },
+    {
+     "w": " GoJODOQ,",
+     "s": 15.16,
+     "e": 15.86
+    },
+    {
+     "w": " klip",
+     "s": 15.96,
+     "e": 16.56
+    },
+    {
+     "w": " lampu",
+     "s": 16.56,
+     "e": 16.96
+    },
+    {
+     "w": " selfie.",
+     "s": 16.96,
+     "e": 17.16
+    }
+   ]
+  },
+  {
+   "start": 17.46,
+   "end": 25.0,
+   "text": " Ia bukan sekadar lampu selfie, tapi juga sebagai cermin selfie untuk bantu anda view diri sendiri ketika live atau recording.",
+   "words": [
+    {
+     "w": " Ia",
+     "s": 17.46,
+     "e": 17.88
+    },
+    {
+     "w": " bukan",
+     "s": 17.88,
+     "e": 18.08
+    },
+    {
+     "w": " sekadar",
+     "s": 18.08,
+     "e": 18.56
+    },
+    {
+     "w": " lampu",
+     "s": 18.56,
+     "e": 18.94
+    },
+    {
+     "w": " selfie,",
+     "s": 18.94,
+     "e": 19.24
+    },
+    {
+     "w": " tapi",
+     "s": 19.42,
+     "e": 19.88
+    },
+    {
+     "w": " juga",
+     "s": 19.88,
+     "e": 20.28
+    },
+    {
+     "w": " sebagai",
+     "s": 20.28,
+     "e": 20.6
+    },
+    {
+     "w": " cermin",
+     "s": 20.6,
+     "e": 21.1
+    },
+    {
+     "w": " selfie",
+     "s": 21.1,
+     "e": 21.42
+    },
+    {
+     "w": " untuk",
+     "s": 21.42,
+     "e": 21.82
+    },
+    {
+     "w": " bantu",
+     "s": 21.82,
+     "e": 22.28
+    },
+    {
+     "w": " anda",
+     "s": 22.28,
+     "e": 22.5
+    },
+    {
+     "w": " view",
+     "s": 22.5,
+     "e": 22.84
+    },
+    {
+     "w": " diri",
+     "s": 22.84,
+     "e": 23.14
+    },
+    {
+     "w": " sendiri",
+     "s": 23.14,
+     "e": 23.4
+    },
+    {
+     "w": " ketika",
+     "s": 23.4,
+     "e": 24.04
+    },
+    {
+     "w": " live",
+     "s": 24.04,
+     "e": 24.36
+    },
+    {
+     "w": " atau",
+     "s": 24.36,
+     "e": 24.62
+    },
+    {
+     "w": " recording.",
+     "s": 24.62,
+     "e": 25.0
+    }
+   ]
+  },
+  {
+   "start": 25.0,
+   "end": 34.14,
+   "text": " Maksudnya, anda boleh shoot guna kamera belakang yang lebih jelas dan yang masih nampak wajah sendiri melalui cermin.",
+   "words": [
+    {
+     "w": " Maksudnya,",
+     "s": 25.0,
+     "e": 26.4
+    },
+    {
+     "w": " anda",
+     "s": 26.42,
+     "e": 27.16
+    },
+    {
+     "w": " boleh",
+     "s": 27.16,
+     "e": 27.52
+    },
+    {
+     "w": " shoot",
+     "s": 27.52,
+     "e": 27.78
+    },
+    {
+     "w": " guna",
+     "s": 27.78,
+     "e": 28.14
+    },
+    {
+     "w": " kamera",
+     "s": 28.14,
+     "e": 28.3
+    },
+    {
+     "w": " belakang",
+     "s": 28.3,
+     "e": 28.88
+    },
+    {
+     "w": " yang",
+     "s": 28.88,
+     "e": 29.02
+    },
+    {
+     "w": " lebih",
+     "s": 29.02,
+     "e": 29.2
+    },
+    {
+     "w": " jelas",
+     "s": 29.2,
+     "e": 29.68
+    },
+    {
+     "w": " dan",
+     "s": 29.68,
+     "e": 30.1
+    },
+    {
+     "w": " yang",
+     "s": 30.1,
+     "e": 30.3
+    },
+    {
+     "w": " masih",
+     "s": 30.3,
+     "e": 31.9
+    },
+    {
+     "w": " nampak",
+     "s": 31.9,
+     "e": 32.34
+    },
+    {
+     "w": " wajah",
+     "s": 32.34,
+     "e": 32.66
+    },
+    {
+     "w": " sendiri",
+     "s": 32.66,
+     "e": 32.92
+    },
+    {
+     "w": " melalui",
+     "s": 32.92,
+     "e": 33.68
+    },
+    {
+     "w": " cermin.",
+     "s": 33.68,
+     "e": 34.14
+    }
+   ]
+  },
+  {
+   "start": 34.88,
+   "end": 37.04,
+   "text": " Video lebih tajam, wajah lebih terang.",
+   "words": [
+    {
+     "w": " Video",
+     "s": 34.62,
+     "e": 35.0
+    },
+    {
+     "w": " lebih",
+     "s": 35.0,
+     "e": 35.26
+    },
+    {
+     "w": " tajam,",
+     "s": 35.26,
+     "e": 35.86
+    },
+    {
+     "w": " wajah",
+     "s": 35.88,
+     "e": 36.46
+    },
+    {
+     "w": " lebih",
+     "s": 36.46,
+     "e": 36.64
+    },
+    {
+     "w": " terang.",
+     "s": 36.64,
+     "e": 37.04
+    }
+   ]
+  },
+  {
+   "start": 37.12,
+   "end": 45.9,
+   "text": " Ada 3 suhu warna untuk dipilih, putih untuk rupa yang cerah, kuning untuk suasana yang hangat dan neutral untuk rupa yang semula jadi.",
+   "words": [
+    {
+     "w": " Ada",
+     "s": 37.12,
+     "e": 37.52
+    },
+    {
+     "w": " 3",
+     "s": 37.52,
+     "e": 37.84
+    },
+    {
+     "w": " suhu",
+     "s": 37.84,
+     "e": 38.14
+    },
+    {
+     "w": " warna",
+     "s": 38.14,
+     "e": 38.56
+    },
+    {
+     "w": " untuk",
+     "s": 38.56,
+     "e": 38.72
+    },
+    {
+     "w": " dipilih,",
+     "s": 38.72,
+     "e": 39.3
+    },
+    {
+     "w": " putih",
+     "s": 39.32,
+     "e": 39.94
+    },
+    {
+     "w": " untuk",
+     "s": 39.94,
+     "e": 40.22
+    },
+    {
+     "w": " rupa",
+     "s": 40.22,
+     "e": 40.64
+    },
+    {
+     "w": " yang",
+     "s": 40.64,
+     "e": 40.8
+    },
+    {
+     "w": " cerah,",
+     "s": 40.8,
+     "e": 41.24
+    },
+    {
+     "w": " kuning",
+     "s": 41.28,
+     "e": 41.94
+    },
+    {
+     "w": " untuk",
+     "s": 41.94,
+     "e": 42.18
+    },
+    {
+     "w": " suasana",
+     "s": 42.18,
+     "e": 42.7
+    },
+    {
+     "w": " yang",
+     "s": 42.7,
+     "e": 42.94
+    },
+    {
+     "w": " hangat",
+     "s": 42.94,
+     "e": 43.42
+    },
+    {
+     "w": " dan",
+     "s": 43.42,
+     "e": 43.78
+    },
+    {
+     "w": " neutral",
+     "s": 43.78,
+     "e": 44.2
+    },
+    {
+     "w": " untuk",
+     "s": 44.2,
+     "e": 44.72
+    },
+    {
+     "w": " rupa",
+     "s": 44.72,
+     "e": 45.18
+    },
+    {
+     "w": " yang",
+     "s": 45.18,
+     "e": 45.38
+    },
+    {
+     "w": " semula",
+     "s": 45.38,
+     "e": 45.7
+    },
+    {
+     "w": " jadi.",
+     "s": 45.7,
+     "e": 45.9
+    }
+   ]
+  },
+  {
+   "start": 46.94,
+   "end": 50.34,
+   "text": " Klik pada telefon, laptop, iPad atau tablet.",
+   "words": [
+    {
+     "w": " Klik",
+     "s": 46.699999999999996,
+     "e": 47.08
+    },
+    {
+     "w": " pada",
+     "s": 47.08,
+     "e": 47.28
+    },
+    {
+     "w": " telefon,",
+     "s": 47.28,
+     "e": 47.72
+    },
+    {
+     "w": " laptop,",
+     "s": 48.04,
+     "e": 48.56
+    },
+    {
+     "w": " iPad",
+     "s": 48.94,
+     "e": 49.42
+    },
+    {
+     "w": " atau",
+     "s": 49.42,
+     "e": 49.88
+    },
+    {
+     "w": " tablet.",
+     "s": 49.88,
+     "e": 50.34
+    }
+   ]
+  },
+  {
+   "start": 50.7,
+   "end": 53.34,
+   "text": " Saiznya kecil, mudah dibawa ke mana-mana.",
+   "words": [
+    {
+     "w": " Saiznya",
+     "s": 50.7,
+     "e": 51.46
+    },
+    {
+     "w": " kecil,",
+     "s": 51.46,
+     "e": 51.94
+    },
+    {
+     "w": " mudah",
+     "s": 51.94,
+     "e": 52.34
+    },
+    {
+     "w": " dibawa",
+     "s": 52.34,
+     "e": 52.72
+    },
+    {
+     "w": " ke",
+     "s": 52.72,
+     "e": 52.84
+    },
+    {
+     "w": " mana",
+     "s": 52.84,
+     "e": 53.0
+    },
+    {
+     "w": "-mana.",
+     "s": 53.0,
+     "e": 53.34
+    }
+   ]
+  },
+  {
+   "start": 53.34,
+   "end": 57.94,
+   "text": " Sesuai untuk live tiktok, vlog, video call dan kelas online.",
+   "words": [
+    {
+     "w": " Sesuai",
+     "s": 53.34,
+     "e": 54.48
+    },
+    {
+     "w": " untuk",
+     "s": 54.48,
+     "e": 54.68
+    },
+    {
+     "w": " live",
+     "s": 54.68,
+     "e": 54.94
+    },
+    {
+     "w": " tiktok,",
+     "s": 54.94,
+     "e": 55.54
+    },
+    {
+     "w": " vlog,",
+     "s": 55.56,
+     "e": 55.88
+    },
+    {
+     "w": " video",
+     "s": 56.2,
+     "e": 56.52
+    },
+    {
+     "w": " call",
+     "s": 56.52,
+     "e": 56.88
+    },
+    {
+     "w": " dan",
+     "s": 56.88,
+     "e": 57.28
+    },
+    {
+     "w": " kelas",
+     "s": 57.28,
+     "e": 57.64
+    },
+    {
+     "w": " online.",
+     "s": 57.64,
+     "e": 57.94
+    }
+   ]
+  },
+  {
+   "start": 58.32,
+   "end": 60.9,
+   "text": " Kualiti konten naik, jualan pun naik.",
+   "words": [
+    {
+     "w": " Kualiti",
+     "s": 58.32,
+     "e": 58.96
+    },
+    {
+     "w": " konten",
+     "s": 58.96,
+     "e": 59.4
+    },
+    {
+     "w": " naik,",
+     "s": 59.4,
+     "e": 59.92
+    },
+    {
+     "w": " jualan",
+     "s": 59.94,
+     "e": 60.46
+    },
+    {
+     "w": " pun",
+     "s": 60.46,
+     "e": 60.56
+    },
+    {
+     "w": " naik.",
+     "s": 60.56,
+     "e": 60.9
+    }
+   ]
+  },
+  {
+   "start": 61.38,
+   "end": 65.28,
+   "text": " GoJODOQ, klip lampu selfie, tekan back kuning dan beli sekarang.",
+   "words": [
+    {
+     "w": " GoJODOQ,",
+     "s": 61.38,
+     "e": 62.02
+    },
+    {
+     "w": " klip",
+     "s": 62.12,
+     "e": 62.86
+    },
+    {
+     "w": " lampu",
+     "s": 62.86,
+     "e": 63.28
+    },
+    {
+     "w": " selfie,",
+     "s": 63.28,
+     "e": 63.5
+    },
+    {
+     "w": " tekan",
+     "s": 63.74,
+     "e": 64.12
+    },
+    {
+     "w": " back",
+     "s": 64.12,
+     "e": 64.22
+    },
+    {
+     "w": " kuning",
+     "s": 64.22,
+     "e": 64.62
+    },
+    {
+     "w": " dan",
+     "s": 64.62,
+     "e": 64.8
+    },
+    {
+     "w": " beli",
+     "s": 64.8,
+     "e": 65.12
+    },
+    {
+     "w": " sekarang.",
+     "s": 65.12,
+     "e": 65.28
+    }
+   ]
+  }
+ ]
+}
