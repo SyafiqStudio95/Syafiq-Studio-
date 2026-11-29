@@ -1,11 +1,11 @@
 # GOOJODOQ Klip Lampu Selfie — video 1 (creator / affiliate angle). c20 = voice-over (black), c1-c19 = b-roll.
-# Voice-over is clean: every phrase kept, only the pauses tightened.
+# Voice-over is clean apart from a false start "dan yang masih" 29.4-30.4 (said again at 30.90); pauses tightened.
 c20 0.00 2.52 . | Anda *konten creator*|atau *affiliate*?
 c20 3.04 6.54 . | Biasanya ada masalah|bila shoot guna|kamera *selfie* telefon.
 c20 6.92 15.92 . | Gambar kurang *jelas*|dan kurang *terang*,|sebab kualiti lens|kamera selfie tak sebagus|kamera belakang.|Jangan risau,|anda boleh guna *GOOJODOQ*
 c20 16.36 17.56 . | *Klip Lampu Selfie*.
 c20 17.78 19.50 | Ia bukan sekadar|lampu selfie,
-c20 19.78 30.58 | tapi juga sebagai|*cermin selfie*|untuk bantu anda|view diri sendiri|ketika live atau recording.|Maksudnya, anda boleh|shoot guna *kamera belakang*|yang lebih jelas,
+c20 19.78 29.33 | tapi juga sebagai|*cermin selfie*|untuk bantu anda|view diri sendiri|ketika live atau recording.|Maksudnya, anda boleh|shoot guna *kamera belakang*|yang lebih jelas,
 c20 30.90 34.20 . | dan masih nampak|wajah sendiri|melalui *cermin*.
 c20 34.88 37.16 . | Video lebih *tajam*,|wajah lebih *terang*.
 c20 37.46 39.32 | Ada *3 suhu warna*|untuk dipilih:

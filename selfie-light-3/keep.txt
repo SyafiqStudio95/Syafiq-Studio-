@@ -1,0 +1,28 @@
+# GOOJODOQ Klip Lampu Selfie — video 3 (night live angle). c20 = voice-over (black), c1-c19 = b-roll.
+# Dropped: first take "Live malam-malam, tapi." 0.00-2.76, Whisper "Terima kasih" 19.04, repeated
+# "Anda boleh guna kamera belakang yang lebih jelas dan" 52.80 (said again at 55.82), extra "Beli sekarang." 72.96-73.6, first "Di tengah lampu ada cermin" 48.24-50.3 (said again at 50.55).
+c20 3.54 7.02 . | Live *malam-malam*,|tapi muka nampak|*gelap* dan kusam?
+c20 7.32 11.92 . | Penonton scroll lepas,|jualan pun *tak masuk*.|Masalahnya bukan|pada muka anda.
+c20 12.26 14.08 . | Tapi masalahnya|pada *cahaya*.
+c20 14.30 18.82 . | Boleh gunakan *GOOJODOQ*|Klip Lampu Selfie.|Kecil, tapi|impaknya *besar*!
+c20 19.62 20.96 | Klip saja pada telefon.
+c20 21.22 24.00 . | Klipnya *stabil*|dan muat kebanyakan telefon.
+c20 24.28 25.92 | Pilih cahaya|yang anda mahu:
+c20 26.22 28.06 | *warm* untuk suasana|yang lembut,
+c20 28.42 30.52 | *natural* untuk rupa|yang semula jadi,
+c20 30.88 33.06 . | atau *white* untuk rupa|yang cerah dan bersih.
+c20 33.62 37.66 . | Kecerahannya boleh dilaras|pada *3 tahap*|ikut bilik dan mood anda.
+c20 37.88 39.04 | Lebih istimewa,
+c20 39.50 41.26 | dengan *CRI 85*,
+c20 41.66 46.08 . | warna kulit nampak sebenar,|dan produk yang anda jual|nampak *warna asli*.
+c20 46.42 48.02 . | Tak pucat,|tak *lari warna*!
+c20 50.55 52.58 . | Di tengah lampu|ada *cermin cembung*.
+c20 55.82 58.68 | Anda boleh guna|*kamera belakang*|yang lebih jelas,
+c20 58.92 60.54 . | dan masih nampak|wajah sendiri.
+c20 60.78 63.74 . | Lampunya pula|boleh dipusing *180 darjah*.
+c20 64.06 65.92 | Sesuai untuk *live*, *selfie*,
+c20 66.22 67.56 | *kamera DSLR*,
+c20 67.80 68.58 . | malah *camping*.
+c20 69.00 69.72 | Muka *terang*,
+c20 70.08 72.02 . | produk *jelas*,|penonton pun *melekat*!
+c20 73.62 76.68 . | *GOOJODOQ* Klip Lampu Selfie.|Tekan *beg kuning*|dan beli sekarang!

@@ -203,9 +203,9 @@
   {
    "src": "c20",
    "in": 19.73,
-   "out": 30.66,
+   "out": 29.41,
    "a": 19.78,
-   "b": 30.58,
+   "b": 29.33,
    "z": 1.08,
    "note": "tapi juga sebagai cermin selfie untuk bantu anda view diri sendiri ketika live atau recording. Maksudnya, anda boleh shoot guna kamera belakang yang lebih jelas,",
    "cap": "tapi juga sebagai|*cermin selfie*|untuk bantu anda|view diri sendiri|ketika live atau recording.|Maksudnya, anda boleh|shoot guna *kamera belakang*|yang lebih jelas,"
@@ -431,7 +431,7 @@
    "mode": "full",
    "src": "c5",
    "in": 0.0,
-   "dur": 2.31,
+   "dur": 1.05,
    "at": [
     "c20",
     28.4
