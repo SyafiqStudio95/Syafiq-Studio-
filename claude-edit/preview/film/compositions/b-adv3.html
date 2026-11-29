@@ -5,13 +5,13 @@
       @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-400.woff2") format("woff2"); font-weight: 400; }
       @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-700.woff2") format("woff2"); font-weight: 700; }
       :root {
-        --ink: #0a1240;
-        --paper: #ffffff;
-        --gold: #ffffff;
-        --gold-deep: #1645f0;
-        --gold-hi: #4a86ff;
-        --btn-ink: #ffffff;
-        --ember: #1645f0;
+        --ink: #0b0b0d;
+        --paper: #f6efe0;
+        --gold: #e2bf5a;
+        --gold-deep: #a8842c;
+        --gold-hi: #f3d98b;
+        --btn-ink: #141108;
+        --ember: #a8842c;
         --serif: "Poppins", Arial, sans-serif;
         --sans: "Inter", Arial, sans-serif;
         --em-style: normal;
@@ -19,7 +19,7 @@
         --title-size: 104px;
         --cta-size: 104px;
         --slam-size: 170px;
-        --hook-scrim: .35;
+        --hook-scrim: .5;
         --btn-size: 38px;
         --vol-w: 205px;
         --row-shift: 80px;
@@ -30,38 +30,38 @@
     .a { opacity: 0; }
     .row { display: flex; justify-content: center; align-items: center; gap: 22px; }
     .col { display: flex; flex-direction: column; align-items: center; gap: 22px; }
-    .pill { display: inline-block; padding: 12px 28px; border-radius: 999px; background: #fff; color: #1645f0;
+    .pill { display: inline-block; padding: 12px 28px; border-radius: 999px; background: linear-gradient(135deg, #f3d98b 0%, #d4af37 45%, #a8842c 100%); color: #141108;
             font: 800 30px/1 "Poppins", Arial, sans-serif; letter-spacing: .12em; text-transform: uppercase;
-            box-shadow: 0 12px 30px rgba(4,20,110,.30); white-space: nowrap; }
+            box-shadow: 0 12px 30px rgba(0,0,0,.30); white-space: nowrap; }
     .big { font: 800 92px/1.0 "Poppins", Arial, sans-serif; color: #fff; text-transform: uppercase; text-align: center;
-           letter-spacing: -.01em; text-shadow: 0 10px 40px rgba(4,20,110,.35); }
-    .big .bx { display: inline-block; background: #fff; color: #1645f0; border-radius: 16px; padding: 0 16px 4px; }
-    .card { background: rgba(255,255,255,.95); border-radius: 34px; box-shadow: 0 30px 80px rgba(4,20,110,.38);
-            color: #16213e; font: 600 32px/1.25 "Inter", Arial, sans-serif; }
+           letter-spacing: -.01em; text-shadow: 0 10px 40px rgba(0,0,0,.35); }
+    .big .bx { display: inline-block; background: linear-gradient(135deg, #f3d98b 0%, #d4af37 45%, #a8842c 100%); color: #141108; border-radius: 16px; padding: 0 16px 4px; }
+    .card { background: linear-gradient(160deg, #202024 0%, #141417 100%); border: 1.5px solid rgba(212,175,55,.38); border-radius: 34px; box-shadow: 0 30px 80px rgba(0,0,0,.38);
+            color: #f3ead7; font: 600 32px/1.25 "Inter", Arial, sans-serif; }
     .glass { background: rgba(255,255,255,.14); border: 2px solid rgba(255,255,255,.38); border-radius: 28px;
-             box-shadow: 0 20px 60px rgba(4,20,110,.25); }
+             box-shadow: 0 20px 60px rgba(0,0,0,.25); }
     .chip { display: inline-flex; align-items: center; gap: 14px; padding: 16px 28px; border-radius: 999px;
-            background: rgba(255,255,255,.16); border: 2px solid rgba(255,255,255,.45); color: #fff;
-            font: 700 36px/1 "Poppins", Arial, sans-serif; white-space: nowrap; box-shadow: 0 14px 36px rgba(4,20,110,.25); }
-    .chip.on { background: #fff; color: #1645f0; border-color: #fff; }
-    .chip.bad { background: #ff4d5e; border-color: #ff8a95; color: #fff; }
+            background: rgba(255,255,255,.16); border: 2px solid rgba(212,175,55,.5); color: #f3ead7;
+            font: 700 36px/1 "Poppins", Arial, sans-serif; white-space: nowrap; box-shadow: 0 14px 36px rgba(0,0,0,.25); }
+    .chip.on { background: linear-gradient(135deg, #f3d98b 0%, #d4af37 45%, #a8842c 100%); color: #141108; border-color: #fff; }
+    .chip.bad { background: #8e1f2a; border-color: #d04a57; color: #fff; }
     .chip svg { width: 38px; height: 38px; flex: none; }
     .lbl { font: 800 34px/1 "Poppins", Arial, sans-serif; color: #fff; letter-spacing: .08em; text-transform: uppercase;
-           text-align: center; text-shadow: 0 6px 20px rgba(4,20,110,.35); }
+           text-align: center; text-shadow: 0 6px 20px rgba(0,0,0,.35); }
     .icon { width: 230px; height: 230px; border-radius: 52px; overflow: hidden; background: #fff;
-            box-shadow: 0 30px 70px rgba(4,20,110,.45), 0 0 0 4px rgba(255,255,255,.5); }
+            box-shadow: 0 30px 70px rgba(0,0,0,.45), 0 0 0 4px rgba(255,255,255,.5); }
     .icon img { width: 100%; height: 100%; object-fit: cover; display: block; }
-    .shot { border-radius: 26px; overflow: hidden; border: 5px solid rgba(255,255,255,.9); box-shadow: 0 30px 80px rgba(4,20,110,.45); background: #000; }
+    .shot { border-radius: 26px; overflow: hidden; border: 5px solid rgba(255,255,255,.9); box-shadow: 0 30px 80px rgba(0,0,0,.45); background: #000; }
     .shot img { width: 100%; height: 100%; object-fit: cover; display: block; }
     .num { display: inline-flex; align-items: center; justify-content: center; width: 120px; height: 120px; border-radius: 30px;
-           background: #fff; color: #1645f0; font: 800 84px/1 "Poppins", Arial, sans-serif; box-shadow: 0 20px 50px rgba(4,20,110,.35); }
+           background: linear-gradient(135deg, #f3d98b 0%, #d4af37 45%, #a8842c 100%); color: #141108; font: 800 84px/1 "Poppins", Arial, sans-serif; box-shadow: 0 20px 50px rgba(0,0,0,.35); }
 
-    .ttl { font: 800 60px/1.02 "Poppins", Arial, sans-serif; color: #fff; text-transform: uppercase; text-shadow: 0 8px 30px rgba(4,20,110,.35); }
+    .ttl { font: 800 60px/1.02 "Poppins", Arial, sans-serif; color: #fff; text-transform: uppercase; text-shadow: 0 8px 30px rgba(0,0,0,.35); }
 
-    .av { width: 220px; height: 220px; border-radius: 60px; background: rgba(255,255,255,.18); border: 3px solid rgba(255,255,255,.55); color: #fff; padding: 46px;
+    .av { width: 220px; height: 220px; border-radius: 60px; background: rgba(255,255,255,.05); border: 3px solid rgba(243,234,215,.35); color: #f3ead7; padding: 46px;
           display: flex; align-items: center; justify-content: center; }
     .av svg { width: 100%; height: 100%; }
-    .av.cv { background: #fff; }
+    .av.cv { background: linear-gradient(160deg, #202024, #141417); border-color: rgba(212,175,55,.7); }
     .pl { width: 70px; height: 70px; color: #fff; } .pl svg { width: 100%; height: 100%; }
 
   </style>
@@ -82,6 +82,7 @@
   </div>
   <script>
     const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#b-adv3-st", {opacity: 0, scale: 1.05, filter: "blur(12px)"}, {opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.42, ease: "expo.out"}, 0);
     tl.fromTo("#b-adv3-n", {opacity: 0, scale: 0.6, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.45, ease: "back.out(1.7)"}, 0.0667);
     tl.fromTo("#b-adv3-t", {opacity: 0, y: 40, filter: "blur(8px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.45, ease: "expo.out"}, 0.1667);
     tl.fromTo("#a3-p", {opacity: 0, scale: 0.6, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.5, ease: "back.out(1.7)"}, 2.8333);

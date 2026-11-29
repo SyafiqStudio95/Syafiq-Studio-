@@ -21,31 +21,31 @@ VCSS = """
     .a { opacity: 0; }
     .row { display: flex; justify-content: center; align-items: center; gap: 22px; }
     .col { display: flex; flex-direction: column; align-items: center; gap: 22px; }
-    .pill { display: inline-block; padding: 12px 28px; border-radius: 999px; background: #fff; color: #1645f0;
+    .pill { display: inline-block; padding: 12px 28px; border-radius: 999px; background: linear-gradient(135deg, #f3d98b 0%, #d4af37 45%, #a8842c 100%); color: #141108;
             font: 800 30px/1 "Poppins", Arial, sans-serif; letter-spacing: .12em; text-transform: uppercase;
-            box-shadow: 0 12px 30px rgba(4,20,110,.30); white-space: nowrap; }
+            box-shadow: 0 12px 30px rgba(0,0,0,.30); white-space: nowrap; }
     .big { font: 800 92px/1.0 "Poppins", Arial, sans-serif; color: #fff; text-transform: uppercase; text-align: center;
-           letter-spacing: -.01em; text-shadow: 0 10px 40px rgba(4,20,110,.35); }
-    .big .bx { display: inline-block; background: #fff; color: #1645f0; border-radius: 16px; padding: 0 16px 4px; }
-    .card { background: rgba(255,255,255,.95); border-radius: 34px; box-shadow: 0 30px 80px rgba(4,20,110,.38);
-            color: #16213e; font: 600 32px/1.25 "Inter", Arial, sans-serif; }
+           letter-spacing: -.01em; text-shadow: 0 10px 40px rgba(0,0,0,.35); }
+    .big .bx { display: inline-block; background: linear-gradient(135deg, #f3d98b 0%, #d4af37 45%, #a8842c 100%); color: #141108; border-radius: 16px; padding: 0 16px 4px; }
+    .card { background: linear-gradient(160deg, #202024 0%, #141417 100%); border: 1.5px solid rgba(212,175,55,.38); border-radius: 34px; box-shadow: 0 30px 80px rgba(0,0,0,.38);
+            color: #f3ead7; font: 600 32px/1.25 "Inter", Arial, sans-serif; }
     .glass { background: rgba(255,255,255,.14); border: 2px solid rgba(255,255,255,.38); border-radius: 28px;
-             box-shadow: 0 20px 60px rgba(4,20,110,.25); }
+             box-shadow: 0 20px 60px rgba(0,0,0,.25); }
     .chip { display: inline-flex; align-items: center; gap: 14px; padding: 16px 28px; border-radius: 999px;
-            background: rgba(255,255,255,.16); border: 2px solid rgba(255,255,255,.45); color: #fff;
-            font: 700 36px/1 "Poppins", Arial, sans-serif; white-space: nowrap; box-shadow: 0 14px 36px rgba(4,20,110,.25); }
-    .chip.on { background: #fff; color: #1645f0; border-color: #fff; }
-    .chip.bad { background: #ff4d5e; border-color: #ff8a95; color: #fff; }
+            background: rgba(255,255,255,.16); border: 2px solid rgba(212,175,55,.5); color: #f3ead7;
+            font: 700 36px/1 "Poppins", Arial, sans-serif; white-space: nowrap; box-shadow: 0 14px 36px rgba(0,0,0,.25); }
+    .chip.on { background: linear-gradient(135deg, #f3d98b 0%, #d4af37 45%, #a8842c 100%); color: #141108; border-color: #fff; }
+    .chip.bad { background: #8e1f2a; border-color: #d04a57; color: #fff; }
     .chip svg { width: 38px; height: 38px; flex: none; }
     .lbl { font: 800 34px/1 "Poppins", Arial, sans-serif; color: #fff; letter-spacing: .08em; text-transform: uppercase;
-           text-align: center; text-shadow: 0 6px 20px rgba(4,20,110,.35); }
+           text-align: center; text-shadow: 0 6px 20px rgba(0,0,0,.35); }
     .icon { width: 230px; height: 230px; border-radius: 52px; overflow: hidden; background: #fff;
-            box-shadow: 0 30px 70px rgba(4,20,110,.45), 0 0 0 4px rgba(255,255,255,.5); }
+            box-shadow: 0 30px 70px rgba(0,0,0,.45), 0 0 0 4px rgba(255,255,255,.5); }
     .icon img { width: 100%; height: 100%; object-fit: cover; display: block; }
-    .shot { border-radius: 26px; overflow: hidden; border: 5px solid rgba(255,255,255,.9); box-shadow: 0 30px 80px rgba(4,20,110,.45); background: #000; }
+    .shot { border-radius: 26px; overflow: hidden; border: 5px solid rgba(255,255,255,.9); box-shadow: 0 30px 80px rgba(0,0,0,.45); background: #000; }
     .shot img { width: 100%; height: 100%; object-fit: cover; display: block; }
     .num { display: inline-flex; align-items: center; justify-content: center; width: 120px; height: 120px; border-radius: 30px;
-           background: #fff; color: #1645f0; font: 800 84px/1 "Poppins", Arial, sans-serif; box-shadow: 0 20px 50px rgba(4,20,110,.35); }
+           background: linear-gradient(135deg, #f3d98b 0%, #d4af37 45%, #a8842c 100%); color: #141108; font: 800 84px/1 "Poppins", Arial, sans-serif; box-shadow: 0 20px 50px rgba(0,0,0,.35); }
 """
 
 # ---------------------------------------------------------------- small inline icons
@@ -114,12 +114,15 @@ def beat(cid, t0, t1, body, css, build_js):
         return fr(min(max(0.0, T(C(t)) - a), d - 0.3))
 
     js = build_js(L)
+    js.insert(0, f'    tl.fromTo("#{cid}-st", {{opacity: 0, scale: 1.05, filter: "blur(12px)"}}, {{opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.42, ease: "expo.out"}}, 0);')
+    BEAT_STARTS.append(a)
     js.append(f'    tl.to("#{cid}-st", {{opacity: 0, y: -24, filter: "blur(8px)", duration: 0.22, ease: "power2.in"}}, {fr(d - 0.24)});')
     html_body = f'    <div id="{cid}-st" class="st">\n{body}\n    </div>'
     scenes[cid] = (a, d, scene(cid, VCSS + css, html_body, "\n".join(js), d))
 
 
 SFX_ADD = []
+BEAT_STARTS = []
 
 
 def sfx(kind, t, vol=None):
@@ -130,13 +133,25 @@ def sfx(kind, t, vol=None):
 
 # ---------------------------------------------------------------- background field (whole VO stretch)
 bg_d = fr(vb - va)
+# gold dust: deterministic pseudo-random positions
+def _h(i, k):
+    x = (i * 2654435761 + k * 40503) % 1000003
+    return (x % 1000) / 1000.0
+DUST = [(int(_h(i, 1) * 1080), int(_h(i, 2) * 1920), 3 + int(_h(i, 3) * 6), 0.25 + 0.5 * _h(i, 4)) for i in range(34)]
 bg_body = """    <div id="vbg" class="vbg"></div>
-    <div id="vb1" class="blob" style="left:-260px; top:-200px; width:900px; height:900px"></div>
-    <div id="vb2" class="blob" style="left:520px; top:900px; width:820px; height:820px; opacity:.55"></div>
-    <div id="vb3" class="blob" style="left:300px; top:300px; width:600px; height:600px; opacity:.35"></div>"""
+    <div class="lines"></div>
+    <div id="vb1" class="blob" style="left:-320px; top:-260px; width:1000px; height:1000px"></div>
+    <div id="vb2" class="blob" style="left:480px; top:1000px; width:900px; height:900px; opacity:.6"></div>
+    <div id="vb3" class="blob" style="left:260px; top:380px; width:640px; height:640px; opacity:.35"></div>
+""" + "\n".join(f'    <div id="dust{i}" class="dust" style="left:{x}px; top:{y}px; width:{d}px; height:{d}px; opacity:{o:.2f}"></div>' for i, (x, y, d, o) in enumerate(DUST)) + """
+    <div class="vig"></div>"""
 bg_css = """
-    .vbg { position: absolute; inset: 0; background: linear-gradient(168deg, #4a86ff 0%, #1c50f5 34%, #0b36e3 66%, #0624b5 100%); }
-    .blob { position: absolute; border-radius: 50%; background: radial-gradient(circle, rgba(255,255,255,.55) 0%, rgba(160,200,255,.18) 38%, rgba(255,255,255,0) 70%); }
+    .vbg { position: absolute; inset: 0; background: radial-gradient(130% 85% at 50% 8%, #2a2215 0%, #141210 42%, #09090a 72%, #050506 100%); }
+    .lines { position: absolute; inset: 0; opacity: .06;
+             background: repeating-linear-gradient(115deg, rgba(212,175,55,1) 0px, rgba(212,175,55,1) 1px, transparent 1px, transparent 46px); }
+    .blob { position: absolute; border-radius: 50%; background: radial-gradient(circle, rgba(212,175,55,.26) 0%, rgba(168,132,44,.10) 40%, rgba(0,0,0,0) 70%); }
+    .dust { position: absolute; border-radius: 50%; background: #f3d98b; box-shadow: 0 0 10px rgba(243,217,139,.9); }
+    .vig { position: absolute; inset: 0; background: radial-gradient(120% 75% at 50% 45%, rgba(0,0,0,0) 55%, rgba(0,0,0,.65) 100%); }
 """
 bg_js = [
     '    tl.fromTo("#root", {clipPath: "circle(0% at 50% 45%)"}, {clipPath: "circle(120% at 50% 45%)", duration: 0.7, ease: "power3.inOut"}, 0);',
@@ -153,6 +168,10 @@ while t < bg_d:
     bg_js.append(f'    tl.to("#vb3", {{x: {sx * 120}, y: {-sx * 160}, scale: {1.2 if k % 2 == 0 else 0.9}, duration: {dd:.2f}, ease: "sine.inOut"}}, {t:.2f});')
     t += seg_len
     k += 1
+for i, (x, y, d, o) in enumerate(DUST):  # dust rises slowly and twinkles
+    rise = 160 + int(_h(i, 5) * 260)
+    bg_js.append(f'    tl.fromTo("#dust{i}", {{y: 0}}, {{y: -{rise * bg_d / 20:.0f}, duration: {bg_d}, ease: "none"}}, 0);')
+    bg_js.append(f'    tl.to("#dust{i}", {{opacity: {o * 0.25:.2f}, duration: {1.6 + _h(i, 6) * 2:.2f}, yoyo: true, repeat: {int(bg_d / 3)}, ease: "sine.inOut"}}, {_h(i, 7) * 2:.2f});')
 scenes["vo-bg"] = (va, bg_d, scene("vo-bg", bg_css, bg_body, "\n".join(bg_js), bg_d))
 SFX_ADD.append({"file": "whoosh.mp3", "at": C(VO["in"]), "lead": 0.13, "dur": 0.57, "vol": 0.3})
 
@@ -191,30 +210,28 @@ for gi, (ga, gb, text) in enumerate(vgroups):
 cap_css = """
     .vgrp { position: absolute; left: 120px; width: 768px; top: 292px; display: flex; flex-wrap: wrap; justify-content: center;
             align-items: center; column-gap: 14px; row-gap: 8px; opacity: 0; }
-    .vw { display: inline-block; font: 700 50px/1.2 "Poppins", Arial, sans-serif; color: #fff; text-shadow: 0 4px 18px rgba(4,20,110,.35); }
-    .vw.em { background: #fff; color: #1645f0; border-radius: 12px; padding: 0 14px 2px; text-shadow: none;
-             box-shadow: 0 8px 22px rgba(4,20,110,.3); }
+    .vw { display: inline-block; font: 700 50px/1.2 "Poppins", Arial, sans-serif; color: #fff; text-shadow: 0 4px 18px rgba(0,0,0,.35); }
+    .vw.em { background: linear-gradient(135deg, #f3d98b 0%, #d4af37 45%, #a8842c 100%); color: #141108; border-radius: 12px; padding: 0 14px 2px; text-shadow: none;
+             box-shadow: 0 8px 22px rgba(0,0,0,.3); }
 """
 scenes["vo-caps"] = (va, cap_d, scene("vo-caps", cap_css, "\n".join(cb), "\n".join(cj), cap_d))
 
 
 
 # ---------------------------------------------------------------- Syafiq Studio brand (watermark + end card)
-BRAND_MARK = ('<span class="bm"><svg viewBox="0 0 24 24" fill="#fff"><path d="M9 7.5v9l7.5-4.5z"/></svg></span>'
-              '<span class="bt2">SYAFIQ <b>STUDIO</b></span>')
+BRAND_MARK = ('<span class="bm"><img src="assets/images/logo-cam.png" alt=""></span>'
+              '<span class="bt2">SYAFIQ STUDIO</span>')
 BRAND_CSS = """
     .brand { position: absolute; display: inline-flex; align-items: center; gap: 12px; padding: 8px 20px 8px 8px; border-radius: 999px;
-             background: rgba(8,18,70,.42); border: 1.5px solid rgba(255,255,255,.35); }
-    .bm { width: 44px; height: 44px; border-radius: 13px; background: linear-gradient(150deg, #4a86ff, #1645f0); display: flex;
-          align-items: center; justify-content: center; box-shadow: 0 4px 12px rgba(4,20,110,.4); }
-    .bm svg { width: 30px; height: 30px; }
-    .bt2 { font: 700 28px/1 "Poppins", Arial, sans-serif; color: #fff; letter-spacing: .14em; white-space: nowrap; }
-    .bt2 b { font-weight: 800; color: #9fc0ff; }
+             background: rgba(8,8,10,.62); border: 1.5px solid rgba(212,175,55,.45); }
+    .bm { width: 46px; height: 46px; overflow: hidden; display: flex; align-items: center; justify-content: center; }
+    .bm img { width: 40px; height: auto; display: block; }
+    .bt2 { font: 700 28px/1 "Poppins", Arial, sans-serif; color: #f3ead7; letter-spacing: .16em; white-space: nowrap; }
 """
 br_a = HOOK_DUR
 br_d = fr(TOTAL - br_a)
 scenes["brand"] = (br_a, br_d, scene("brand", BRAND_CSS + """
-    #wm { left: 50%; top: 1282px; transform: translateX(-50%); opacity: 0; }
+    #wm { left: 50%; top: 1372px; transform: translateX(-50%); opacity: 0; }
 """, f'    <div id="wm" class="brand">{BRAND_MARK}</div>',
     f'    tl.fromTo("#wm", {{opacity: 0, y: 12}}, {{opacity: 0.92, y: 0, duration: 0.5, ease: "power2.out"}}, 0.3);\n'
     f'    tl.to("#wm", {{opacity: 0, duration: 0.3}}, {fr(br_d - 4.2)});', br_d))
@@ -254,18 +271,18 @@ beat("b-premiere", 0.05, 13.17, f"""
         <div class="row" style="margin-top:18px"><div id="pr-p2" class="chip bad a">{I_LOOP}Penat mengulang</div></div>
       </div>""", """
     .lap { position: absolute; left: 24px; right: 24px; top: 40px; }
-    .lap .scr { position: relative; height: 420px; border-radius: 24px 24px 6px 6px; overflow: hidden; border: 14px solid #10172e; background: #000;
-                box-shadow: 0 30px 80px rgba(4,20,110,.45); }
+    .lap .scr { position: relative; height: 420px; border-radius: 24px 24px 6px 6px; overflow: hidden; border: 14px solid #1b1a18; background: #000;
+                box-shadow: 0 30px 80px rgba(0,0,0,.45); }
     .lap .scr img { width: 100%; height: 100%; object-fit: cover; display: block; filter: brightness(.7); }
-    .lap .base { height: 26px; margin: 0 -40px; border-radius: 0 0 26px 26px; background: linear-gradient(#cfd8ec, #8e9bbb); }
-    .bar { position: absolute; left: 60px; right: 60px; bottom: 50px; padding: 22px 26px; border-radius: 20px; background: rgba(255,255,255,.95); }
-    .bt { font: 700 30px/1 "Inter", Arial, sans-serif; color: #16213e; margin-bottom: 14px; }
-    .track { height: 16px; border-radius: 8px; background: #dfe5f3; overflow: hidden; }
-    .fill { width: 2%; height: 100%; background: #1645f0; border-radius: 8px; }
+    .lap .base { height: 26px; margin: 0 -40px; border-radius: 0 0 26px 26px; background: linear-gradient(#5a5650, #2a2826); }
+    .bar { position: absolute; left: 60px; right: 60px; bottom: 50px; padding: 22px 26px; border-radius: 20px; background: rgba(20,20,23,.94); border: 1.5px solid rgba(212,175,55,.4); }
+    .bt { font: 700 30px/1 "Inter", Arial, sans-serif; color: #f3ead7; margin-bottom: 14px; }
+    .track { height: 16px; border-radius: 8px; background: #2b2b31; overflow: hidden; }
+    .fill { width: 2%; height: 100%; background: #d4af37; border-radius: 8px; }
     .hang { position: absolute; left: 50%; top: 40px; transform: translateX(-50%); padding: 14px 26px; border-radius: 14px;
-            background: #fff; color: #16213e; font: 700 32px/1 "Inter", Arial, sans-serif; white-space: nowrap; box-shadow: 0 10px 30px rgba(0,0,0,.35); }
+            background: rgba(20,20,23,.94); color: #f3ead7; font: 700 32px/1 "Inter", Arial, sans-serif; white-space: nowrap; box-shadow: 0 10px 30px rgba(0,0,0,.35); }
     .crash { position: absolute; left: 50%; top: 150px; margin-left: -170px; width: 340px; text-align: center; padding: 14px 0; border-radius: 18px;
-             background: #ff3b4e; color: #fff; font: 800 76px/1 "Poppins", Arial, sans-serif; letter-spacing: .06em; transform: rotate(-8deg);
+             background: #b3202f; color: #fff; font: 800 76px/1 "Poppins", Arial, sans-serif; letter-spacing: .06em; transform: rotate(-8deg);
              box-shadow: 0 16px 40px rgba(120,0,10,.45); }
     .lap .row { justify-content: center; }
 """, _b)
@@ -299,16 +316,16 @@ beat("b-kinemaster", 13.38, 24.60, f"""
       </div>
       <div id="km-no" class="no a">{I_X}<span>Tak boleh</span></div>""", """
     .phone { position: relative; margin: 34px auto 0; width: 640px; height: 340px; border-radius: 46px; overflow: hidden;
-             border: 16px solid #10172e; box-shadow: 0 30px 80px rgba(4,20,110,.45); background: #000; }
+             border: 16px solid #1b1a18; box-shadow: 0 30px 80px rgba(0,0,0,.45); background: #000; }
     .phone img { width: 100%; height: 100%; object-fit: cover; display: block; }
     .kmi { position: absolute; width: 150px; height: 150px; border-radius: 40px; right: 10px; top: 300px; }
     .grid { position: absolute; left: 34px; right: 34px; top: 40px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
-    .tile { height: 200px; border-radius: 28px; background: rgba(255,255,255,.95); display: flex; flex-direction: column; align-items: center;
-            justify-content: center; gap: 16px; color: #1645f0; font: 700 30px/1 "Poppins", Arial, sans-serif; box-shadow: 0 20px 50px rgba(4,20,110,.3); }
+    .tile { height: 200px; border-radius: 28px; background: linear-gradient(160deg, #202024, #141417); border: 1.5px solid rgba(212,175,55,.45); display: flex; flex-direction: column; align-items: center;
+            justify-content: center; gap: 16px; color: #d4af37; font: 700 30px/1 "Poppins", Arial, sans-serif; box-shadow: 0 20px 50px rgba(0,0,0,.3); }
     .tile svg { width: 64px; height: 64px; }
-    .tile.locked { background: rgba(255,255,255,.18); border: 2px dashed rgba(255,255,255,.6); color: #fff; }
+    .tile.locked { background: rgba(255,255,255,.04); border: 2px dashed rgba(243,234,215,.35); color: #8d8676; }
     .no { position: absolute; left: 50%; top: 520px; margin-left: -230px; width: 460px; display: flex; align-items: center; justify-content: center; gap: 16px;
-          padding: 26px 0; border-radius: 26px; background: #ff3b4e; color: #fff; font: 800 64px/1 "Poppins", Arial, sans-serif;
+          padding: 26px 0; border-radius: 26px; background: #8e1f2a; color: #fff; font: 800 64px/1 "Poppins", Arial, sans-serif;
           box-shadow: 0 20px 50px rgba(120,0,10,.4); transform: rotate(-4deg); }
     .no svg { width: 70px; height: 70px; }
 """, _b)
@@ -354,20 +371,20 @@ beat("b-capcut", 24.86, 37.00, f"""
       </div>
       <div id="cc-best" class="best a">{I_STAR}<span>Terbaik</span></div>""", """
     .tpl { position: absolute; left: 34px; right: 34px; top: 20px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
-    .tp { height: 250px; border-radius: 24px; position: relative; box-shadow: 0 18px 44px rgba(4,20,110,.32); border: 4px solid rgba(255,255,255,.85); }
+    .tp { height: 250px; border-radius: 24px; position: relative; box-shadow: 0 18px 44px rgba(0,0,0,.32); border: 4px solid rgba(255,255,255,.85); }
     .tp .tl { position: absolute; left: 20px; right: 50px; bottom: 44px; height: 16px; border-radius: 8px; background: rgba(255,255,255,.9); }
     .tp .tl.s { right: 100px; bottom: 20px; height: 12px; opacity: .7; }
     .chips { position: absolute; left: 0; right: 0; top: 600px; display: flex; flex-wrap: wrap; justify-content: center; gap: 18px; }
-    .heart { position: absolute; left: 50%; top: 40px; margin-left: -130px; width: 260px; height: 260px; color: #ff4d6d;
-             filter: drop-shadow(0 20px 40px rgba(120,0,40,.4)); }
+    .heart { position: absolute; left: 50%; top: 40px; margin-left: -130px; width: 260px; height: 260px; color: #d4af37;
+             filter: drop-shadow(0 20px 40px rgba(212,175,55,.35)); }
     .heart svg { width: 100%; height: 100%; }
     .sub { position: absolute; left: 70px; right: 70px; top: 360px; display: flex; align-items: center; gap: 26px; padding: 30px 34px; }
     .sub img { width: 110px; height: 110px; border-radius: 26px; }
-    .sub .t1 { font: 800 44px/1.1 "Poppins", Arial, sans-serif; color: #16213e; }
-    .sub .t2 { font: 600 30px/1.3 "Inter", Arial, sans-serif; color: #5a6789; }
-    .sub .ok { margin-left: auto; width: 76px; height: 76px; border-radius: 50%; background: #1645f0; color: #fff; padding: 14px; }
+    .sub .t1 { font: 800 44px/1.1 "Poppins", Arial, sans-serif; color: #f3ead7; }
+    .sub .t2 { font: 600 30px/1.3 "Inter", Arial, sans-serif; color: #a99f8a; }
+    .sub .ok { margin-left: auto; width: 76px; height: 76px; border-radius: 50%; background: linear-gradient(135deg, #f3d98b 0%, #d4af37 45%, #a8842c 100%); color: #141108; padding: 14px; }
     .best { position: absolute; left: 50%; top: 600px; margin-left: -200px; width: 400px; display: flex; align-items: center; justify-content: center;
-            gap: 14px; padding: 22px 0; border-radius: 999px; background: #ffd23f; color: #1a1200; font: 800 54px/1 "Poppins", Arial, sans-serif;
+            gap: 14px; padding: 22px 0; border-radius: 999px; background: linear-gradient(135deg, #f3d98b 0%, #d4af37 45%, #a8842c 100%); color: #141108; font: 800 54px/1 "Poppins", Arial, sans-serif;
             text-transform: uppercase; box-shadow: 0 18px 44px rgba(90,60,0,.35); }
     .best svg { width: 56px; height: 56px; }
 """, _b)
@@ -395,9 +412,9 @@ beat("b-claude", 41.90, 48.20, f"""
       <div class="row" style="position:absolute; left:0; right:0; top:680px">
         <div id="cl-c1" class="chip on a">{I_BOLT}Lebih laju</div><div id="cl-c2" class="chip on a">{I_CHECK}Lebih mudah</div>
       </div>""", """
-    .logo { width: 250px; height: 250px; border-radius: 60px; background: #fff; display: flex; align-items: center; justify-content: center;
-            box-shadow: 0 30px 80px rgba(4,20,110,.45); margin-top: 20px; }
-    .cword { font: 600 96px/1 Georgia, "Times New Roman", serif; color: #fff; text-shadow: 0 10px 30px rgba(4,20,110,.35); }
+    .logo { width: 250px; height: 250px; border-radius: 60px; background: linear-gradient(160deg, #202024, #141417); border: 2px solid rgba(212,175,55,.6); display: flex; align-items: center; justify-content: center;
+            box-shadow: 0 30px 80px rgba(0,0,0,.45); margin-top: 20px; }
+    .cword { font: 600 96px/1 Georgia, "Times New Roman", serif; color: #fff; text-shadow: 0 10px 30px rgba(0,0,0,.35); }
 """, _b)
 
 
@@ -430,19 +447,19 @@ beat("b-chat", 49.83, 61.50, f"""
         {"".join(f'<div id="ch-s{i}" class="stp a"><span class="ic">{ic}</span><span class="tx">{esc(n)}</span><span class="tick">{I_CHECK}</span></div>' for i, (n, ic, _) in enumerate(steps5))}
       </div>""", """
     .chat { position: absolute; left: 20px; right: 20px; top: 0; padding: 28px 32px 34px; }
-    .chat .hd { display: flex; align-items: center; gap: 12px; font: 700 30px/1 "Inter", Arial, sans-serif; color: #16213e; }
-    .chat .sh { margin-left: auto; font: 600 24px/1 "Inter", Arial, sans-serif; color: #5a6789; padding: 8px 14px; border-radius: 10px; background: #eef1f8; }
-    .chat .msg { margin-top: 26px; height: 60px; padding: 0 22px; border-radius: 18px; background: #f2f4fa; display: flex; align-items: center; overflow: hidden; }
-    .type { white-space: nowrap; overflow: hidden; font: 500 30px/1 "Inter", Arial, sans-serif; color: #16213e; border-right: 3px solid #1645f0; }
+    .chat .hd { display: flex; align-items: center; gap: 12px; font: 700 30px/1 "Inter", Arial, sans-serif; color: #f3ead7; }
+    .chat .sh { margin-left: auto; font: 600 28px/1 "Inter", Arial, sans-serif; color: #a99f8a; padding: 8px 14px; border-radius: 10px; background: #26262c; }
+    .chat .msg { margin-top: 26px; height: 60px; padding: 0 22px; border-radius: 18px; background: #222227; display: flex; align-items: center; overflow: hidden; }
+    .type { white-space: nowrap; overflow: hidden; font: 500 30px/1 "Inter", Arial, sans-serif; color: #f3ead7; border-right: 3px solid #d4af37; }
     .send { position: absolute; right: 30px; bottom: 30px; width: 58px; height: 58px; border-radius: 16px; background: #d97757; color: #fff; padding: 12px; }
     .reply { position: absolute; left: 20px; right: 20px; top: 250px; display: flex; align-items: center; gap: 16px; padding: 22px 26px; border-radius: 24px;
-             background: rgba(255,255,255,.16); border: 2px solid rgba(255,255,255,.4); color: #fff; font: 700 32px/1.2 "Inter", Arial, sans-serif; }
+             background: rgba(212,175,55,.08); border: 2px solid rgba(212,175,55,.4); color: #fff; font: 700 32px/1.2 "Inter", Arial, sans-serif; }
     .steps { position: absolute; left: 60px; right: 60px; top: 380px; display: flex; flex-direction: column; gap: 16px; }
-    .stp { display: flex; align-items: center; gap: 20px; padding: 18px 24px; border-radius: 22px; background: rgba(255,255,255,.95);
-           box-shadow: 0 14px 36px rgba(4,20,110,.28); font: 700 36px/1 "Poppins", Arial, sans-serif; color: #16213e; }
-    .stp .ic { width: 50px; height: 50px; color: #1645f0; }
+    .stp { display: flex; align-items: center; gap: 20px; padding: 18px 24px; border-radius: 22px; background: linear-gradient(160deg, #202024, #141417); border: 1.5px solid rgba(212,175,55,.38);
+           box-shadow: 0 14px 36px rgba(0,0,0,.28); font: 700 36px/1 "Poppins", Arial, sans-serif; color: #f3ead7; }
+    .stp .ic { width: 50px; height: 50px; color: #d4af37; }
     .stp .ic svg, .stp .tick svg { width: 100%; height: 100%; }
-    .stp .tick { margin-left: auto; width: 54px; height: 54px; border-radius: 50%; background: #18b26b; color: #fff; padding: 11px; }
+    .stp .tick { margin-left: auto; width: 54px; height: 54px; border-radius: 50%; background: linear-gradient(135deg, #f3d98b 0%, #d4af37 45%, #a8842c 100%); color: #141108; padding: 11px; }
 """, _b)
 
 
@@ -475,43 +492,43 @@ beat("b-code", 62.30, 66.25, f"""
         <div id="cd-ball" class="ball"></div>
         <div id="cd-ttl" class="ptt a">Video animasi</div>
       </div>""", """
-    .win { position: absolute; left: 10px; right: 10px; top: 0; padding: 26px 30px 30px; border-radius: 28px; background: #0c1430;
-           box-shadow: 0 30px 80px rgba(4,20,110,.5); font: 500 30px/1.7 "JetBrains Mono", Menlo, monospace; color: #dfe6ff; }
-    .dots { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; font: 600 24px/1 "Inter", Arial, sans-serif; color: #8b97c2; }
+    .win { position: absolute; left: 10px; right: 10px; top: 0; padding: 26px 30px 30px; border-radius: 28px; background: #0e0e11; border: 1.5px solid rgba(212,175,55,.38);
+           box-shadow: 0 30px 80px rgba(0,0,0,.5); font: 500 30px/1.7 "JetBrains Mono", Menlo, monospace; color: #dfe6ff; }
+    .dots { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; font: 600 28px/1 "Inter", Arial, sans-serif; color: #8b97c2; }
     .dots i { width: 16px; height: 16px; border-radius: 50%; background: #ff5f57; }
     .dots i:nth-child(2) { background: #febc2e; } .dots i:nth-child(3) { background: #28c840; }
     .dots span { margin-left: 14px; }
-    .ln b { display: inline-block; width: 40px; color: #4b5a8c; font-weight: 500; }
+    .ln b { display: inline-block; width: 40px; color: #6b6457; font-weight: 500; }
     .k { color: #ff7ab6; } .f { color: #7cc4ff; } .s { color: #9cf0a8; } .n { color: #ffcf6b; }
     .prev { position: absolute; left: 130px; right: 130px; top: 470px; height: 300px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px; }
-    .ball { width: 120px; height: 120px; border-radius: 30px; background: linear-gradient(150deg, #4a86ff, #1645f0); box-shadow: 0 16px 36px rgba(22,69,240,.45); }
-    .ptt { font: 800 40px/1 "Poppins", Arial, sans-serif; color: #16213e; }
+    .ball { width: 120px; height: 120px; border-radius: 30px; background: linear-gradient(135deg, #f3d98b 0%, #d4af37 45%, #a8842c 100%); box-shadow: 0 16px 36px rgba(212,175,55,.45); }
+    .ptt { font: 800 40px/1 "Poppins", Arial, sans-serif; color: #f3ead7; }
 """, _b)
 
 
 # ---- 7. Hours -> much shorter
 def _b(L):
-    j = [j_up("#tm-r1", L(66.7)), '    tl.fromTo("#tm-b1", {width: 0}, {width: 640, duration: 1.6, ease: "power2.out"}, %s);' % L(68.2),
-         j_pop("#tm-v1", L(69.6)),
+    j = [j_up("#tm-r1", L(68.3)), '    tl.fromTo("#tm-b1", {width: 0}, {width: 640, duration: 1.2, ease: "power2.out"}, %s);' % L(69.0),
+         j_pop("#tm-v1", L(69.7)),
          j_up("#tm-r2", L(70.4)), '    tl.fromTo("#tm-b2", {width: 0}, {width: 120, duration: 0.4, ease: "expo.out"}, %s);' % L(70.7),
          j_pop("#tm-v2", L(71.0)), j_pop("#tm-fast", L(72.4), 0.45, 1.4)]
-    for t_, k in [(66.7, "whoosh"), (69.6, "pop"), (70.7, "pop"), (72.4, "impact")]:
+    for t_, k in [(68.3, "whoosh"), (69.7, "pop"), (70.7, "pop"), (72.4, "impact")]:
         sfx(k, t_)
     return j
 
 
-beat("b-time", 66.62, 73.15, f"""
+beat("b-time", 68.27, 73.15, f"""
       <div id="tm-r1" class="tr a"><div class="tk">{I_CLOCK}Dulu</div><div class="tb"><div id="tm-b1" class="b1"></div></div><div id="tm-v1" class="tv a">Berjam-jam</div></div>
       <div id="tm-r2" class="tr a" style="top:300px"><div class="tk">{I_BOLT}Sekarang</div><div class="tb"><div id="tm-b2" class="b2"></div></div><div id="tm-v2" class="tv a on">Jauh lebih singkat</div></div>
       <div id="tm-fast" class="big a" style="position:absolute; left:0; right:0; top:620px; font-size:84px">Lebih <span class="bx">pantas</span></div>""", """
     .tr { position: absolute; left: 20px; right: 20px; top: 20px; }
     .tk { display: flex; align-items: center; gap: 14px; font: 800 40px/1 "Poppins", Arial, sans-serif; color: #fff; text-transform: uppercase; }
     .tk svg { width: 46px; height: 46px; }
-    .tb { margin-top: 22px; height: 64px; border-radius: 20px; background: rgba(255,255,255,.16); border: 2px solid rgba(255,255,255,.35); overflow: hidden; }
-    .b1 { height: 100%; width: 0; background: linear-gradient(90deg, #ff8a95, #ff3b4e); }
-    .b2 { height: 100%; width: 0; background: #fff; }
-    .tv { display: inline-block; margin-top: 20px; padding: 12px 22px; border-radius: 14px; background: #ff3b4e; color: #fff; font: 800 38px/1 "Poppins", Arial, sans-serif; }
-    .tv.on { background: #fff; color: #1645f0; }
+    .tb { margin-top: 22px; height: 64px; border-radius: 20px; background: rgba(255,255,255,.05); border: 2px solid rgba(212,175,55,.35); overflow: hidden; }
+    .b1 { height: 100%; width: 0; background: linear-gradient(90deg, #6d6658, #a99f8a); }
+    .b2 { height: 100%; width: 0; background: linear-gradient(135deg, #f3d98b 0%, #d4af37 45%, #a8842c 100%); }
+    .tv { display: inline-block; margin-top: 20px; padding: 12px 22px; border-radius: 14px; background: #3a3630; color: #f3ead7; font: 800 38px/1 "Poppins", Arial, sans-serif; }
+    .tv.on { background: linear-gradient(135deg, #f3d98b 0%, #d4af37 45%, #a8842c 100%); color: #141108; }
 """, _b)
 
 
@@ -528,13 +545,13 @@ def _b(L):
     j += [j_pop("#op-k1", L(78.9)), j_pop("#op-k2", L(79.6)),
           j_to("#op-m1, #op-m2", L(81.3), "opacity: 0.35", 0.4, "power2.out"),
           j_to("#op-m0", L(81.3), "scale: 1.06", 0.45, "back.out(2)"),
-          j_pop("#op-tick", L(84.0), 0.4, 0.2), j_pop("#op-ver", L(84.0), 0.5, 1.3)]
-    for t_, k in [(74.7, "impact"), (76.4, "whoosh"), (78.9, "pop"), (79.6, "pop"), (81.3, "pop"), (84.0, "sparkle")]:
+          j_pop("#op-tick", L(84.95), 0.4, 0.2), j_pop("#op-ver", L(84.95), 0.5, 1.3)]
+    for t_, k in [(74.7, "impact"), (76.4, "whoosh"), (78.9, "pop"), (79.6, "pop"), (81.3, "pop"), (84.95, "sparkle")]:
         sfx(k, t_)
     return j
 
 
-beat("b-opus", 74.67, 85.23, f"""
+beat("b-opus", 74.67, 85.45, f"""
       <div id="op-q" class="big a" style="position:absolute; left:0; right:0; top:220px">Apa itu<br><span class="bx">Opus?</span></div>
       <div id="op-card" class="card mp a">
         <div class="mh">Pilih model</div>
@@ -545,15 +562,15 @@ beat("b-opus", 74.67, 85.23, f"""
       </div>
       <div id="op-ver" class="ver a">Claude <b>Opus 5.5</b></div>""", """
     .mp { position: absolute; left: 60px; right: 60px; top: 0; padding: 26px 26px 18px; }
-    .mh { font: 700 24px/1 "Inter", Arial, sans-serif; letter-spacing: .14em; text-transform: uppercase; color: #5a6789; margin: 4px 0 18px 10px; }
+    .mh { font: 700 28px/1 "Inter", Arial, sans-serif; letter-spacing: .14em; text-transform: uppercase; color: #a99f8a; margin: 4px 0 18px 10px; }
     .md { display: flex; align-items: center; padding: 20px 22px; border-radius: 20px; margin-bottom: 10px; transform-origin: 50% 50%; }
-    .md.sel { background: #eaf0ff; border: 3px solid #1645f0; }
-    .mn { font: 800 40px/1.1 "Poppins", Arial, sans-serif; color: #16213e; }
-    .ms { font: 500 26px/1.3 "Inter", Arial, sans-serif; color: #5a6789; }
-    .mt { margin-left: auto; width: 60px; height: 60px; border-radius: 50%; background: #1645f0; color: #fff; padding: 12px; }
+    .md.sel { background: rgba(212,175,55,.12); border: 3px solid #d4af37; }
+    .mn { font: 800 40px/1.1 "Poppins", Arial, sans-serif; color: #f3ead7; }
+    .ms { font: 500 26px/1.3 "Inter", Arial, sans-serif; color: #a99f8a; }
+    .mt { margin-left: auto; width: 60px; height: 60px; border-radius: 50%; background: linear-gradient(135deg, #f3d98b 0%, #d4af37 45%, #a8842c 100%); color: #141108; padding: 12px; }
     .ver { position: absolute; left: 50%; top: 700px; margin-left: -260px; width: 520px; text-align: center; padding: 22px 0; border-radius: 999px;
-           background: #fff; color: #16213e; font: 600 46px/1 "Poppins", Arial, sans-serif; box-shadow: 0 18px 44px rgba(4,20,110,.35); }
-    .ver b { color: #1645f0; font-weight: 800; }
+           background: linear-gradient(160deg, #202024, #141417); border: 2px solid rgba(212,175,55,.6); color: #f3ead7; font: 600 46px/1 "Poppins", Arial, sans-serif; box-shadow: 0 18px 44px rgba(0,0,0,.35); }
+    .ver b { color: #d4af37; font-weight: 800; }
 """, _b)
 
 
@@ -577,9 +594,9 @@ beat("b-abil", 85.94, 94.27, f"""
       </div>
       <div class="row" style="position:absolute; left:0; right:0; top:620px"><div id="ab-eye" class="chip on a">{I_EYE}Tak perlu pantau</div></div>""", """
     .ab { width: 100%; display: flex; align-items: center; gap: 20px; padding: 30px 30px; font: 700 38px/1.15 "Poppins", Arial, sans-serif; }
-    .ab .n { width: 70px; height: 70px; flex: none; border-radius: 20px; background: #1645f0; color: #fff; display: flex; align-items: center;
-             justify-content: center; font: 800 40px/1 "Poppins", Arial, sans-serif; }
-    .ab .ic { width: 48px; height: 48px; flex: none; color: #1645f0; }
+    .ab .n { width: 70px; height: 70px; flex: none; border-radius: 20px; background: linear-gradient(135deg, #f3d98b 0%, #d4af37 45%, #a8842c 100%); color: #fff; display: flex; align-items: center;
+             justify-content: center; font: 800 40px/1 "Poppins", Arial, sans-serif; color: #141108; }
+    .ab .ic { width: 48px; height: 48px; flex: none; color: #d4af37; }
     .ab .ic svg { width: 100%; height: 100%; }
 """, _b)
 
@@ -611,14 +628,14 @@ beat("b-sesuai", 100.13, 116.66, f"""
       <div id="ps-rail" class="rail a"><div class="tr"></div><div id="ps-fill" class="fl"></div>
         {"".join(f'<div id="ps-n{i}" class="nd a" style="left:{int(608 * i / 3)}px"><div class="cir">{ic}</div><div class="nl">{n}</div></div>' for i, (n, ic, _) in enumerate(pipe))}
       </div>""", """
-    .blk { width: 150px; height: 110px; border-radius: 20px; background: rgba(255,255,255,.2); border: 2px solid rgba(255,255,255,.5); }
+    .blk { width: 150px; height: 110px; border-radius: 20px; background: rgba(212,175,55,.08); border: 2px solid rgba(212,175,55,.5); }
     .rail { position: absolute; left: 80px; width: 608px; top: 250px; height: 300px; }
     .rail .tr, .rail .fl { position: absolute; left: 0; top: 68px; height: 8px; border-radius: 4px; }
-    .rail .tr { width: 608px; background: rgba(255,255,255,.3); }
-    .rail .fl { width: 0; background: #fff; box-shadow: 0 0 20px rgba(255,255,255,.7); }
+    .rail .tr { width: 608px; background: rgba(243,234,215,.18); }
+    .rail .fl { width: 0; background: #d4af37; box-shadow: 0 0 20px rgba(212,175,55,.8); }
     .nd { position: absolute; top: 0; width: 0; }
-    .cir { position: absolute; left: -72px; width: 144px; height: 144px; border-radius: 40px; background: #fff; color: #1645f0; padding: 34px;
-           box-shadow: 0 20px 50px rgba(4,20,110,.4); }
+    .cir { position: absolute; left: -72px; width: 144px; height: 144px; border-radius: 40px; background: linear-gradient(135deg, #f3d98b 0%, #d4af37 45%, #a8842c 100%); color: #141108; padding: 34px;
+           box-shadow: 0 20px 50px rgba(0,0,0,.4); }
     .cir svg { width: 100%; height: 100%; }
     .nl { position: absolute; left: -110px; width: 220px; top: 170px; text-align: center; font: 800 36px/1 "Poppins", Arial, sans-serif; color: #fff; }
 """, _b)
@@ -644,7 +661,7 @@ def adv(cid, t0, t1, n, title, inner, css, extra):
         <div id="{cid}-n" class="num a">{n}</div><div id="{cid}-t" class="ttl a">{title}</div>
       </div>
 {inner}""", """
-    .ttl { font: 800 60px/1.02 "Poppins", Arial, sans-serif; color: #fff; text-transform: uppercase; text-shadow: 0 8px 30px rgba(4,20,110,.35); }
+    .ttl { font: 800 60px/1.02 "Poppins", Arial, sans-serif; color: #fff; text-transform: uppercase; text-shadow: 0 8px 30px rgba(0,0,0,.35); }
 """ + css, _b)
 
 
@@ -661,11 +678,11 @@ adv("b-adv1", 118.85, 123.42, "1", "Tak perlu<br>laptop mahal", f"""
       <div id="a1-cl" class="cl a">{I_CLOUD}<div id="a1-arr" class="arr">{svg('<path d="M12 19V5M5 12l7-7 7 7"/>', w=3)}</div></div>
       <div class="row" style="position:absolute; left:0; right:0; top:700px"><div id="a1-tag" class="chip on a">{I_CLOUD}Kerja berat di cloud</div></div>""", """
     .plap { position: absolute; left: 40px; width: 330px; top: 300px; padding: 34px 28px; text-align: center; }
-    .plap .pr { font: 800 54px/1 "Poppins", Arial, sans-serif; color: #16213e; }
-    .plap .pl { font: 600 28px/1.3 "Inter", Arial, sans-serif; color: #5a6789; margin-top: 10px; }
+    .plap .pr { font: 800 54px/1 "Poppins", Arial, sans-serif; color: #f3ead7; }
+    .plap .pl { font: 600 28px/1.3 "Inter", Arial, sans-serif; color: #a99f8a; margin-top: 10px; }
     .px { position: absolute; inset: -10px; color: #ff3b4e; } .px svg { width: 100%; height: 100%; }
     .cl { position: absolute; right: 30px; width: 300px; top: 250px; height: 300px; color: #fff; }
-    .cl > svg { width: 100%; height: 100%; filter: drop-shadow(0 20px 40px rgba(4,20,110,.4)); }
+    .cl > svg { width: 100%; height: 100%; filter: drop-shadow(0 20px 40px rgba(0,0,0,.4)); }
     .arr { position: absolute; left: 115px; top: 150px; width: 70px; height: 70px; color: #fff; }
     .arr svg { width: 100%; height: 100%; }
 """, _x)
@@ -681,8 +698,8 @@ adv("b-adv2", 123.74, 129.38, "2", "Guna bahasa<br>biasa", f"""
       <div id="a2-u" class="bub me a">Buang jeda, letak caption &amp; hook yang menarik</div>
       <div id="a2-c" class="bub ai a"><span class="m">{claude_mark(40)}</span>Baik, saya buat sekarang!</div>""", """
     .bub { position: absolute; max-width: 600px; padding: 26px 30px; border-radius: 30px; font: 600 36px/1.3 "Inter", Arial, sans-serif; }
-    .bub.me { right: 20px; top: 300px; background: #fff; color: #16213e; border-bottom-right-radius: 8px; box-shadow: 0 20px 50px rgba(4,20,110,.35); }
-    .bub.ai { left: 20px; top: 560px; background: rgba(255,255,255,.16); border: 2px solid rgba(255,255,255,.45); color: #fff; border-bottom-left-radius: 8px;
+    .bub.me { right: 20px; top: 300px; background: linear-gradient(135deg, #f3d98b 0%, #d4af37 45%, #a8842c 100%); color: #141108; border-bottom-right-radius: 8px; box-shadow: 0 20px 50px rgba(0,0,0,.35); }
+    .bub.ai { left: 20px; top: 560px; background: rgba(212,175,55,.08); border: 2px solid rgba(212,175,55,.45); color: #fff; border-bottom-left-radius: 8px;
               display: flex; align-items: center; gap: 16px; }
 """, _x)
 
@@ -702,10 +719,10 @@ adv("b-adv3", 152.40, 159.30, "3", "Rakan<br>sekerja", f"""
       <div class="row" style="position:absolute; left:0; right:0; top:620px">
         <div id="a3-i0" class="chip on a">{I_IDEA}Idea</div><div id="a3-i1" class="chip on a">{I_DOC}Skrip</div><div id="a3-i2" class="chip on a">{I_FILM}Struktur</div>
       </div>""", """
-    .av { width: 220px; height: 220px; border-radius: 60px; background: rgba(255,255,255,.18); border: 3px solid rgba(255,255,255,.55); color: #fff; padding: 46px;
+    .av { width: 220px; height: 220px; border-radius: 60px; background: rgba(255,255,255,.05); border: 3px solid rgba(243,234,215,.35); color: #f3ead7; padding: 46px;
           display: flex; align-items: center; justify-content: center; }
     .av svg { width: 100%; height: 100%; }
-    .av.cv { background: #fff; }
+    .av.cv { background: linear-gradient(160deg, #202024, #141417); border-color: rgba(212,175,55,.7); }
     .pl { width: 70px; height: 70px; color: #fff; } .pl svg { width: 100%; height: 100%; }
 """, _x)
 
@@ -723,8 +740,8 @@ adv("b-adv4", 169.01, 174.84, "4", "Jimat<br>masa", f"""
         <div id="a4-arr" class="ar2 a">{svg('<path d="M5 12h14M13 6l6 6-6 6"/>', w=3)}</div>
         <div id="a4-h" class="tcard on a"><div class="tv2">1j</div><div class="tl2">Sekarang: sejam</div></div>
       </div>""", """
-    .tcard { width: 300px; padding: 40px 0 34px; border-radius: 34px; text-align: center; background: rgba(255,255,255,.16); border: 2px solid rgba(255,255,255,.45); color: #fff; }
-    .tcard.on { background: #fff; color: #1645f0; box-shadow: 0 30px 70px rgba(4,20,110,.45); }
+    .tcard { width: 300px; padding: 40px 0 34px; border-radius: 34px; text-align: center; background: rgba(255,255,255,.05); border: 2px solid rgba(243,234,215,.3); color: #f3ead7; }
+    .tcard.on { background: linear-gradient(135deg, #f3d98b 0%, #d4af37 45%, #a8842c 100%); color: #141108; box-shadow: 0 30px 70px rgba(0,0,0,.45); }
     .tv2 { font: 800 120px/1 "Poppins", Arial, sans-serif; }
     .tl2 { font: 700 30px/1.2 "Inter", Arial, sans-serif; margin-top: 12px; }
     .ar2 { width: 80px; height: 80px; color: #fff; } .ar2 svg { width: 100%; height: 100%; }
@@ -757,13 +774,13 @@ beat("b-journey", 178.83, 186.48, f"""
       <div id="jr-one" class="pill a" style="position:absolute; left:50%; top:760px; transform:translateX(-50%); font-size:34px">1 pelajaran</div>""", """
     .jrail { position: absolute; left: 150px; top: 110px; width: 500px; height: 560px; }
     .jt, .jf { position: absolute; left: 56px; top: 60px; width: 8px; border-radius: 4px; }
-    .jt { height: 450px; background: rgba(255,255,255,.3); }
-    .jf { height: 0; background: #fff; box-shadow: 0 0 18px rgba(255,255,255,.7); }
+    .jt { height: 450px; background: rgba(243,234,215,.18); }
+    .jf { height: 0; background: #d4af37; box-shadow: 0 0 18px rgba(212,175,55,.8); }
     .jn { position: absolute; left: 0; display: flex; align-items: center; gap: 30px; transform-origin: 60px 60px; }
-    .ji { width: 120px; height: 120px; border-radius: 32px; overflow: hidden; background: #fff; box-shadow: 0 16px 40px rgba(4,20,110,.4); }
+    .ji { width: 120px; height: 120px; border-radius: 32px; overflow: hidden; background: #fff; box-shadow: 0 16px 40px rgba(0,0,0,.4); }
     .ji img { width: 100%; height: 100%; object-fit: cover; display: block; }
     .ji.cj { display: flex; align-items: center; justify-content: center; }
-    .jl { font: 800 48px/1 "Poppins", Arial, sans-serif; color: #fff; text-shadow: 0 6px 20px rgba(4,20,110,.35); }
+    .jl { font: 800 48px/1 "Poppins", Arial, sans-serif; color: #fff; text-shadow: 0 6px 20px rgba(0,0,0,.35); }
 """, _b)
 
 
@@ -795,9 +812,9 @@ beat("b-trend", 186.70, 196.49, f"""
     .line { position: absolute; left: -10px; right: -10px; top: 50%; height: 12px; margin-top: -6px; border-radius: 6px; background: #ff3b4e;
             transform-origin: 0 50%; transform: rotate(-6deg); }
     .big2 { font-size: 54px; padding: 24px 44px; }
-    .ans { position: absolute; left: 50%; top: 100px; margin-left: -240px; width: 480px; height: 460px; border-radius: 60px; background: #fff;
-           display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 20px; box-shadow: 0 40px 100px rgba(4,20,110,.5); }
-    .aw { font: 600 92px/1 Georgia, "Times New Roman", serif; color: #16213e; }
+    .ans { position: absolute; left: 50%; top: 100px; margin-left: -240px; width: 480px; height: 460px; border-radius: 60px; background: linear-gradient(160deg, #202024, #141417); border: 2px solid rgba(212,175,55,.6);
+           display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 20px; box-shadow: 0 40px 100px rgba(0,0,0,.5); }
+    .aw { font: 600 92px/1 Georgia, "Times New Roman", serif; color: #f3ead7; }
 """, _b)
 
 
@@ -814,7 +831,7 @@ def _b(L):
          j_up("#ct-tips", L(208.6), 0.45, 30),
          j_to("#ct-follow, #ct-tips", L(211.5), "y: -80, opacity: 0", 0.35, "power2.in"),
          j_pop("#ct-brand", L(211.75), 0.7, 0.4),
-         '    tl.fromTo("#ct-brand .ebm", {rotation: -90}, {rotation: 0, duration: 0.9, ease: "expo.out"}, %s);' % L(211.75)]
+         '    tl.fromTo("#ct-shine", {x: -700}, {x: 700, duration: 1.1, ease: "power2.inOut"}, %s);' % fr(L(211.75) + 0.4)]
     j.append('    tl.to("#ct-follow", {scale: 1.08, duration: 0.3, yoyo: true, repeat: 7, ease: "sine.inOut"}, %s);' % fr(L(206.4) + 0.7))
     for t_, k in [(197.15, "impact"), (199.6, "pop"), (201.3, "pop"), (202.75, "whoosh"), (206.4, "impact"), (208.6, "pop"), (211.75, "sparkle")]:
         sfx(k, t_)
@@ -833,26 +850,73 @@ beat("b-cta", 197.12, None, f"""
       </div>
       <div id="ct-follow" class="fol a">{I_FOLLOW}<span>Follow</span></div>
       <div id="ct-tips" class="lbl a" style="position:absolute; left:0; right:0; top:520px">Tips video editing</div>
-      <div id="ct-brand" class="endb a"><div class="ebm"><svg viewBox="0 0 24 24" fill="#fff"><path d="M9 7.5v9l7.5-4.5z"/></svg></div><div class="ebt">SYAFIQ <b>STUDIO</b></div></div>""", """
+      <div id="ct-brand" class="endb a"><img id="ct-logo" src="assets/images/logo-full.png" alt="Syafiq Studio"><div id="ct-shine" class="shine"></div></div>""", """
     .opt { display: flex; align-items: center; gap: 24px; width: 100%; padding: 32px 34px; font: 700 42px/1.1 "Poppins", Arial, sans-serif; }
-    .opt.on { border: 4px solid #fff; background: #fff; color: #1645f0; box-shadow: 0 0 0 8px rgba(255,255,255,.3), 0 30px 80px rgba(4,20,110,.4); }
-    .rb { width: 56px; height: 56px; flex: none; border-radius: 50%; border: 4px solid #b6c0dc; padding: 6px; }
-    .rb.on { border: none; background: #1645f0; color: #fff; padding: 10px; }
+    .opt.on { border: 4px solid #fff; background: linear-gradient(135deg, #f3d98b 0%, #d4af37 45%, #a8842c 100%); color: #141108; box-shadow: 0 0 0 8px rgba(255,255,255,.3), 0 30px 80px rgba(0,0,0,.4); }
+    .rb { width: 56px; height: 56px; flex: none; border-radius: 50%; border: 4px solid #5b574d; padding: 6px; }
+    .rb.on { border: none; background: linear-gradient(135deg, #f3d98b 0%, #d4af37 45%, #a8842c 100%); color: #141108; padding: 10px; }
     .cbox { position: absolute; left: 40px; right: 40px; top: 160px; padding: 30px; }
-    .ch2 { display: flex; align-items: center; gap: 14px; font: 800 40px/1 "Poppins", Arial, sans-serif; color: #16213e; }
-    .ch2 svg { width: 46px; height: 46px; color: #1645f0; }
-    .cbox .in { margin-top: 22px; height: 74px; padding: 0 22px; border-radius: 20px; background: #f2f4fa; display: flex; align-items: center; overflow: hidden; }
-    .type2 { white-space: nowrap; overflow: hidden; font: 600 34px/1 "Inter", Arial, sans-serif; color: #16213e; border-right: 3px solid #1645f0; }
+    .ch2 { display: flex; align-items: center; gap: 14px; font: 800 40px/1 "Poppins", Arial, sans-serif; color: #f3ead7; }
+    .ch2 svg { width: 46px; height: 46px; color: #d4af37; }
+    .cbox .in { margin-top: 22px; height: 74px; padding: 0 22px; border-radius: 20px; background: #222227; display: flex; align-items: center; overflow: hidden; }
+    .type2 { white-space: nowrap; overflow: hidden; font: 600 34px/1 "Inter", Arial, sans-serif; color: #f3ead7; border-right: 3px solid #d4af37; }
     .fol { position: absolute; left: 50%; top: 200px; margin-left: -230px; width: 460px; display: flex; align-items: center; justify-content: center; gap: 20px;
-           padding: 34px 0; border-radius: 999px; background: #fff; color: #1645f0; font: 800 72px/1 "Poppins", Arial, sans-serif; text-transform: uppercase;
-           box-shadow: 0 0 0 10px rgba(255,255,255,.3), 0 30px 80px rgba(4,20,110,.45); }
+           padding: 34px 0; border-radius: 999px; background: linear-gradient(135deg, #f3d98b 0%, #d4af37 45%, #a8842c 100%); color: #141108; font: 800 72px/1 "Poppins", Arial, sans-serif; text-transform: uppercase;
+           box-shadow: 0 0 0 10px rgba(255,255,255,.3), 0 30px 80px rgba(0,0,0,.45); }
     .fol svg { width: 80px; height: 80px; }
-    .endb { position: absolute; left: 0; right: 0; top: 120px; display: flex; flex-direction: column; align-items: center; gap: 30px; }
+    .endb { position: absolute; left: 84px; width: 600px; top: -60px; height: 668px; overflow: hidden; }
+    .endb img { width: 600px; display: block; }
+    .shine { position: absolute; top: -100px; left: 150px; width: 160px; height: 900px; transform: rotate(18deg);
+             background: linear-gradient(90deg, rgba(255,240,200,0), rgba(255,240,200,.22), rgba(255,240,200,0)); mix-blend-mode: screen; }
     .ebm { width: 220px; height: 220px; border-radius: 60px; background: #fff; display: flex; align-items: center; justify-content: center;
-           box-shadow: 0 30px 80px rgba(4,20,110,.5); }
+           box-shadow: 0 30px 80px rgba(0,0,0,.5); }
     .ebm svg { width: 150px; height: 150px; fill: #1645f0; }
-    .ebt { font: 700 64px/1 "Poppins", Arial, sans-serif; color: #fff; letter-spacing: .16em; text-shadow: 0 8px 30px rgba(4,20,110,.4); }
+    .ebt { font: 700 64px/1 "Poppins", Arial, sans-serif; color: #fff; letter-spacing: .16em; text-shadow: 0 8px 30px rgba(0,0,0,.4); }
     .ebt b { font-weight: 800; }
 """, _b)
+
+
+# ---------------------------------------------------------------- face section: name lower-third + hook flash
+l3a, l3b = T(["c1", 5.95]), T(["c1", 8.34])
+l3d = fr(l3b - l3a + 0.3)
+scenes["lower3"] = (l3a, l3d, scene("lower3", """
+    .l3 { position: absolute; left: 120px; top: 985px; display: flex; align-items: center; gap: 22px; padding: 18px 34px 18px 18px;
+          border-radius: 26px; background: linear-gradient(160deg, rgba(24,22,20,.92), rgba(12,12,13,.92)); border: 1.5px solid rgba(212,175,55,.55);
+          box-shadow: 0 20px 60px rgba(0,0,0,.5); overflow: hidden; }
+    .l3 img { width: 92px; height: auto; display: block; }
+    .l3 .n { font: 800 44px/1.05 "Poppins", Arial, sans-serif; color: #f3ead7; letter-spacing: .06em; }
+    .l3 .r { font: 700 26px/1.2 "Inter", Arial, sans-serif; color: #d4af37; letter-spacing: .22em; text-transform: uppercase; margin-top: 8px; }
+    .l3 .bar { position: absolute; left: 0; top: 0; bottom: 0; width: 6px; background: linear-gradient(#f3d98b, #a8842c); }
+    .l3 .gl { position: absolute; top: -40px; left: -200px; width: 120px; height: 300px; transform: rotate(20deg);
+              background: linear-gradient(90deg, rgba(255,240,200,0), rgba(255,240,200,.28), rgba(255,240,200,0)); }
+""", """    <div id="l3" class="l3"><div class="bar"></div><img src="assets/images/logo-cam.png" alt="">
+      <div><div class="n">SYAFIQ STUDIO</div><div class="r">Video Editor</div></div><div id="l3g" class="gl"></div></div>""",
+    f"""    tl.fromTo("#l3", {{opacity: 0, x: -80, clipPath: "inset(0 100% 0 0 round 26px)"}}, {{opacity: 1, x: 0, clipPath: "inset(0 0% 0 0 round 26px)", duration: 0.6, ease: "expo.out"}}, 0.05);
+    tl.fromTo("#l3g", {{x: 0}}, {{x: 900, duration: 0.9, ease: "power2.inOut"}}, 0.5);
+    tl.to("#l3", {{opacity: 0, x: -40, duration: 0.3, ease: "power2.in"}}, {fr(l3d - 0.32)});""", l3d))
+SFX_ADD.append({"file": "whoosh.mp3", "at": ["c1", 5.95], "lead": 0.13, "dur": 0.57, "vol": 0.22})
+scenes["hookfx"] = (0, 2.2, scene("hookfx", """
+    #fl { position: absolute; inset: 0; background: radial-gradient(circle at 50% 45%, rgba(255,246,220,.95), rgba(243,217,139,.5) 45%, rgba(0,0,0,0) 80%); opacity: 0; }
+    #bars i { position: absolute; left: 0; right: 0; height: 120px; background: #000; }
+""", '    <div id="fl"></div><div id="bars"><i id="bt" style="top:0"></i><i id="bb" style="bottom:0"></i></div>',
+    """    tl.fromTo("#fl", {opacity: 0}, {opacity: 0.85, duration: 0.05, ease: "none"}, 1.08);
+    tl.to("#fl", {opacity: 0, duration: 0.35, ease: "power2.out"}, 1.13);
+    tl.fromTo("#bt", {y: -120}, {y: 0, duration: 0.4, ease: "expo.out"}, 0);
+    tl.fromTo("#bb", {y: 120}, {y: 0, duration: 0.4, ease: "expo.out"}, 0);
+    tl.to("#bt", {y: -120, duration: 0.3, ease: "power2.in"}, 1.85);
+    tl.to("#bb", {y: 120, duration: 0.3, ease: "power2.in"}, 1.85);""", 2.2))
+
+# ---------------------------------------------------------------- transition light sweep at each beat change
+fx_d = fr(vb - va)
+fx_js = []
+for k, st in enumerate(sorted(set(BEAT_STARTS))):
+    t0 = fr(max(0, st - va - 0.12))
+    fx_js.append(f'    tl.fromTo("#sw", {{x: -1500, opacity: 1}}, {{x: 1500, opacity: 1, duration: 0.55, ease: "power2.inOut", immediateRender: false}}, {t0});')
+    fx_js.append(f'    tl.set("#sw", {{opacity: 0}}, {fr(t0 + 0.56)});')
+scenes["vo-fx"] = (va, fx_d, scene("vo-fx", """
+    #sw { position: absolute; top: -400px; left: 240px; width: 600px; height: 2700px; opacity: 0; transform-origin: 50% 50%;
+          background: linear-gradient(90deg, rgba(243,217,139,0) 0%, rgba(243,217,139,.10) 40%, rgba(255,244,214,.32) 50%, rgba(243,217,139,.10) 60%, rgba(243,217,139,0) 100%);
+          rotate: 16deg; }
+""", '    <div id="sw"></div>', "\n".join(fx_js), fx_d))
 
 E["sfx"] = list(E["sfx"]) + SFX_ADD

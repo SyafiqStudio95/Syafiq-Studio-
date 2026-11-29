@@ -1,0 +1,51 @@
+<template>
+  <style>
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-600.woff2") format("woff2"); font-weight: 600; }
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-800.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-400.woff2") format("woff2"); font-weight: 400; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-700.woff2") format("woff2"); font-weight: 700; }
+      :root {
+        --ink: #0b0b0d;
+        --paper: #f6efe0;
+        --gold: #e2bf5a;
+        --gold-deep: #a8842c;
+        --gold-hi: #f3d98b;
+        --btn-ink: #141108;
+        --ember: #a8842c;
+        --serif: "Poppins", Arial, sans-serif;
+        --sans: "Inter", Arial, sans-serif;
+        --em-style: normal;
+        --cap-right: 192px;
+        --title-size: 104px;
+        --cta-size: 104px;
+        --slam-size: 170px;
+        --hook-scrim: .5;
+        --btn-size: 38px;
+        --vol-w: 205px;
+        --row-shift: 80px;
+      }
+    #root { position: absolute; inset: 0; overflow: visible; pointer-events: none; }
+
+    .l3 { position: absolute; left: 120px; top: 985px; display: flex; align-items: center; gap: 22px; padding: 18px 34px 18px 18px;
+          border-radius: 26px; background: linear-gradient(160deg, rgba(24,22,20,.92), rgba(12,12,13,.92)); border: 1.5px solid rgba(212,175,55,.55);
+          box-shadow: 0 20px 60px rgba(0,0,0,.5); overflow: hidden; }
+    .l3 img { width: 92px; height: auto; display: block; }
+    .l3 .n { font: 800 44px/1.05 "Poppins", Arial, sans-serif; color: #f3ead7; letter-spacing: .06em; }
+    .l3 .r { font: 700 26px/1.2 "Inter", Arial, sans-serif; color: #d4af37; letter-spacing: .22em; text-transform: uppercase; margin-top: 8px; }
+    .l3 .bar { position: absolute; left: 0; top: 0; bottom: 0; width: 6px; background: linear-gradient(#f3d98b, #a8842c); }
+    .l3 .gl { position: absolute; top: -40px; left: -200px; width: 120px; height: 300px; transform: rotate(20deg);
+              background: linear-gradient(90deg, rgba(255,240,200,0), rgba(255,240,200,.28), rgba(255,240,200,0)); }
+
+  </style>
+  <div id="root" data-composition-id="lower3" data-start="0" data-duration="2.7" data-width="1080" data-height="1920">
+    <div id="l3" class="l3"><div class="bar"></div><img src="assets/images/logo-cam.png" alt="">
+      <div><div class="n">SYAFIQ STUDIO</div><div class="r">Video Editor</div></div><div id="l3g" class="gl"></div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#l3", {opacity: 0, x: -80, clipPath: "inset(0 100% 0 0 round 26px)"}, {opacity: 1, x: 0, clipPath: "inset(0 0% 0 0 round 26px)", duration: 0.6, ease: "expo.out"}, 0.05);
+    tl.fromTo("#l3g", {x: 0}, {x: 900, duration: 0.9, ease: "power2.inOut"}, 0.5);
+    tl.to("#l3", {opacity: 0, x: -40, duration: 0.3, ease: "power2.in"}, 2.3667);
+    window.__timelines["lower3"] = tl;
+  </script>
+</template>

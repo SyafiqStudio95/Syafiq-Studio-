@@ -5,13 +5,13 @@
       @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-400.woff2") format("woff2"); font-weight: 400; }
       @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-700.woff2") format("woff2"); font-weight: 700; }
       :root {
-        --ink: #0a1240;
-        --paper: #ffffff;
-        --gold: #ffffff;
-        --gold-deep: #1645f0;
-        --gold-hi: #4a86ff;
-        --btn-ink: #ffffff;
-        --ember: #1645f0;
+        --ink: #0b0b0d;
+        --paper: #f6efe0;
+        --gold: #e2bf5a;
+        --gold-deep: #a8842c;
+        --gold-hi: #f3d98b;
+        --btn-ink: #141108;
+        --ember: #a8842c;
         --serif: "Poppins", Arial, sans-serif;
         --sans: "Inter", Arial, sans-serif;
         --em-style: normal;
@@ -19,7 +19,7 @@
         --title-size: 104px;
         --cta-size: 104px;
         --slam-size: 170px;
-        --hook-scrim: .35;
+        --hook-scrim: .5;
         --btn-size: 38px;
         --vol-w: 205px;
         --row-shift: 80px;
@@ -27,23 +27,21 @@
     #root { position: absolute; inset: 0; overflow: visible; pointer-events: none; }
 
     .brand { position: absolute; display: inline-flex; align-items: center; gap: 12px; padding: 8px 20px 8px 8px; border-radius: 999px;
-             background: rgba(8,18,70,.42); border: 1.5px solid rgba(255,255,255,.35); }
-    .bm { width: 44px; height: 44px; border-radius: 13px; background: linear-gradient(150deg, #4a86ff, #1645f0); display: flex;
-          align-items: center; justify-content: center; box-shadow: 0 4px 12px rgba(4,20,110,.4); }
-    .bm svg { width: 30px; height: 30px; }
-    .bt2 { font: 700 28px/1 "Poppins", Arial, sans-serif; color: #fff; letter-spacing: .14em; white-space: nowrap; }
-    .bt2 b { font-weight: 800; color: #9fc0ff; }
+             background: rgba(8,8,10,.62); border: 1.5px solid rgba(212,175,55,.45); }
+    .bm { width: 46px; height: 46px; overflow: hidden; display: flex; align-items: center; justify-content: center; }
+    .bm img { width: 40px; height: auto; display: block; }
+    .bt2 { font: 700 28px/1 "Poppins", Arial, sans-serif; color: #f3ead7; letter-spacing: .16em; white-space: nowrap; }
 
-    #wm { left: 50%; top: 1282px; transform: translateX(-50%); opacity: 0; }
+    #wm { left: 50%; top: 1372px; transform: translateX(-50%); opacity: 0; }
 
   </style>
-  <div id="root" data-composition-id="brand" data-start="0" data-duration="152.3" data-width="1080" data-height="1920">
-    <div id="wm" class="brand"><span class="bm"><svg viewBox="0 0 24 24" fill="#fff"><path d="M9 7.5v9l7.5-4.5z"/></svg></span><span class="bt2">SYAFIQ <b>STUDIO</b></span></div>
+  <div id="root" data-composition-id="brand" data-start="0" data-duration="149.3" data-width="1080" data-height="1920">
+    <div id="wm" class="brand"><span class="bm"><img src="assets/images/logo-cam.png" alt=""></span><span class="bt2">SYAFIQ STUDIO</span></div>
   </div>
   <script>
     const tl = gsap.timeline({ paused: true });
     tl.fromTo("#wm", {opacity: 0, y: 12}, {opacity: 0.92, y: 0, duration: 0.5, ease: "power2.out"}, 0.3);
-    tl.to("#wm", {opacity: 0, duration: 0.3}, 148.1);
+    tl.to("#wm", {opacity: 0, duration: 0.3}, 145.1);
     window.__timelines["brand"] = tl;
   </script>
 </template>

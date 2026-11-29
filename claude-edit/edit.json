@@ -27,13 +27,13 @@
    ]
   ],
   "tokens": {
-   "--ink": "#0a1240",
-   "--paper": "#ffffff",
-   "--gold": "#ffffff",
-   "--gold-deep": "#1645f0",
-   "--gold-hi": "#4a86ff",
-   "--btn-ink": "#ffffff",
-   "--ember": "#1645f0",
+   "--ink": "#0b0b0d",
+   "--paper": "#f6efe0",
+   "--gold": "#e2bf5a",
+   "--gold-deep": "#a8842c",
+   "--gold-hi": "#f3d98b",
+   "--btn-ink": "#141108",
+   "--ember": "#a8842c",
    "--serif": "\"Poppins\", Arial, sans-serif",
    "--sans": "\"Inter\", Arial, sans-serif",
    "--em-style": "normal",
@@ -41,45 +41,45 @@
    "--title-size": "104px",
    "--cta-size": "104px",
    "--slam-size": "170px",
-   "--hook-scrim": ".35",
+   "--hook-scrim": ".5",
    "--btn-size": "38px",
    "--vol-w": "205px",
    "--row-shift": "80px"
   }
  },
  "grade": {
-  "note": "Face clip on a white wall: gentle contrast, cool shadows / warm skin, light vignette. The VO clip is black and fully covered by the animated scenes.",
+  "note": "Face clip: darker, warm gold-leaning grade with a strong vignette so it sits with the black/gold animated section.",
   "base": {
    "intensity": 1,
    "adjust": {
-    "contrast": 0.1,
-    "highlights": -0.12,
+    "contrast": 0.16,
+    "highlights": -0.26,
     "shadows": 0.06,
-    "whites": -0.03,
+    "whites": -0.06,
     "blacks": -0.03,
     "vibrance": 0.06,
-    "saturation": 0.0
+    "saturation": -0.04
    },
    "wheels": {
     "shadows": {
-     "hue": 220,
-     "amount": 0.08,
-     "level": -0.02
+     "hue": 30,
+     "amount": 0.06,
+     "level": -0.03
     },
     "highlights": {
-     "hue": 36,
-     "amount": 0.05,
+     "hue": 42,
+     "amount": 0.08,
      "level": 0
     }
    },
    "details": {
-    "vignette": 0.22,
+    "vignette": 0.42,
     "vignetteFeather": 0.7,
     "grain": 0.03
    }
   },
   "exposure": {
-   "c1": 0.05,
+   "c1": -0.08,
    "c2": 0.0
   },
   "bakedLut": "grading/teal-amber.cube"
@@ -246,22 +246,42 @@
   {
    "src": "c2",
    "in": 28.63,
-   "out": 37.16,
+   "out": 34.66,
    "a": 28.68,
-   "b": 37.0,
+   "b": 34.5,
    "z": 1.0,
-   "note": "pilihan grafik, efek, filter dan font pun berlambak. Saya cuba. Terus jatuh hati, saya langgan setahun. Masa tu saya rasa itulah yang terbaik.",
-   "cap": "pilihan *grafik,*|*efek,* *filter*|dan *font*|pun *berlambak.*|Saya cuba.|Terus *jatuh hati,*|saya langgan *setahun.*|Masa tu saya rasa|itulah yang *terbaik.*"
+   "note": "pilihan grafik, efek, filter dan font pun berlambak. Saya cuba. Terus jatuh hati, saya langgan setahun.",
+   "cap": "pilihan *grafik,*|*efek,* *filter*|dan *font*|pun *berlambak.*|Saya cuba.|Terus *jatuh hati,*|saya langgan *setahun.*"
+  },
+  {
+   "src": "c2",
+   "in": 34.95,
+   "out": 37.16,
+   "a": 35.0,
+   "b": 37.0,
+   "z": 1.08,
+   "note": "Masa tu saya rasa itulah yang terbaik.",
+   "cap": "Masa tu saya rasa|itulah yang *terbaik.*"
   },
   {
    "src": "c2",
    "in": 41.85,
-   "out": 46.25,
+   "out": 42.62,
    "a": 41.9,
-   "b": 46.09,
+   "b": 42.54,
    "z": 1.08,
-   "note": "Lepas tu, muncul Claude. Saya cuba, dan jujur saya tak sangka.",
-   "cap": "Lepas tu,|muncul *Claude.*|Saya cuba, dan jujur|saya *tak sangka.*"
+   "note": "Lepas tu,",
+   "cap": "Lepas tu,"
+  },
+  {
+   "src": "c2",
+   "in": 42.88,
+   "out": 46.25,
+   "a": 42.93,
+   "b": 46.09,
+   "z": 1.14,
+   "note": "muncul Claude. Saya cuba, dan jujur saya tak sangka.",
+   "cap": "muncul *Claude.*|Saya cuba, dan jujur|saya *tak sangka.*"
   },
   {
    "src": "c2",
@@ -335,11 +355,11 @@
   },
   {
    "src": "c2",
-   "in": 66.57,
+   "in": 68.22,
    "out": 73.31,
-   "a": 66.62,
+   "a": 68.27,
    "b": 73.15,
-   "z": 1.08,
+   "z": 1.14,
    "note": "Kerja yang dulu ambil masa berjam-jam, sekarang siap dalam masa yang jauh lebih singkat.",
    "cap": "Kerja yang dulu|ambil masa *berjam-jam,*|sekarang siap dalam masa|yang jauh lebih *singkat.*"
   },
@@ -366,20 +386,20 @@
   {
    "src": "c2",
    "in": 81.21,
-   "out": 83.57,
+   "out": 83.98,
    "a": 81.26,
-   "b": 83.49,
+   "b": 83.9,
    "z": 1.0,
    "note": "Versi yang saya guna sekarang ni adalah Claude Opus",
    "cap": "Versi yang saya guna|sekarang ni adalah|*Claude Opus*"
   },
   {
    "src": "c2",
-   "in": 83.94,
-   "out": 85.39,
-   "a": 83.99,
-   "b": 85.23,
-   "z": 1.08,
+   "in": 84.88,
+   "out": 85.61,
+   "a": 84.93,
+   "b": 85.45,
+   "z": 1.14,
    "note": "5.5",
    "cap": "*5.5*"
   },
@@ -566,12 +586,32 @@
   {
    "src": "c2",
    "in": 180.46,
-   "out": 186.64,
+   "out": 181.41,
    "a": 180.51,
+   "b": 181.33,
+   "z": 1.0,
+   "note": "dari Adobe,",
+   "cap": "dari *Adobe,*"
+  },
+  {
+   "src": "c2",
+   "in": 181.58,
+   "out": 185.1,
+   "a": 181.63,
+   "b": 185.02,
+   "z": 1.14,
+   "note": "ke KineMaster, ke CapCut, dan sekarang ke Claude, saya",
+   "cap": "ke *KineMaster,*|ke *CapCut,*|dan sekarang ke *Claude,*|saya"
+  },
+  {
+   "src": "c2",
+   "in": 185.42,
+   "out": 186.64,
+   "a": 185.47,
    "b": 186.48,
    "z": 1.0,
-   "note": "dari Adobe Premiere Pro, ke KineMaster, ke CapCut, dan sekarang ke Claude, saya belajar satu perkara.",
-   "cap": "dari *Adobe Premiere Pro,*|ke *KineMaster,*|ke *CapCut,*|dan sekarang ke *Claude,*|saya belajar|*satu perkara.*"
+   "note": "belajar satu perkara.",
+   "cap": "belajar|*satu perkara.*"
   },
   {
    "src": "c2",

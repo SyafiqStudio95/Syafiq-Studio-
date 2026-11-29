@@ -5,13 +5,13 @@
       @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-400.woff2") format("woff2"); font-weight: 400; }
       @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-700.woff2") format("woff2"); font-weight: 700; }
       :root {
-        --ink: #0a1240;
-        --paper: #ffffff;
-        --gold: #ffffff;
-        --gold-deep: #1645f0;
-        --gold-hi: #4a86ff;
-        --btn-ink: #ffffff;
-        --ember: #1645f0;
+        --ink: #0b0b0d;
+        --paper: #f6efe0;
+        --gold: #e2bf5a;
+        --gold-deep: #a8842c;
+        --gold-hi: #f3d98b;
+        --btn-ink: #141108;
+        --ember: #a8842c;
         --serif: "Poppins", Arial, sans-serif;
         --sans: "Inter", Arial, sans-serif;
         --em-style: normal;
@@ -19,22 +19,62 @@
         --title-size: 104px;
         --cta-size: 104px;
         --slam-size: 170px;
-        --hook-scrim: .35;
+        --hook-scrim: .5;
         --btn-size: 38px;
         --vol-w: 205px;
         --row-shift: 80px;
       }
     #root { position: absolute; inset: 0; overflow: visible; pointer-events: none; }
 
-    .vbg { position: absolute; inset: 0; background: linear-gradient(168deg, #4a86ff 0%, #1c50f5 34%, #0b36e3 66%, #0624b5 100%); }
-    .blob { position: absolute; border-radius: 50%; background: radial-gradient(circle, rgba(255,255,255,.55) 0%, rgba(160,200,255,.18) 38%, rgba(255,255,255,0) 70%); }
+    .vbg { position: absolute; inset: 0; background: radial-gradient(130% 85% at 50% 8%, #2a2215 0%, #141210 42%, #09090a 72%, #050506 100%); }
+    .lines { position: absolute; inset: 0; opacity: .06;
+             background: repeating-linear-gradient(115deg, rgba(212,175,55,1) 0px, rgba(212,175,55,1) 1px, transparent 1px, transparent 46px); }
+    .blob { position: absolute; border-radius: 50%; background: radial-gradient(circle, rgba(212,175,55,.26) 0%, rgba(168,132,44,.10) 40%, rgba(0,0,0,0) 70%); }
+    .dust { position: absolute; border-radius: 50%; background: #f3d98b; box-shadow: 0 0 10px rgba(243,217,139,.9); }
+    .vig { position: absolute; inset: 0; background: radial-gradient(120% 75% at 50% 45%, rgba(0,0,0,0) 55%, rgba(0,0,0,.65) 100%); }
 
   </style>
-  <div id="root" data-composition-id="vo-bg" data-start="0" data-duration="146.1333" data-width="1080" data-height="1920">
+  <div id="root" data-composition-id="vo-bg" data-start="0" data-duration="143.1333" data-width="1080" data-height="1920">
     <div id="vbg" class="vbg"></div>
-    <div id="vb1" class="blob" style="left:-260px; top:-200px; width:900px; height:900px"></div>
-    <div id="vb2" class="blob" style="left:520px; top:900px; width:820px; height:820px; opacity:.55"></div>
-    <div id="vb3" class="blob" style="left:300px; top:300px; width:600px; height:600px; opacity:.35"></div>
+    <div class="lines"></div>
+    <div id="vb1" class="blob" style="left:-320px; top:-260px; width:1000px; height:1000px"></div>
+    <div id="vb2" class="blob" style="left:480px; top:1000px; width:900px; height:900px; opacity:.6"></div>
+    <div id="vb3" class="blob" style="left:260px; top:380px; width:640px; height:640px; opacity:.35"></div>
+    <div id="dust0" class="dust" style="left:543px; top:11px; width:6px; height:6px; opacity:0.26"></div>
+    <div id="dust1" class="dust" style="left:326px; top:1545px; width:4px; height:4px; opacity:0.66"></div>
+    <div id="dust2" class="dust" style="left:109px; top:1159px; width:3px; height:3px; opacity:0.55"></div>
+    <div id="dust3" class="dust" style="left:968px; top:768px; width:8px; height:8px; opacity:0.45"></div>
+    <div id="dust4" class="dust" style="left:751px; top:382px; width:7px; height:7px; opacity:0.35"></div>
+    <div id="dust5" class="dust" style="left:531px; top:1910px; width:5px; height:5px; opacity:0.25"></div>
+    <div id="dust6" class="dust" style="left:314px; top:1524px; width:4px; height:4px; opacity:0.65"></div>
+    <div id="dust7" class="dust" style="left:93px; top:1132px; width:3px; height:3px; opacity:0.55"></div>
+    <div id="dust8" class="dust" style="left:956px; top:746px; width:8px; height:8px; opacity:0.45"></div>
+    <div id="dust9" class="dust" style="left:739px; top:360px; width:7px; height:7px; opacity:0.35"></div>
+    <div id="dust10" class="dust" style="left:519px; top:1889px; width:5px; height:5px; opacity:0.74"></div>
+    <div id="dust11" class="dust" style="left:302px; top:1503px; width:4px; height:4px; opacity:0.64"></div>
+    <div id="dust12" class="dust" style="left:82px; top:1111px; width:3px; height:3px; opacity:0.54"></div>
+    <div id="dust13" class="dust" style="left:945px; top:725px; width:8px; height:8px; opacity:0.44"></div>
+    <div id="dust14" class="dust" style="left:724px; top:334px; width:7px; height:7px; opacity:0.34"></div>
+    <div id="dust15" class="dust" style="left:507px; top:1868px; width:5px; height:5px; opacity:0.74"></div>
+    <div id="dust16" class="dust" style="left:290px; top:1482px; width:4px; height:4px; opacity:0.64"></div>
+    <div id="dust17" class="dust" style="left:70px; top:1090px; width:3px; height:3px; opacity:0.54"></div>
+    <div id="dust18" class="dust" style="left:933px; top:704px; width:8px; height:8px; opacity:0.44"></div>
+    <div id="dust19" class="dust" style="left:712px; top:312px; width:6px; height:6px; opacity:0.33"></div>
+    <div id="dust20" class="dust" style="left:495px; top:1847px; width:5px; height:5px; opacity:0.73"></div>
+    <div id="dust21" class="dust" style="left:275px; top:1455px; width:4px; height:4px; opacity:0.63"></div>
+    <div id="dust22" class="dust" style="left:58px; top:1069px; width:3px; height:3px; opacity:0.53"></div>
+    <div id="dust23" class="dust" style="left:921px; top:683px; width:8px; height:8px; opacity:0.43"></div>
+    <div id="dust24" class="dust" style="left:700px; top:291px; width:6px; height:6px; opacity:0.33"></div>
+    <div id="dust25" class="dust" style="left:483px; top:1825px; width:5px; height:5px; opacity:0.73"></div>
+    <div id="dust26" class="dust" style="left:263px; top:1434px; width:4px; height:4px; opacity:0.63"></div>
+    <div id="dust27" class="dust" style="left:46px; top:1048px; width:3px; height:3px; opacity:0.53"></div>
+    <div id="dust28" class="dust" style="left:906px; top:656px; width:8px; height:8px; opacity:0.42"></div>
+    <div id="dust29" class="dust" style="left:689px; top:270px; width:6px; height:6px; opacity:0.32"></div>
+    <div id="dust30" class="dust" style="left:471px; top:1804px; width:5px; height:5px; opacity:0.72"></div>
+    <div id="dust31" class="dust" style="left:251px; top:1413px; width:4px; height:4px; opacity:0.62"></div>
+    <div id="dust32" class="dust" style="left:34px; top:1027px; width:3px; height:3px; opacity:0.52"></div>
+    <div id="dust33" class="dust" style="left:894px; top:635px; width:8px; height:8px; opacity:0.42"></div>
+    <div class="vig"></div>
   </div>
   <script>
     const tl = gsap.timeline({ paused: true });
@@ -84,12 +124,77 @@
     tl.to("#vb1", {x: 160, y: 120, duration: 9.00, ease: "sine.inOut"}, 126.00);
     tl.to("#vb2", {x: -180, y: -140, duration: 9.00, ease: "sine.inOut"}, 126.00);
     tl.to("#vb3", {x: 120, y: -160, scale: 1.2, duration: 9.00, ease: "sine.inOut"}, 126.00);
-    tl.to("#vb1", {x: -160, y: -120, duration: 9.00, ease: "sine.inOut"}, 135.00);
-    tl.to("#vb2", {x: 180, y: 140, duration: 9.00, ease: "sine.inOut"}, 135.00);
-    tl.to("#vb3", {x: -120, y: 160, scale: 0.9, duration: 9.00, ease: "sine.inOut"}, 135.00);
-    tl.to("#vb1", {x: 160, y: 120, duration: 2.13, ease: "sine.inOut"}, 144.00);
-    tl.to("#vb2", {x: -180, y: -140, duration: 2.13, ease: "sine.inOut"}, 144.00);
-    tl.to("#vb3", {x: 120, y: -160, scale: 1.2, duration: 2.13, ease: "sine.inOut"}, 144.00);
+    tl.to("#vb1", {x: -160, y: -120, duration: 8.13, ease: "sine.inOut"}, 135.00);
+    tl.to("#vb2", {x: 180, y: 140, duration: 8.13, ease: "sine.inOut"}, 135.00);
+    tl.to("#vb3", {x: -120, y: 160, scale: 0.9, duration: 8.13, ease: "sine.inOut"}, 135.00);
+    tl.fromTo("#dust0", {y: 0}, {y: -2097, duration: 143.1333, ease: "none"}, 0);
+    tl.to("#dust0", {opacity: 0.06, duration: 1.64, yoyo: true, repeat: 47, ease: "sine.inOut"}, 1.04);
+    tl.fromTo("#dust1", {y: 0}, {y: -1725, duration: 143.1333, ease: "none"}, 0);
+    tl.to("#dust1", {opacity: 0.16, duration: 3.23, yoyo: true, repeat: 47, ease: "sine.inOut"}, 0.64);
+    tl.fromTo("#dust2", {y: 0}, {y: -1345, duration: 143.1333, ease: "none"}, 0);
+    tl.to("#dust2", {opacity: 0.14, duration: 2.83, yoyo: true, repeat: 47, ease: "sine.inOut"}, 0.23);
+    tl.fromTo("#dust3", {y: 0}, {y: -2834, duration: 143.1333, ease: "none"}, 0);
+    tl.to("#dust3", {opacity: 0.11, duration: 2.42, yoyo: true, repeat: 47, ease: "sine.inOut"}, 1.83);
+    tl.fromTo("#dust4", {y: 0}, {y: -2462, duration: 143.1333, ease: "none"}, 0);
+    tl.to("#dust4", {opacity: 0.09, duration: 2.02, yoyo: true, repeat: 47, ease: "sine.inOut"}, 1.43);
+    tl.fromTo("#dust5", {y: 0}, {y: -2083, duration: 143.1333, ease: "none"}, 0);
+    tl.to("#dust5", {opacity: 0.06, duration: 1.61, yoyo: true, repeat: 47, ease: "sine.inOut"}, 1.02);
+    tl.fromTo("#dust6", {y: 0}, {y: -1703, duration: 143.1333, ease: "none"}, 0);
+    tl.to("#dust6", {opacity: 0.16, duration: 3.21, yoyo: true, repeat: 47, ease: "sine.inOut"}, 0.62);
+    tl.fromTo("#dust7", {y: 0}, {y: -1324, duration: 143.1333, ease: "none"}, 0);
+    tl.to("#dust7", {opacity: 0.14, duration: 2.80, yoyo: true, repeat: 47, ease: "sine.inOut"}, 0.21);
+    tl.fromTo("#dust8", {y: 0}, {y: -2813, duration: 143.1333, ease: "none"}, 0);
+    tl.to("#dust8", {opacity: 0.11, duration: 2.40, yoyo: true, repeat: 47, ease: "sine.inOut"}, 1.81);
+    tl.fromTo("#dust9", {y: 0}, {y: -2433, duration: 143.1333, ease: "none"}, 0);
+    tl.to("#dust9", {opacity: 0.09, duration: 1.99, yoyo: true, repeat: 47, ease: "sine.inOut"}, 1.40);
+    tl.fromTo("#dust10", {y: 0}, {y: -2061, duration: 143.1333, ease: "none"}, 0);
+    tl.to("#dust10", {opacity: 0.19, duration: 3.59, yoyo: true, repeat: 47, ease: "sine.inOut"}, 1.00);
+    tl.fromTo("#dust11", {y: 0}, {y: -1682, duration: 143.1333, ease: "none"}, 0);
+    tl.to("#dust11", {opacity: 0.16, duration: 3.19, yoyo: true, repeat: 47, ease: "sine.inOut"}, 0.60);
+    tl.fromTo("#dust12", {y: 0}, {y: -1303, duration: 143.1333, ease: "none"}, 0);
+    tl.to("#dust12", {opacity: 0.14, duration: 2.78, yoyo: true, repeat: 47, ease: "sine.inOut"}, 0.19);
+    tl.fromTo("#dust13", {y: 0}, {y: -2791, duration: 143.1333, ease: "none"}, 0);
+    tl.to("#dust13", {opacity: 0.11, duration: 2.38, yoyo: true, repeat: 47, ease: "sine.inOut"}, 1.79);
+    tl.fromTo("#dust14", {y: 0}, {y: -2412, duration: 143.1333, ease: "none"}, 0);
+    tl.to("#dust14", {opacity: 0.08, duration: 1.97, yoyo: true, repeat: 47, ease: "sine.inOut"}, 1.38);
+    tl.fromTo("#dust15", {y: 0}, {y: -2040, duration: 143.1333, ease: "none"}, 0);
+    tl.to("#dust15", {opacity: 0.18, duration: 3.57, yoyo: true, repeat: 47, ease: "sine.inOut"}, 0.98);
+    tl.fromTo("#dust16", {y: 0}, {y: -1660, duration: 143.1333, ease: "none"}, 0);
+    tl.to("#dust16", {opacity: 0.16, duration: 3.16, yoyo: true, repeat: 47, ease: "sine.inOut"}, 0.57);
+    tl.fromTo("#dust17", {y: 0}, {y: -1288, duration: 143.1333, ease: "none"}, 0);
+    tl.to("#dust17", {opacity: 0.13, duration: 2.76, yoyo: true, repeat: 47, ease: "sine.inOut"}, 0.17);
+    tl.fromTo("#dust18", {y: 0}, {y: -2770, duration: 143.1333, ease: "none"}, 0);
+    tl.to("#dust18", {opacity: 0.11, duration: 2.36, yoyo: true, repeat: 47, ease: "sine.inOut"}, 1.76);
+    tl.fromTo("#dust19", {y: 0}, {y: -2390, duration: 143.1333, ease: "none"}, 0);
+    tl.to("#dust19", {opacity: 0.08, duration: 1.95, yoyo: true, repeat: 47, ease: "sine.inOut"}, 1.36);
+    tl.fromTo("#dust20", {y: 0}, {y: -2018, duration: 143.1333, ease: "none"}, 0);
+    tl.to("#dust20", {opacity: 0.18, duration: 3.55, yoyo: true, repeat: 47, ease: "sine.inOut"}, 0.95);
+    tl.fromTo("#dust21", {y: 0}, {y: -1639, duration: 143.1333, ease: "none"}, 0);
+    tl.to("#dust21", {opacity: 0.16, duration: 3.14, yoyo: true, repeat: 47, ease: "sine.inOut"}, 0.55);
+    tl.fromTo("#dust22", {y: 0}, {y: -1267, duration: 143.1333, ease: "none"}, 0);
+    tl.to("#dust22", {opacity: 0.13, duration: 2.74, yoyo: true, repeat: 47, ease: "sine.inOut"}, 0.14);
+    tl.fromTo("#dust23", {y: 0}, {y: -2748, duration: 143.1333, ease: "none"}, 0);
+    tl.to("#dust23", {opacity: 0.11, duration: 2.33, yoyo: true, repeat: 47, ease: "sine.inOut"}, 1.74);
+    tl.fromTo("#dust24", {y: 0}, {y: -2369, duration: 143.1333, ease: "none"}, 0);
+    tl.to("#dust24", {opacity: 0.08, duration: 1.93, yoyo: true, repeat: 47, ease: "sine.inOut"}, 1.33);
+    tl.fromTo("#dust25", {y: 0}, {y: -1997, duration: 143.1333, ease: "none"}, 0);
+    tl.to("#dust25", {opacity: 0.18, duration: 3.53, yoyo: true, repeat: 47, ease: "sine.inOut"}, 0.93);
+    tl.fromTo("#dust26", {y: 0}, {y: -1617, duration: 143.1333, ease: "none"}, 0);
+    tl.to("#dust26", {opacity: 0.16, duration: 3.12, yoyo: true, repeat: 47, ease: "sine.inOut"}, 0.52);
+    tl.fromTo("#dust27", {y: 0}, {y: -1245, duration: 143.1333, ease: "none"}, 0);
+    tl.to("#dust27", {opacity: 0.13, duration: 2.72, yoyo: true, repeat: 47, ease: "sine.inOut"}, 0.12);
+    tl.fromTo("#dust28", {y: 0}, {y: -2727, duration: 143.1333, ease: "none"}, 0);
+    tl.to("#dust28", {opacity: 0.11, duration: 2.31, yoyo: true, repeat: 47, ease: "sine.inOut"}, 1.71);
+    tl.fromTo("#dust29", {y: 0}, {y: -2355, duration: 143.1333, ease: "none"}, 0);
+    tl.to("#dust29", {opacity: 0.08, duration: 1.91, yoyo: true, repeat: 47, ease: "sine.inOut"}, 1.31);
+    tl.fromTo("#dust30", {y: 0}, {y: -1968, duration: 143.1333, ease: "none"}, 0);
+    tl.to("#dust30", {opacity: 0.18, duration: 3.50, yoyo: true, repeat: 47, ease: "sine.inOut"}, 0.90);
+    tl.fromTo("#dust31", {y: 0}, {y: -1596, duration: 143.1333, ease: "none"}, 0);
+    tl.to("#dust31", {opacity: 0.16, duration: 3.10, yoyo: true, repeat: 47, ease: "sine.inOut"}, 0.50);
+    tl.fromTo("#dust32", {y: 0}, {y: -1224, duration: 143.1333, ease: "none"}, 0);
+    tl.to("#dust32", {opacity: 0.13, duration: 2.69, yoyo: true, repeat: 47, ease: "sine.inOut"}, 0.10);
+    tl.fromTo("#dust33", {y: 0}, {y: -2705, duration: 143.1333, ease: "none"}, 0);
+    tl.to("#dust33", {opacity: 0.10, duration: 2.29, yoyo: true, repeat: 47, ease: "sine.inOut"}, 1.69);
     window.__timelines["vo-bg"] = tl;
   </script>
 </template>

@@ -5,13 +5,13 @@
       @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-400.woff2") format("woff2"); font-weight: 400; }
       @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-700.woff2") format("woff2"); font-weight: 700; }
       :root {
-        --ink: #0a1240;
-        --paper: #ffffff;
-        --gold: #ffffff;
-        --gold-deep: #1645f0;
-        --gold-hi: #4a86ff;
-        --btn-ink: #ffffff;
-        --ember: #1645f0;
+        --ink: #0b0b0d;
+        --paper: #f6efe0;
+        --gold: #e2bf5a;
+        --gold-deep: #a8842c;
+        --gold-hi: #f3d98b;
+        --btn-ink: #141108;
+        --ember: #a8842c;
         --serif: "Poppins", Arial, sans-serif;
         --sans: "Inter", Arial, sans-serif;
         --em-style: normal;
@@ -19,7 +19,7 @@
         --title-size: 104px;
         --cta-size: 104px;
         --slam-size: 170px;
-        --hook-scrim: .35;
+        --hook-scrim: .5;
         --btn-size: 38px;
         --vol-w: 205px;
         --row-shift: 80px;
@@ -30,50 +30,53 @@
     .a { opacity: 0; }
     .row { display: flex; justify-content: center; align-items: center; gap: 22px; }
     .col { display: flex; flex-direction: column; align-items: center; gap: 22px; }
-    .pill { display: inline-block; padding: 12px 28px; border-radius: 999px; background: #fff; color: #1645f0;
+    .pill { display: inline-block; padding: 12px 28px; border-radius: 999px; background: linear-gradient(135deg, #f3d98b 0%, #d4af37 45%, #a8842c 100%); color: #141108;
             font: 800 30px/1 "Poppins", Arial, sans-serif; letter-spacing: .12em; text-transform: uppercase;
-            box-shadow: 0 12px 30px rgba(4,20,110,.30); white-space: nowrap; }
+            box-shadow: 0 12px 30px rgba(0,0,0,.30); white-space: nowrap; }
     .big { font: 800 92px/1.0 "Poppins", Arial, sans-serif; color: #fff; text-transform: uppercase; text-align: center;
-           letter-spacing: -.01em; text-shadow: 0 10px 40px rgba(4,20,110,.35); }
-    .big .bx { display: inline-block; background: #fff; color: #1645f0; border-radius: 16px; padding: 0 16px 4px; }
-    .card { background: rgba(255,255,255,.95); border-radius: 34px; box-shadow: 0 30px 80px rgba(4,20,110,.38);
-            color: #16213e; font: 600 32px/1.25 "Inter", Arial, sans-serif; }
+           letter-spacing: -.01em; text-shadow: 0 10px 40px rgba(0,0,0,.35); }
+    .big .bx { display: inline-block; background: linear-gradient(135deg, #f3d98b 0%, #d4af37 45%, #a8842c 100%); color: #141108; border-radius: 16px; padding: 0 16px 4px; }
+    .card { background: linear-gradient(160deg, #202024 0%, #141417 100%); border: 1.5px solid rgba(212,175,55,.38); border-radius: 34px; box-shadow: 0 30px 80px rgba(0,0,0,.38);
+            color: #f3ead7; font: 600 32px/1.25 "Inter", Arial, sans-serif; }
     .glass { background: rgba(255,255,255,.14); border: 2px solid rgba(255,255,255,.38); border-radius: 28px;
-             box-shadow: 0 20px 60px rgba(4,20,110,.25); }
+             box-shadow: 0 20px 60px rgba(0,0,0,.25); }
     .chip { display: inline-flex; align-items: center; gap: 14px; padding: 16px 28px; border-radius: 999px;
-            background: rgba(255,255,255,.16); border: 2px solid rgba(255,255,255,.45); color: #fff;
-            font: 700 36px/1 "Poppins", Arial, sans-serif; white-space: nowrap; box-shadow: 0 14px 36px rgba(4,20,110,.25); }
-    .chip.on { background: #fff; color: #1645f0; border-color: #fff; }
-    .chip.bad { background: #ff4d5e; border-color: #ff8a95; color: #fff; }
+            background: rgba(255,255,255,.16); border: 2px solid rgba(212,175,55,.5); color: #f3ead7;
+            font: 700 36px/1 "Poppins", Arial, sans-serif; white-space: nowrap; box-shadow: 0 14px 36px rgba(0,0,0,.25); }
+    .chip.on { background: linear-gradient(135deg, #f3d98b 0%, #d4af37 45%, #a8842c 100%); color: #141108; border-color: #fff; }
+    .chip.bad { background: #8e1f2a; border-color: #d04a57; color: #fff; }
     .chip svg { width: 38px; height: 38px; flex: none; }
     .lbl { font: 800 34px/1 "Poppins", Arial, sans-serif; color: #fff; letter-spacing: .08em; text-transform: uppercase;
-           text-align: center; text-shadow: 0 6px 20px rgba(4,20,110,.35); }
+           text-align: center; text-shadow: 0 6px 20px rgba(0,0,0,.35); }
     .icon { width: 230px; height: 230px; border-radius: 52px; overflow: hidden; background: #fff;
-            box-shadow: 0 30px 70px rgba(4,20,110,.45), 0 0 0 4px rgba(255,255,255,.5); }
+            box-shadow: 0 30px 70px rgba(0,0,0,.45), 0 0 0 4px rgba(255,255,255,.5); }
     .icon img { width: 100%; height: 100%; object-fit: cover; display: block; }
-    .shot { border-radius: 26px; overflow: hidden; border: 5px solid rgba(255,255,255,.9); box-shadow: 0 30px 80px rgba(4,20,110,.45); background: #000; }
+    .shot { border-radius: 26px; overflow: hidden; border: 5px solid rgba(255,255,255,.9); box-shadow: 0 30px 80px rgba(0,0,0,.45); background: #000; }
     .shot img { width: 100%; height: 100%; object-fit: cover; display: block; }
     .num { display: inline-flex; align-items: center; justify-content: center; width: 120px; height: 120px; border-radius: 30px;
-           background: #fff; color: #1645f0; font: 800 84px/1 "Poppins", Arial, sans-serif; box-shadow: 0 20px 50px rgba(4,20,110,.35); }
+           background: linear-gradient(135deg, #f3d98b 0%, #d4af37 45%, #a8842c 100%); color: #141108; font: 800 84px/1 "Poppins", Arial, sans-serif; box-shadow: 0 20px 50px rgba(0,0,0,.35); }
 
     .opt { display: flex; align-items: center; gap: 24px; width: 100%; padding: 32px 34px; font: 700 42px/1.1 "Poppins", Arial, sans-serif; }
-    .opt.on { border: 4px solid #fff; background: #fff; color: #1645f0; box-shadow: 0 0 0 8px rgba(255,255,255,.3), 0 30px 80px rgba(4,20,110,.4); }
-    .rb { width: 56px; height: 56px; flex: none; border-radius: 50%; border: 4px solid #b6c0dc; padding: 6px; }
-    .rb.on { border: none; background: #1645f0; color: #fff; padding: 10px; }
+    .opt.on { border: 4px solid #fff; background: linear-gradient(135deg, #f3d98b 0%, #d4af37 45%, #a8842c 100%); color: #141108; box-shadow: 0 0 0 8px rgba(255,255,255,.3), 0 30px 80px rgba(0,0,0,.4); }
+    .rb { width: 56px; height: 56px; flex: none; border-radius: 50%; border: 4px solid #5b574d; padding: 6px; }
+    .rb.on { border: none; background: linear-gradient(135deg, #f3d98b 0%, #d4af37 45%, #a8842c 100%); color: #141108; padding: 10px; }
     .cbox { position: absolute; left: 40px; right: 40px; top: 160px; padding: 30px; }
-    .ch2 { display: flex; align-items: center; gap: 14px; font: 800 40px/1 "Poppins", Arial, sans-serif; color: #16213e; }
-    .ch2 svg { width: 46px; height: 46px; color: #1645f0; }
-    .cbox .in { margin-top: 22px; height: 74px; padding: 0 22px; border-radius: 20px; background: #f2f4fa; display: flex; align-items: center; overflow: hidden; }
-    .type2 { white-space: nowrap; overflow: hidden; font: 600 34px/1 "Inter", Arial, sans-serif; color: #16213e; border-right: 3px solid #1645f0; }
+    .ch2 { display: flex; align-items: center; gap: 14px; font: 800 40px/1 "Poppins", Arial, sans-serif; color: #f3ead7; }
+    .ch2 svg { width: 46px; height: 46px; color: #d4af37; }
+    .cbox .in { margin-top: 22px; height: 74px; padding: 0 22px; border-radius: 20px; background: #222227; display: flex; align-items: center; overflow: hidden; }
+    .type2 { white-space: nowrap; overflow: hidden; font: 600 34px/1 "Inter", Arial, sans-serif; color: #f3ead7; border-right: 3px solid #d4af37; }
     .fol { position: absolute; left: 50%; top: 200px; margin-left: -230px; width: 460px; display: flex; align-items: center; justify-content: center; gap: 20px;
-           padding: 34px 0; border-radius: 999px; background: #fff; color: #1645f0; font: 800 72px/1 "Poppins", Arial, sans-serif; text-transform: uppercase;
-           box-shadow: 0 0 0 10px rgba(255,255,255,.3), 0 30px 80px rgba(4,20,110,.45); }
+           padding: 34px 0; border-radius: 999px; background: linear-gradient(135deg, #f3d98b 0%, #d4af37 45%, #a8842c 100%); color: #141108; font: 800 72px/1 "Poppins", Arial, sans-serif; text-transform: uppercase;
+           box-shadow: 0 0 0 10px rgba(255,255,255,.3), 0 30px 80px rgba(0,0,0,.45); }
     .fol svg { width: 80px; height: 80px; }
-    .endb { position: absolute; left: 0; right: 0; top: 120px; display: flex; flex-direction: column; align-items: center; gap: 30px; }
+    .endb { position: absolute; left: 84px; width: 600px; top: -60px; height: 668px; overflow: hidden; }
+    .endb img { width: 600px; display: block; }
+    .shine { position: absolute; top: -100px; left: 150px; width: 160px; height: 900px; transform: rotate(18deg);
+             background: linear-gradient(90deg, rgba(255,240,200,0), rgba(255,240,200,.22), rgba(255,240,200,0)); mix-blend-mode: screen; }
     .ebm { width: 220px; height: 220px; border-radius: 60px; background: #fff; display: flex; align-items: center; justify-content: center;
-           box-shadow: 0 30px 80px rgba(4,20,110,.5); }
+           box-shadow: 0 30px 80px rgba(0,0,0,.5); }
     .ebm svg { width: 150px; height: 150px; fill: #1645f0; }
-    .ebt { font: 700 64px/1 "Poppins", Arial, sans-serif; color: #fff; letter-spacing: .16em; text-shadow: 0 8px 30px rgba(4,20,110,.4); }
+    .ebt { font: 700 64px/1 "Poppins", Arial, sans-serif; color: #fff; letter-spacing: .16em; text-shadow: 0 8px 30px rgba(0,0,0,.4); }
     .ebt b { font-weight: 800; }
 
   </style>
@@ -91,11 +94,12 @@
       </div>
       <div id="ct-follow" class="fol a"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="8" r="4"/><path d="M2 21c0-4.4 3.6-7 8-7 1.5 0 2.9.3 4 .9M19 14v6M16 17h6"/></svg><span>Follow</span></div>
       <div id="ct-tips" class="lbl a" style="position:absolute; left:0; right:0; top:520px">Tips video editing</div>
-      <div id="ct-brand" class="endb a"><div class="ebm"><svg viewBox="0 0 24 24" fill="#fff"><path d="M9 7.5v9l7.5-4.5z"/></svg></div><div class="ebt">SYAFIQ <b>STUDIO</b></div></div>
+      <div id="ct-brand" class="endb a"><img id="ct-logo" src="assets/images/logo-full.png" alt="Syafiq Studio"><div id="ct-shine" class="shine"></div></div>
     </div>
   </div>
   <script>
     const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#b-cta-st", {opacity: 0, scale: 1.05, filter: "blur(12px)"}, {opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.42, ease: "expo.out"}, 0);
     tl.fromTo("#ct-q", {opacity: 0, scale: 1.3, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.5, ease: "back.out(1.7)"}, 0.0);
     tl.to("#ct-q", {y: -30, scale: 0.7, opacity: 0, duration: 0.35, ease: "power3.in"}, 1.2333);
     tl.fromTo("#ct-o0", {opacity: 0, y: 40, filter: "blur(8px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.45, ease: "expo.out"}, 2.0333);
@@ -108,7 +112,7 @@
     tl.fromTo("#ct-tips", {opacity: 0, y: 30, filter: "blur(8px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.45, ease: "expo.out"}, 9.8);
     tl.to("#ct-follow, #ct-tips", {y: -80, opacity: 0, duration: 0.35, ease: "power2.in"}, 12.6);
     tl.fromTo("#ct-brand", {opacity: 0, scale: 0.4, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.7, ease: "back.out(1.7)"}, 12.8333);
-    tl.fromTo("#ct-brand .ebm", {rotation: -90}, {rotation: 0, duration: 0.9, ease: "expo.out"}, 12.8333);
+    tl.fromTo("#ct-shine", {x: -700}, {x: 700, duration: 1.1, ease: "power2.inOut"}, 13.2333);
     tl.to("#ct-follow", {scale: 1.08, duration: 0.3, yoyo: true, repeat: 7, ease: "sine.inOut"}, 8.3);
     tl.to("#b-cta-st", {opacity: 0, y: -24, filter: "blur(8px)", duration: 0.22, ease: "power2.in"}, 15.6333);
     window.__timelines["b-cta"] = tl;

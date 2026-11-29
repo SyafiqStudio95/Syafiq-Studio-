@@ -560,6 +560,9 @@ index = f"""<!doctype html>
       #vo-bg {{ z-index: 8; }}
       #vo-caps {{ z-index: 21; }}
       #brand {{ z-index: 22; }}
+      #vo-fx {{ z-index: 19; }}
+      #hookfx {{ z-index: 18; }}
+      #lower3 {{ z-index: 21; }}
     </style>
   </head>
   <body>
