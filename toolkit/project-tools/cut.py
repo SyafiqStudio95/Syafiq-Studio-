@@ -37,7 +37,7 @@ for r, (src, segs) in enumerate(runs):
     for k, s in enumerate(segs):
         a, b = fr(s["in"]), fr(s["out"])
         d = b - a
-        parts.append(f"[0:v]trim=start={a}:end={b},setpts=PTS-STARTPTS[v{k}]")
+        parts.append(f"[0:v]trim=start_frame={round(a * FPS)}:end_frame={round(b * FPS)},setpts=PTS-STARTPTS[v{k}]")  # frame-exact: no drift across many cuts
         parts.append(f"[0:a]atrim=start={a}:end={b},asetpts=PTS-STARTPTS,"
                      f"afade=t=in:d=0.012,afade=t=out:st={max(0, d - 0.015):.3f}:d=0.015[a{k}]")
         labels += f"[v{k}][a{k}]"
