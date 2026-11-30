@@ -2,116 +2,112 @@
 <html lang="ms">
 <head>
 <meta charset="utf-8">
-<title>Poster Kem Cuti Sekolah Hafiz To Be 2027</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&family=Poppins:wght@500;600;700;800&display=swap">
+<title>Poster Kem Hafiz To Be 2027</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800;900&display=swap">
 <style>
-  /* TikTok 1080x1920. Palette from the MUST 2027 intake poster: navy, MUST green, gold, red accent */
-  :root { --navy:#1b2f6e; --navy-d:#101d48; --green:#3a9b44; --green-l:#8bc34a; --gold:#f7c21c; --red:#d7262e; --ink:#0f1a3d; --paper:#ffffff; }
+  /* 1080x1920 TikTok. Follows the MUST "Kemasukan Pelajar Sesi 2027" poster: white ground, navy titles,
+     green/navy brush strokes, gold-bordered rounded boxes, navy contact band, gold footer rule. */
+  :root { --navy:#1f3366; --navy-d:#172852; --green:#3d9a47; --gold:#f2b51d; --red:#e0262b; --ink:#1f3366; }
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  html, body { width: 1080px; height: 1920px; overflow: hidden; background: var(--paper); }
+  html, body { width: 1080px; height: 1920px; overflow: hidden; background: #fff; }
   body { font-family: "Poppins", Arial, sans-serif; color: var(--ink); position: relative; }
 
-  /* brush-like background shapes */
-  .swoosh { position: absolute; border-radius: 50% 40% 55% 45% / 60% 45% 55% 40%; }
-  .sw1 { width: 700px; height: 400px; background: var(--green); opacity: .95; right: -360px; top: -200px; transform: rotate(-12deg); }
-  .sw2 { width: 480px; height: 280px; background: var(--navy); right: -260px; top: -90px; transform: rotate(18deg); }
-  .sw3 { width: 900px; height: 520px; background: var(--green-l); opacity: .16; left: -380px; top: 520px; transform: rotate(-8deg); }
-  .mosque { position: absolute; left: 0; right: 0; top: 0; height: 1920px;
-    background: radial-gradient(circle at 15% 22%, rgba(27,47,110,.05) 0 160px, transparent 161px),
-                radial-gradient(circle at 88% 58%, rgba(58,155,68,.06) 0 220px, transparent 221px); }
+  .brush-tr { position: absolute; right: 0; top: 0; width: 300px; -webkit-mask-image: radial-gradient(ellipse 100% 100% at 100% 0%, #000 58%, transparent 92%); mask-image: radial-gradient(ellipse 100% 100% at 100% 0%, #000 58%, transparent 92%); }
+  .logo { position: absolute; left: 40px; top: 46px; width: 200px; }
 
-  header { position: absolute; left: 60px; top: 60px; right: 330px; display: flex; gap: 22px; align-items: center; }
-  header img { width: 150px; height: 150px; flex: none; }
-  .brand .k { font: 800 21px/1.25 "Montserrat"; letter-spacing: .06em; color: var(--green); text-transform: uppercase; }
-  .brand .n { font: 900 28px/1.12 "Montserrat"; color: var(--navy); text-transform: uppercase; margin-top: 6px; }
+  .head { position: absolute; left: 0; right: 0; top: 70px; text-align: center; padding-left: 170px; padding-right: 150px; }
+  .head .k { font: 800 27px/1.2 "Poppins"; letter-spacing: .02em; color: var(--navy); }
+  .t1 { position: absolute; left: 0; right: 0; top: 218px; text-align: center; font: 900 118px/1 "Poppins"; color: var(--navy); letter-spacing: -.01em; }
+  .t2 { position: absolute; left: 0; right: 0; top: 342px; text-align: center; font: 900 118px/1 "Poppins"; color: var(--green); }
+  .t2 span { color: var(--green); }
+  .rule { position: absolute; left: 60px; right: 60px; top: 476px; display: flex; align-items: center; gap: 18px; justify-content: center;
+          font: 800 28px/1 "Poppins"; color: var(--navy); white-space: nowrap; }
+  .rule::before, .rule::after { content: ""; height: 4px; flex: 1; background: var(--gold); border-radius: 2px; }
 
-  .title { position: absolute; left: 60px; right: 60px; top: 260px; }
-  .title .t1 { font: 900 128px/0.95 "Montserrat"; color: var(--navy); letter-spacing: -.01em; text-transform: uppercase; }
-  .title .t1 span { color: var(--green); }
-  .ribbon { display: inline-block; margin-top: 22px; transform: rotate(-2.5deg); background: var(--gold); color: var(--navy-d);
-    font: 900 74px/1 "Montserrat"; padding: 18px 38px 20px; border-radius: 14px; box-shadow: 10px 10px 0 var(--navy); letter-spacing: .01em; }
+  .boys { position: absolute; left: 0; top: 520px; width: 1080px; }
 
-  .hero { position: absolute; left: 60px; right: 60px; top: 740px; height: 470px; border-radius: 40px; overflow: hidden;
-    box-shadow: 0 24px 50px rgba(16,29,72,.28); border: 8px solid #fff; }
-  .hero img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
-  .hero .tag { position: absolute; left: 24px; top: 24px; background: var(--red); color: #fff; font: 800 26px/1 "Montserrat";
-    padding: 12px 20px; border-radius: 999px; letter-spacing: .04em; text-transform: uppercase; }
-  .inset { position: absolute; width: 300px; height: 225px; border-radius: 26px; overflow: hidden; border: 7px solid #fff;
-    box-shadow: 0 16px 34px rgba(16,29,72,.3); }
-  .inset img { width: 100%; height: 100%; object-fit: cover; }
-  .in1 { left: 40px; top: 1110px; transform: rotate(-4deg); }
-  .in2 { left: 360px; top: 1125px; transform: rotate(3deg); }
+  .date { position: absolute; left: 50px; right: 50px; top: 950px; height: 132px; background: var(--navy);
+          border-radius: 18px 60px 18px 60px; display: flex; align-items: center; justify-content: center; gap: 26px; color: #fff;
+          box-shadow: 0 14px 30px rgba(23,40,82,.25); }
+  .date .d { font: 900 64px/1 "Poppins"; color: var(--gold); letter-spacing: .01em; }
+  .date .sep { width: 4px; height: 70px; background: rgba(255,255,255,.35); border-radius: 2px; }
+  .date .hm { font: 800 34px/1.05 "Poppins"; text-align: left; }
+  .date .hm small { display: block; font: 600 24px/1.2 "Poppins"; color: #cfe8d2; }
 
-  .date { position: absolute; right: 60px; top: 1130px; width: 360px; background: var(--navy); color: #fff; border-radius: 30px;
-    padding: 24px 26px 26px; text-align: center; box-shadow: 0 18px 40px rgba(16,29,72,.35); }
-  .date .d { font: 900 92px/0.95 "Montserrat"; color: var(--gold); }
-  .date .m { font: 900 40px/1 "Montserrat"; letter-spacing: .04em; margin-top: 6px; }
-  .date .y { font: 700 26px/1 "Montserrat"; opacity: .85; margin-top: 6px; }
-  .date .hm { display: inline-block; margin-top: 14px; background: var(--green); font: 800 24px/1 "Montserrat"; padding: 11px 18px; border-radius: 999px; }
+  .box { position: absolute; top: 1112px; height: 448px; border: 4px solid var(--gold); border-radius: 30px; background: #fff; overflow: hidden; }
+  .b1 { left: 40px; width: 486px; padding: 0 26px; }
+  .b2 { right: 40px; width: 486px; padding: 0 26px; }
+  .ii { flex: none; width: 52px; height: 52px; }
+  .ribbon.green { background: var(--green); }
+  .ribbon { margin: 26px -10px 18px; background: var(--navy); color: #fff; font: 800 31px/1 "Poppins"; text-align: center; padding: 16px 0 17px;
+            clip-path: polygon(2% 10%, 98% 0, 100% 50%, 97% 100%, 1% 92%, 0 45%); letter-spacing: .01em; }
+  .item { display: flex; gap: 14px; align-items: flex-start; padding: 10px 0 12px; border-bottom: 3px solid #f4dfa6; }
+  .item:last-child { border-bottom: 0; }
+  .ic { flex: none; width: 52px; height: 52px; border-radius: 50%; background: var(--navy); color: #fff; display: grid; place-items: center;
+        font: 800 24px/1 "Poppins"; }
+  .it { font: 700 25px/1.22 "Poppins"; color: var(--navy); }
+  .it b { color: var(--red); font-weight: 800; }
 
-  .chips { position: absolute; left: 60px; right: 60px; top: 1400px; display: flex; flex-wrap: wrap; gap: 14px; }
-  .chip { font: 700 28px/1 "Poppins"; color: var(--navy-d); background: #eef4ea; border: 3px solid var(--green); border-radius: 999px; padding: 14px 22px; display: inline-flex; align-items: center; gap: 10px; }
-  .chip b { color: var(--green); font-weight: 800; }
-  .chip.hl { background: var(--gold); border-color: var(--gold); }
-
-  .cta { position: absolute; left: 0; right: 0; top: 1545px; height: 375px; background: var(--navy); color: #fff;
-    clip-path: polygon(0 40px, 100% 0, 100% 100%, 0 100%); padding: 74px 60px 0; display: flex; gap: 34px; }
-  .qr { flex: none; width: 236px; height: 236px; background: #fff; border-radius: 22px; padding: 14px; position: relative; }
-  .qr img { width: 100%; height: 100%; }
-  .cta .txt { min-width: 0; }
-  .cta .go { font: 900 54px/1 "Montserrat"; color: var(--gold); }
-  .cta .scan { font: 600 24px/1.3 "Poppins"; opacity: .9; margin-top: 8px; }
-  .cta .wa { margin-top: 14px; font: 800 38px/1.18 "Montserrat"; letter-spacing: .01em; }
-  .cta .wa small { display: block; font: 600 22px/1.2 "Poppins"; opacity: .85; letter-spacing: 0; }
-  .cta .web { margin-top: 10px; font: 700 26px/1.2 "Poppins"; color: var(--green-l); }
-  .foot { position: absolute; left: 0; right: 0; bottom: 18px; text-align: center; font: 800 20px/1 "Montserrat"; letter-spacing: .3em; color: rgba(255,255,255,.75); }
+  .band { position: absolute; left: 0; right: 0; top: 1588px; height: 332px; background: var(--navy);
+          clip-path: polygon(0 18px, 30% 0, 62% 14px, 100% 0, 100% 100%, 0 100%); color: #fff; }
+  .band .cols { position: absolute; left: 40px; right: 40px; top: 46px; display: grid; grid-template-columns: 1fr 210px 1fr; gap: 26px; align-items: center; text-align: center; }
+  .band h3 { font: 800 30px/1.1 "Poppins"; }
+  .band p { font: 600 22px/1.3 "Poppins"; opacity: .92; margin-top: 6px; }
+  .band .ph { font: 800 40px/1.15 "Poppins"; color: var(--gold); margin-top: 10px; letter-spacing: .01em; }
+  .band .go { font: 900 40px/1.05 "Poppins"; }
+  .band .url { font: 700 22px/1.3 "Poppins"; color: var(--gold); margin-top: 10px; }
+  .qr { width: 210px; height: 210px; background: #fff; border-radius: 14px; padding: 10px; }
+  .qr img { width: 100%; height: 100%; display: block; }
+  .foot { position: absolute; left: 60px; right: 60px; bottom: 22px; display: flex; align-items: center; gap: 18px;
+          font: 800 23px/1 "Poppins"; letter-spacing: .14em; color: #fff; white-space: nowrap; }
+  .foot::before, .foot::after { content: ""; height: 3px; flex: 1; background: var(--gold); }
 </style>
 </head>
 <body>
-  <div class="mosque"></div>
-  <div class="swoosh sw3"></div>
-  <div class="swoosh sw1"></div>
-  <div class="swoosh sw2"></div>
+  <img class="brush-tr" src="assets/ref_brush_tr.jpg" alt="">
+  <img class="logo" src="assets/logo.png" alt="Logo MUST">
 
-  <header>
-    <img src="assets/logo.png" alt="Logo MUST">
-    <div class="brand">
-      <div class="k">Sistem Menghafaz Al-Quran<br>Resam Turki (SMART)</div>
-      <div class="n">Madrasah Uthmaniyah<br>Smart Tahfiz (MUST)</div>
-    </div>
-  </header>
+  <div class="head"><div class="k">SISTEM MENGHAFAZ<br>AL-QURAN RESAM TURKI</div></div>
+  <div class="t1">KEM CUTI</div>
+  <div class="t2">SEKOLAH</div>
+  <div class="rule">HAFIZ TO BE 2027</div>
 
-  <div class="title">
-    <div class="t1">Kem Cuti<br><span>Sekolah</span></div>
-    <div class="ribbon">HAFIZ TO BE 2027</div>
-  </div>
-
-  <div class="hero">
-    <img src="assets/hero.jpg" alt="">
-    <div class="tag">Sistem Hafazan Ottoman</div>
-  </div>
-  <div class="inset in1"><img src="assets/boys.jpg" alt=""></div>
-  <div class="inset in2"><img src="assets/girls.jpg" alt=""></div>
+  <img class="boys" src="assets/ref_boys.jpg" alt="">
 
   <div class="date">
-    <div class="d">16–18</div>
-    <div class="m">DISEMBER</div>
-    <div class="y">2026</div>
-    <div class="hm">3 HARI 2 MALAM</div>
+    <div class="d">16–18 DISEMBER 2026</div>
+    <div class="sep"></div>
+    <div class="hm">3 HARI<br>2 MALAM</div>
   </div>
 
-  <div class="chips">
-    <div class="chip hl">Temuduga Kemasukan Sesi 2027</div>
-    <div class="chip"><b>Lelaki &amp; Perempuan</b> · 12–14 Tahun</div>
+  <div class="box b1">
+    <div class="ribbon">MAKLUMAT KEM</div>
+    <div class="item"><div class="ic">1</div><div class="it">Temuduga Kemasukan<br><b>Pelajar Sesi 2027</b></div></div>
+    <div class="item"><div class="ic">2</div><div class="it">Kenali Sistem<br>Hafazan Ottoman</div></div>
+    <div class="item"><div class="ic">3</div><div class="it">Lelaki &amp; Perempuan<br>12–14 Tahun</div></div>
+    <div class="item"><div class="ic">4</div><div class="it">Madrasah Uthmaniyah<br>Smart Tahfiz (MUST)</div></div>
+  </div>
+  <div class="box b2">
+    <div class="ribbon green">KEISTIMEWAAN MUST</div>
+    <div class="item"><img class="ii" src="assets/icon1.png" alt=""><div class="it">Huffaz Cemerlang<br>&amp; Berkualiti</div></div>
+    <div class="item"><img class="ii" src="assets/icon2.png" alt=""><div class="it">Guru Berpengalaman<br>&amp; Berdedikasi</div></div>
+    <div class="item"><img class="ii" src="assets/icon3.png" alt=""><div class="it">Pembentukan Sahsiah<br>&amp; Kepimpinan</div></div>
+    <div class="item"><img class="ii" src="assets/icon4.png" alt=""><div class="it">Peluang Melanjutkan<br>Pelajaran ke Turki</div></div>
   </div>
 
-  <div class="cta">
-    <div class="qr"><img src="assets/qr.png" alt="Kod QR pendaftaran"></div>
-    <div class="txt">
-      <div class="go">DAFTAR SEKARANG!</div>
-      <div class="scan">Imbas kod QR atau WhatsApp kami</div>
-      <div class="wa">03-8912 5461<br>011-2069 3250</div>
-      <div class="web">must4u.com.my/pendaftaran</div>
+  <div class="band">
+    <div class="cols">
+      <div>
+        <h3>PERTANYAAN &amp; MAKLUMAT</h3>
+        <p>Hubungi kami di WhatsApp</p>
+        <div class="ph">03-8912 5461<br>011-2069 3250</div>
+      </div>
+      <div class="qr"><img src="assets/qr.png" alt="Kod QR pendaftaran"></div>
+      <div>
+        <div class="go">DAFTAR<br>SEKARANG!</div>
+        <p>Imbas QR Code atau layari</p>
+        <div class="url">must4u.com.my/<br>pendaftaran</div>
+      </div>
     </div>
     <div class="foot">BERSAMA MEMBINA GENERASI QURANI</div>
   </div>

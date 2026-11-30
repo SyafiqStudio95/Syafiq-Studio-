@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<title>Poster Kem Cuti Sekolah Hafiz To Be 2027</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&family=Poppins:wght@500;600;700;800&display=swap">
+<style>
+  /* TikTok 1080x1920. Palette from the MUST 2027 intake poster: navy, MUST green, gold, red accent */
+  :root { --navy:#1b2f6e; --navy-d:#101d48; --green:#3a9b44; --green-l:#8bc34a; --gold:#f7c21c; --red:#d7262e; --ink:#0f1a3d; --paper:#ffffff; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1080px; height: 1920px; overflow: hidden; background: var(--paper); }
+  body { font-family: "Poppins", Arial, sans-serif; color: var(--ink); position: relative; }
+
+  /* brush-like background shapes */
+  .swoosh { position: absolute; border-radius: 50% 40% 55% 45% / 60% 45% 55% 40%; }
+  .sw1 { width: 700px; height: 400px; background: var(--green); opacity: .95; right: -360px; top: -200px; transform: rotate(-12deg); }
+  .sw2 { width: 480px; height: 280px; background: var(--navy); right: -260px; top: -90px; transform: rotate(18deg); }
+  .sw3 { width: 900px; height: 520px; background: var(--green-l); opacity: .16; left: -380px; top: 520px; transform: rotate(-8deg); }
+  .mosque { position: absolute; left: 0; right: 0; top: 0; height: 1920px;
+    background: radial-gradient(circle at 15% 22%, rgba(27,47,110,.05) 0 160px, transparent 161px),
+                radial-gradient(circle at 88% 58%, rgba(58,155,68,.06) 0 220px, transparent 221px); }
+
+  header { position: absolute; left: 60px; top: 60px; right: 330px; display: flex; gap: 22px; align-items: center; }
+  header img { width: 150px; height: 150px; flex: none; }
+  .brand .k { font: 800 21px/1.25 "Montserrat"; letter-spacing: .06em; color: var(--green); text-transform: uppercase; }
+  .brand .n { font: 900 28px/1.12 "Montserrat"; color: var(--navy); text-transform: uppercase; margin-top: 6px; }
+
+  .title { position: absolute; left: 60px; right: 60px; top: 260px; }
+  .title .t1 { font: 900 128px/0.95 "Montserrat"; color: var(--navy); letter-spacing: -.01em; text-transform: uppercase; }
+  .title .t1 span { color: var(--green); }
+  .ribbon { display: inline-block; margin-top: 22px; transform: rotate(-2.5deg); background: var(--gold); color: var(--navy-d);
+    font: 900 74px/1 "Montserrat"; padding: 18px 38px 20px; border-radius: 14px; box-shadow: 10px 10px 0 var(--navy); letter-spacing: .01em; }
+
+  .hero { position: absolute; left: 60px; right: 60px; top: 740px; height: 470px; border-radius: 40px; overflow: hidden;
+    box-shadow: 0 24px 50px rgba(16,29,72,.28); border: 8px solid #fff; }
+  .hero img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
+  .hero .tag { position: absolute; left: 24px; top: 24px; background: var(--red); color: #fff; font: 800 26px/1 "Montserrat";
+    padding: 12px 20px; border-radius: 999px; letter-spacing: .04em; text-transform: uppercase; }
+  .inset { position: absolute; width: 300px; height: 225px; border-radius: 26px; overflow: hidden; border: 7px solid #fff;
+    box-shadow: 0 16px 34px rgba(16,29,72,.3); }
+  .inset img { width: 100%; height: 100%; object-fit: cover; }
+  .in1 { left: 40px; top: 1110px; transform: rotate(-4deg); }
+  .in2 { left: 360px; top: 1125px; transform: rotate(3deg); }
+
+  .date { position: absolute; right: 60px; top: 1130px; width: 360px; background: var(--navy); color: #fff; border-radius: 30px;
+    padding: 24px 26px 26px; text-align: center; box-shadow: 0 18px 40px rgba(16,29,72,.35); }
+  .date .d { font: 900 92px/0.95 "Montserrat"; color: var(--gold); }
+  .date .m { font: 900 40px/1 "Montserrat"; letter-spacing: .04em; margin-top: 6px; }
+  .date .y { font: 700 26px/1 "Montserrat"; opacity: .85; margin-top: 6px; }
+  .date .hm { display: inline-block; margin-top: 14px; background: var(--green); font: 800 24px/1 "Montserrat"; padding: 11px 18px; border-radius: 999px; }
+
+  .chips { position: absolute; left: 60px; right: 60px; top: 1400px; display: flex; flex-wrap: wrap; gap: 14px; }
+  .chip { font: 700 28px/1 "Poppins"; color: var(--navy-d); background: #eef4ea; border: 3px solid var(--green); border-radius: 999px; padding: 14px 22px; display: inline-flex; align-items: center; gap: 10px; }
+  .chip b { color: var(--green); font-weight: 800; }
+  .chip.hl { background: var(--gold); border-color: var(--gold); }
+
+  .cta { position: absolute; left: 0; right: 0; top: 1545px; height: 375px; background: var(--navy); color: #fff;
+    clip-path: polygon(0 40px, 100% 0, 100% 100%, 0 100%); padding: 74px 60px 0; display: flex; gap: 34px; }
+  .qr { flex: none; width: 236px; height: 236px; background: #fff; border-radius: 22px; padding: 14px; position: relative; }
+  .qr img { width: 100%; height: 100%; }
+  .cta .txt { min-width: 0; }
+  .cta .go { font: 900 54px/1 "Montserrat"; color: var(--gold); }
+  .cta .scan { font: 600 24px/1.3 "Poppins"; opacity: .9; margin-top: 8px; }
+  .cta .wa { margin-top: 14px; font: 800 38px/1.18 "Montserrat"; letter-spacing: .01em; }
+  .cta .wa small { display: block; font: 600 22px/1.2 "Poppins"; opacity: .85; letter-spacing: 0; }
+  .cta .web { margin-top: 10px; font: 700 26px/1.2 "Poppins"; color: var(--green-l); }
+  .foot { position: absolute; left: 0; right: 0; bottom: 18px; text-align: center; font: 800 20px/1 "Montserrat"; letter-spacing: .3em; color: rgba(255,255,255,.75); }
+</style>
+</head>
+<body>
+  <div class="mosque"></div>
+  <div class="swoosh sw3"></div>
+  <div class="swoosh sw1"></div>
+  <div class="swoosh sw2"></div>
+
+  <header>
+    <img src="assets/logo.png" alt="Logo MUST">
+    <div class="brand">
+      <div class="k">Sistem Menghafaz Al-Quran<br>Resam Turki (SMART)</div>
+      <div class="n">Madrasah Uthmaniyah<br>Smart Tahfiz (MUST)</div>
+    </div>
+  </header>
+
+  <div class="title">
+    <div class="t1">Kem Cuti<br><span>Sekolah</span></div>
+    <div class="ribbon">HAFIZ TO BE 2027</div>
+  </div>
+
+  <div class="hero">
+    <img src="assets/hero.jpg" alt="">
+    <div class="tag">Sistem Hafazan Ottoman</div>
+  </div>
+  <div class="inset in1"><img src="assets/boys.jpg" alt=""></div>
+  <div class="inset in2"><img src="assets/girls.jpg" alt=""></div>
+
+  <div class="date">
+    <div class="d">16–18</div>
+    <div class="m">DISEMBER</div>
+    <div class="y">2026</div>
+    <div class="hm">3 HARI 2 MALAM</div>
+  </div>
+
+  <div class="chips">
+    <div class="chip hl">Temuduga Kemasukan Sesi 2027</div>
+    <div class="chip"><b>Lelaki &amp; Perempuan</b> · 12–14 Tahun</div>
+  </div>
+
+  <div class="cta">
+    <div class="qr"><img src="assets/qr.png" alt="Kod QR pendaftaran"></div>
+    <div class="txt">
+      <div class="go">DAFTAR SEKARANG!</div>
+      <div class="scan">Imbas kod QR atau WhatsApp kami</div>
+      <div class="wa">03-8912 5461<br>011-2069 3250</div>
+      <div class="web">must4u.com.my/pendaftaran</div>
+    </div>
+    <div class="foot">BERSAMA MEMBINA GENERASI QURANI</div>
+  </div>
+</body>
+</html>
