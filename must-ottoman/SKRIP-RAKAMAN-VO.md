@@ -6,9 +6,10 @@ Anggaran: ±3 minit 30 saat. Boleh rakam satu fail, atau satu fail untuk setiap 
 ---
 
 **1. HOOK** · nada bertanya, mesra
-Anda tengah cari tahfiz terbaik untuk anak? /
-Cuba search, / berapa banyak tahfiz ada di sini. /
-Tapi ada satu tahfiz ni special, / sebab guna Sistem Hafazan Ottoman Turki. //
+Cuti sekolah dah dekat. / Anak nak buat apa sepanjang cuti? /
+Apa kata isi cuti anak / dengan Kem Cuti Sekolah, / Hafiz To Be 2027, / di Madrasah Uthmaniyah Smart Tahfiz. /
+Anda tengah cari tahfiz terbaik untuk anak? / Cuba search, / berapa banyak tahfiz ada di sini. /
+Tapi MUST ni special, / sebab guna Sistem Hafazan Ottoman Turki. //
 
 **2. APA ITU SISTEM OTTOMAN** · yakin
 Sistem ini diwarisi dari zaman Khilafah Uthmaniyah, / dan masih digunakan di Turki hingga hari ini. /
@@ -59,8 +60,8 @@ Hasilnya, / daya ingatan semakin kuat, / hafazan semakin mantap, / dan pelajar b
 Di MUST, / anak dibimbing guru hafiz yang berpengalaman, / dengan tarbiyah, akhlak dan kepimpinan, / syahadah dan sanad, / serta peluang melanjutkan pelajaran ke Turki. //
 
 **8. AJAKAN** · naikkan semangat
-Kemasukan Sesi 2027 kini dibuka / untuk pelajar lelaki dan perempuan, / dua belas hingga empat belas tahun. /
-Temuduga siri kedua, / empat hingga lima Disember. /
+Jadi, / jom sertai Kem Cuti Sekolah, / Hafiz To Be 2027, / pada enam belas hingga lapan belas Disember, / tiga hari dua malam. /
+Kem ini juga merupakan temuduga kemasukan pelajar Sesi 2027 / untuk pelajar lelaki dan perempuan, / dua belas hingga empat belas tahun. /
 Daftar sekarang. / Imbas kod QR di skrin, / atau hubungi kami di talian / kosong tiga, / lapan sembilan satu dua, / lima empat enam satu, / atau / kosong satu satu, / dua kosong enam sembilan, / tiga dua lima kosong. /
 Boleh juga isi borang pendaftaran / di laman web / M-U-S-T empat U, dot com, dot M-Y. /
 MUST, / bersama membina generasi Qurani. //
