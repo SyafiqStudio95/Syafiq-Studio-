@@ -61,7 +61,8 @@ Di MUST, / anak dibimbing guru hafiz yang berpengalaman, / dengan tarbiyah, akhl
 **8. AJAKAN** · naikkan semangat
 Kemasukan Sesi 2027 kini dibuka / untuk pelajar lelaki dan perempuan, / dua belas hingga empat belas tahun. /
 Temuduga siri kedua, / empat hingga lima Disember. /
-Mohon sekarang di must4u.com.my. /
+Daftar sekarang. / Imbas kod QR di skrin, / atau hubungi kami di talian / kosong tiga, / lapan sembilan satu dua, / lima empat enam satu, / atau / kosong satu satu, / dua kosong enam sembilan, / tiga dua lima kosong. /
+Boleh juga isi borang pendaftaran / di laman web / M-U-S-T empat U, dot com, dot M-Y. /
 MUST, / bersama membina generasi Qurani. //
 
 ---
@@ -70,4 +71,5 @@ MUST, / bersama membina generasi Qurani. //
 - Bilik senyap (tutup kipas/aircond), telefon 15–20 cm dari mulut, diam 2 saat sebelum mula.
 - Tersilap? Berhenti sekejap dan ulang ayat itu sahaja. Saya akan buang yang salah.
 - Sebut nombor muka surat perlahan dan jelas (dua puluh satu, empat puluh satu, enam puluh satu).
+- Nombor telefon (dari poster): **03-8912 5461** dan **011-2069 3250**. Laman web: **must4u.com.my** (sebut "must four you" jika lebih biasa).
 - Muat naik rakaman ke Google Drive dan kongsi link di sini (format m4a / mp3 / wav / mp4).

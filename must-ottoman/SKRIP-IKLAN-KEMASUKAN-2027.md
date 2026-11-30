@@ -56,7 +56,8 @@ kaedah bawah ke atas, sistem 20 cycle, ham / ham khas / khas)
 **[CTA]**
 > Kemasukan Sesi 2027 kini dibuka / untuk pelajar lelaki dan perempuan, / dua belas hingga empat belas tahun. /
 > Temuduga siri kedua, / empat hingga lima Disember. /
-> Mohon sekarang di must4u.com.my. /
+> Daftar sekarang. / Imbas kod QR di skrin, / atau hubungi kami di talian / kosong tiga, / lapan sembilan satu dua, / lima empat enam satu, / atau / kosong satu satu, / dua kosong enam sembilan, / tiga dua lima kosong. /
+> Boleh juga isi borang pendaftaran / di laman web / M-U-S-T empat U, dot com, dot M-Y. /
 > MUST, / bersama membina generasi Qurani. //
 
 ---
