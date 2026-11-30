@@ -30,7 +30,8 @@ kaedah bawah ke atas, sistem 20 cycle, ham / ham khas / khas)
 > Sistem Ottoman berbeza. //
 > Pelajar mulakan dengan muka surat terakhir setiap juzuk. /
 > Juzuk 1, / muka surat dua puluh satu. / Juzuk 2, / muka surat empat puluh satu. / Juzuk 3, / muka surat enam puluh satu, / dan begitulah seterusnya / hingga Juzuk 29. /
-> Inilah Cycle 1. //
+> Inilah Cycle 1. /
+> Kenapa hingga Juzuk 29 sahaja? / Kerana Juzuk 30 sudah dihafaz lebih awal / di tahap Yüzüne. //
 > Selesai Cycle 1, / pelajar mula Cycle 2. / Kembali ke Juzuk 1, / hafaz muka surat dua puluh, / dan baca bersambung dengan muka surat dua puluh satu. / Kemudian Juzuk 2, / muka surat empat puluh, / bersambung dengan empat puluh satu. /
 > Setiap cycle, / naik satu muka surat ke atas, / dan dibaca bersama muka surat yang sudah dihafaz. /
 > Sampai Cycle 20, / setiap juzuk lengkap dari muka surat pertama hingga terakhir. //
@@ -62,7 +63,7 @@ kaedah bawah ke atas, sistem 20 cycle, ham / ham khas / khas)
 | Hook | Skrin carian "tahfiz" ditatal laju, kemudian berhenti pada logo MUST | ANDA CARI TAHFIZ TERBAIK? → SISTEM HAFAZAN OTTOMAN TURKI |
 | Apa itu | Majlis Hafizlik di Turki, bendera Turki & Malaysia | SMART = Sistem Menghafaz Al-Quran Resam Turki |
 | Dua tahap | Pelajar baju biru → baju hijau (seperti poster) | ① YÜZÜNE · bacaan ② HAFIZLIK · 30 juzuk |
-| Sistem 20 cycle | Grid 29 lajur (Juzuk 1–29) × 20 baris. Mula dengan cara biasa (satu lajur penuh demi satu lajur), kemudian Sistem Ottoman: Cycle 1 menyalakan baris paling bawah merentas semua juzuk (label hlm 21, 41, 61 …), Cycle 2 menyalakan baris di atasnya (hlm 20+21, 40+41 …), naik hingga Cycle 20 | CYCLE 1: Juz 1 hlm 21 · Juz 2 hlm 41 · Juz 3 hlm 61 … Juz 29 · CYCLE 2: hlm 20 + 21 · hlm 40 + 41 … · CYCLE 20 = juzuk lengkap |
+| Sistem 20 cycle | Grid 29 lajur (Juzuk 1–29) × 20 baris. Mula dengan cara biasa (satu lajur penuh demi satu lajur), kemudian Sistem Ottoman: Cycle 1 menyalakan baris paling bawah merentas semua juzuk (label hlm 21, 41, 61 …), Cycle 2 menyalakan baris di atasnya (hlm 20+21, 40+41 …), naik hingga Cycle 20 | CYCLE 1: Juz 1 hlm 21 · (Juzuk 30 ✓ sudah dihafaz di tahap Yüzüne) · Juz 2 hlm 41 · Juz 3 hlm 61 … Juz 29 · CYCLE 2: hlm 20 + 21 · hlm 40 + 41 … · CYCLE 20 = juzuk lengkap |
 | Keberkesanan | Kalendar 40 hari dengan juzuk berulang; pelajar tasmik dengan guru | HAFAZAN LAMA DIULANG DALAM 40 HARI · 3 lapis ulangan: Baharu · Baru dihafaz · Lama · Tasmik lemah tidak diterima |
 | Keistimewaan | Tasmik dengan guru, aktiviti tarbiyah | ✓ Guru hafiz ✓ Syahadah & Sanad ✓ Homeleave dwi mingguan ✓ Peluang ke Turki |
 | CTA | QR, nombor, logo MUST | LELAKI & PEREMPUAN · 12–14 TAHUN · Temuduga 4–5 DIS · Permohonan ditutup 5 DIS 2026 · must4u.com.my/pendaftaran · WhatsApp 03-8912 5461 / 011-2069 3250 · Diskaun yuran anak ke-2 (10%), ke-3 (15%) |
