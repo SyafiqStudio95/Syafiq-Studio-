@@ -30,12 +30,15 @@ kaedah bawah ke atas, sistem 20 cycle, ham / ham khas / khas)
 > Cycle pertama, / muka surat pertama dari Juzuk 1 hingga Juzuk 30. / Cycle kedua, / muka surat kedua, / dan seterusnya. /
 > Bila cukup dua puluh cycle, / tiga puluh juzuk sudah lengkap dihafaz. //
 
+**[MURAJAAH]**
+> Hafazan pula dijaga dengan sistem dua puluh cycle, / satu muka surat dari setiap juzuk, / supaya tiada juzuk yang tertinggal. /
+> Setiap hari ada tiga lapis ulangan: / muka surat baharu, / hafazan yang baru dihafaz, / dan hafazan lama. /
+> Dan guru tidak akan terima tasmik yang lemah. //
+
 **[KEBERKESANANNYA]**
 > Kenapa berkesan? /
 > Kerana setiap cycle, / anak kembali ke setiap juzuk, / jadi hafazan lama sentiasa diulang / dan tidak mudah lupa. /
-> Setiap hari pula ada tiga lapis murajaah: / ham, muka surat baharu; / ham khas, hafazan yang baru dihafaz; / dan khas, hafazan lama yang sudah mantap. /
-> Hasilnya, / daya ingatan semakin kuat, / hafazan semakin laju, / dan pelajar bersemangat berlumba-lumba menghabiskan hafazan. /
-> Guru pula tidak akan terima tasmik yang lemah. //
+> Hasilnya, / daya ingatan semakin kuat, / hafazan semakin laju, / dan pelajar bersemangat berlumba-lumba menghabiskan hafazan. //
 
 **[KEISTIMEWAAN]**
 > Di MUST, / anak dibimbing guru hafiz yang berpengalaman, / dengan tarbiyah, akhlak dan kepimpinan, / syahadah dan sanad, / serta peluang melanjutkan pelajaran ke Turki. //
@@ -56,7 +59,8 @@ kaedah bawah ke atas, sistem 20 cycle, ham / ham khas / khas)
 | Apa itu | Majlis Hafizlik di Turki, bendera Turki & Malaysia | SMART = Sistem Menghafaz Al-Quran Resam Turki |
 | Dua tahap | Pelajar baju biru → baju hijau (seperti poster) | ① YÜZÜNE · bacaan ② HAFIZLIK · 30 juzuk |
 | Sistem 20 cycle | Grid 30 juzuk × 20 muka surat; setiap cycle menyalakan satu baris merentas semua juzuk (Cycle 1, 2, 3 … 20) | 20 CYCLE · 1 cycle = 1 muka surat dari setiap juzuk · 20 cycle = 30 juzuk |
-| Keberkesanan | Ilustrasi bunga → putik → buah ranum; pelajar tasmik dengan guru | HAM · baharu / HAM KHAS · baru dihafaz / KHAS · lama & mantap → Ingatan kuat · Hafazan laju · Tak mudah lupa |
+| Murajaah | Ilustrasi bunga → putik → buah ranum; pelajar tasmik dengan guru | 3 LAPIS ULANGAN: Baharu · Baru dihafaz · Lama |
+| Keberkesanan | Pelajar berlumba-lumba, tasmik lancar | Ingatan kuat · Hafazan laju · Tak mudah lupa |
 | Keistimewaan | Tasmik dengan guru, aktiviti tarbiyah | ✓ Guru hafiz ✓ Syahadah & Sanad ✓ Homeleave dwi mingguan ✓ Peluang ke Turki |
 | CTA | QR, nombor, logo MUST | LELAKI & PEREMPUAN · 12–14 TAHUN · Temuduga 4–5 DIS · Permohonan ditutup 5 DIS 2026 · must4u.com.my/pendaftaran · WhatsApp 03-8912 5461 / 011-2069 3250 · Diskaun yuran anak ke-2 (10%), ke-3 (15%) |
 
