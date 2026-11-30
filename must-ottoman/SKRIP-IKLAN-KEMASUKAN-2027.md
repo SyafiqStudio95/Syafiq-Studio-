@@ -25,23 +25,24 @@ kaedah bawah ke atas, sistem 20 cycle, ham / ham khas / khas)
 
 **[CARA MENGHAFAZ: SISTEM 20 CYCLE]**
 > Rahsianya ialah Sistem 20 Cycle. /
-> Bayangkan Al-Quran mushaf Turki. / Setiap juzuk ada dua puluh muka surat. /
+> Dalam mushaf Turki, / setiap juzuk ada dua puluh muka surat. /
 > Kebanyakan orang menghafaz dari Juzuk 1, / habis satu juzuk, / baru masuk juzuk seterusnya. /
 > Sistem Ottoman berbeza. //
-> Pelajar mulakan dengan muka surat terakhir setiap juzuk. / Muka surat terakhir Juzuk 1, / muka surat terakhir Juzuk 2, / hinggalah muka surat terakhir Juzuk 30. /
-> Tiga puluh muka surat ini dipanggil Cycle 1. //
-> Selesai Cycle 1, / naik ke muka surat kedua terakhir setiap juzuk, / itulah Cycle 2. / Kemudian Cycle 3, / Cycle 4, / terus naik ke atas, / sehinggalah Cycle 20, / iaitu muka surat pertama setiap juzuk. /
-> Bila Cycle 20 selesai, / tiga puluh juzuk lengkap dihafaz. //
-
-**[MURAJAAH]**
-> Dengan cara ini, / setiap juzuk bergerak serentak, / supaya tiada juzuk yang tertinggal. /
-> Setiap hari ada tiga lapis ulangan: / muka surat baharu, / hafazan yang baru dihafaz, / dan hafazan lama. /
-> Dan guru tidak akan terima tasmik yang lemah. //
+> Pelajar mulakan dengan muka surat terakhir setiap juzuk. /
+> Juzuk 1, / muka surat dua puluh satu. / Juzuk 2, / muka surat empat puluh satu. / Juzuk 3, / muka surat enam puluh satu, / dan begitulah seterusnya / hingga Juzuk 29. /
+> Inilah Cycle 1. //
+> Selesai Cycle 1, / pelajar mula Cycle 2. / Kembali ke Juzuk 1, / hafaz muka surat dua puluh, / dan baca bersambung dengan muka surat dua puluh satu. / Kemudian Juzuk 2, / muka surat empat puluh, / bersambung dengan empat puluh satu. /
+> Setiap cycle, / naik satu muka surat ke atas, / dan dibaca bersama muka surat yang sudah dihafaz. /
+> Sampai Cycle 20, / setiap juzuk lengkap dari muka surat pertama hingga terakhir. //
 
 **[KEBERKESANANNYA]**
 > Kenapa berkesan? /
-> Kerana dalam setiap cycle, / anak kembali ke ketiga-tiga puluh juzuk. / Juzuk 1 tidak dibiarkan lama sementara anak menghafaz Juzuk 30, / jadi hafazan lama sentiasa diulang / dan tidak mudah lupa. /
-> Hasilnya, / daya ingatan semakin kuat, / hafazan semakin laju, / dan pelajar bersemangat berlumba-lumba menghabiskan hafazan. //
+> Kerana setiap kali pelajar kembali ke sesuatu juzuk, / dia mengulang semula hafazan lama juzuk itu. /
+> Dengan sistem ini, / setiap hafazan lama akan diulang semula / dalam tempoh empat puluh hari. /
+> Hafazan tidak akan luput, / tidak mudah lupa. //
+> Setiap hari pula ada tiga lapis ulangan: / muka surat baharu, / hafazan yang baru dihafaz, / dan hafazan lama. /
+> Dan guru tidak akan terima tasmik yang lemah. /
+> Hasilnya, / daya ingatan semakin kuat, / hafazan semakin mantap, / dan pelajar bersemangat berlumba-lumba menghabiskan hafazan. //
 
 **[KEISTIMEWAAN]**
 > Di MUST, / anak dibimbing guru hafiz yang berpengalaman, / dengan tarbiyah, akhlak dan kepimpinan, / syahadah dan sanad, / serta peluang melanjutkan pelajaran ke Turki. //
@@ -61,9 +62,8 @@ kaedah bawah ke atas, sistem 20 cycle, ham / ham khas / khas)
 | Hook | Skrin carian "tahfiz" ditatal laju, kemudian berhenti pada logo MUST | ANDA CARI TAHFIZ TERBAIK? → SISTEM HAFAZAN OTTOMAN TURKI |
 | Apa itu | Majlis Hafizlik di Turki, bendera Turki & Malaysia | SMART = Sistem Menghafaz Al-Quran Resam Turki |
 | Dua tahap | Pelajar baju biru → baju hijau (seperti poster) | ① YÜZÜNE · bacaan ② HAFIZLIK · 30 juzuk |
-| Sistem 20 cycle | Grid 30 lajur (Juzuk 1–30) × 20 baris (muka surat 1–20). Cycle 1 menyalakan baris paling bawah (muka surat 20) merentas semua juzuk; setiap cycle seterusnya menyalakan satu baris di atasnya, hingga Cycle 20 di baris paling atas. Bandingkan dahulu dengan cara biasa: satu lajur penuh demi satu lajur | CARA BIASA: Juzuk 1 → 2 → 3 … · SISTEM OTTOMAN: Cycle 1 = muka surat terakhir setiap juzuk (30 muka surat) · Cycle 20 = muka surat pertama · 20 cycle = 30 juzuk |
-| Murajaah | Ilustrasi bunga → putik → buah ranum; pelajar tasmik dengan guru | 3 LAPIS ULANGAN: Baharu · Baru dihafaz · Lama |
-| Keberkesanan | Pelajar berlumba-lumba, tasmik lancar | Ingatan kuat · Hafazan laju · Tak mudah lupa |
+| Sistem 20 cycle | Grid 29 lajur (Juzuk 1–29) × 20 baris. Mula dengan cara biasa (satu lajur penuh demi satu lajur), kemudian Sistem Ottoman: Cycle 1 menyalakan baris paling bawah merentas semua juzuk (label hlm 21, 41, 61 …), Cycle 2 menyalakan baris di atasnya (hlm 20+21, 40+41 …), naik hingga Cycle 20 | CYCLE 1: Juz 1 hlm 21 · Juz 2 hlm 41 · Juz 3 hlm 61 … Juz 29 · CYCLE 2: hlm 20 + 21 · hlm 40 + 41 … · CYCLE 20 = juzuk lengkap |
+| Keberkesanan | Kalendar 40 hari dengan juzuk berulang; pelajar tasmik dengan guru | HAFAZAN LAMA DIULANG DALAM 40 HARI · 3 lapis ulangan: Baharu · Baru dihafaz · Lama · Tasmik lemah tidak diterima |
 | Keistimewaan | Tasmik dengan guru, aktiviti tarbiyah | ✓ Guru hafiz ✓ Syahadah & Sanad ✓ Homeleave dwi mingguan ✓ Peluang ke Turki |
 | CTA | QR, nombor, logo MUST | LELAKI & PEREMPUAN · 12–14 TAHUN · Temuduga 4–5 DIS · Permohonan ditutup 5 DIS 2026 · must4u.com.my/pendaftaran · WhatsApp 03-8912 5461 / 011-2069 3250 · Diskaun yuran anak ke-2 (10%), ke-3 (15%) |
 
@@ -76,7 +76,10 @@ kaedah bawah ke atas, sistem 20 cycle, ham / ham khas / khas)
 - **Hafizlik**: menghabiskan hafazan 30 juzuk (sasaran ±2 tahun dalam tesis), kemudian ujian syahadah di Turki.
 - **Kaedah muka surat**: 1 muka surat = 3 bahagian (±5 baris). Hafaz bahagian 1, kemudian 2, gabung 1+2, dan seterusnya.
   Hafalan boleh bermula dari bawah ke atas; ulangan dibuat dari atas. Tidak dipaksa kepada semua pelajar.
-- **20 cycle**: 1 cycle = 1 muka surat dari setiap juzuk (mushaf 20 muka surat sejuzuk, 30 muka surat setiap cycle). Cycle 1 = muka surat terakhir setiap juzuk; Cycle 2 = muka surat kedua terakhir; … Cycle 20 = muka surat pertama. 15 cycle = 15 muka surat dari setiap juzuk sudah dihafaz.
+- **20 cycle** (mengikut penerangan anda): 1 cycle = 1 muka surat baharu dari setiap juzuk, Juzuk 1–29 (Juzuk 30 sudah dihafaz di peringkat Yüzüne).
+  Cycle 1 = muka surat terakhir setiap juzuk: Juz 1 hlm 21, Juz 2 hlm 41, Juz 3 hlm 61 … Juz 29 hlm 581.
+  Cycle 2 = muka surat sebelumnya, dibaca bersambung: Juz 1 hlm 20 + 21, Juz 2 hlm 40 + 41 …
+  Cycle 20 = muka surat pertama setiap juzuk; juzuk lengkap. Hafazan lama setiap juzuk diulang semula dalam tempoh ±40 hari.
 - **Ham / Ham Khas / Khas**: lapisan murajaah. Ham = muka surat baharu (bunga), Ham Khas = baru dihafaz,
   semalam hingga sebulan (putik), Khas = hafazan lama yang mantap (buah ranum).
 - Guru semuanya hafiz bersijil; tasmik yang lemah tidak diterima.
@@ -85,5 +88,5 @@ kaedah bawah ke atas, sistem 20 cycle, ham / ham khas / khas)
 - Hook mengikut ayat anda; saya cuma betulkan susunan supaya lancar dibaca.
 - Permohonan ditutup **5 Disember 2026**. Jika iklan disiarkan selepas tarikh itu, ganti babak CTA dengan maklumat pengambilan terkini.
 - Babak "Cara menghafaz" kini menerangkan Sistem 20 Cycle dan keberkesanannya (tesis Bab 3.9.2, 3.10, 3.11). Kaedah muka surat dibahagi tiga / bawah ke atas tidak lagi disebut dalam VO.
-- "Cycle 1 = muka surat terakhir setiap juzuk" mengikut penerangan anda; tesis hanya menyebut 1 cycle = 1 muka surat dari setiap juzuk. "Dua puluh muka surat sejuzuk" merujuk mushaf Turki. Sahkan susunan ini dengan guru MUST sebelum diterbitkan.
+- Contoh muka surat (21, 41, 61 …), pusingan Juzuk 1–29 dan tempoh 40 hari mengikut penerangan anda; tesis hanya menyebut 1 cycle = 1 muka surat dari setiap juzuk.
 - Tempoh Yüzüne dan sasaran khatam tidak disebut dalam VO kerana datang dari tesis 2018; sahkan dengan MUST jika mahu dimasukkan.
