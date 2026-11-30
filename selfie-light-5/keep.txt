@@ -1,0 +1,21 @@
+# GOOJODOQ Klip Lampu Selfie — video 5 (story: a lipstick seller's live). c20 = voice-over (black), c1-c19 = b-roll.
+# Dropped: false start "Puas hati." 9.88, stuck "Untuk swatch..." 33.00-36.6 (restarted as "Untuk lipstik" at 37.74),
+# false start "Dia juga boleh guna" 48.88 (said again at 50.66), first "Seller dan affiliate" 68.18-69.7 (said again at 69.72), Whisper "Terima kasih" over the pause.
+c20 0.46 2.04 | Setiap kali live|jual *lipstik*,
+c20 2.46 5.00 | seorang seller kosmetik ini|selalu ditanya:
+c20 5.50 7.02 | "*Warna* *sebenar*|macam mana, kak?
+c20 7.70 9.08 . | Dalam video nampak *lain*."
+c20 11.92 18.90 . | Puas dia tukar sudut kamera|dan tukar lampu bilik,|tapi warna tetap *lari*.|Rupanya, masalah|pada *cahaya*.
+c20 19.16 22.50 . | Sampailah dia cuba|*GOOJODOQ*|Klip Lampu Selfie.
+c20 22.74 28.24 . | Cahaya *CRI 85*|menunjukkan warna produk|dan warna kulit|yang *sebenar*.
+c20 28.48 32.40 . | Apa yang penonton nampak|dalam live,|itulah yang *mereka dapat*.
+c20 37.74 38.82 | Untuk *lipstik*,
+c20 39.18 40.42 . | dia pilih mod *natural*.
+c20 40.74 43.68 . | Bila nak tunjuk detail produk,|dia tukar ke mod *white*.
+c20 44.14 47.98 . | Kecerahan pula boleh dilaras|pada *3 tahap*,|ikut keadaan bilik.
+c20 50.66 54.60 | Dia juga boleh live|guna *kamera belakang*|yang lebih jelas, sebab
+c20 54.82 57.36 . | ada *cermin cembung*|untuk tengok wajah sendiri.
+c20 57.88 62.26 | Klipnya *stabil*|dan tak goyang sepanjang live.|Hasilnya? Soalan
+c20 62.60 67.94 . | "warna sebenar macam mana"|makin *berkurang*.|Pelanggan lebih *yakin*,|jualan pun lebih *laju*!
+c20 69.72 72.62 . | *Seller* dan *affiliate*,|jangan biar cahaya|halang jualan.
+c20 72.96 74.78 . | Tekan ^beg^ ^kuning^|dan beli sekarang!

@@ -1,0 +1,810 @@
+{
+ "c20": [
+  {
+   "start": 0.0,
+   "end": 10.62,
+   "text": " Setiap kali live dualist tip, seorang seller kosmetik ini selalu ditanya, warna sebenar macam mana kak? Dalam video nampak lain. Puas hati?",
+   "words": [
+    {
+     "w": " Setiap",
+     "s": 0.0,
+     "e": 0.78
+    },
+    {
+     "w": " kali",
+     "s": 0.78,
+     "e": 1.06
+    },
+    {
+     "w": " live",
+     "s": 1.06,
+     "e": 1.24
+    },
+    {
+     "w": " dualist",
+     "s": 1.24,
+     "e": 1.68
+    },
+    {
+     "w": " tip,",
+     "s": 1.68,
+     "e": 1.98
+    },
+    {
+     "w": " seorang",
+     "s": 2.14,
+     "e": 2.72
+    },
+    {
+     "w": " seller",
+     "s": 2.72,
+     "e": 3.02
+    },
+    {
+     "w": " kosmetik",
+     "s": 3.02,
+     "e": 3.8
+    },
+    {
+     "w": " ini",
+     "s": 3.8,
+     "e": 3.9
+    },
+    {
+     "w": " selalu",
+     "s": 3.9,
+     "e": 4.32
+    },
+    {
+     "w": " ditanya,",
+     "s": 4.32,
+     "e": 4.72
+    },
+    {
+     "w": " warna",
+     "s": 4.9,
+     "e": 5.8
+    },
+    {
+     "w": " sebenar",
+     "s": 5.8,
+     "e": 6.22
+    },
+    {
+     "w": " macam",
+     "s": 6.22,
+     "e": 6.4
+    },
+    {
+     "w": " mana",
+     "s": 6.4,
+     "e": 6.64
+    },
+    {
+     "w": " kak?",
+     "s": 6.64,
+     "e": 6.96
+    },
+    {
+     "w": " Dalam",
+     "s": 7.24,
+     "e": 7.96
+    },
+    {
+     "w": " video",
+     "s": 7.96,
+     "e": 8.16
+    },
+    {
+     "w": " nampak",
+     "s": 8.16,
+     "e": 8.62
+    },
+    {
+     "w": " lain.",
+     "s": 8.62,
+     "e": 8.78
+    },
+    {
+     "w": " Puas",
+     "s": 9.36,
+     "e": 10.08
+    },
+    {
+     "w": " hati?",
+     "s": 10.08,
+     "e": 10.62
+    }
+   ]
+  },
+  {
+   "start": 11.46,
+   "end": 22.2,
+   "text": " Puas ditukar sudut kamera dan tukar lampu bilik, tapi warna tetap lari. Rupanya, masalah pada cahaya. Sampailah dia cuba GOJODOQ klip lampu selfie.",
+   "words": [
+    {
+     "w": " Puas",
+     "s": 11.46,
+     "e": 12.18
+    },
+    {
+     "w": " ditukar",
+     "s": 12.18,
+     "e": 12.72
+    },
+    {
+     "w": " sudut",
+     "s": 12.72,
+     "e": 13.1
+    },
+    {
+     "w": " kamera",
+     "s": 13.1,
+     "e": 13.34
+    },
+    {
+     "w": " dan",
+     "s": 13.34,
+     "e": 13.68
+    },
+    {
+     "w": " tukar",
+     "s": 13.68,
+     "e": 14.08
+    },
+    {
+     "w": " lampu",
+     "s": 14.08,
+     "e": 14.4
+    },
+    {
+     "w": " bilik,",
+     "s": 14.4,
+     "e": 14.8
+    },
+    {
+     "w": " tapi",
+     "s": 14.8,
+     "e": 15.12
+    },
+    {
+     "w": " warna",
+     "s": 15.12,
+     "e": 15.74
+    },
+    {
+     "w": " tetap",
+     "s": 15.74,
+     "e": 16.12
+    },
+    {
+     "w": " lari.",
+     "s": 16.12,
+     "e": 16.52
+    },
+    {
+     "w": " Rupanya,",
+     "s": 16.56,
+     "e": 17.26
+    },
+    {
+     "w": " masalah",
+     "s": 17.36,
+     "e": 17.98
+    },
+    {
+     "w": " pada",
+     "s": 17.98,
+     "e": 18.22
+    },
+    {
+     "w": " cahaya.",
+     "s": 18.22,
+     "e": 18.7
+    },
+    {
+     "w": " Sampailah",
+     "s": 19.36,
+     "e": 20.08
+    },
+    {
+     "w": " dia",
+     "s": 20.08,
+     "e": 20.22
+    },
+    {
+     "w": " cuba",
+     "s": 20.22,
+     "e": 20.64
+    },
+    {
+     "w": " GOJODOQ",
+     "s": 20.64,
+     "e": 21.22
+    },
+    {
+     "w": " klip",
+     "s": 21.22,
+     "e": 21.58
+    },
+    {
+     "w": " lampu",
+     "s": 21.58,
+     "e": 21.94
+    },
+    {
+     "w": " selfie.",
+     "s": 21.94,
+     "e": 22.2
+    }
+   ]
+  },
+  {
+   "start": 22.2,
+   "end": 32.26,
+   "text": " Cahaya CRI 85 menunjukkan warna produk dan warna kulit yang sebenar. Apa yang penonton nampak dalam live, itulah yang mereka dapat.",
+   "words": [
+    {
+     "w": " Cahaya",
+     "s": 22.2,
+     "e": 23.42
+    },
+    {
+     "w": " CRI",
+     "s": 23.42,
+     "e": 23.98
+    },
+    {
+     "w": " 85",
+     "s": 23.98,
+     "e": 24.44
+    },
+    {
+     "w": " menunjukkan",
+     "s": 24.44,
+     "e": 25.7
+    },
+    {
+     "w": " warna",
+     "s": 25.7,
+     "e": 26.16
+    },
+    {
+     "w": " produk",
+     "s": 26.16,
+     "e": 26.38
+    },
+    {
+     "w": " dan",
+     "s": 26.38,
+     "e": 26.74
+    },
+    {
+     "w": " warna",
+     "s": 26.74,
+     "e": 27.2
+    },
+    {
+     "w": " kulit",
+     "s": 27.2,
+     "e": 27.56
+    },
+    {
+     "w": " yang",
+     "s": 27.56,
+     "e": 27.62
+    },
+    {
+     "w": " sebenar.",
+     "s": 27.62,
+     "e": 28.14
+    },
+    {
+     "w": " Apa",
+     "s": 28.28,
+     "e": 29.0
+    },
+    {
+     "w": " yang",
+     "s": 29.0,
+     "e": 29.24
+    },
+    {
+     "w": " penonton",
+     "s": 29.24,
+     "e": 29.6
+    },
+    {
+     "w": " nampak",
+     "s": 29.6,
+     "e": 30.16
+    },
+    {
+     "w": " dalam",
+     "s": 30.16,
+     "e": 30.3
+    },
+    {
+     "w": " live,",
+     "s": 30.3,
+     "e": 30.66
+    },
+    {
+     "w": " itulah",
+     "s": 30.82,
+     "e": 31.48
+    },
+    {
+     "w": " yang",
+     "s": 31.48,
+     "e": 31.56
+    },
+    {
+     "w": " mereka",
+     "s": 31.56,
+     "e": 31.86
+    },
+    {
+     "w": " dapat.",
+     "s": 31.86,
+     "e": 32.26
+    }
+   ]
+  },
+  {
+   "start": 32.82,
+   "end": 47.92,
+   "text": " Untuk swatch, dia pilih mode nature. Bila nak tunjuk detail produk, ditukar ke mode white. Kecerahan pula boleh dilaras pada 3 tahap ikut keadaan bilik.",
+   "words": [
+    {
+     "w": " Untuk",
+     "s": 32.82,
+     "e": 33.54
+    },
+    {
+     "w": " swatch,",
+     "s": 33.54,
+     "e": 33.76
+    },
+    {
+     "w": " dia",
+     "s": 34.04,
+     "e": 38.12
+    },
+    {
+     "w": " pilih",
+     "s": 38.12,
+     "e": 39.7
+    },
+    {
+     "w": " mode",
+     "s": 39.7,
+     "e": 39.82
+    },
+    {
+     "w": " nature.",
+     "s": 39.82,
+     "e": 40.08
+    },
+    {
+     "w": " Bila",
+     "s": 40.28,
+     "e": 40.9
+    },
+    {
+     "w": " nak",
+     "s": 40.9,
+     "e": 41.06
+    },
+    {
+     "w": " tunjuk",
+     "s": 41.06,
+     "e": 41.38
+    },
+    {
+     "w": " detail",
+     "s": 41.38,
+     "e": 41.58
+    },
+    {
+     "w": " produk,",
+     "s": 41.58,
+     "e": 41.94
+    },
+    {
+     "w": " ditukar",
+     "s": 42.28,
+     "e": 42.94
+    },
+    {
+     "w": " ke",
+     "s": 42.94,
+     "e": 43.08
+    },
+    {
+     "w": " mode",
+     "s": 43.08,
+     "e": 43.3
+    },
+    {
+     "w": " white.",
+     "s": 43.3,
+     "e": 43.6
+    },
+    {
+     "w": " Kecerahan",
+     "s": 43.8,
+     "e": 44.52
+    },
+    {
+     "w": " pula",
+     "s": 44.52,
+     "e": 44.92
+    },
+    {
+     "w": " boleh",
+     "s": 44.92,
+     "e": 45.34
+    },
+    {
+     "w": " dilaras",
+     "s": 45.34,
+     "e": 45.96
+    },
+    {
+     "w": " pada",
+     "s": 45.96,
+     "e": 46.12
+    },
+    {
+     "w": " 3",
+     "s": 46.12,
+     "e": 46.38
+    },
+    {
+     "w": " tahap",
+     "s": 46.38,
+     "e": 46.9
+    },
+    {
+     "w": " ikut",
+     "s": 46.9,
+     "e": 47.26
+    },
+    {
+     "w": " keadaan",
+     "s": 47.26,
+     "e": 47.6
+    },
+    {
+     "w": " bilik.",
+     "s": 47.6,
+     "e": 47.92
+    }
+   ]
+  },
+  {
+   "start": 48.92,
+   "end": 49.98,
+   "text": " Dia juga boleh live guna.",
+   "words": [
+    {
+     "w": " Dia",
+     "s": 48.62,
+     "e": 48.98
+    },
+    {
+     "w": " juga",
+     "s": 48.98,
+     "e": 49.18
+    },
+    {
+     "w": " boleh",
+     "s": 49.18,
+     "e": 49.48
+    },
+    {
+     "w": " live",
+     "s": 49.48,
+     "e": 49.86
+    },
+    {
+     "w": " guna.",
+     "s": 49.86,
+     "e": 49.98
+    }
+   ]
+  },
+  {
+   "start": 52.2,
+   "end": 56.96,
+   "text": " Dia juga boleh live guna kamera belakang yang lebih jelas, sebab ada cermin cembung untuk tengok wajah sendiri.",
+   "words": [
+    {
+     "w": " Dia",
+     "s": 52.2,
+     "e": 52.2
+    },
+    {
+     "w": " juga",
+     "s": 52.2,
+     "e": 52.2
+    },
+    {
+     "w": " boleh",
+     "s": 52.2,
+     "e": 52.2
+    },
+    {
+     "w": " live",
+     "s": 52.2,
+     "e": 52.2
+    },
+    {
+     "w": " guna",
+     "s": 52.2,
+     "e": 52.2
+    },
+    {
+     "w": " kamera",
+     "s": 52.2,
+     "e": 52.48
+    },
+    {
+     "w": " belakang",
+     "s": 52.48,
+     "e": 53.04
+    },
+    {
+     "w": " yang",
+     "s": 53.04,
+     "e": 53.14
+    },
+    {
+     "w": " lebih",
+     "s": 53.14,
+     "e": 53.3
+    },
+    {
+     "w": " jelas,",
+     "s": 53.3,
+     "e": 53.72
+    },
+    {
+     "w": " sebab",
+     "s": 53.82,
+     "e": 54.36
+    },
+    {
+     "w": " ada",
+     "s": 54.36,
+     "e": 54.88
+    },
+    {
+     "w": " cermin",
+     "s": 54.88,
+     "e": 55.34
+    },
+    {
+     "w": " cembung",
+     "s": 55.34,
+     "e": 55.72
+    },
+    {
+     "w": " untuk",
+     "s": 55.72,
+     "e": 55.98
+    },
+    {
+     "w": " tengok",
+     "s": 55.98,
+     "e": 56.38
+    },
+    {
+     "w": " wajah",
+     "s": 56.38,
+     "e": 56.7
+    },
+    {
+     "w": " sendiri.",
+     "s": 56.7,
+     "e": 56.96
+    }
+   ]
+  },
+  {
+   "start": 57.46,
+   "end": 67.44,
+   "text": " Klipnya stabil dan tak goyang sepanjang live. Hasilnya? Soalan, warna sebenar macam mana? Makin berkurang, pelanggan lebih yakin, jualan pun lebih laju.",
+   "words": [
+    {
+     "w": " Klipnya",
+     "s": 57.46,
+     "e": 58.14
+    },
+    {
+     "w": " stabil",
+     "s": 58.14,
+     "e": 58.52
+    },
+    {
+     "w": " dan",
+     "s": 58.52,
+     "e": 58.88
+    },
+    {
+     "w": " tak",
+     "s": 58.88,
+     "e": 59.12
+    },
+    {
+     "w": " goyang",
+     "s": 59.12,
+     "e": 59.5
+    },
+    {
+     "w": " sepanjang",
+     "s": 59.5,
+     "e": 59.9
+    },
+    {
+     "w": " live.",
+     "s": 59.9,
+     "e": 60.14
+    },
+    {
+     "w": " Hasilnya?",
+     "s": 60.3,
+     "e": 60.96
+    },
+    {
+     "w": " Soalan,",
+     "s": 61.32,
+     "e": 62.0
+    },
+    {
+     "w": " warna",
+     "s": 62.18,
+     "e": 62.92
+    },
+    {
+     "w": " sebenar",
+     "s": 62.92,
+     "e": 63.34
+    },
+    {
+     "w": " macam",
+     "s": 63.34,
+     "e": 63.48
+    },
+    {
+     "w": " mana?",
+     "s": 63.48,
+     "e": 63.82
+    },
+    {
+     "w": " Makin",
+     "s": 63.92,
+     "e": 64.42
+    },
+    {
+     "w": " berkurang,",
+     "s": 64.42,
+     "e": 64.94
+    },
+    {
+     "w": " pelanggan",
+     "s": 64.96,
+     "e": 65.5
+    },
+    {
+     "w": " lebih",
+     "s": 65.5,
+     "e": 65.64
+    },
+    {
+     "w": " yakin,",
+     "s": 65.64,
+     "e": 66.1
+    },
+    {
+     "w": " jualan",
+     "s": 66.16,
+     "e": 66.7
+    },
+    {
+     "w": " pun",
+     "s": 66.7,
+     "e": 66.82
+    },
+    {
+     "w": " lebih",
+     "s": 66.82,
+     "e": 67.06
+    },
+    {
+     "w": " laju.",
+     "s": 67.06,
+     "e": 67.44
+    }
+   ]
+  },
+  {
+   "start": 67.78,
+   "end": 74.34,
+   "text": " Seller dan affiliate, jangan biar cahaya halang jualan. Tekan beg kuning dan beli sekarang.",
+   "words": [
+    {
+     "w": " Seller",
+     "s": 67.78,
+     "e": 68.46
+    },
+    {
+     "w": " dan",
+     "s": 68.46,
+     "e": 68.64
+    },
+    {
+     "w": " affiliate,",
+     "s": 68.64,
+     "e": 68.96
+    },
+    {
+     "w": " jangan",
+     "s": 69.16,
+     "e": 70.96
+    },
+    {
+     "w": " biar",
+     "s": 70.96,
+     "e": 71.36
+    },
+    {
+     "w": " cahaya",
+     "s": 71.36,
+     "e": 71.7
+    },
+    {
+     "w": " halang",
+     "s": 71.7,
+     "e": 72.08
+    },
+    {
+     "w": " jualan.",
+     "s": 72.08,
+     "e": 72.46
+    },
+    {
+     "w": " Tekan",
+     "s": 72.54,
+     "e": 73.22
+    },
+    {
+     "w": " beg",
+     "s": 73.22,
+     "e": 73.32
+    },
+    {
+     "w": " kuning",
+     "s": 73.32,
+     "e": 73.74
+    },
+    {
+     "w": " dan",
+     "s": 73.74,
+     "e": 73.88
+    },
+    {
+     "w": " beli",
+     "s": 73.88,
+     "e": 74.2
+    },
+    {
+     "w": " sekarang.",
+     "s": 74.2,
+     "e": 74.34
+    }
+   ]
+  }
+ ]
+}

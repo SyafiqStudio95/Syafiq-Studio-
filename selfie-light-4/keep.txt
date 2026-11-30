@@ -1,0 +1,22 @@
+# GOOJODOQ Klip Lampu Selfie — video 4 (portable / no more big ring light). c20 = voice-over (black), c1-c19 = b-roll.
+# Dropped: six retakes of "Klip terus pada telefon anda..." (15.56-35.82, kept the last full take 36.76),
+# stumbled "Paling best, ada cermin cembung di betul" 52.76-55.04 (said again at 55.34).
+c20 0.26 4.54 | Masih angkut *ring light besar*|dengan tripod|setiap kali nak buat konten?
+c20 4.86 6.30 | *Berat*, makan ruang,
+c20 6.54 7.64 . | dan *leceh* nak setup!
+c20 7.86 15.28 . | Cuba tukar kepada *GOOJODOQ*|Klip Lampu Selfie.|Saiznya kecil,|muat dalam *poket*,|tapi fungsinya *lengkap*.
+c20 36.76 41.18 . | *Klip* terus pada telefon anda|dan anda boleh|mula shooting.
+c20 41.50 42.78 | Ada *3 mod warna*:
+c20 43.44 43.96 | *warm*,
+c20 44.42 45.68 . | *natural* dan *white*,
+c20 46.08 48.06 . | serta *3 tahap* kecerahan.
+c20 48.42 50.28 | Cahaya *CRI 85*
+c20 50.50 52.44 . | menunjukkan warna kulit|yang sebenar.
+c20 55.34 56.42 | Paling *best*,
+c20 56.72 58.62 . | ada *cermin cembung*|di tengah lampu.
+c20 58.88 61.40 | Anda boleh guna|*kamera belakang*|yang lebih jelas,
+c20 61.76 68.76 . | dan masih nampak wajah sendiri.|Lampunya pula boleh dipusing|*180 darjah*|untuk sudut cahaya|yang paling sesuai.
+c20 69.06 75.06 . | Di *rumah*, di *kafe*,|masa *travel*|atau masa *camping*,|lampu ini sentiasa ada|dalam beg.
+c20 75.56 77.78 . | Buat konten di mana-mana,|*tanpa beban*.
+c20 78.20 79.00 | *GOOJODOQ*
+c20 79.22 82.40 . | Klip Lampu Selfie.|Tekan ^beg^ ^kuning^|dan beli sekarang!
