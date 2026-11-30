@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<title>Poster Kem Hafiz To Be 2027 v3</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800;900&family=Playfair+Display:ital,wght@1,800;1,900&display=swap">
+<style>
+  /* v3: night-navy ground with a faint gold girih pattern, a gold mosque arch framing the two students,
+     MUST green glow, gold ribbon date, glass info cards, white registration card. 1080x1920. */
+  :root { --navy:#13265a; --navy-d:#0a1636; --gold:#f2c14e; --gold-d:#c9952b; --green:#3fae4f; --green-d:#23803a; --cream:#fff8e6; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1080px; height: 1920px; overflow: hidden; }
+  body { font-family: "Poppins", Arial, sans-serif; color: #fff; position: relative;
+    background: radial-gradient(ellipse 90% 55% at 50% 38%, #22468f 0%, #152d66 45%, var(--navy-d) 100%); }
+  .pattern { position: absolute; inset: 0; opacity: .09;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg fill='none' stroke='%23f2c14e' stroke-width='2'%3E%3Cpath d='M60 8l15 37 37 15-37 15-15 37-15-37L8 60l37-15z'/%3E%3Crect x='38' y='38' width='44' height='44' transform='rotate(45 60 60)'/%3E%3Ccircle cx='60' cy='60' r='9'/%3E%3C/g%3E%3C/svg%3E");
+    background-size: 120px 120px; }
+  .vignette { position: absolute; inset: 0; background: radial-gradient(ellipse 80% 60% at 50% 45%, transparent 55%, rgba(5,10,30,.55) 100%); }
+
+  header { position: absolute; left: 0; right: 0; top: 54px; display: flex; justify-content: center; align-items: center; gap: 20px; }
+  header img { width: 118px; height: 118px; filter: drop-shadow(0 6px 16px rgba(0,0,0,.35)); }
+  header .k { font: 800 24px/1.25 "Poppins"; letter-spacing: .12em; color: var(--gold); text-transform: uppercase; }
+  header .s { font: 600 20px/1.2 "Poppins"; color: #c9d6f5; letter-spacing: .04em; margin-top: 4px; }
+
+  .t1 { position: absolute; left: 0; right: 0; top: 222px; text-align: center; font: 900 92px/1 "Poppins"; letter-spacing: .015em; white-space: nowrap;
+        text-shadow: 0 8px 30px rgba(0,0,0,.35); }
+  .t2 { position: absolute; left: 0; right: 0; top: 335px; text-align: center; white-space: nowrap; }
+  .t2 .script { font: italic 900 112px/1 "Playfair Display"; color: var(--gold);
+        background: linear-gradient(180deg, #ffe39a 0%, var(--gold) 45%, var(--gold-d) 100%); -webkit-background-clip: text; background-clip: text; color: transparent;
+        filter: drop-shadow(0 6px 18px rgba(0,0,0,.4)); }
+  .t2 .yr { display: inline-block; vertical-align: 22px; margin-left: 14px; font: 900 56px/1 "Poppins"; color: var(--navy-d);
+        background: var(--green); background: linear-gradient(180deg, #5fd06f, var(--green-d)); padding: 10px 22px 12px; border-radius: 16px; transform: rotate(-4deg);
+        box-shadow: 0 10px 24px rgba(0,0,0,.35); color: #fff; }
+
+  /* arch */
+  .arch { position: absolute; left: 150px; width: 780px; top: 500px; height: 690px; border-radius: 390px 390px 0 0;
+          border: 6px solid var(--gold); border-bottom: 0;
+          background: radial-gradient(ellipse 70% 60% at 50% 70%, rgba(63,174,79,.55) 0%, rgba(63,174,79,.18) 45%, rgba(19,38,90,0) 75%), rgba(255,255,255,.03);
+          box-shadow: inset 0 0 60px rgba(242,193,78,.15), 0 0 50px rgba(242,193,78,.12); }
+  .arch::before { content: ""; position: absolute; inset: 16px 16px 0; border-radius: 370px 370px 0 0; border: 2px solid rgba(242,193,78,.45); border-bottom: 0; }
+  .star { position: absolute; left: 50%; top: 472px; width: 56px; height: 56px; margin-left: -28px; background: var(--gold);
+          clip-path: polygon(50% 0, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%); filter: drop-shadow(0 0 12px rgba(242,193,78,.7)); }
+  .boy { position: absolute; bottom: 742px; height: 600px; filter: drop-shadow(0 18px 30px rgba(0,0,0,.45)); }
+  .bl { left: 150px; }
+  .br { right: 160px; }
+  .tag { position: absolute; top: 1110px; font: 800 26px/1 "Poppins"; color: var(--navy-d); background: var(--gold); padding: 12px 20px; border-radius: 10px;
+         box-shadow: 0 8px 20px rgba(0,0,0,.35); letter-spacing: .02em; }
+  .tg1 { left: 120px; transform: rotate(-3deg); }
+  .tg2 { right: 120px; transform: rotate(3deg); background: #fff; }
+  .ground { position: absolute; left: 0; right: 0; top: 1176px; height: 30px; background: linear-gradient(90deg, transparent, var(--gold), transparent); opacity: .9; height: 4px; }
+
+  /* date ribbon */
+  .ribbon { position: absolute; left: 70px; right: 230px; top: 1222px; height: 120px; background: linear-gradient(180deg, #ffd978, var(--gold) 55%, var(--gold-d));
+            clip-path: polygon(0 0, 100% 0, 96% 50%, 100% 100%, 0 100%, 4% 50%); display: flex; align-items: center; justify-content: center;
+            color: var(--navy-d); font: 900 58px/1 "Poppins"; letter-spacing: .01em; }
+  .badge { position: absolute; right: 64px; top: 1192px; width: 180px; height: 180px; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #67d977, var(--green-d));
+           border: 5px solid #fff; display: grid; place-items: center; text-align: center; transform: rotate(10deg); box-shadow: 0 14px 30px rgba(0,0,0,.4); }
+  .badge b { display: inline-block; font: 900 44px/1 "Poppins"; }
+  .badge span { display: inline-block; font: 800 22px/1 "Poppins"; letter-spacing: .04em; margin-left: 6px; }
+  .badge div { display: grid; grid-template-columns: auto auto; align-items: baseline; row-gap: 2px; }
+
+  /* info cards */
+  .cards { position: absolute; left: 60px; right: 60px; top: 1392px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .card { border: 2px solid rgba(242,193,78,.6); background: rgba(255,255,255,.07); border-radius: 22px; padding: 20px 14px 18px; text-align: center; }
+  .card .ic { width: 64px; height: 64px; margin: 0 auto 10px; border-radius: 50%; background: var(--gold); display: grid; place-items: center; }
+  .card .ic svg { width: 34px; height: 34px; }
+  .card .h { font: 800 25px/1.18 "Poppins"; color: #fff; }
+  .card .p { font: 600 20px/1.25 "Poppins"; color: #ffe39a; margin-top: 4px; }
+
+  /* registration card */
+  .reg { position: absolute; left: 50px; right: 50px; top: 1612px; height: 236px; background: #fff; border-radius: 30px; color: var(--navy);
+         display: flex; align-items: center; gap: 26px; padding: 18px 26px; box-shadow: 0 20px 50px rgba(0,0,0,.4); }
+  .reg .qr { flex: none; width: 198px; height: 198px; }
+  .reg .qr img { width: 100%; height: 100%; display: block; }
+  .reg .go { font: 900 48px/1 "Poppins"; color: var(--green-d); }
+  .reg .sub { font: 600 21px/1.3 "Poppins"; color: #4a5a85; margin-top: 6px; }
+  .reg .ph { font: 800 34px/1.2 "Poppins"; margin-top: 8px; }
+  .reg .url { font: 700 22px/1.2 "Poppins"; color: var(--gold-d); margin-top: 4px; }
+  .foot { position: absolute; left: 0; right: 0; bottom: 24px; text-align: center; font: 800 21px/1 "Poppins"; letter-spacing: .32em; color: var(--gold); }
+</style>
+</head>
+<body>
+  <div class="pattern"></div>
+  <div class="vignette"></div>
+
+  <header>
+    <img src="assets/logo.png" alt="Logo MUST">
+    <div>
+      <div class="k">Madrasah Uthmaniyah<br>Smart Tahfiz</div>
+      <div class="s">Sistem Menghafaz Al-Quran Resam Turki</div>
+    </div>
+  </header>
+
+  <div class="t1">KEM CUTI SEKOLAH</div>
+  <div class="t2"><span class="script">Hafiz To Be</span><span class="yr">2027</span></div>
+
+  <div class="arch"></div>
+  <div class="star"></div>
+  <img class="boy bl" src="assets/cut_boyL.png" alt="">
+  <img class="boy br" src="assets/cut_boyR.png" alt="">
+  <div class="ground"></div>
+  <div class="tag tg1">TAHAP HAFIZLIK</div>
+  <div class="tag tg2">TAHAP YÜZÜNE</div>
+
+  <div class="ribbon">16 – 18 DISEMBER 2026</div>
+  <div class="badge"><div><b>3</b><span>HARI</span><b>2</b><span>MALAM</span></div></div>
+
+  <div class="cards">
+    <div class="card">
+      <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#0a1636" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 3v3h6V3M9 12l2 2 4-4M9 17h6"/></svg></div>
+      <div class="h">Temuduga</div><div class="p">Kemasukan Sesi 2027</div>
+    </div>
+    <div class="card">
+      <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#0a1636" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5c3-1.5 7-1.5 10 1 3-2.5 7-2.5 10-1v14c-3-1.5-7-1.5-10 1-3-2.5-7-2.5-10-1z"/><path d="M12 6v14"/></svg></div>
+      <div class="h">Sistem Hafazan</div><div class="p">Ottoman Turki</div>
+    </div>
+    <div class="card">
+      <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#0a1636" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><circle cx="17" cy="9" r="2.6"/><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6M15 14.5c3 0 5.5 2 5.5 5.5"/></svg></div>
+      <div class="h">Lelaki &amp; Perempuan</div><div class="p">12–14 Tahun</div>
+    </div>
+  </div>
+
+  <div class="reg">
+    <div class="qr"><img src="assets/qr.png" alt="Kod QR pendaftaran"></div>
+    <div>
+      <div class="go">DAFTAR SEKARANG!</div>
+      <div class="sub">Imbas kod QR atau WhatsApp kami</div>
+      <div class="ph">03-8912 5461 · 011-2069 3250</div>
+      <div class="url">must4u.com.my/pendaftaran</div>
+    </div>
+  </div>
+  <div class="foot">BERSAMA MEMBINA GENERASI QURANI</div>
+</body>
+</html>
