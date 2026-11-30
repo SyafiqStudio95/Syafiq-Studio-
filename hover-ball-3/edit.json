@@ -1,0 +1,782 @@
+{
+ "sources": {
+  "c1": "assets/video/c1.mp4",
+  "a1": "assets/video/a1.mp4",
+  "a2": "assets/video/a2.mp4",
+  "a3": "assets/video/a3.mp4",
+  "a4": "assets/video/a4.mp4",
+  "a5": "assets/video/a5.mp4",
+  "a6": "assets/video/a6.mp4",
+  "b1": "assets/video/b1.mp4",
+  "b3": "assets/video/b3.mp4"
+ },
+ "theme": {
+  "fonts": [
+   [
+    "Poppins",
+    "assets/fonts/Poppins-600.woff2",
+    600
+   ],
+   [
+    "Poppins",
+    "assets/fonts/Poppins-800.woff2",
+    800
+   ],
+   [
+    "Inter",
+    "assets/fonts/Inter-400.woff2",
+    400
+   ],
+   [
+    "Inter",
+    "assets/fonts/Inter-700.woff2",
+    700
+   ]
+  ],
+  "tokens": {
+   "--ink": "#0b1a12",
+   "--paper": "#ffffff",
+   "--gold": "#7dff6a",
+   "--gold-deep": "#ffb400",
+   "--gold-hi": "#ffe45c",
+   "--btn-ink": "#1d1400",
+   "--ember": "#ff5a5f",
+   "--serif": "\"Poppins\", Arial, sans-serif",
+   "--sans": "\"Inter\", Arial, sans-serif",
+   "--em-style": "normal",
+   "--cap-right": "300px",
+   "--cta-size": "112px",
+   "--title-size": "112px",
+   "--slam-size": "140px",
+   "--hook-scrim": ".45"
+  }
+ },
+ "grade": {
+  "note": "Bright and playful: teal-amber LUT quiets the blue demo backdrop; demo clips lifted (darker), kids clips held.",
+  "base": {
+   "intensity": 1,
+   "adjust": {
+    "contrast": 0.1,
+    "highlights": -0.14,
+    "shadows": 0.08,
+    "whites": 0.02,
+    "blacks": -0.03,
+    "temperature": 0.02,
+    "vibrance": 0.12,
+    "saturation": 0.03
+   },
+   "wheels": {
+    "highlights": {
+     "hue": 45,
+     "amount": 0.04,
+     "level": 0
+    }
+   },
+   "details": {
+    "vignette": 0.08,
+    "vignetteFeather": 0.75
+   }
+  },
+  "exposure": {
+   "c1": 0,
+   "a1": 0,
+   "a2": 0,
+   "a3": 0,
+   "a4": 0,
+   "a5": 0.15,
+   "a6": 0.15,
+   "b1": 0,
+   "b3": 0.15
+  },
+  "bakedLut": "grading/teal-amber.cube"
+ },
+ "hook": {
+  "overVoice": true,
+  "clips": [
+   {
+    "src": "a1",
+    "in": 1.6,
+    "out": 2.7
+   },
+   {
+    "src": "a4",
+    "in": 4.2,
+    "out": 5.3
+   },
+   {
+    "src": "a2",
+    "in": 10.6,
+    "out": 11.7
+   }
+  ],
+  "lines": [
+   {
+    "text": "ANAK MAIN BOLA",
+    "style": "kicker",
+    "y": 600,
+    "in": 0.05,
+    "out": 2.3
+   },
+   {
+    "text": "sampai pasu…",
+    "style": "question",
+    "y": 680,
+    "in": 0.12,
+    "out": 2.3
+   },
+   {
+    "text": "PECAH!",
+    "style": "slam",
+    "y": 600,
+    "in": 2.3,
+    "out": 3.3
+   }
+  ]
+ },
+ "edl": [
+  {
+   "src": "c1",
+   "in": 0.75,
+   "out": 4.14,
+   "a": 0.8,
+   "b": 3.98,
+   "z": 1.0,
+   "note": "Anak asyik main bola dalam rumah sampai pasu pecah.",
+   "cap": "Anak asyik main bola|dalam rumah|sampai pasu *pecah*."
+  },
+  {
+   "src": "c1",
+   "in": 4.21,
+   "out": 6.84,
+   "a": 4.26,
+   "b": 6.68,
+   "z": 1.08,
+   "note": "Dinding bertanda, perabot tercalar.",
+   "cap": "Dinding *bertanda*,|perabot *tercalar*."
+  },
+  {
+   "src": "c1",
+   "in": 7.01,
+   "out": 10.7,
+   "a": 7.06,
+   "b": 10.54,
+   "z": 1.0,
+   "note": "Atau anak asyik melekat dengan telefon, susah nak ajak bergerak.",
+   "cap": "Atau anak asyik|melekat dengan *telefon*,|susah nak ajak bergerak."
+  },
+  {
+   "src": "c1",
+   "in": 11.13,
+   "out": 14.42,
+   "a": 11.18,
+   "b": 14.26,
+   "z": 1.14,
+   "note": "Masa untuk tukar aktiviti kepada Hover Ball!",
+   "cap": "Masa untuk tukar aktiviti|kepada *Hover* *Ball*!"
+  },
+  {
+   "src": "c1",
+   "in": 14.59,
+   "out": 19.96,
+   "a": 14.64,
+   "b": 19.8,
+   "z": 1.0,
+   "note": "Bola ajaib ini terapung atas angin dan meluncur laju atas lantai.",
+   "cap": "Bola ajaib ini|*terapung* atas angin|dan meluncur *laju*|atas lantai."
+  },
+  {
+   "src": "c1",
+   "in": 20.07,
+   "out": 23.22,
+   "a": 20.12,
+   "b": 23.06,
+   "z": 1.08,
+   "note": "Tak melantun, tak terbang. Jadi selamat main dalam rumah.",
+   "cap": "Tak melantun, tak terbang.|Jadi *selamat*|main dalam rumah."
+  },
+  {
+   "src": "c1",
+   "in": 25.31,
+   "out": 28.1,
+   "a": 25.36,
+   "b": 27.94,
+   "z": 1.0,
+   "note": "Sekelilingnya ada bumper span lembut.",
+   "cap": "Sekelilingnya ada|*bumper* span *lembut*."
+  },
+  {
+   "src": "c1",
+   "in": 28.17,
+   "out": 30.78,
+   "a": 28.22,
+   "b": 30.62,
+   "z": 1.14,
+   "note": "Kalau terlanggar dinding atau perabot, tak ada kesan.",
+   "cap": "Kalau terlanggar dinding|atau perabot, tak ada *kesan*."
+  },
+  {
+   "src": "c1",
+   "in": 30.91,
+   "out": 33.18,
+   "a": 30.96,
+   "b": 33.02,
+   "z": 1.0,
+   "note": "Kaki anak pun tak sakit bila menendang.",
+   "cap": "Kaki anak pun|tak *sakit* bila menendang."
+  },
+  {
+   "src": "c1",
+   "in": 33.73,
+   "out": 35.14,
+   "a": 33.78,
+   "b": 35.06,
+   "z": 1.08,
+   "note": "Bila lampu ditutup,",
+   "cap": "Bila lampu ditutup,"
+  },
+  {
+   "src": "c1",
+   "in": 36.23,
+   "out": 40.48,
+   "a": 36.28,
+   "b": 40.32,
+   "z": 1.0,
+   "note": "lampu LED berwarna-warni menyala, anak boleh main bola dalam gelap.",
+   "cap": "lampu *LED* berwarna-warni|menyala, anak boleh main|bola dalam *gelap*."
+  },
+  {
+   "src": "c1",
+   "in": 40.79,
+   "out": 42.1,
+   "a": 40.84,
+   "b": 41.94,
+   "z": 1.14,
+   "note": "Anak-anak memang suka!",
+   "cap": "Anak-anak memang *suka*!"
+  },
+  {
+   "src": "c1",
+   "in": 45.29,
+   "out": 49.74,
+   "a": 45.34,
+   "b": 49.58,
+   "z": 1.0,
+   "note": "Main di ruang tamu, bilik, atau atas lantai mozek, semuanya boleh.",
+   "cap": "Main di ruang tamu, bilik,|atau atas lantai mozek,|*semuanya* boleh."
+  },
+  {
+   "src": "c1",
+   "in": 50.01,
+   "out": 51.52,
+   "a": 50.06,
+   "b": 51.36,
+   "z": 1.08,
+   "note": "Mak ayah pun boleh join!",
+   "cap": "Mak ayah pun boleh *join*!"
+  },
+  {
+   "src": "c1",
+   "in": 54.05,
+   "out": 55.6,
+   "a": 54.1,
+   "b": 55.52,
+   "z": 1.0,
+   "note": "Anak aktif bergerak,",
+   "cap": "Anak *aktif* bergerak,"
+  },
+  {
+   "src": "c1",
+   "in": 55.75,
+   "out": 56.82,
+   "a": 55.8,
+   "b": 56.74,
+   "z": 1.14,
+   "note": "kurang skrin,",
+   "cap": "kurang *skrin*,"
+  },
+  {
+   "src": "c1",
+   "in": 56.91,
+   "out": 57.94,
+   "a": 56.96,
+   "b": 57.78,
+   "z": 1.0,
+   "note": "rumah pun selamat.",
+   "cap": "rumah pun *selamat*."
+  },
+  {
+   "src": "c1",
+   "in": 61.31,
+   "out": 65.32,
+   "a": 61.36,
+   "b": 65.16,
+   "z": 1.08,
+   "note": "Hadiah paling best untuk hari jadi anak. Tekan beg kuning dan beli sekarang!",
+   "cap": "Hadiah paling best|untuk *hari* *jadi* anak.|Tekan *beg* *kuning*|dan beli sekarang!"
+  }
+ ],
+ "tail": {
+  "src": "a4",
+  "in": 10.0,
+  "dur": 2.4
+ },
+ "overlays": [
+  {
+   "mode": "full",
+   "src": "a5",
+   "in": 0.0,
+   "dur": 3.34,
+   "at": [
+    "c1",
+    11.18
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "a1",
+   "in": 1.4,
+   "dur": 3.01,
+   "at": [
+    "c1",
+    14.64
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "a2",
+   "in": 10.3,
+   "dur": 2.44,
+   "at": [
+    "c1",
+    17.6
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "a4",
+   "in": 1.8,
+   "dur": 3.24,
+   "at": [
+    "c1",
+    20.12
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "a5",
+   "in": 14.0,
+   "dur": 2.84,
+   "at": [
+    "c1",
+    25.36
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "a6",
+   "in": 0.5,
+   "dur": 2.64,
+   "at": [
+    "c1",
+    28.22
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "a3",
+   "in": 17.6,
+   "dur": 2.27,
+   "at": [
+    "c1",
+    30.96
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "a5",
+   "in": 54.5,
+   "dur": 5.71,
+   "at": [
+    "c1",
+    33.78
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "a3",
+   "in": 19.8,
+   "dur": 1.34,
+   "at": [
+    "c1",
+    40.84
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "a4",
+   "in": 5.4,
+   "dur": 4.47,
+   "at": [
+    "c1",
+    45.34
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "a2",
+   "in": 2.2,
+   "dur": 1.54,
+   "at": [
+    "c1",
+    50.06
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "a3",
+   "in": 21.6,
+   "dur": 3.71,
+   "at": [
+    "c1",
+    54.1
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "b1",
+   "in": 18.0,
+   "dur": 4.04,
+   "at": [
+    "c1",
+    61.36
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "t-masalah",
+   "kind": "title",
+   "in": [
+    "c1",
+    4.26
+   ],
+   "out": [
+    "c1",
+    6.9
+   ],
+   "kicker": "Pasu pecah · dinding bertanda",
+   "title": "Perabot calar!",
+   "sub": "main bola dalam rumah…",
+   "y": 420
+  },
+  {
+   "id": "t-telefon",
+   "kind": "title",
+   "in": [
+    "c1",
+    7.06
+   ],
+   "out": [
+    "c1",
+    10.9
+   ],
+   "kicker": "Atau anak asyik",
+   "title": "Melekat telefon?",
+   "sub": "susah nak ajak bergerak",
+   "y": 420
+  },
+  {
+   "id": "title-main",
+   "kind": "title",
+   "in": [
+    "c1",
+    13.0
+   ],
+   "out": [
+    "c1",
+    16.4
+   ],
+   "kicker": "Masa untuk tukar",
+   "title": "Hover Ball",
+   "sub": "terapung · lampu LED",
+   "y": 330
+  },
+  {
+   "id": "t-selamat",
+   "kind": "title",
+   "in": [
+    "c1",
+    20.12
+   ],
+   "out": [
+    "c1",
+    23.2
+   ],
+   "kicker": "Tak melantun",
+   "title": "Selamat",
+   "sub": "tak terbang tinggi",
+   "y": 330
+  },
+  {
+   "id": "t-lembut",
+   "kind": "title",
+   "in": [
+    "c1",
+    25.36
+   ],
+   "out": [
+    "c1",
+    28.1
+   ],
+   "kicker": "Bumper span",
+   "title": "Lembut",
+   "sub": "tak ada kesan pada dinding",
+   "y": 330
+  },
+  {
+   "id": "t-led",
+   "kind": "title",
+   "in": [
+    "c1",
+    36.28
+   ],
+   "out": [
+    "c1",
+    40.5
+   ],
+   "kicker": "Lampu LED",
+   "title": "Bercahaya",
+   "sub": "main bola dalam gelap",
+   "y": 330
+  },
+  {
+   "id": "t-aktif",
+   "kind": "title",
+   "in": [
+    "c1",
+    54.1
+   ],
+   "out": [
+    "c1",
+    57.9
+   ],
+   "kicker": "Kurang skrin",
+   "title": "Aktif!",
+   "sub": "rumah pun selamat",
+   "y": 330
+  },
+  {
+   "id": "cta",
+   "kind": "cta",
+   "in": [
+    "c1",
+    61.36
+   ],
+   "buttonAt": [
+    "c1",
+    63.16
+   ],
+   "pulseAt": [
+    "c1",
+    64.3
+   ],
+   "kicker": "Hadiah hari jadi anak",
+   "title": "Hover Ball",
+   "by": "main bola dalam rumah",
+   "button": "Tekan beg kuning"
+  }
+ ],
+ "sfx": [
+  {
+   "file": "whoosh.mp3",
+   "at": 0.0,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": 2.3,
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.3
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    4.26
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    7.06
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    11.18
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "sparkle.mp3",
+   "at": [
+    "c1",
+    13.1
+   ],
+   "dur": 1.8,
+   "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    14.64
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    17.6
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    20.12
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    25.36
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    28.22
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    33.78
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "sparkle.mp3",
+   "at": [
+    "c1",
+    36.4
+   ],
+   "dur": 1.8,
+   "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    40.84
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    45.34
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    50.06
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    54.1
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    61.36
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    63.16
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.35
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": [
+    "c1",
+    64.3
+   ],
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.35
+  }
+ ]
+}
