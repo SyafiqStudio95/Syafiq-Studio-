@@ -1,0 +1,9 @@
+@font-face{font-family:P;src:url(Poppins-800.woff2);font-weight:800}
+@font-face{font-family:P;src:url(Poppins-600.woff2);font-weight:600}
+@font-face{font-family:I;src:url(Inter-700.woff2);font-weight:700}
+*{margin:0;box-sizing:border-box}
+body{width:1080px;height:1920px;overflow:hidden;background:#000;position:relative;font-family:P}
+.bg{position:absolute;inset:0;background-size:cover;background-position:center}
+.shade{position:absolute;inset:0}
+.t{position:absolute;left:0;right:0;text-align:center;color:#fff;text-shadow:0 8px 40px rgba(0,0,0,.7)}
+.chip{display:inline-block;padding:18px 34px;border-radius:999px;font:800 52px/1 P;margin:0 8px}
