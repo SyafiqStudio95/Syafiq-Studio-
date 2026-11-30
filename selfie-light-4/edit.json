@@ -19,7 +19,8 @@
   "c17": "assets/video/c17.mp4",
   "c18": "assets/video/c18.mp4",
   "c19": "assets/video/c19.mp4",
-  "c20": "assets/video/c20.mp4"
+  "c20": "assets/video/c20.mp4",
+  "c21": "assets/video/c21.mp4"
  },
  "theme": {
   "fonts": [
@@ -112,7 +113,8 @@
    "c17": 0.03,
    "c18": 0.12,
    "c19": 0.18,
-   "c20": 0.0
+   "c20": 0.0,
+   "c21": 0.0
   },
   "bakedLut": "grading/teal-amber.cube"
  },
@@ -120,19 +122,19 @@
   "overVoice": true,
   "clips": [
    {
-    "src": "c17",
-    "in": 0.5,
-    "out": 1.3
+    "src": "c21",
+    "in": 0.0,
+    "out": 0.8
    },
    {
-    "src": "c15",
-    "in": 1.0,
-    "out": 1.8
+    "src": "c21",
+    "in": 0.8,
+    "out": 1.6
    },
    {
-    "src": "c17",
-    "in": 7.0,
-    "out": 7.8
+    "src": "c21",
+    "in": 1.6,
+    "out": 2.4
    }
   ],
   "lines": [
@@ -352,8 +354,8 @@
  "overlays": [
   {
    "mode": "full",
-   "src": "c17",
-   "in": 9.0,
+   "src": "c21",
+   "in": 2.4,
    "dur": 2.09,
    "at": [
     "c20",
@@ -1023,8 +1025,8 @@
  "_ovplan": [
   [
    2.6,
-   "c17",
-   9.0
+   "c21",
+   2.4
   ],
   [
    4.86,
