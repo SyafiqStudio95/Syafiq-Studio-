@@ -19,9 +19,9 @@
 
   /* header photo */
   .hero { position: absolute; left: 0; right: 0; top: 0; height: 640px; overflow: hidden; -webkit-mask-image: linear-gradient(180deg, #000 55%, transparent 98%); mask-image: linear-gradient(180deg, #000 55%, transparent 98%); }
-  .hero img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
+  .hero img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 45%; }
   .hero::after { content: ""; position: absolute; inset: 0;
-    background: linear-gradient(180deg, rgba(11,90,39,.12) 0%, rgba(11,90,39,0) 25%, rgba(22,132,58,.55) 70%, rgba(22,132,58,.2) 100%); }
+    background: linear-gradient(180deg, rgba(11,90,39,.12) 0%, rgba(11,90,39,0) 25%, rgba(22,132,58,.35) 72%, rgba(22,132,58,.15) 100%); }
   .pill-top { position: absolute; left: 40px; top: 46px; background: rgba(0,0,0,.55); backdrop-filter: blur(4px); border-radius: 14px; padding: 12px 18px;
     font: 800 23px/1.25 "Poppins"; letter-spacing: .02em; }
   .pill-top b { color: var(--yellow); }
@@ -55,12 +55,16 @@
   .facts { position: absolute; left: 56px; right: 40px; top: 1008px; display: flex; gap: 12px; flex-wrap: wrap; }
   .fact { background: var(--ink); color: #fff; font: 800 28px/1 "Poppins"; padding: 13px 18px; border-radius: 12px; box-shadow: 0 8px 18px rgba(0,0,0,.25); }
   .fact b { color: var(--yellow); }
-  .act { position: absolute; right: 44px; top: 1115px; width: 520px; text-align: right; }
-  .act h3 { font: 400 66px/0.95 "Lilita One"; color: var(--yellow); text-shadow: 0 6px 0 rgba(0,0,0,.18); }
-  .act ul { list-style: none; margin-top: 16px; display: grid; gap: 14px; }
+  .act { position: absolute; right: 44px; top: 1100px; width: 520px; text-align: right; }
+  .act h3 { font: 400 60px/0.95 "Lilita One"; color: var(--yellow); text-shadow: 0 6px 0 rgba(0,0,0,.18); }
+  .act ul { list-style: none; margin-top: 12px; display: grid; gap: 8px; }
   .act li { font: 700 28px/1.15 "Poppins"; display: flex; justify-content: flex-end; align-items: center; gap: 14px; }
   .act li::after { content: ""; flex: none; width: 16px; height: 16px; border-radius: 50%; background: var(--yellow); box-shadow: 0 0 0 4px rgba(255,210,31,.3); }
 
+  .snap { position: absolute; right: 70px; top: 1468px; width: 270px; background: #fff; border-radius: 18px; padding: 10px 10px 8px; transform: rotate(-4deg);
+    box-shadow: 0 14px 28px rgba(0,0,0,.35); color: var(--ink); text-align: center; }
+  .snap img { width: 100%; height: 128px; object-fit: cover; border-radius: 12px; display: block; }
+  .snap .cap { font: 800 19px/1.2 "Poppins"; padding-top: 6px; }
   /* bottom */
   .bottom { position: absolute; left: 0; right: 0; top: 1660px; height: 260px; background: linear-gradient(180deg, rgba(0,0,0,0), rgba(0,0,0,.28)); }
   .qr { position: absolute; left: 40px; top: 1668px; width: 196px; background: var(--red); border-radius: 22px; padding: 12px 12px 14px; box-shadow: 0 14px 30px rgba(0,0,0,.35); text-align: center; }
@@ -85,7 +89,7 @@
   <div class="ring" style="left:-160px;top:1200px;width:420px;height:420px"></div>
   <div class="ring" style="right:-120px;top:980px;width:300px;height:300px"></div>
 
-  <div class="hero"><img src="assets/top_group.jpg" alt=""></div>
+  <div class="hero"><img src="assets/class_hero.jpg" alt=""></div>
   <div class="pill-top">SISTEM HAFAZAN <b>OTTOMAN TURKI</b><br>&amp; peluang lanjut pelajaran ke Turki</div>
   <div class="logo-tab"><img src="assets/logo.png" alt="Logo MUST"><div>Pengambilan Pelajar<br>Baharu Sesi 2027</div></div>
 
@@ -96,7 +100,7 @@
 
   <div class="place p1">
     <div class="lbl">TEMPAT LELAKI</div>
-    <img src="assets/boys.jpg" alt="">
+    <img src="assets/class_boys.jpg" alt="">
     <div class="addr">MUST, Sungai Merab, Kajang</div>
   </div>
   <div class="place p2">
@@ -123,6 +127,7 @@
     </ul>
   </div>
 
+  <div class="snap"><img src="assets/tasmik.jpg" alt=""><div class="cap">Tasmik bersama ustaz</div></div>
   <div class="bottom"></div>
   <div class="terhad"><span>TERHAD</span><em>30 ORANG TERAWAL</em></div>
   <div class="cta">DAFTAR SEGERA!</div>
