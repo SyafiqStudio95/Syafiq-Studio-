@@ -1,0 +1,1535 @@
+{
+ "sources": {
+  "c1": "assets/video/c1.mp4"
+ },
+ "theme": {
+  "fonts": [
+   [
+    "Poppins",
+    "assets/fonts/Poppins-600.woff2",
+    600
+   ],
+   [
+    "Poppins",
+    "assets/fonts/Poppins-800.woff2",
+    800
+   ],
+   [
+    "Inter",
+    "assets/fonts/Inter-400.woff2",
+    400
+   ],
+   [
+    "Inter",
+    "assets/fonts/Inter-700.woff2",
+    700
+   ]
+  ],
+  "tokens": {
+   "--ink": "#0f2a20",
+   "--paper": "#f4ead2",
+   "--gold": "#e2ad45",
+   "--gold-deep": "#b8862c",
+   "--ember": "#c9472f",
+   "--serif": "Poppins, sans-serif",
+   "--sans": "Poppins, sans-serif"
+  }
+ },
+ "captionStyle": "headline",
+ "frame": {
+  "pill": "BAB 1 · ALI VS MUAWIYAH|& KEMUNCULAN KHAWARIJ",
+  "watermark": "SYAFIQ STUDIO",
+  "pillStyle": "--pill-top: 186px; --pill-r: 30px; font-size: 34px; padding: 16px 40px 15px",
+  "bigTitle": {
+   "kicker": "Bab 1 · Alfu Sanatin",
+   "lines": [
+    "Ali <em>vs</em>",
+    "Muawiyah"
+   ],
+   "sub": "& Kemunculan Khawarij",
+   "until": 2.0
+  }
+ },
+ "grade": {
+  "base": {},
+  "exposure": {},
+  "bakedLut": null
+ },
+ "hook": {
+  "clips": [],
+  "lines": []
+ },
+ "edl": [
+  {
+   "src": "c1",
+   "in": 0.79,
+   "out": 3.08,
+   "a": 0.84,
+   "b": 2.92,
+   "z": 1.0,
+   "note": "",
+   "cap": ""
+  },
+  {
+   "src": "c1",
+   "in": 3.29,
+   "out": 12.28,
+   "a": 3.34,
+   "b": 12.12,
+   "z": 1.08,
+   "note": "WARAK, kuat / BERIBADAH tapi dia yang / MENIKAM Sayidina Ali ketika SOLAT SUBUH umat Islam / BERTEMPUR SESAMA SENDIRI?",
+   "cap": "*WARAK*, kuat / *BERIBADAH*|tapi dia yang / *MENIKAM* Sayidina Ali|ketika *SOLAT* *SUBUH*|umat Islam / *BERTEMPUR*|*SESAMA* *SENDIRI?*"
+  },
+  {
+   "src": "c1",
+   "in": 15.59,
+   "out": 23.72,
+   "a": 15.64,
+   "b": 23.56,
+   "z": 1.0,
+   "note": "RIBUAN nyawa / terkorban Sayidina Ali / & MUAWIYAH tapi KASIH SAYANG dua sahabat Nabi / masih TERIKAT",
+   "cap": "*RIBUAN* nyawa / terkorban|Sayidina Ali / & *MUAWIYAH*|tapi *KASIH* *SAYANG*|dua sahabat Nabi / masih *TERIKAT*"
+  },
+  {
+   "src": "c1",
+   "in": 23.77,
+   "out": 25.16,
+   "a": 23.82,
+   "b": 25.08,
+   "z": 1.14,
+   "note": "ada RIWAYAT / menyebut",
+   "cap": "ada *RIWAYAT* / menyebut"
+  },
+  {
+   "src": "c1",
+   "in": 25.57,
+   "out": 29.04,
+   "a": 25.62,
+   "b": 28.88,
+   "z": 1.0,
+   "note": "ROM tawar tentera bawa KEPALA Ali",
+   "cap": "*ROM* tawar tentera|bawa *KEPALA* Ali"
+  },
+  {
+   "src": "c1",
+   "in": 29.11,
+   "out": 30.4,
+   "a": 29.16,
+   "b": 30.24,
+   "z": 1.08,
+   "note": "Muawiyah MEMBALAS",
+   "cap": "Muawiyah *MEMBALAS*"
+  },
+  {
+   "src": "c1",
+   "in": 30.65,
+   "out": 34.22,
+   "a": 30.7,
+   "b": 34.06,
+   "z": 1.0,
+   "note": "\"dua SAUDARA / bertelingkah, SIAPA KAMU / nak masuk campur?\"",
+   "cap": "\"dua *SAUDARA* / bertelingkah,|*SIAPA* *KAMU* / nak masuk campur?\""
+  },
+  {
+   "src": "c1",
+   "in": 36.59,
+   "out": 37.22,
+   "a": 36.64,
+   "b": 37.14,
+   "z": 1.14,
+   "note": "namun,",
+   "cap": "namun,"
+  },
+  {
+   "src": "c1",
+   "in": 37.35,
+   "out": 40.96,
+   "a": 37.4,
+   "b": 40.8,
+   "z": 1.0,
+   "note": "dari celah PERBALAHAN lahir golongan / lebih PARAH",
+   "cap": "dari celah *PERBALAHAN*|lahir golongan / lebih *PARAH*"
+  },
+  {
+   "src": "c1",
+   "in": 41.11,
+   "out": 42.14,
+   "a": 41.16,
+   "b": 41.98,
+   "z": 1.08,
+   "note": "KHAWARIJ",
+   "cap": "*KHAWARIJ*"
+  },
+  {
+   "src": "c1",
+   "in": 42.17,
+   "out": 44.62,
+   "a": 42.22,
+   "b": 44.46,
+   "z": 1.0,
+   "note": "semua orang / SALAH",
+   "cap": "semua orang / *SALAH*"
+  },
+  {
+   "src": "c1",
+   "in": 44.81,
+   "out": 46.16,
+   "a": 44.86,
+   "b": 46.0,
+   "z": 1.14,
+   "note": "hanya mereka / yang BENAR",
+   "cap": "hanya mereka / yang *BENAR*"
+  },
+  {
+   "src": "c1",
+   "in": 46.29,
+   "out": 48.84,
+   "a": 46.34,
+   "b": 48.68,
+   "z": 1.0,
+   "note": "rancang bunuh / TIGA SAHABAT serentak",
+   "cap": "rancang bunuh / *TIGA* *SAHABAT* serentak"
+  },
+  {
+   "src": "c1",
+   "in": 50.93,
+   "out": 53.94,
+   "a": 50.98,
+   "b": 53.78,
+   "z": 1.08,
+   "note": "IBNU MULJAM → Sayidina ALI",
+   "cap": "*IBNU* *MULJAM*|→ Sayidina *ALI*"
+  },
+  {
+   "src": "c1",
+   "in": 53.97,
+   "out": 56.52,
+   "a": 54.02,
+   "b": 56.36,
+   "z": 1.0,
+   "note": "BURAK bin Abdullah → MUAWIYAH",
+   "cap": "*BURAK* bin Abdullah|→ *MUAWIYAH*"
+  },
+  {
+   "src": "c1",
+   "in": 56.53,
+   "out": 58.1,
+   "a": 56.58,
+   "b": 58.02,
+   "z": 1.14,
+   "note": "IBNU BAKR / al-Tamimi",
+   "cap": "*IBNU* *BAKR* / al-Tamimi"
+  },
+  {
+   "src": "c1",
+   "in": 58.37,
+   "out": 60.18,
+   "a": 58.42,
+   "b": 60.02,
+   "z": 1.0,
+   "note": "→ AMR bin al-As",
+   "cap": "→ *AMR* bin al-As"
+  },
+  {
+   "src": "c1",
+   "in": 60.51,
+   "out": 64.42,
+   "a": 60.56,
+   "b": 64.26,
+   "z": 1.08,
+   "note": "DUA GAGAL tapi Ibnu Muljam / BERJAYA",
+   "cap": "*DUA* *GAGAL*|tapi Ibnu Muljam / *BERJAYA*"
+  },
+  {
+   "src": "c1",
+   "in": 64.43,
+   "out": 69.32,
+   "a": 64.48,
+   "b": 69.24,
+   "z": 1.0,
+   "note": "hingga akhir hayat dia yakin / perbuatannya MULIA dan PENYAKIT ini",
+   "cap": "hingga akhir hayat|dia yakin / perbuatannya *MULIA*|dan *PENYAKIT* ini"
+  },
+  {
+   "src": "c1",
+   "in": 69.47,
+   "out": 71.22,
+   "a": 69.52,
+   "b": 71.06,
+   "z": 1.14,
+   "note": "masih wujud / HARI INI",
+   "cap": "masih wujud / *HARI* *INI*"
+  },
+  {
+   "src": "c1",
+   "in": 71.71,
+   "out": 79.08,
+   "a": 71.76,
+   "b": 79.0,
+   "z": 1.0,
+   "note": "dikupas dalam / BAB 1 ALFU SANATIN Khalifah Uthman / ke UTHMANIYYAH",
+   "cap": "dikupas dalam / *BAB* *1*|*ALFU* *SANATIN*|Khalifah Uthman / ke *UTHMANIYYAH*"
+  },
+  {
+   "src": "c1",
+   "in": 79.27,
+   "out": 80.7,
+   "a": 79.32,
+   "b": 80.54,
+   "z": 1.08,
+   "note": "karya IBNU RIJAL",
+   "cap": "karya *IBNU* *RIJAL*"
+  },
+  {
+   "src": "c1",
+   "in": 80.99,
+   "out": 84.74,
+   "a": 81.04,
+   "b": 84.58,
+   "z": 1.0,
+   "note": "FAHAMI sejarah supaya tak ULANG / kesilapannya",
+   "cap": "*FAHAMI* sejarah|supaya tak *ULANG* / kesilapannya"
+  },
+  {
+   "src": "c1",
+   "in": 90.13,
+   "out": 91.14,
+   "a": 90.18,
+   "b": 91.06,
+   "z": 1.14,
+   "note": "tekan BEG KUNING",
+   "cap": "tekan *BEG* *KUNING*"
+  },
+  {
+   "src": "c1",
+   "in": 91.25,
+   "out": 94.58,
+   "a": 91.3,
+   "b": 94.42,
+   "z": 1.0,
+   "note": "BELI SEKARANG bacaan sejarah / ISLAM",
+   "cap": "*BELI* *SEKARANG*|bacaan sejarah / *ISLAM*"
+  }
+ ],
+ "tail": {
+  "src": "c1",
+  "in": 0.0,
+  "dur": 2.0
+ },
+ "cards": [],
+ "sfx": [
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    0.79
+   ],
+   "lead": 0.13,
+   "dur": 0.6,
+   "vol": 0.18
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    3.2
+   ],
+   "lead": 0.13,
+   "dur": 0.6,
+   "vol": 0.18
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    7.0
+   ],
+   "lead": 0.1,
+   "dur": 0.4,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    5.4
+   ],
+   "lead": 0.1,
+   "dur": 0.4,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    9.3
+   ],
+   "lead": 0.13,
+   "dur": 0.6,
+   "vol": 0.18
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    15.6
+   ],
+   "lead": 0.13,
+   "dur": 0.6,
+   "vol": 0.18
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    15.8
+   ],
+   "lead": 0.1,
+   "dur": 0.4,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    21.5
+   ],
+   "lead": 0.1,
+   "dur": 0.4,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    23.77
+   ],
+   "lead": 0.13,
+   "dur": 0.6,
+   "vol": 0.18
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    29.11
+   ],
+   "lead": 0.13,
+   "dur": 0.6,
+   "vol": 0.18
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    36.6
+   ],
+   "lead": 0.13,
+   "dur": 0.6,
+   "vol": 0.18
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    39.6
+   ],
+   "lead": 0.1,
+   "dur": 0.4,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    42.4
+   ],
+   "lead": 0.1,
+   "dur": 0.4,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    46.29
+   ],
+   "lead": 0.13,
+   "dur": 0.6,
+   "vol": 0.18
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    47.8
+   ],
+   "lead": 0.1,
+   "dur": 0.4,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    50.9
+   ],
+   "lead": 0.13,
+   "dur": 0.6,
+   "vol": 0.18
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    60.5
+   ],
+   "lead": 0.13,
+   "dur": 0.6,
+   "vol": 0.18
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    60.6
+   ],
+   "lead": 0.1,
+   "dur": 0.4,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    61.0
+   ],
+   "lead": 0.1,
+   "dur": 0.4,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    62.7
+   ],
+   "lead": 0.1,
+   "dur": 0.4,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    64.43
+   ],
+   "lead": 0.13,
+   "dur": 0.6,
+   "vol": 0.18
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    65.5
+   ],
+   "lead": 0.1,
+   "dur": 0.4,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    68.1
+   ],
+   "lead": 0.1,
+   "dur": 0.4,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    69.47
+   ],
+   "lead": 0.13,
+   "dur": 0.6,
+   "vol": 0.18
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    71.71
+   ],
+   "lead": 0.13,
+   "dur": 0.6,
+   "vol": 0.18
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    73.2
+   ],
+   "lead": 0.1,
+   "dur": 0.4,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    79.27
+   ],
+   "lead": 0.13,
+   "dur": 0.6,
+   "vol": 0.18
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    79.5
+   ],
+   "lead": 0.1,
+   "dur": 0.4,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    90.13
+   ],
+   "lead": 0.13,
+   "dur": 0.6,
+   "vol": 0.18
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": [
+    "c1",
+    5.4
+   ],
+   "lead": 0.04,
+   "dur": 1.2,
+   "vol": 0.3
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": [
+    "c1",
+    62.7
+   ],
+   "lead": 0.04,
+   "dur": 1.2,
+   "vol": 0.3
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": [
+    "c1",
+    41.1
+   ],
+   "lead": 0.04,
+   "dur": 1.2,
+   "vol": 0.3
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": [
+    "c1",
+    68.1
+   ],
+   "lead": 0.04,
+   "dur": 1.2,
+   "vol": 0.3
+  }
+ ],
+ "panels": [
+  {
+   "id": "guru",
+   "in": [
+    "c1",
+    0.79
+   ],
+   "out": [
+    "c1",
+    3.2
+   ],
+   "items": [
+    {
+     "t": "person",
+     "kind": "khawarij",
+     "x": 330,
+     "face": "smile",
+     "label": "Guru al-Quran",
+     "arm": "down",
+     "s": 0.8,
+     "still": true
+    },
+    {
+     "t": "mushaf",
+     "x": 760,
+     "s": 0.8,
+     "still": true
+    }
+   ]
+  },
+  {
+   "id": "subuh",
+   "in": [
+    "c1",
+    3.2
+   ],
+   "out": [
+    "c1",
+    9.3
+   ],
+   "items": [
+    {
+     "t": "mosque",
+     "x": 680,
+     "s": 1.05,
+     "at": [
+      "c1",
+      3.3
+     ]
+    },
+    {
+     "t": "light",
+     "x": 680,
+     "y": 1240,
+     "s": 0.45,
+     "at": [
+      "c1",
+      3.6
+     ],
+     "label": "Sayidina Ali r.a.",
+     "labelStyle": "solid"
+    },
+    {
+     "t": "moon",
+     "x": 860,
+     "y": 760,
+     "s": 0.7,
+     "at": [
+      "c1",
+      6.9
+     ]
+    },
+    {
+     "t": "tag",
+     "text": "solat subuh",
+     "style": "solid",
+     "x": 680,
+     "y": 560,
+     "at": [
+      "c1",
+      7.0
+     ]
+    },
+    {
+     "t": "person",
+     "kind": "khawarij",
+     "x": 220,
+     "face": "sly",
+     "at": [
+      "c1",
+      4.2
+     ],
+     "s": 0.85,
+     "arm": "point"
+    },
+    {
+     "t": "tag",
+     "text": "menikam",
+     "style": "red",
+     "x": 260,
+     "y": 640,
+     "at": [
+      "c1",
+      5.4
+     ],
+     "shake": [
+      "c1",
+      5.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bertempur",
+   "in": [
+    "c1",
+    9.3
+   ],
+   "out": [
+    "c1",
+    15.6
+   ],
+   "items": [
+    {
+     "t": "swords",
+     "x": 540,
+     "y": 1000,
+     "s": 1.0,
+     "at": [
+      "c1",
+      9.4
+     ]
+    },
+    {
+     "t": "person",
+     "kind": "crowd",
+     "x": 180,
+     "face": "angry",
+     "s": 0.7,
+     "at": [
+      "c1",
+      9.5
+     ],
+     "arm": "point"
+    },
+    {
+     "t": "person",
+     "kind": "crowd",
+     "x": 330,
+     "face": "angry",
+     "s": 0.7,
+     "at": [
+      "c1",
+      9.6
+     ]
+    },
+    {
+     "t": "person",
+     "kind": "man",
+     "x": 750,
+     "face": "angry",
+     "s": 0.7,
+     "at": [
+      "c1",
+      9.7
+     ],
+     "flip": true
+    },
+    {
+     "t": "person",
+     "kind": "man",
+     "x": 900,
+     "face": "angry",
+     "s": 0.7,
+     "at": [
+      "c1",
+      9.8
+     ],
+     "arm": "point",
+     "flip": true
+    }
+   ]
+  },
+  {
+   "id": "dua-sahabat",
+   "in": [
+    "c1",
+    15.6
+   ],
+   "out": [
+    "c1",
+    23.77
+   ],
+   "items": [
+    {
+     "t": "tag",
+     "text": "ribuan terkorban",
+     "style": "red",
+     "x": 540,
+     "y": 600,
+     "at": [
+      "c1",
+      15.8
+     ],
+     "outAt": [
+      "c1",
+      19.5
+     ]
+    },
+    {
+     "t": "light",
+     "x": 270,
+     "y": 1060,
+     "s": 0.6,
+     "at": [
+      "c1",
+      17.3
+     ],
+     "label": "Sayidina Ali r.a.",
+     "labelStyle": "solid"
+    },
+    {
+     "t": "light",
+     "x": 810,
+     "y": 1060,
+     "s": 0.6,
+     "at": [
+      "c1",
+      18.3
+     ],
+     "label": "Muawiyah r.a.",
+     "labelStyle": "solid"
+    },
+    {
+     "t": "heart",
+     "x": 540,
+     "y": 1050,
+     "s": 0.9,
+     "at": [
+      "c1",
+      20.3
+     ]
+    },
+    {
+     "t": "tag",
+     "text": "dua sahabat Nabi",
+     "style": "line",
+     "x": 540,
+     "y": 640,
+     "at": [
+      "c1",
+      21.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rom",
+   "in": [
+    "c1",
+    23.77
+   ],
+   "out": [
+    "c1",
+    29.11
+   ],
+   "items": [
+    {
+     "t": "light",
+     "x": 270,
+     "y": 1060,
+     "s": 0.6,
+     "at": [
+      "c1",
+      23.8
+     ],
+     "label": "Muawiyah r.a.",
+     "labelStyle": "solid"
+    },
+    {
+     "t": "person",
+     "kind": "roman",
+     "x": 780,
+     "face": "sly",
+     "s": 0.9,
+     "at": [
+      "c1",
+      25.6
+     ],
+     "label": "Rom",
+     "arm": "point",
+     "flip": true
+    },
+    {
+     "t": "bubble",
+     "x": 680,
+     "y": 560,
+     "w": 520,
+     "text": "Kami hantar [tentera]!",
+     "tail": "70%",
+     "at": [
+      "c1",
+      26.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "balas",
+   "in": [
+    "c1",
+    29.11
+   ],
+   "out": [
+    "c1",
+    36.6
+   ],
+   "items": [
+    {
+     "t": "light",
+     "x": 270,
+     "y": 1060,
+     "s": 0.6,
+     "at": [
+      "c1",
+      29.12
+     ],
+     "label": "Muawiyah r.a.",
+     "labelStyle": "solid"
+    },
+    {
+     "t": "person",
+     "kind": "roman",
+     "x": 780,
+     "face": "sly",
+     "s": 0.9,
+     "faces": [
+      [
+       [
+        "c1",
+        32.4
+       ],
+       "shock"
+      ]
+     ],
+     "arm": "down",
+     "flip": true
+    },
+    {
+     "t": "bubble",
+     "x": 540,
+     "y": 540,
+     "w": 760,
+     "text": "“Dua saudara bertelingkah, [siapa kamu] untuk masuk campur?”",
+     "tail": "18%",
+     "at": [
+      "c1",
+      30.7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "khawarij",
+   "in": [
+    "c1",
+    36.6
+   ],
+   "out": [
+    "c1",
+    46.29
+   ],
+   "items": [
+    {
+     "t": "tag",
+     "text": "lebih parah",
+     "style": "red",
+     "x": 540,
+     "y": 600,
+     "at": [
+      "c1",
+      39.6
+     ],
+     "outAt": [
+      "c1",
+      41.0
+     ]
+    },
+    {
+     "t": "person",
+     "kind": "khawarij",
+     "x": 220,
+     "face": "angry",
+     "at": [
+      "c1",
+      41.1
+     ],
+     "s": 0.8,
+     "arm": "point"
+    },
+    {
+     "t": "person",
+     "kind": "khawarij",
+     "x": 420,
+     "face": "angry",
+     "at": [
+      "c1",
+      41.25
+     ],
+     "s": 0.8
+    },
+    {
+     "t": "person",
+     "kind": "khawarij",
+     "x": 620,
+     "face": "angry",
+     "at": [
+      "c1",
+      41.4
+     ],
+     "s": 0.8,
+     "arm": "point"
+    },
+    {
+     "t": "tag",
+     "text": "semua orang salah",
+     "style": "red",
+     "x": 700,
+     "y": 700,
+     "at": [
+      "c1",
+      42.4
+     ]
+    },
+    {
+     "t": "bubble",
+     "x": 600,
+     "y": 560,
+     "w": 520,
+     "text": "Hanya kami yang [benar]!",
+     "tail": "20%",
+     "at": [
+      "c1",
+      44.9
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tiga",
+   "in": [
+    "c1",
+    46.29
+   ],
+   "out": [
+    "c1",
+    50.9
+   ],
+   "items": [
+    {
+     "t": "light",
+     "x": 220,
+     "y": 1000,
+     "s": 0.5,
+     "at": [
+      "c1",
+      46.5
+     ],
+     "label": "Sayidina Ali r.a.",
+     "labelStyle": "solid"
+    },
+    {
+     "t": "light",
+     "x": 540,
+     "y": 1000,
+     "s": 0.5,
+     "at": [
+      "c1",
+      46.8
+     ],
+     "label": "Muawiyah r.a.",
+     "labelStyle": "solid"
+    },
+    {
+     "t": "light",
+     "x": 860,
+     "y": 1000,
+     "s": 0.5,
+     "at": [
+      "c1",
+      47.1
+     ],
+     "label": "Amr bin al-As r.a.",
+     "labelStyle": "solid"
+    },
+    {
+     "t": "tag",
+     "text": "serentak",
+     "style": "red",
+     "x": 540,
+     "y": 620,
+     "at": [
+      "c1",
+      47.8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sasaran",
+   "in": [
+    "c1",
+    50.9
+   ],
+   "out": [
+    "c1",
+    60.5
+   ],
+   "items": [
+    {
+     "t": "light",
+     "x": 220,
+     "y": 760,
+     "s": 0.45,
+     "at": [
+      "c1",
+      50.95
+     ],
+     "label": "Ali r.a.",
+     "labelStyle": "solid"
+    },
+    {
+     "t": "light",
+     "x": 540,
+     "y": 760,
+     "s": 0.45,
+     "at": [
+      "c1",
+      54.0
+     ],
+     "label": "Muawiyah r.a.",
+     "labelStyle": "solid"
+    },
+    {
+     "t": "light",
+     "x": 860,
+     "y": 760,
+     "s": 0.45,
+     "at": [
+      "c1",
+      58.4
+     ],
+     "label": "Amr r.a.",
+     "labelStyle": "solid"
+    },
+    {
+     "t": "person",
+     "kind": "khawarij",
+     "x": 220,
+     "face": "sly",
+     "at": [
+      "c1",
+      51.0
+     ],
+     "s": 0.62,
+     "label": "Ibnu Muljam"
+    },
+    {
+     "t": "person",
+     "kind": "khawarij",
+     "x": 540,
+     "face": "sly",
+     "at": [
+      "c1",
+      54.0
+     ],
+     "s": 0.62,
+     "label": "Burak"
+    },
+    {
+     "t": "person",
+     "kind": "khawarij",
+     "x": 860,
+     "face": "sly",
+     "at": [
+      "c1",
+      56.6
+     ],
+     "s": 0.62,
+     "label": "Ibnu Bakr"
+    }
+   ]
+  },
+  {
+   "id": "hasil",
+   "in": [
+    "c1",
+    60.5
+   ],
+   "out": [
+    "c1",
+    64.43
+   ],
+   "items": [
+    {
+     "t": "light",
+     "x": 220,
+     "y": 1000,
+     "s": 0.5,
+     "at": [
+      "c1",
+      60.5
+     ],
+     "label": "Sayidina Ali r.a.",
+     "labelStyle": "solid",
+     "outAt": [
+      "c1",
+      63.4
+     ]
+    },
+    {
+     "t": "light",
+     "x": 540,
+     "y": 1000,
+     "s": 0.5,
+     "at": [
+      "c1",
+      60.5
+     ],
+     "label": "Muawiyah r.a.",
+     "labelStyle": "solid"
+    },
+    {
+     "t": "light",
+     "x": 860,
+     "y": 1000,
+     "s": 0.5,
+     "at": [
+      "c1",
+      60.5
+     ],
+     "label": "Amr bin al-As r.a.",
+     "labelStyle": "solid"
+    },
+    {
+     "t": "tag",
+     "text": "gagal",
+     "style": "solid",
+     "x": 540,
+     "y": 640,
+     "at": [
+      "c1",
+      60.6
+     ]
+    },
+    {
+     "t": "tag",
+     "text": "gagal",
+     "style": "solid",
+     "x": 860,
+     "y": 640,
+     "at": [
+      "c1",
+      61.0
+     ]
+    },
+    {
+     "t": "tag",
+     "text": "berjaya",
+     "style": "red",
+     "x": 220,
+     "y": 640,
+     "at": [
+      "c1",
+      62.7
+     ],
+     "shake": [
+      "c1",
+      62.9
+     ]
+    }
+   ]
+  },
+  {
+   "id": "yakin",
+   "in": [
+    "c1",
+    64.43
+   ],
+   "out": [
+    "c1",
+    69.47
+   ],
+   "items": [
+    {
+     "t": "person",
+     "kind": "khawarij",
+     "x": 330,
+     "face": "smile",
+     "at": [
+      "c1",
+      64.5
+     ],
+     "label": "Ibnu Muljam"
+    },
+    {
+     "t": "tag",
+     "text": "yakin perbuatannya mulia",
+     "style": "line",
+     "x": 640,
+     "y": 760,
+     "at": [
+      "c1",
+      65.5
+     ]
+    },
+    {
+     "t": "tag",
+     "text": "penyakit",
+     "style": "red",
+     "x": 760,
+     "y": 880,
+     "at": [
+      "c1",
+      68.1
+     ],
+     "shake": [
+      "c1",
+      68.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hari-ini",
+   "in": [
+    "c1",
+    69.47
+   ],
+   "out": [
+    "c1",
+    71.71
+   ],
+   "items": [
+    {
+     "t": "person",
+     "kind": "man",
+     "x": 320,
+     "face": "shock",
+     "at": [
+      "c1",
+      69.5
+     ],
+     "label": "Hari ini"
+    },
+    {
+     "t": "phone",
+     "x": 760,
+     "y": 1150,
+     "s": 1.1,
+     "at": [
+      "c1",
+      69.7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "buku",
+   "in": [
+    "c1",
+    71.71
+   ],
+   "out": [
+    "c1",
+    79.27
+   ],
+   "items": [
+    {
+     "t": "cover",
+     "image": "assets/images/cover1.jpg",
+     "x": 540,
+     "y": 1300,
+     "h": 700,
+     "at": [
+      "c1",
+      71.8
+     ]
+    },
+    {
+     "t": "tag",
+     "text": "Bab 1",
+     "style": "solid",
+     "x": 540,
+     "y": 520,
+     "at": [
+      "c1",
+      73.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fahami",
+   "in": [
+    "c1",
+    79.27
+   ],
+   "out": [
+    "c1",
+    90.13
+   ],
+   "items": [
+    {
+     "t": "person",
+     "kind": "man",
+     "x": 260,
+     "face": "smile",
+     "at": [
+      "c1",
+      79.3
+     ],
+     "wave": true
+    },
+    {
+     "t": "cover",
+     "image": "assets/images/cover1.jpg",
+     "x": 700,
+     "y": 1300,
+     "h": 560,
+     "at": [
+      "c1",
+      79.35
+     ]
+    },
+    {
+     "t": "tag",
+     "text": "karya Ibnu Rijal",
+     "style": "solid",
+     "x": 700,
+     "y": 640,
+     "at": [
+      "c1",
+      79.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "in": [
+    "c1",
+    90.13
+   ],
+   "out": 79.1,
+   "items": [
+    {
+     "t": "cta",
+     "y": 560,
+     "name": "Syafiq Studio",
+     "sub": "Review buku · Alfu Sanatin",
+     "button": "TEKAN BEG KUNING 🛒",
+     "at": [
+      "c1",
+      90.2
+     ],
+     "pulseAt": [
+      "c1",
+      90.5
+     ]
+    },
+    {
+     "t": "icons",
+     "x": 540,
+     "y": 1100,
+     "at": [
+      "c1",
+      92.0
+     ]
+    }
+   ]
+  }
+ ]
+}
