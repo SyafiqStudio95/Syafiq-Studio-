@@ -1,31 +1,43 @@
-# Alfu Sanatin — edit sheet
+# Alfu Sanatin Bab 2 · Jalan ke Karbala — edit sheet
 
-Film length: 79.13s (25 cuts)
+Film length: 101.30s + 2 s tail (36 cuts). Voice only (`voiceOnly`: tools/cut.py bakes audio on a black picture; the full-res video trim ran out of memory).
+Mujahid line is spliced: take 2 (75.31-77.56) + "pelan sandaran" from take 1 (73.30-74.42); make_edl.py cannot express a backwards jump, so those two `in`/`out` were set by hand after it (also 105.64, 150.42).
 
 | # | film in | dur | source | src in | src out | note |
 |---|---|---|---|---|---|---|
-| 0 | 0.00 | 2.27 | c1 | 0.79 | 3.08 |  |
-| 1 | 2.27 | 8.97 | c1 | 3.29 | 12.28 | WARAK, kuat / BERIBADAH tapi dia yang / MENIKAM Sayidina Ali ketika SOLAT SUBUH umat Islam / BERTEMPUR SESAMA SENDIRI? |
-| 2 | 11.23 | 8.13 | c1 | 15.59 | 23.72 | RIBUAN nyawa / terkorban Sayidina Ali / & MUAWIYAH tapi KASIH SAYANG dua sahabat Nabi / masih TERIKAT |
-| 3 | 19.37 | 1.40 | c1 | 23.77 | 25.16 | ada RIWAYAT / menyebut |
-| 4 | 20.77 | 3.47 | c1 | 25.57 | 29.04 | ROM tawar tentera bawa KEPALA Ali |
-| 5 | 24.23 | 1.30 | c1 | 29.11 | 30.40 | Muawiyah MEMBALAS |
-| 6 | 25.53 | 3.57 | c1 | 30.65 | 34.22 | "dua SAUDARA / bertelingkah, SIAPA KAMU / nak masuk campur?" |
-| 7 | 29.10 | 0.63 | c1 | 36.59 | 37.22 | namun, |
-| 8 | 29.73 | 3.63 | c1 | 37.35 | 40.96 | dari celah PERBALAHAN lahir golongan / lebih PARAH |
-| 9 | 33.37 | 1.03 | c1 | 41.11 | 42.14 | KHAWARIJ |
-| 10 | 34.40 | 2.47 | c1 | 42.17 | 44.62 | semua orang / SALAH |
-| 11 | 36.87 | 1.37 | c1 | 44.81 | 46.16 | hanya mereka / yang BENAR |
-| 12 | 38.23 | 2.53 | c1 | 46.29 | 48.84 | rancang bunuh / TIGA SAHABAT serentak |
-| 13 | 40.77 | 3.00 | c1 | 50.93 | 53.94 | IBNU MULJAM → Sayidina ALI |
-| 14 | 43.77 | 2.57 | c1 | 53.97 | 56.52 | BURAK bin Abdullah → MUAWIYAH |
-| 15 | 46.33 | 1.57 | c1 | 56.53 | 58.10 | IBNU BAKR / al-Tamimi |
-| 16 | 47.90 | 1.80 | c1 | 58.37 | 60.18 | → AMR bin al-As |
-| 17 | 49.70 | 3.93 | c1 | 60.51 | 64.42 | DUA GAGAL tapi Ibnu Muljam / BERJAYA |
-| 18 | 53.63 | 4.90 | c1 | 64.43 | 69.32 | hingga akhir hayat dia yakin / perbuatannya MULIA dan PENYAKIT ini |
-| 19 | 58.53 | 1.77 | c1 | 69.47 | 71.22 | masih wujud / HARI INI |
-| 20 | 60.30 | 7.37 | c1 | 71.71 | 79.08 | dikupas dalam / BAB 1 ALFU SANATIN Khalifah Uthman / ke UTHMANIYYAH |
-| 21 | 67.67 | 1.43 | c1 | 79.27 | 80.70 | karya IBNU RIJAL |
-| 22 | 69.10 | 3.73 | c1 | 80.99 | 84.74 | FAHAMI sejarah supaya tak ULANG / kesilapannya |
-| 23 | 72.83 | 1.00 | c1 | 90.13 | 91.14 | tekan BEG KUNING |
-| 24 | 73.83 | 3.30 | c1 | 91.25 | 94.58 | BELI SEKARANG bacaan sejarah / ISLAM |
+| 0 | 0.00 | 1.99 | c1 | 0.91 | 2.9 |  |
+| 1 | 1.99 | 2.46 | c1 | 2.9 | 5.36 | pemerintahan diteruskan / oleh HASAN |
+| 2 | 4.45 | 1.37 | c1 | 5.45 | 6.82 | namun hanya / 6 BULAN |
+| 3 | 5.82 | 0.99 | c1 | 7.13 | 8.12 | beliau MENYERAHKAN |
+| 4 | 6.81 | 2.73 | c1 | 8.31 | 11.04 | KEKHALIFAHAN / kepada MUAWIYAH MENGAPA? |
+| 5 | 9.54 | 6.33 | c1 | 11.11 | 17.44 | kerana beliau tahu itulah SATU-SATUNYA cara menamatkan / PERSENGKETAAN yang sudah / BERTAHUN-TAHUN lamanya |
+| 6 | 15.87 | 2.37 | c1 | 17.47 | 19.84 | penduduk KUFAH / berasa DIKHIANATI |
+| 7 | 18.24 | 1.63 | c1 | 20.03 | 21.66 | tetapi mereka / MENAHAN MARAH |
+| 8 | 19.87 | 1.13 | c1 | 21.81 | 22.94 | dan MENUNGGU MASA |
+| 9 | 21.00 | 1.95 | c1 | 24.69 | 26.64 | MUAWIYAH / ahli politik yang BIJAK |
+| 10 | 22.95 | 2.31 | c1 | 27.19 | 29.5 | mahu menunjukkan / BUKTI yang BESAR |
+| 11 | 25.26 | 6.81 | c1 | 29.85 | 36.66 | dengan membebaskan KONSTANTINOPEL kota kubu / TIGA LAPIS yang TIDAK PERNAH / ditewaskan |
+| 12 | 32.07 | 3.83 | c1 | 50.17 | 54.0 | strategi RAPI / KAPAL PERANG dibina di / Kepulauan RAUDHAH |
+| 13 | 35.90 | 3.05 | c1 | 54.47 | 57.52 | MESIR membekalkan / KAYU terbaik & teknologi PAKU |
+| 14 | 38.95 | 3.93 | c1 | 57.71 | 61.64 | penduduk SYAM / yang biasa dengan ROM menjadi / ARKITEK KAPAL |
+| 15 | 42.88 | 1.67 | c1 | 62.33 | 64.0 | pasukan PENGINTIP / dihantar ke |
+| 16 | 44.55 | 6.03 | c1 | 64.37 | 70.4 | CYPRUS & RHODES dapatkan MAKLUMAT / & bina KUBU |
+| 17 | 50.58 | 2.25 | c1 | 75.31 | 77.56 | dan MUJAHID bin Jabr dihantar BERDAKWAH / sebagai |
+| 18 | 52.83 | 1.12 | c1 | 73.3 | 74.42 | PELAN SANDARAN |
+| 19 | 53.95 | 5.13 | c1 | 83.21 | 88.34 | ramai SAHABAT NABI / turut serta termasuk ABU AYYUB / al-Ansari yang akhirnya / gugur SYAHID |
+| 20 | 59.08 | 1.89 | c1 | 88.51 | 90.4 | kota itu dikepung / 6 BULAN |
+| 21 | 60.97 | 5.73 | c1 | 96.95 | 102.68 | walaupun BELUM BERJAYA misi itu membuktikan Konstantinopel / BUKAN MUSTAHIL ditawan |
+| 22 | 66.70 | 4.28 | c1 | 105.64 | 109.92 | namun apabila Muawiyah melantik puteranya / YAZID sebagai PEWARIS |
+| 23 | 70.98 | 2.23 | c1 | 110.13 | 112.36 | penduduk Kufah / kembali BERGELORA |
+| 24 | 73.21 | 4.07 | c1 | 112.81 | 116.88 | BELUM PERNAH / pemimpin Islam mewariskan TAKHTA kepada ANAK SENDIRI! |
+| 25 | 77.28 | 2.89 | c1 | 117.19 | 120.08 | Sayidina HUSIN pun tidak SELEMBUT / abangnya |
+| 26 | 80.17 | 3.69 | c1 | 128.51 | 132.2 | bagi penduduk Kufah inilah PELUANG yang tidak boleh / DILEPASKAN |
+| 27 | 83.86 | 1.43 | c1 | 132.23 | 133.66 | tunggu WAFATNYA / Muawiyah |
+| 28 | 85.29 | 2.09 | c1 | 133.91 | 136.0 | maka akan bangkit / REVOLUSI SYIAH |
+| 29 | 87.38 | 1.65 | c1 | 136.57 | 138.22 | bagaimana kisah ini / BERAKHIR? |
+| 30 | 89.03 | 1.79 | c1 | 138.31 | 140.1 | ia bermula di / KARBALA |
+| 31 | 90.82 | 4.11 | c1 | 141.19 | 145.3 | ALFU SANATIN garis masa / Khalifah Uthman ke UTHMANIYYAH |
+| 32 | 94.93 | 1.21 | c1 | 145.41 | 146.62 | karya IBNU RIJAL |
+| 33 | 96.14 | 1.07 | c1 | 146.87 | 147.94 | SERIBU TAHUN sejarah |
+| 34 | 97.21 | 2.05 | c1 | 148.37 | 150.42 | dalam bahasa yang / SANTAI & mudah difahami |
+| 35 | 99.26 | 2.04 | c1 | 150.42 | 152.46 | dapatkan SEKARANG tekan BEG KUNING |

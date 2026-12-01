@@ -59,13 +59,1971 @@
   "clips": [],
   "lines": []
  },
- "edl": [],
+ "edl": [
+  {
+   "src": "c1",
+   "in": 0.91,
+   "out": 2.9,
+   "a": 0.96,
+   "b": 2.9,
+   "z": 1.0,
+   "note": "",
+   "cap": ""
+  },
+  {
+   "src": "c1",
+   "in": 2.9,
+   "out": 5.36,
+   "a": 2.95,
+   "b": 5.2,
+   "z": 1.08,
+   "note": "pemerintahan diteruskan / oleh HASAN",
+   "cap": "pemerintahan diteruskan / oleh *HASAN*"
+  },
+  {
+   "src": "c1",
+   "in": 5.45,
+   "out": 6.82,
+   "a": 5.5,
+   "b": 6.74,
+   "z": 1.08,
+   "note": "namun hanya / 6 BULAN",
+   "cap": "namun hanya / *6* *BULAN*"
+  },
+  {
+   "src": "c1",
+   "in": 7.13,
+   "out": 8.12,
+   "a": 7.18,
+   "b": 8.04,
+   "z": 1.0,
+   "note": "beliau MENYERAHKAN",
+   "cap": "beliau *MENYERAHKAN*"
+  },
+  {
+   "src": "c1",
+   "in": 8.31,
+   "out": 11.04,
+   "a": 8.36,
+   "b": 10.88,
+   "z": 1.14,
+   "note": "KEKHALIFAHAN / kepada MUAWIYAH MENGAPA?",
+   "cap": "*KEKHALIFAHAN* / kepada *MUAWIYAH*|*MENGAPA?*"
+  },
+  {
+   "src": "c1",
+   "in": 11.11,
+   "out": 17.44,
+   "a": 11.16,
+   "b": 17.28,
+   "z": 1.0,
+   "note": "kerana beliau tahu itulah SATU-SATUNYA cara menamatkan / PERSENGKETAAN yang sudah / BERTAHUN-TAHUN lamanya",
+   "cap": "kerana beliau tahu|itulah *SATU-SATUNYA* cara|menamatkan / *PERSENGKETAAN*|yang sudah / *BERTAHUN-TAHUN* lamanya"
+  },
+  {
+   "src": "c1",
+   "in": 17.47,
+   "out": 19.84,
+   "a": 17.52,
+   "b": 19.76,
+   "z": 1.08,
+   "note": "penduduk KUFAH / berasa DIKHIANATI",
+   "cap": "penduduk *KUFAH* / berasa *DIKHIANATI*"
+  },
+  {
+   "src": "c1",
+   "in": 20.03,
+   "out": 21.66,
+   "a": 20.08,
+   "b": 21.58,
+   "z": 1.0,
+   "note": "tetapi mereka / MENAHAN MARAH",
+   "cap": "tetapi mereka / *MENAHAN* *MARAH*"
+  },
+  {
+   "src": "c1",
+   "in": 21.81,
+   "out": 22.94,
+   "a": 21.86,
+   "b": 22.78,
+   "z": 1.14,
+   "note": "dan MENUNGGU MASA",
+   "cap": "dan *MENUNGGU* *MASA*"
+  },
+  {
+   "src": "c1",
+   "in": 24.69,
+   "out": 26.64,
+   "a": 24.74,
+   "b": 26.56,
+   "z": 1.0,
+   "note": "MUAWIYAH / ahli politik yang BIJAK",
+   "cap": "*MUAWIYAH* / ahli politik yang *BIJAK*"
+  },
+  {
+   "src": "c1",
+   "in": 27.19,
+   "out": 29.5,
+   "a": 27.24,
+   "b": 29.42,
+   "z": 1.08,
+   "note": "mahu menunjukkan / BUKTI yang BESAR",
+   "cap": "mahu menunjukkan / *BUKTI* yang *BESAR*"
+  },
+  {
+   "src": "c1",
+   "in": 29.85,
+   "out": 36.66,
+   "a": 29.9,
+   "b": 36.5,
+   "z": 1.0,
+   "note": "dengan membebaskan KONSTANTINOPEL kota kubu / TIGA LAPIS yang TIDAK PERNAH / ditewaskan",
+   "cap": "dengan membebaskan|*KONSTANTINOPEL*|kota kubu / *TIGA* *LAPIS*|yang *TIDAK* *PERNAH* / ditewaskan"
+  },
+  {
+   "src": "c1",
+   "in": 50.17,
+   "out": 54.0,
+   "a": 50.22,
+   "b": 53.84,
+   "z": 1.14,
+   "note": "strategi RAPI / KAPAL PERANG dibina di / Kepulauan RAUDHAH",
+   "cap": "strategi *RAPI* / *KAPAL* *PERANG*|dibina di / Kepulauan *RAUDHAH*"
+  },
+  {
+   "src": "c1",
+   "in": 54.47,
+   "out": 57.52,
+   "a": 54.52,
+   "b": 57.44,
+   "z": 1.0,
+   "note": "MESIR membekalkan / KAYU terbaik & teknologi PAKU",
+   "cap": "*MESIR* membekalkan / *KAYU* terbaik|& teknologi *PAKU*"
+  },
+  {
+   "src": "c1",
+   "in": 57.71,
+   "out": 61.64,
+   "a": 57.76,
+   "b": 61.48,
+   "z": 1.08,
+   "note": "penduduk SYAM / yang biasa dengan ROM menjadi / ARKITEK KAPAL",
+   "cap": "penduduk *SYAM*|yang biasa / dengan *ROM*|menjadi / *ARKITEK* *KAPAL*"
+  },
+  {
+   "src": "c1",
+   "in": 62.33,
+   "out": 64.0,
+   "a": 62.38,
+   "b": 63.92,
+   "z": 1.0,
+   "note": "pasukan PENGINTIP / dihantar ke",
+   "cap": "pasukan *PENGINTIP* / dihantar ke"
+  },
+  {
+   "src": "c1",
+   "in": 64.37,
+   "out": 70.4,
+   "a": 64.42,
+   "b": 70.24,
+   "z": 1.14,
+   "note": "CYPRUS & RHODES dapatkan MAKLUMAT / & bina KUBU",
+   "cap": "*CYPRUS* & *RHODES*|dapatkan *MAKLUMAT* / & bina *KUBU*"
+  },
+  {
+   "src": "c1",
+   "in": 75.31,
+   "out": 77.56,
+   "a": 75.36,
+   "b": 77.48,
+   "z": 1.0,
+   "note": "dan MUJAHID bin Jabr dihantar BERDAKWAH / sebagai",
+   "cap": "dan *MUJAHID* bin Jabr|dihantar / *BERDAKWAH* sebagai"
+  },
+  {
+   "src": "c1",
+   "in": 73.3,
+   "out": 74.42,
+   "a": 73.35,
+   "b": 74.26,
+   "z": 1.08,
+   "note": "PELAN SANDARAN",
+   "cap": "*PELAN* *SANDARAN*"
+  },
+  {
+   "src": "c1",
+   "in": 83.21,
+   "out": 88.34,
+   "a": 83.26,
+   "b": 88.18,
+   "z": 1.0,
+   "note": "ramai SAHABAT NABI / turut serta termasuk ABU AYYUB / al-Ansari yang akhirnya / gugur SYAHID",
+   "cap": "ramai *SAHABAT* *NABI* / turut serta|termasuk *ABU* *AYYUB* / al-Ansari|yang akhirnya / gugur *SYAHID*"
+  },
+  {
+   "src": "c1",
+   "in": 88.51,
+   "out": 90.4,
+   "a": 88.56,
+   "b": 90.24,
+   "z": 1.14,
+   "note": "kota itu dikepung / 6 BULAN",
+   "cap": "kota itu dikepung / *6* *BULAN*"
+  },
+  {
+   "src": "c1",
+   "in": 96.95,
+   "out": 102.68,
+   "a": 97.0,
+   "b": 102.52,
+   "z": 1.0,
+   "note": "walaupun BELUM BERJAYA misi itu membuktikan Konstantinopel / BUKAN MUSTAHIL ditawan",
+   "cap": "walaupun *BELUM* *BERJAYA*|misi itu membuktikan|Konstantinopel / *BUKAN* *MUSTAHIL*|ditawan"
+  },
+  {
+   "src": "c1",
+   "in": 105.64,
+   "out": 109.92,
+   "a": 105.66,
+   "b": 109.84,
+   "z": 1.08,
+   "note": "namun apabila Muawiyah melantik puteranya / YAZID sebagai PEWARIS",
+   "cap": "namun apabila Muawiyah|melantik puteranya / *YAZID*|sebagai *PEWARIS*"
+  },
+  {
+   "src": "c1",
+   "in": 110.13,
+   "out": 112.36,
+   "a": 110.18,
+   "b": 112.2,
+   "z": 1.0,
+   "note": "penduduk Kufah / kembali BERGELORA",
+   "cap": "penduduk Kufah / kembali *BERGELORA*"
+  },
+  {
+   "src": "c1",
+   "in": 112.81,
+   "out": 116.88,
+   "a": 112.86,
+   "b": 116.72,
+   "z": 1.14,
+   "note": "BELUM PERNAH / pemimpin Islam mewariskan TAKHTA kepada ANAK SENDIRI!",
+   "cap": "*BELUM* *PERNAH* / pemimpin Islam|mewariskan *TAKHTA*|kepada *ANAK* *SENDIRI!*"
+  },
+  {
+   "src": "c1",
+   "in": 117.19,
+   "out": 120.08,
+   "a": 117.24,
+   "b": 119.92,
+   "z": 1.0,
+   "note": "Sayidina HUSIN pun tidak SELEMBUT / abangnya",
+   "cap": "Sayidina *HUSIN* pun|tidak *SELEMBUT* / abangnya"
+  },
+  {
+   "src": "c1",
+   "in": 128.51,
+   "out": 132.2,
+   "a": 128.56,
+   "b": 132.04,
+   "z": 1.08,
+   "note": "bagi penduduk Kufah inilah PELUANG yang tidak boleh / DILEPASKAN",
+   "cap": "bagi penduduk Kufah|inilah *PELUANG*|yang tidak boleh / *DILEPASKAN*"
+  },
+  {
+   "src": "c1",
+   "in": 132.23,
+   "out": 133.66,
+   "a": 132.28,
+   "b": 133.58,
+   "z": 1.0,
+   "note": "tunggu WAFATNYA / Muawiyah",
+   "cap": "tunggu *WAFATNYA* / Muawiyah"
+  },
+  {
+   "src": "c1",
+   "in": 133.91,
+   "out": 136.0,
+   "a": 133.96,
+   "b": 135.84,
+   "z": 1.14,
+   "note": "maka akan bangkit / REVOLUSI SYIAH",
+   "cap": "maka akan bangkit / *REVOLUSI* *SYIAH*"
+  },
+  {
+   "src": "c1",
+   "in": 136.57,
+   "out": 138.22,
+   "a": 136.62,
+   "b": 138.06,
+   "z": 1.0,
+   "note": "bagaimana kisah ini / BERAKHIR?",
+   "cap": "bagaimana kisah ini / *BERAKHIR?*"
+  },
+  {
+   "src": "c1",
+   "in": 138.31,
+   "out": 140.1,
+   "a": 138.36,
+   "b": 139.94,
+   "z": 1.08,
+   "note": "ia bermula di / KARBALA",
+   "cap": "ia bermula di / *KARBALA*"
+  },
+  {
+   "src": "c1",
+   "in": 141.19,
+   "out": 145.3,
+   "a": 141.24,
+   "b": 145.14,
+   "z": 1.0,
+   "note": "ALFU SANATIN garis masa / Khalifah Uthman ke UTHMANIYYAH",
+   "cap": "*ALFU* *SANATIN*|garis masa / Khalifah Uthman|ke *UTHMANIYYAH*"
+  },
+  {
+   "src": "c1",
+   "in": 145.41,
+   "out": 146.62,
+   "a": 145.46,
+   "b": 146.46,
+   "z": 1.14,
+   "note": "karya IBNU RIJAL",
+   "cap": "karya *IBNU* *RIJAL*"
+  },
+  {
+   "src": "c1",
+   "in": 146.87,
+   "out": 147.94,
+   "a": 146.92,
+   "b": 147.86,
+   "z": 1.0,
+   "note": "SERIBU TAHUN sejarah",
+   "cap": "*SERIBU* *TAHUN* sejarah"
+  },
+  {
+   "src": "c1",
+   "in": 148.37,
+   "out": 150.42,
+   "a": 148.42,
+   "b": 150.4,
+   "z": 1.08,
+   "note": "dalam bahasa yang / SANTAI & mudah difahami",
+   "cap": "dalam bahasa yang / *SANTAI*|& mudah difahami"
+  },
+  {
+   "src": "c1",
+   "in": 150.42,
+   "out": 152.46,
+   "a": 150.46,
+   "b": 152.3,
+   "z": 1.0,
+   "note": "dapatkan SEKARANG tekan BEG KUNING",
+   "cap": "dapatkan *SEKARANG*|tekan *BEG* *KUNING*"
+  }
+ ],
  "tail": {
   "src": "c1",
   "in": 0.0,
   "dur": 2.0
  },
  "cards": [],
- "sfx": [],
- "panels": []
+ "sfx": [
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    0.91
+   ],
+   "lead": 0.13,
+   "dur": 0.6,
+   "vol": 0.18
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    5.9
+   ],
+   "lead": 0.1,
+   "dur": 0.4,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    8.31
+   ],
+   "lead": 0.13,
+   "dur": 0.6,
+   "vol": 0.18
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    10.2
+   ],
+   "lead": 0.1,
+   "dur": 0.4,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    14.4
+   ],
+   "lead": 0.1,
+   "dur": 0.4,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    17.47
+   ],
+   "lead": 0.13,
+   "dur": 0.6,
+   "vol": 0.18
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    18.7
+   ],
+   "lead": 0.1,
+   "dur": 0.4,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    21.9
+   ],
+   "lead": 0.1,
+   "dur": 0.4,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    24.69
+   ],
+   "lead": 0.13,
+   "dur": 0.6,
+   "vol": 0.18
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    25.6
+   ],
+   "lead": 0.1,
+   "dur": 0.4,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    29.85
+   ],
+   "lead": 0.13,
+   "dur": 0.6,
+   "vol": 0.18
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    34.4
+   ],
+   "lead": 0.1,
+   "dur": 0.4,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    35.5
+   ],
+   "lead": 0.1,
+   "dur": 0.4,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    50.17
+   ],
+   "lead": 0.13,
+   "dur": 0.6,
+   "vol": 0.18
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    54.47
+   ],
+   "lead": 0.13,
+   "dur": 0.6,
+   "vol": 0.18
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    60.3
+   ],
+   "lead": 0.1,
+   "dur": 0.4,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    62.33
+   ],
+   "lead": 0.13,
+   "dur": 0.6,
+   "vol": 0.18
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    67.6
+   ],
+   "lead": 0.1,
+   "dur": 0.4,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    68.9
+   ],
+   "lead": 0.1,
+   "dur": 0.4,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    75.31
+   ],
+   "lead": 0.13,
+   "dur": 0.6,
+   "vol": 0.18
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    73.35
+   ],
+   "lead": 0.1,
+   "dur": 0.4,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    83.21
+   ],
+   "lead": 0.13,
+   "dur": 0.6,
+   "vol": 0.18
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    87.3
+   ],
+   "lead": 0.1,
+   "dur": 0.4,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    88.51
+   ],
+   "lead": 0.13,
+   "dur": 0.6,
+   "vol": 0.18
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    89.5
+   ],
+   "lead": 0.1,
+   "dur": 0.4,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    97.1
+   ],
+   "lead": 0.1,
+   "dur": 0.4,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    99.5
+   ],
+   "lead": 0.1,
+   "dur": 0.4,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    105.61
+   ],
+   "lead": 0.13,
+   "dur": 0.6,
+   "vol": 0.18
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    110.6
+   ],
+   "lead": 0.1,
+   "dur": 0.4,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    112.81
+   ],
+   "lead": 0.13,
+   "dur": 0.6,
+   "vol": 0.18
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    113.1
+   ],
+   "lead": 0.1,
+   "dur": 0.4,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    115.4
+   ],
+   "lead": 0.1,
+   "dur": 0.4,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    117.19
+   ],
+   "lead": 0.13,
+   "dur": 0.6,
+   "vol": 0.18
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    118.5
+   ],
+   "lead": 0.1,
+   "dur": 0.4,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    128.51
+   ],
+   "lead": 0.13,
+   "dur": 0.6,
+   "vol": 0.18
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    129.6
+   ],
+   "lead": 0.1,
+   "dur": 0.4,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    134.8
+   ],
+   "lead": 0.1,
+   "dur": 0.4,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    136.57
+   ],
+   "lead": 0.13,
+   "dur": 0.6,
+   "vol": 0.18
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    136.8
+   ],
+   "lead": 0.1,
+   "dur": 0.4,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    141.19
+   ],
+   "lead": 0.13,
+   "dur": 0.6,
+   "vol": 0.18
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    145.41
+   ],
+   "lead": 0.13,
+   "dur": 0.6,
+   "vol": 0.18
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    145.5
+   ],
+   "lead": 0.1,
+   "dur": 0.4,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    146.9
+   ],
+   "lead": 0.1,
+   "dur": 0.4,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    150.42
+   ],
+   "lead": 0.13,
+   "dur": 0.6,
+   "vol": 0.18
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": [
+    "c1",
+    18.7
+   ],
+   "lead": 0.04,
+   "dur": 1.2,
+   "vol": 0.3
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": [
+    "c1",
+    35.5
+   ],
+   "lead": 0.04,
+   "dur": 1.2,
+   "vol": 0.3
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": [
+    "c1",
+    113.1
+   ],
+   "lead": 0.04,
+   "dur": 1.2,
+   "vol": 0.3
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": [
+    "c1",
+    134.8
+   ],
+   "lead": 0.04,
+   "dur": 1.2,
+   "vol": 0.3
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": [
+    "c1",
+    139.18
+   ],
+   "lead": 0.04,
+   "dur": 1.2,
+   "vol": 0.3
+  }
+ ],
+ "panels": [
+  {
+   "id": "hasan",
+   "in": [
+    "c1",
+    0.91
+   ],
+   "out": [
+    "c1",
+    8.31
+   ],
+   "items": [
+    {
+     "t": "light",
+     "x": 540,
+     "y": 1060,
+     "s": 0.6,
+     "at": [
+      "c1",
+      1.0
+     ],
+     "label": "Sayidina Ali r.a.",
+     "labelStyle": "solid",
+     "outAt": [
+      "c1",
+      2.9
+     ]
+    },
+    {
+     "t": "light",
+     "x": 300,
+     "y": 1060,
+     "s": 0.6,
+     "at": [
+      "c1",
+      3.3
+     ],
+     "label": "Sayidina Hasan r.a.",
+     "labelStyle": "solid"
+    },
+    {
+     "t": "calendar",
+     "num": "6",
+     "unit": "BULAN",
+     "x": 740,
+     "s": 0.85,
+     "at": [
+      "c1",
+      5.9
+     ]
+    }
+   ]
+  },
+  {
+   "id": "serah",
+   "in": [
+    "c1",
+    8.31
+   ],
+   "out": [
+    "c1",
+    17.47
+   ],
+   "items": [
+    {
+     "t": "light",
+     "x": 230,
+     "y": 1060,
+     "s": 0.5,
+     "at": [
+      "c1",
+      8.32
+     ],
+     "label": "Hasan r.a.",
+     "labelStyle": "solid"
+    },
+    {
+     "t": "light",
+     "x": 850,
+     "y": 1060,
+     "s": 0.5,
+     "at": [
+      "c1",
+      9.3
+     ],
+     "label": "Muawiyah r.a.",
+     "labelStyle": "solid"
+    },
+    {
+     "t": "crown",
+     "x": 540,
+     "y": 1000,
+     "s": 0.9,
+     "at": [
+      "c1",
+      8.5
+     ],
+     "outAt": [
+      "c1",
+      13.6
+     ]
+    },
+    {
+     "t": "tag",
+     "text": "mengapa?",
+     "style": "solid",
+     "x": 540,
+     "y": 620,
+     "at": [
+      "c1",
+      10.2
+     ],
+     "outAt": [
+      "c1",
+      13.6
+     ]
+    },
+    {
+     "t": "swords",
+     "x": 540,
+     "y": 1180,
+     "s": 0.75,
+     "at": [
+      "c1",
+      13.7
+     ]
+    },
+    {
+     "t": "tag",
+     "text": "tamatkan persengketaan",
+     "style": "line",
+     "x": 540,
+     "y": 640,
+     "at": [
+      "c1",
+      14.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kufah",
+   "in": [
+    "c1",
+    17.47
+   ],
+   "out": [
+    "c1",
+    24.69
+   ],
+   "items": [
+    {
+     "t": "person",
+     "kind": "crowd",
+     "x": 230,
+     "face": "angry",
+     "at": [
+      "c1",
+      17.5
+     ],
+     "s": 0.75,
+     "label": "Kufah",
+     "faces": [
+      [
+       [
+        "c1",
+        21.9
+       ],
+       "sly"
+      ]
+     ]
+    },
+    {
+     "t": "person",
+     "kind": "crowd",
+     "x": 420,
+     "face": "angry",
+     "at": [
+      "c1",
+      17.65
+     ],
+     "s": 0.75,
+     "faces": [
+      [
+       [
+        "c1",
+        21.9
+       ],
+       "sly"
+      ]
+     ]
+    },
+    {
+     "t": "person",
+     "kind": "crowd",
+     "x": 610,
+     "face": "angry",
+     "at": [
+      "c1",
+      17.8
+     ],
+     "s": 0.75,
+     "arm": "point",
+     "faces": [
+      [
+       [
+        "c1",
+        21.9
+       ],
+       "sly"
+      ]
+     ]
+    },
+    {
+     "t": "tag",
+     "text": "dikhianati",
+     "style": "red",
+     "x": 660,
+     "y": 640,
+     "at": [
+      "c1",
+      18.7
+     ],
+     "shake": [
+      "c1",
+      18.9
+     ],
+     "outAt": [
+      "c1",
+      21.8
+     ]
+    },
+    {
+     "t": "tag",
+     "text": "menunggu masa",
+     "style": "line",
+     "x": 790,
+     "y": 700,
+     "at": [
+      "c1",
+      21.9
+     ]
+    }
+   ]
+  },
+  {
+   "id": "muawiyah",
+   "in": [
+    "c1",
+    24.69
+   ],
+   "out": [
+    "c1",
+    29.85
+   ],
+   "items": [
+    {
+     "t": "light",
+     "x": 300,
+     "y": 1060,
+     "s": 0.6,
+     "at": [
+      "c1",
+      24.7
+     ],
+     "label": "Muawiyah r.a.",
+     "labelStyle": "solid"
+    },
+    {
+     "t": "tag",
+     "text": "ahli politik bijak",
+     "style": "solid",
+     "x": 300,
+     "y": 640,
+     "at": [
+      "c1",
+      25.6
+     ]
+    },
+    {
+     "t": "flag",
+     "x": 780,
+     "s": 1.0,
+     "at": [
+      "c1",
+      28.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kota",
+   "in": [
+    "c1",
+    29.85
+   ],
+   "out": [
+    "c1",
+    50.17
+   ],
+   "items": [
+    {
+     "t": "walls",
+     "x": 540,
+     "s": 1.15,
+     "at": [
+      "c1",
+      30.8
+     ],
+     "label": "Konstantinopel",
+     "labelStyle": "solid",
+     "labelAbove": true
+    },
+    {
+     "t": "tag",
+     "text": "3 lapis",
+     "style": "solid",
+     "x": 540,
+     "y": 600,
+     "at": [
+      "c1",
+      34.4
+     ]
+    },
+    {
+     "t": "tag",
+     "text": "tak pernah tewas",
+     "style": "red",
+     "x": 540,
+     "y": 690,
+     "at": [
+      "c1",
+      35.5
+     ],
+     "shake": [
+      "c1",
+      35.7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kapal",
+   "in": [
+    "c1",
+    50.17
+   ],
+   "out": [
+    "c1",
+    54.47
+   ],
+   "items": [
+    {
+     "t": "ship",
+     "x": 380,
+     "s": 1.05,
+     "at": [
+      "c1",
+      50.6
+     ]
+    },
+    {
+     "t": "island",
+     "x": 820,
+     "s": 0.75,
+     "at": [
+      "c1",
+      52.5
+     ],
+     "label": "Kepulauan Raudhah",
+     "labelStyle": "solid",
+     "labelAbove": true
+    }
+   ]
+  },
+  {
+   "id": "bekal",
+   "in": [
+    "c1",
+    54.47
+   ],
+   "out": [
+    "c1",
+    62.33
+   ],
+   "items": [
+    {
+     "t": "logs",
+     "x": 230,
+     "s": 0.9,
+     "at": [
+      "c1",
+      55.3
+     ],
+     "label": "kayu Mesir",
+     "labelStyle": "solid",
+     "labelAbove": true
+    },
+    {
+     "t": "nail",
+     "x": 470,
+     "s": 0.8,
+     "at": [
+      "c1",
+      56.6
+     ],
+     "label": "paku",
+     "labelStyle": "solid",
+     "labelAbove": true
+    },
+    {
+     "t": "person",
+     "kind": "man",
+     "x": 800,
+     "face": "smile",
+     "s": 0.8,
+     "at": [
+      "c1",
+      57.9
+     ],
+     "label": "Syam",
+     "arm": "point",
+     "flip": true
+    },
+    {
+     "t": "tag",
+     "text": "arkitek kapal",
+     "style": "line",
+     "x": 540,
+     "y": 640,
+     "at": [
+      "c1",
+      60.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "intip",
+   "in": [
+    "c1",
+    62.33
+   ],
+   "out": [
+    "c1",
+    75.31
+   ],
+   "items": [
+    {
+     "t": "eye",
+     "x": 540,
+     "y": 820,
+     "s": 1.0,
+     "at": [
+      "c1",
+      62.5
+     ],
+     "outAt": [
+      "c1",
+      66.0
+     ]
+    },
+    {
+     "t": "island",
+     "x": 290,
+     "s": 0.75,
+     "at": [
+      "c1",
+      66.0
+     ],
+     "label": "Cyprus",
+     "labelStyle": "solid",
+     "labelAbove": true
+    },
+    {
+     "t": "island",
+     "x": 790,
+     "s": 0.75,
+     "at": [
+      "c1",
+      66.8
+     ],
+     "label": "Rhodes",
+     "labelStyle": "solid",
+     "labelAbove": true
+    },
+    {
+     "t": "tag",
+     "text": "maklumat",
+     "style": "solid",
+     "x": 290,
+     "y": 640,
+     "at": [
+      "c1",
+      67.6
+     ]
+    },
+    {
+     "t": "tag",
+     "text": "bina kubu",
+     "style": "solid",
+     "x": 790,
+     "y": 640,
+     "at": [
+      "c1",
+      68.9
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mujahid",
+   "in": [
+    "c1",
+    75.31
+   ],
+   "out": [
+    "c1",
+    83.21
+   ],
+   "items": [
+    {
+     "t": "light",
+     "x": 300,
+     "y": 1060,
+     "s": 0.6,
+     "at": [
+      "c1",
+      75.4
+     ],
+     "label": "Mujahid bin Jabr",
+     "labelStyle": "solid"
+    },
+    {
+     "t": "mushaf",
+     "x": 780,
+     "s": 0.9,
+     "at": [
+      "c1",
+      76.8
+     ]
+    },
+    {
+     "t": "tag",
+     "text": "pelan sandaran",
+     "style": "red",
+     "x": 600,
+     "y": 640,
+     "at": [
+      "c1",
+      73.35
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sahabat",
+   "in": [
+    "c1",
+    83.21
+   ],
+   "out": [
+    "c1",
+    88.51
+   ],
+   "items": [
+    {
+     "t": "light",
+     "x": 200,
+     "y": 1000,
+     "s": 0.45,
+     "at": [
+      "c1",
+      83.6
+     ],
+     "label": "Sahabat Nabi",
+     "labelStyle": "solid"
+    },
+    {
+     "t": "light",
+     "x": 880,
+     "y": 1000,
+     "s": 0.45,
+     "at": [
+      "c1",
+      83.9
+     ],
+     "label": "Sahabat Nabi",
+     "labelStyle": "solid"
+    },
+    {
+     "t": "light",
+     "x": 540,
+     "y": 1060,
+     "s": 0.6,
+     "at": [
+      "c1",
+      85.3
+     ],
+     "label": "Abu Ayyub al-Ansari r.a.",
+     "labelStyle": "solid"
+    },
+    {
+     "t": "tag",
+     "text": "gugur syahid",
+     "style": "line",
+     "x": 540,
+     "y": 640,
+     "at": [
+      "c1",
+      87.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kepung",
+   "in": [
+    "c1",
+    88.51
+   ],
+   "out": [
+    "c1",
+    105.61
+   ],
+   "items": [
+    {
+     "t": "walls",
+     "x": 540,
+     "s": 0.9,
+     "at": [
+      "c1",
+      88.6
+     ]
+    },
+    {
+     "t": "ship",
+     "x": 170,
+     "s": 0.5,
+     "at": [
+      "c1",
+      88.9
+     ]
+    },
+    {
+     "t": "ship",
+     "x": 910,
+     "s": 0.5,
+     "at": [
+      "c1",
+      89.1
+     ]
+    },
+    {
+     "t": "tag",
+     "text": "dikepung 6 bulan",
+     "style": "red",
+     "x": 540,
+     "y": 620,
+     "at": [
+      "c1",
+      89.5
+     ],
+     "outAt": [
+      "c1",
+      97.0
+     ]
+    },
+    {
+     "t": "tag",
+     "text": "belum berjaya",
+     "style": "solid",
+     "x": 540,
+     "y": 600,
+     "at": [
+      "c1",
+      97.1
+     ],
+     "outAt": [
+      "c1",
+      99.3
+     ]
+    },
+    {
+     "t": "tag",
+     "text": "bukan mustahil!",
+     "style": "line",
+     "x": 540,
+     "y": 660,
+     "at": [
+      "c1",
+      99.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "yazid",
+   "in": [
+    "c1",
+    105.61
+   ],
+   "out": [
+    "c1",
+    112.81
+   ],
+   "items": [
+    {
+     "t": "light",
+     "x": 250,
+     "y": 1060,
+     "s": 0.5,
+     "at": [
+      "c1",
+      105.7
+     ],
+     "label": "Muawiyah r.a.",
+     "labelStyle": "solid"
+    },
+    {
+     "t": "crown",
+     "x": 540,
+     "y": 1010,
+     "s": 0.8,
+     "at": [
+      "c1",
+      107.4
+     ]
+    },
+    {
+     "t": "person",
+     "kind": "man",
+     "x": 830,
+     "face": "smile",
+     "s": 0.8,
+     "at": [
+      "c1",
+      108.3
+     ],
+     "label": "Yazid",
+     "flip": true,
+     "arm": "down"
+    },
+    {
+     "t": "tag",
+     "text": "Kufah bergelora",
+     "style": "red",
+     "x": 540,
+     "y": 640,
+     "at": [
+      "c1",
+      110.6
+     ],
+     "shake": [
+      "c1",
+      110.8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "takhta",
+   "in": [
+    "c1",
+    112.81
+   ],
+   "out": [
+    "c1",
+    117.19
+   ],
+   "items": [
+    {
+     "t": "crown",
+     "x": 540,
+     "y": 1100,
+     "s": 1.2,
+     "at": [
+      "c1",
+      112.9
+     ]
+    },
+    {
+     "t": "tag",
+     "text": "belum pernah!",
+     "style": "red",
+     "x": 540,
+     "y": 620,
+     "at": [
+      "c1",
+      113.1
+     ],
+     "shake": [
+      "c1",
+      113.3
+     ]
+    },
+    {
+     "t": "tag",
+     "text": "ayah → anak",
+     "style": "solid",
+     "x": 540,
+     "y": 720,
+     "at": [
+      "c1",
+      115.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "husin",
+   "in": [
+    "c1",
+    117.19
+   ],
+   "out": [
+    "c1",
+    128.51
+   ],
+   "items": [
+    {
+     "t": "light",
+     "x": 540,
+     "y": 1060,
+     "s": 0.6,
+     "at": [
+      "c1",
+      117.3
+     ],
+     "label": "Sayidina Husin r.a.",
+     "labelStyle": "solid"
+    },
+    {
+     "t": "tag",
+     "text": "tak selembut abangnya",
+     "style": "line",
+     "x": 540,
+     "y": 640,
+     "at": [
+      "c1",
+      118.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "peluang",
+   "in": [
+    "c1",
+    128.51
+   ],
+   "out": [
+    "c1",
+    136.57
+   ],
+   "items": [
+    {
+     "t": "person",
+     "kind": "crowd",
+     "x": 220,
+     "face": "sly",
+     "at": [
+      "c1",
+      128.6
+     ],
+     "s": 0.75,
+     "label": "Kufah"
+    },
+    {
+     "t": "person",
+     "kind": "crowd",
+     "x": 400,
+     "face": "sly",
+     "at": [
+      "c1",
+      128.75
+     ],
+     "s": 0.75
+    },
+    {
+     "t": "tag",
+     "text": "peluang",
+     "style": "solid",
+     "x": 320,
+     "y": 660,
+     "at": [
+      "c1",
+      129.6
+     ],
+     "outAt": [
+      "c1",
+      132.2
+     ]
+    },
+    {
+     "t": "light",
+     "x": 760,
+     "y": 1040,
+     "s": 0.45,
+     "at": [
+      "c1",
+      132.3
+     ],
+     "label": "Muawiyah r.a.",
+     "labelStyle": "solid",
+     "outAt": [
+      "c1",
+      133.85
+     ]
+    },
+    {
+     "t": "flag",
+     "x": 800,
+     "s": 0.95,
+     "at": [
+      "c1",
+      133.9
+     ]
+    },
+    {
+     "t": "tag",
+     "text": "revolusi syiah",
+     "style": "red",
+     "x": 640,
+     "y": 640,
+     "at": [
+      "c1",
+      134.8
+     ],
+     "shake": [
+      "c1",
+      135.0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "karbala",
+   "in": [
+    "c1",
+    136.57
+   ],
+   "out": [
+    "c1",
+    141.19
+   ],
+   "items": [
+    {
+     "t": "sun",
+     "x": 800,
+     "y": 820,
+     "s": 0.9,
+     "at": [
+      "c1",
+      136.7
+     ]
+    },
+    {
+     "t": "tag",
+     "text": "bagaimana berakhir?",
+     "style": "solid",
+     "x": 400,
+     "y": 620,
+     "at": [
+      "c1",
+      136.8
+     ],
+     "outAt": [
+      "c1",
+      138.3
+     ]
+    },
+    {
+     "t": "tent",
+     "x": 400,
+     "s": 1.0,
+     "at": [
+      "c1",
+      138.4
+     ],
+     "label": "Karbala",
+     "labelStyle": "solid",
+     "labelAbove": true
+    }
+   ]
+  },
+  {
+   "id": "buku",
+   "in": [
+    "c1",
+    141.19
+   ],
+   "out": [
+    "c1",
+    145.41
+   ],
+   "items": [
+    {
+     "t": "cover",
+     "image": "assets/images/cover1.jpg",
+     "x": 540,
+     "y": 1300,
+     "h": 700,
+     "at": [
+      "c1",
+      141.3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rijal",
+   "in": [
+    "c1",
+    145.41
+   ],
+   "out": [
+    "c1",
+    150.42
+   ],
+   "items": [
+    {
+     "t": "person",
+     "kind": "man",
+     "x": 260,
+     "face": "smile",
+     "at": [
+      "c1",
+      145.42
+     ],
+     "wave": true
+    },
+    {
+     "t": "cover",
+     "image": "assets/images/cover1.jpg",
+     "x": 700,
+     "y": 1300,
+     "h": 560,
+     "at": [
+      "c1",
+      145.45
+     ]
+    },
+    {
+     "t": "tag",
+     "text": "karya Ibnu Rijal",
+     "style": "solid",
+     "x": 700,
+     "y": 640,
+     "at": [
+      "c1",
+      145.5
+     ],
+     "outAt": [
+      "c1",
+      146.8
+     ]
+    },
+    {
+     "t": "tag",
+     "text": "1000 tahun sejarah",
+     "style": "line",
+     "x": 700,
+     "y": 640,
+     "at": [
+      "c1",
+      146.9
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "in": [
+    "c1",
+    150.42
+   ],
+   "out": 103.3,
+   "items": [
+    {
+     "t": "cta",
+     "y": 560,
+     "name": "Syafiq Studio",
+     "sub": "Review buku · Alfu Sanatin",
+     "button": "TEKAN BEG KUNING 🛒",
+     "at": [
+      "c1",
+      150.5
+     ],
+     "pulseAt": [
+      "c1",
+      151.2
+     ]
+    },
+    {
+     "t": "icons",
+     "x": 540,
+     "y": 1100,
+     "at": [
+      "c1",
+      151.9
+     ]
+    }
+   ]
+  }
+ ],
+ "voiceOnly": true
 }

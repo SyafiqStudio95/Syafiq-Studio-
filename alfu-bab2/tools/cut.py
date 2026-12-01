@@ -33,6 +33,21 @@ for r, (src, segs) in enumerate(runs):
         continue
     path = os.path.join(ROOT, E["sources"][src])
     out = os.path.join(ROOT, "assets", "video", f"aroll_r{r}.mp4")
+    if E.get("voiceOnly"):
+        # camera was covered: cut the audio only and lay it on a cheap black picture (the story layer covers it)
+        parts, labels = [], ""
+        for k, s in enumerate(segs):
+            a, b = fr(s["in"]), fr(s["out"])
+            parts.append(f"[0:a]atrim=start={a}:end={b},asetpts=PTS-STARTPTS,afade=t=in:d=0.012,afade=t=out:st={max(0, b - a - 0.015):.3f}:d=0.015[a{k}]")
+            labels += f"[a{k}]"
+        parts.append(f"{labels}concat=n={len(segs)}:v=0:a=1[a]")
+        dur = sum(fr(s["out"]) - fr(s["in"]) for s in segs)
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", path, "-f", "lavfi", "-i", f"color=c=black:s=1080x1920:r={FPS}:d={dur:.4f}",
+                        "-filter_complex", ";".join(parts), "-map", "1:v", "-map", "[a]", "-c:v", "libx264", "-preset", "veryfast",
+                        "-crf", "30", "-g", "30", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
+                        "-shortest", "-movflags", "+faststart", out], check=True)
+        print(f"run {r}: {src} {len(segs)} cuts (voice only) -> {os.path.relpath(out, ROOT)}")
+        continue
     parts, labels = [], ""
     for k, s in enumerate(segs):
         a, b = fr(s["in"]), fr(s["out"])

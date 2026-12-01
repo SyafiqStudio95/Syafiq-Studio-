@@ -280,7 +280,7 @@ CSS = f"""
     .coin {{ font: 800 64px/1 Poppins, sans-serif; fill: #6b4a14; }}
     .iclab {{ font: 600 28px/1 Poppins, sans-serif; fill: #efe2c4; }}
     .tag {{ position: absolute; transform: translateX(-50%); white-space: nowrap; padding: 8px 18px 7px; border-radius: 10px;
-            font: 800 26px/1 Poppins, sans-serif; letter-spacing: .06em; text-transform: uppercase; }}
+            font: 800 28px/1 Poppins, sans-serif; letter-spacing: .06em; text-transform: uppercase; }}
     .tag.solid {{ background: #f4ead2; color: {INK}; }}
     .tag.line {{ border: 3px dashed {GOLD}; color: {GOLD}; background: rgba(15,42,32,.6); }}
     .tag.red {{ border: 4px solid {RED}; color: #ffb29e; background: rgba(30,6,3,.85); transform: translateX(-50%) rotate(-6deg); font-size: 34px; }}
@@ -314,7 +314,7 @@ CSS = f"""
     .cta .av {{ width: 96px; height: 96px; border-radius: 50%; border: 4px solid {GOLD}; display: flex; align-items: center; justify-content: center;
                 font: 800 36px/1 Poppins, sans-serif; color: {GOLD}; background: {INK}; }}
     .cta .nm {{ font: 800 40px/1.1 Poppins, sans-serif; color: #f4ead2; }}
-    .cta .sm {{ font: 600 26px/1.2 Poppins, sans-serif; color: #b9c9bd; margin-top: 6px; }}
+    .cta .sm {{ font: 600 28px/1.2 Poppins, sans-serif; color: #b9c9bd; margin-top: 6px; }}
     .cta .btn {{ margin-top: 26px; padding: 22px; border-radius: 999px; background: #f2c230; color: #2a1d00; text-align: center;
                  font: 800 38px/1 Poppins, sans-serif; letter-spacing: .04em; }}
 """
@@ -359,7 +359,8 @@ def make(E, T, fr, scene, esc, total):
                 w, h, inner = KINDS[t](**args)
                 body.append(f'<div id="{iid}" class="it" style="left:{x - w * s / 2:.0f}px; top:{y - h * s:.0f}px; width:{w * s:.0f}px; height:{h * s:.0f}px"><svg viewBox="0 0 {w} {h}" width="{w * s:.0f}" height="{h * s:.0f}">{inner}</svg></div>')
                 if it.get("label"):
-                    body.append(f'<div id="{iid}-lab" class="tag {it.get("labelStyle", "line")}" style="left:{x}px; top:{y + 18}px">{esc(it["label"])}</div>')
+                    ly = y - h * s - 60 if it.get("labelAbove") else y + 18
+                    body.append(f'<div id="{iid}-lab" class="tag {it.get("labelStyle", "line")}" style="left:{x}px; top:{ly:.0f}px">{esc(it["label"])}</div>')
                     js.append(f'    tl.fromTo("#{iid}-lab", {{opacity: 0, y: 10}}, {{opacity: 1, y: 0, duration: 0.3, ease: "expo.out"}}, {fr(at + 0.15)});')
                 if t == "light":
                     js.append(f'    tl.fromTo("#{iid} .pulse", {{scale: 0.9, transformOrigin: "50% 50%"}}, {{scale: 1.08, duration: 1.1, ease: "sine.inOut", yoyo: true, repeat: {max(1, int(d / 1.1))}}}, {at});')

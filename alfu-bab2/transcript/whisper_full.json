@@ -1,0 +1,1441 @@
+{
+ "c1": [
+  {
+   "start": 0.9600000000000009,
+   "end": 10.1,
+   "text": " Selepas wafat Sayyidina Ali, pemerintahan diteruskan oleh Hasan. Namun hanya 6 bulan, beliau menyerahkan kekhalifahan kepada Muawiyah.",
+   "words": [
+    {
+     "w": " Selepas",
+     "s": 0.9600000000000009,
+     "e": 1.74
+    },
+    {
+     "w": " wafat",
+     "s": 1.74,
+     "e": 2.14
+    },
+    {
+     "w": " Sayyidina",
+     "s": 2.14,
+     "e": 2.5
+    },
+    {
+     "w": " Ali,",
+     "s": 2.5,
+     "e": 2.76
+    },
+    {
+     "w": " pemerintahan",
+     "s": 2.98,
+     "e": 3.7
+    },
+    {
+     "w": " diteruskan",
+     "s": 3.7,
+     "e": 4.34
+    },
+    {
+     "w": " oleh",
+     "s": 4.34,
+     "e": 4.56
+    },
+    {
+     "w": " Hasan.",
+     "s": 4.56,
+     "e": 4.86
+    },
+    {
+     "w": " Namun",
+     "s": 5.08,
+     "e": 5.78
+    },
+    {
+     "w": " hanya",
+     "s": 5.78,
+     "e": 5.94
+    },
+    {
+     "w": " 6",
+     "s": 5.94,
+     "e": 6.28
+    },
+    {
+     "w": " bulan,",
+     "s": 6.28,
+     "e": 6.64
+    },
+    {
+     "w": " beliau",
+     "s": 6.78,
+     "e": 7.38
+    },
+    {
+     "w": " menyerahkan",
+     "s": 7.38,
+     "e": 7.92
+    },
+    {
+     "w": " kekhalifahan",
+     "s": 7.92,
+     "e": 8.88
+    },
+    {
+     "w": " kepada",
+     "s": 8.88,
+     "e": 9.3
+    },
+    {
+     "w": " Muawiyah.",
+     "s": 9.3,
+     "e": 10.1
+    }
+   ]
+  },
+  {
+   "start": 10.14,
+   "end": 17.0,
+   "text": " Mengapa? Kerana beliau tahu itulah satu-satunya cara untuk menamatkan persekitaran yang sudah bertahun-tahun lamanya.",
+   "words": [
+    {
+     "w": " Mengapa?",
+     "s": 10.14,
+     "e": 10.62
+    },
+    {
+     "w": " Kerana",
+     "s": 10.88,
+     "e": 11.66
+    },
+    {
+     "w": " beliau",
+     "s": 11.66,
+     "e": 11.92
+    },
+    {
+     "w": " tahu",
+     "s": 11.92,
+     "e": 12.12
+    },
+    {
+     "w": " itulah",
+     "s": 12.12,
+     "e": 12.82
+    },
+    {
+     "w": " satu",
+     "s": 12.82,
+     "e": 13.18
+    },
+    {
+     "w": "-satunya",
+     "s": 13.18,
+     "e": 13.6
+    },
+    {
+     "w": " cara",
+     "s": 13.6,
+     "e": 13.88
+    },
+    {
+     "w": " untuk",
+     "s": 13.88,
+     "e": 14.22
+    },
+    {
+     "w": " menamatkan",
+     "s": 14.22,
+     "e": 14.92
+    },
+    {
+     "w": " persekitaran",
+     "s": 14.92,
+     "e": 15.72
+    },
+    {
+     "w": " yang",
+     "s": 15.72,
+     "e": 15.82
+    },
+    {
+     "w": " sudah",
+     "s": 15.82,
+     "e": 16.0
+    },
+    {
+     "w": " bertahun",
+     "s": 16.0,
+     "e": 16.42
+    },
+    {
+     "w": "-tahun",
+     "s": 16.42,
+     "e": 16.62
+    },
+    {
+     "w": " lamanya.",
+     "s": 16.62,
+     "e": 17.0
+    }
+   ]
+  },
+  {
+   "start": 17.48,
+   "end": 22.42,
+   "text": " Penduduk Kufah berasa dikhianati, tetapi mereka menahan marah dan menunggu masa.",
+   "words": [
+    {
+     "w": " Penduduk",
+     "s": 17.48,
+     "e": 18.12
+    },
+    {
+     "w": " Kufah",
+     "s": 18.12,
+     "e": 18.4
+    },
+    {
+     "w": " berasa",
+     "s": 18.4,
+     "e": 18.8
+    },
+    {
+     "w": " dikhianati,",
+     "s": 18.8,
+     "e": 19.54
+    },
+    {
+     "w": " tetapi",
+     "s": 19.66,
+     "e": 20.36
+    },
+    {
+     "w": " mereka",
+     "s": 20.36,
+     "e": 20.62
+    },
+    {
+     "w": " menahan",
+     "s": 20.62,
+     "e": 21.1
+    },
+    {
+     "w": " marah",
+     "s": 21.1,
+     "e": 21.54
+    },
+    {
+     "w": " dan",
+     "s": 21.54,
+     "e": 21.8
+    },
+    {
+     "w": " menunggu",
+     "s": 21.8,
+     "e": 22.24
+    },
+    {
+     "w": " masa.",
+     "s": 22.24,
+     "e": 22.42
+    }
+   ]
+  },
+  {
+   "start": 22.42,
+   "end": 36.46,
+   "text": " Muawiyah, ahli politik yang bijak, mahu menunjukkan sesuatu bukti yang besar dengan membebaskan kota Konstantinopel, kota kubu tiga lapis yang tidak pernah ditewaskan.",
+   "words": [
+    {
+     "w": " Muawiyah,",
+     "s": 22.42,
+     "e": 23.8
+    },
+    {
+     "w": " ahli",
+     "s": 23.8,
+     "e": 25.46
+    },
+    {
+     "w": " politik",
+     "s": 25.46,
+     "e": 26.02
+    },
+    {
+     "w": " yang",
+     "s": 26.02,
+     "e": 26.14
+    },
+    {
+     "w": " bijak,",
+     "s": 26.14,
+     "e": 26.48
+    },
+    {
+     "w": " mahu",
+     "s": 26.58,
+     "e": 27.36
+    },
+    {
+     "w": " menunjukkan",
+     "s": 27.36,
+     "e": 27.92
+    },
+    {
+     "w": " sesuatu",
+     "s": 27.92,
+     "e": 28.4
+    },
+    {
+     "w": " bukti",
+     "s": 28.4,
+     "e": 28.8
+    },
+    {
+     "w": " yang",
+     "s": 28.8,
+     "e": 28.9
+    },
+    {
+     "w": " besar",
+     "s": 28.9,
+     "e": 29.18
+    },
+    {
+     "w": " dengan",
+     "s": 29.18,
+     "e": 29.96
+    },
+    {
+     "w": " membebaskan",
+     "s": 29.96,
+     "e": 30.72
+    },
+    {
+     "w": " kota",
+     "s": 30.72,
+     "e": 31.2
+    },
+    {
+     "w": " Konstantinopel,",
+     "s": 31.2,
+     "e": 32.08
+    },
+    {
+     "w": " kota",
+     "s": 32.2,
+     "e": 32.88
+    },
+    {
+     "w": " kubu",
+     "s": 32.88,
+     "e": 34.54
+    },
+    {
+     "w": " tiga",
+     "s": 34.54,
+     "e": 34.72
+    },
+    {
+     "w": " lapis",
+     "s": 34.72,
+     "e": 35.1
+    },
+    {
+     "w": " yang",
+     "s": 35.1,
+     "e": 35.2
+    },
+    {
+     "w": " tidak",
+     "s": 35.2,
+     "e": 35.44
+    },
+    {
+     "w": " pernah",
+     "s": 35.44,
+     "e": 35.66
+    },
+    {
+     "w": " ditewaskan.",
+     "s": 35.66,
+     "e": 36.46
+    }
+   ]
+  },
+  {
+   "start": 36.9,
+   "end": 47.12,
+   "text": " Strategi rapi kapal perang dibina di Kepulauan Raudhah, Mesir.",
+   "words": [
+    {
+     "w": " Strategi",
+     "s": 36.9,
+     "e": 37.7
+    },
+    {
+     "w": " rapi",
+     "s": 37.7,
+     "e": 38.16
+    },
+    {
+     "w": " kapal",
+     "s": 38.16,
+     "e": 38.72
+    },
+    {
+     "w": " perang",
+     "s": 38.72,
+     "e": 39.06
+    },
+    {
+     "w": " dibina",
+     "s": 39.06,
+     "e": 39.46
+    },
+    {
+     "w": " di",
+     "s": 39.46,
+     "e": 39.56
+    },
+    {
+     "w": " Kepulauan",
+     "s": 39.56,
+     "e": 46.26
+    },
+    {
+     "w": " Raudhah,",
+     "s": 46.26,
+     "e": 46.76
+    },
+    {
+     "w": " Mesir.",
+     "s": 46.8,
+     "e": 47.12
+    }
+   ]
+  },
+  {
+   "start": 53.980000000000004,
+   "end": 61.38,
+   "text": " Mesir membekalkan kayu terbaik dan teknologi paku, manakala penduduk Syam yang biasa dengan Rom menjadi arkitek kapal.",
+   "words": [
+    {
+     "w": " Mesir",
+     "s": 53.980000000000004,
+     "e": 54.78
+    },
+    {
+     "w": " membekalkan",
+     "s": 54.78,
+     "e": 55.44
+    },
+    {
+     "w": " kayu",
+     "s": 55.44,
+     "e": 55.74
+    },
+    {
+     "w": " terbaik",
+     "s": 55.74,
+     "e": 56.18
+    },
+    {
+     "w": " dan",
+     "s": 56.18,
+     "e": 56.36
+    },
+    {
+     "w": " teknologi",
+     "s": 56.36,
+     "e": 56.94
+    },
+    {
+     "w": " paku,",
+     "s": 56.94,
+     "e": 57.24
+    },
+    {
+     "w": " manakala",
+     "s": 57.36,
+     "e": 58.1
+    },
+    {
+     "w": " penduduk",
+     "s": 58.1,
+     "e": 58.58
+    },
+    {
+     "w": " Syam",
+     "s": 58.58,
+     "e": 58.84
+    },
+    {
+     "w": " yang",
+     "s": 58.84,
+     "e": 58.98
+    },
+    {
+     "w": " biasa",
+     "s": 58.98,
+     "e": 59.34
+    },
+    {
+     "w": " dengan",
+     "s": 59.34,
+     "e": 59.5
+    },
+    {
+     "w": " Rom",
+     "s": 59.5,
+     "e": 59.8
+    },
+    {
+     "w": " menjadi",
+     "s": 59.8,
+     "e": 60.28
+    },
+    {
+     "w": " arkitek",
+     "s": 60.28,
+     "e": 60.98
+    },
+    {
+     "w": " kapal.",
+     "s": 60.98,
+     "e": 61.38
+    }
+   ]
+  },
+  {
+   "start": 61.84,
+   "end": 69.8,
+   "text": " Pasukan pengintip dihantar ke Cyprus dan Rhodes untuk mendapatkan maklumat dan membina kubu.",
+   "words": [
+    {
+     "w": " Pasukan",
+     "s": 61.84,
+     "e": 62.64
+    },
+    {
+     "w": " pengintip",
+     "s": 62.64,
+     "e": 63.18
+    },
+    {
+     "w": " dihantar",
+     "s": 63.18,
+     "e": 65.9
+    },
+    {
+     "w": " ke",
+     "s": 65.9,
+     "e": 66.08
+    },
+    {
+     "w": " Cyprus",
+     "s": 66.08,
+     "e": 66.5
+    },
+    {
+     "w": " dan",
+     "s": 66.5,
+     "e": 66.84
+    },
+    {
+     "w": " Rhodes",
+     "s": 66.84,
+     "e": 67.18
+    },
+    {
+     "w": " untuk",
+     "s": 67.18,
+     "e": 67.6
+    },
+    {
+     "w": " mendapatkan",
+     "s": 67.6,
+     "e": 68.24
+    },
+    {
+     "w": " maklumat",
+     "s": 68.24,
+     "e": 68.74
+    },
+    {
+     "w": " dan",
+     "s": 68.74,
+     "e": 68.92
+    },
+    {
+     "w": " membina",
+     "s": 68.92,
+     "e": 69.4
+    },
+    {
+     "w": " kubu.",
+     "s": 69.4,
+     "e": 69.8
+    }
+   ]
+  },
+  {
+   "start": 70.56,
+   "end": 74.08,
+   "text": " Dan Mujahid bin Jabar dihantar berdakwah secara pelan sandaran.",
+   "words": [
+    {
+     "w": " Dan",
+     "s": 70.19999999999999,
+     "e": 70.6
+    },
+    {
+     "w": " Mujahid",
+     "s": 70.6,
+     "e": 71.08
+    },
+    {
+     "w": " bin",
+     "s": 71.08,
+     "e": 71.24
+    },
+    {
+     "w": " Jabar",
+     "s": 71.24,
+     "e": 71.6
+    },
+    {
+     "w": " dihantar",
+     "s": 71.6,
+     "e": 72.38
+    },
+    {
+     "w": " berdakwah",
+     "s": 72.38,
+     "e": 72.84
+    },
+    {
+     "w": " secara",
+     "s": 72.84,
+     "e": 73.32
+    },
+    {
+     "w": " pelan",
+     "s": 73.32,
+     "e": 73.68
+    },
+    {
+     "w": " sandaran.",
+     "s": 73.68,
+     "e": 74.08
+    }
+   ]
+  },
+  {
+   "start": 75.24000000000001,
+   "end": 78.28,
+   "text": " Dan Mujahid bin Jabar dihantar berdakwah sebagai pelan.",
+   "words": [
+    {
+     "w": " Dan",
+     "s": 75.0,
+     "e": 75.4
+    },
+    {
+     "w": " Mujahid",
+     "s": 75.4,
+     "e": 75.8
+    },
+    {
+     "w": " bin",
+     "s": 75.8,
+     "e": 75.94
+    },
+    {
+     "w": " Jabar",
+     "s": 75.94,
+     "e": 76.28
+    },
+    {
+     "w": " dihantar",
+     "s": 76.28,
+     "e": 76.84
+    },
+    {
+     "w": " berdakwah",
+     "s": 76.84,
+     "e": 77.32
+    },
+    {
+     "w": " sebagai",
+     "s": 77.32,
+     "e": 77.58
+    },
+    {
+     "w": " pelan.",
+     "s": 77.58,
+     "e": 78.28
+    }
+   ]
+  },
+  {
+   "start": 78.6,
+   "end": 82.04,
+   "text": " Dan Mujahid bin Jabar dihantar berdakwah sebagai backup plan.",
+   "words": [
+    {
+     "w": " Dan",
+     "s": 78.6,
+     "e": 79.4
+    },
+    {
+     "w": " Mujahid",
+     "s": 79.4,
+     "e": 79.76
+    },
+    {
+     "w": " bin",
+     "s": 79.76,
+     "e": 79.9
+    },
+    {
+     "w": " Jabar",
+     "s": 79.9,
+     "e": 80.24
+    },
+    {
+     "w": " dihantar",
+     "s": 80.24,
+     "e": 80.68
+    },
+    {
+     "w": " berdakwah",
+     "s": 80.68,
+     "e": 81.1
+    },
+    {
+     "w": " sebagai",
+     "s": 81.1,
+     "e": 81.34
+    },
+    {
+     "w": " backup",
+     "s": 81.34,
+     "e": 81.74
+    },
+    {
+     "w": " plan.",
+     "s": 81.74,
+     "e": 82.04
+    }
+   ]
+  },
+  {
+   "start": 82.42,
+   "end": 88.14,
+   "text": " Ramai sahabat Nabi turut serta, termasuk Abu Ayyub al-Ansari yang akhirnya gugur syahid.",
+   "words": [
+    {
+     "w": " Ramai",
+     "s": 82.42,
+     "e": 83.56
+    },
+    {
+     "w": " sahabat",
+     "s": 83.56,
+     "e": 83.98
+    },
+    {
+     "w": " Nabi",
+     "s": 83.98,
+     "e": 84.16
+    },
+    {
+     "w": " turut",
+     "s": 84.16,
+     "e": 84.42
+    },
+    {
+     "w": " serta,",
+     "s": 84.42,
+     "e": 84.76
+    },
+    {
+     "w": " termasuk",
+     "s": 84.82,
+     "e": 85.3
+    },
+    {
+     "w": " Abu",
+     "s": 85.3,
+     "e": 85.56
+    },
+    {
+     "w": " Ayyub",
+     "s": 85.56,
+     "e": 86.0
+    },
+    {
+     "w": " al",
+     "s": 86.0,
+     "e": 86.2
+    },
+    {
+     "w": "-Ansari",
+     "s": 86.2,
+     "e": 86.54
+    },
+    {
+     "w": " yang",
+     "s": 86.54,
+     "e": 86.78
+    },
+    {
+     "w": " akhirnya",
+     "s": 86.78,
+     "e": 87.32
+    },
+    {
+     "w": " gugur",
+     "s": 87.32,
+     "e": 87.74
+    },
+    {
+     "w": " syahid.",
+     "s": 87.74,
+     "e": 88.14
+    }
+   ]
+  },
+  {
+   "start": 88.2,
+   "end": 90.08,
+   "text": " Kota itu dikepung enam bulan.",
+   "words": [
+    {
+     "w": " Kota",
+     "s": 88.2,
+     "e": 88.72
+    },
+    {
+     "w": " itu",
+     "s": 88.72,
+     "e": 88.94
+    },
+    {
+     "w": " dikepung",
+     "s": 88.94,
+     "e": 89.46
+    },
+    {
+     "w": " enam",
+     "s": 89.46,
+     "e": 89.68
+    },
+    {
+     "w": " bulan.",
+     "s": 89.68,
+     "e": 90.08
+    }
+   ]
+  },
+  {
+   "start": 90.2,
+   "end": 102.32,
+   "text": " Walaupun belum berjaya, misi itu membuktikan bahawa Konstantinopel bukan mustahil ditawan.",
+   "words": [
+    {
+     "w": " Walaupun",
+     "s": 90.2,
+     "e": 90.96
+    },
+    {
+     "w": " belum",
+     "s": 90.96,
+     "e": 91.32
+    },
+    {
+     "w": " berjaya,",
+     "s": 91.32,
+     "e": 91.9
+    },
+    {
+     "w": " misi",
+     "s": 91.98,
+     "e": 92.46
+    },
+    {
+     "w": " itu",
+     "s": 92.46,
+     "e": 92.66
+    },
+    {
+     "w": " membuktikan",
+     "s": 92.66,
+     "e": 93.4
+    },
+    {
+     "w": " bahawa",
+     "s": 93.4,
+     "e": 93.86
+    },
+    {
+     "w": " Konstantinopel",
+     "s": 93.86,
+     "e": 94.9
+    },
+    {
+     "w": " bukan",
+     "s": 94.9,
+     "e": 95.34
+    },
+    {
+     "w": " mustahil",
+     "s": 95.34,
+     "e": 102.0
+    },
+    {
+     "w": " ditawan.",
+     "s": 102.0,
+     "e": 102.32
+    }
+   ]
+  },
+  {
+   "start": 103.28,
+   "end": 111.94,
+   "text": " Namun apabila Yazid melantik puteranya, namun apabila Muawiyah melantik puteranya Yazid sebagai pewaris, penduduk Kufah kembali bergelora.",
+   "words": [
+    {
+     "w": " Namun",
+     "s": 103.17999999999999,
+     "e": 103.6
+    },
+    {
+     "w": " apabila",
+     "s": 103.6,
+     "e": 104.14
+    },
+    {
+     "w": " Yazid",
+     "s": 104.14,
+     "e": 104.42
+    },
+    {
+     "w": " melantik",
+     "s": 104.42,
+     "e": 104.86
+    },
+    {
+     "w": " puteranya,",
+     "s": 104.86,
+     "e": 105.36
+    },
+    {
+     "w": " namun",
+     "s": 105.54,
+     "e": 106.3
+    },
+    {
+     "w": " apabila",
+     "s": 106.3,
+     "e": 106.94
+    },
+    {
+     "w": " Muawiyah",
+     "s": 106.94,
+     "e": 107.44
+    },
+    {
+     "w": " melantik",
+     "s": 107.44,
+     "e": 107.96
+    },
+    {
+     "w": " puteranya",
+     "s": 107.96,
+     "e": 108.38
+    },
+    {
+     "w": " Yazid",
+     "s": 108.38,
+     "e": 108.8
+    },
+    {
+     "w": " sebagai",
+     "s": 108.8,
+     "e": 109.04
+    },
+    {
+     "w": " pewaris,",
+     "s": 109.04,
+     "e": 109.74
+    },
+    {
+     "w": " penduduk",
+     "s": 109.8,
+     "e": 110.52
+    },
+    {
+     "w": " Kufah",
+     "s": 110.52,
+     "e": 110.84
+    },
+    {
+     "w": " kembali",
+     "s": 110.84,
+     "e": 111.38
+    },
+    {
+     "w": " bergelora.",
+     "s": 111.38,
+     "e": 111.94
+    }
+   ]
+  },
+  {
+   "start": 112.42,
+   "end": 116.32,
+   "text": " Belum pernah ada pemimpin Islam yang mewariskan tahta kepada anak sendiri.",
+   "words": [
+    {
+     "w": " Belum",
+     "s": 112.42,
+     "e": 113.0
+    },
+    {
+     "w": " pernah",
+     "s": 113.0,
+     "e": 113.2
+    },
+    {
+     "w": " ada",
+     "s": 113.2,
+     "e": 113.52
+    },
+    {
+     "w": " pemimpin",
+     "s": 113.52,
+     "e": 114.06
+    },
+    {
+     "w": " Islam",
+     "s": 114.06,
+     "e": 114.3
+    },
+    {
+     "w": " yang",
+     "s": 114.3,
+     "e": 114.56
+    },
+    {
+     "w": " mewariskan",
+     "s": 114.56,
+     "e": 115.12
+    },
+    {
+     "w": " tahta",
+     "s": 115.12,
+     "e": 115.46
+    },
+    {
+     "w": " kepada",
+     "s": 115.46,
+     "e": 115.64
+    },
+    {
+     "w": " anak",
+     "s": 115.64,
+     "e": 116.06
+    },
+    {
+     "w": " sendiri.",
+     "s": 116.06,
+     "e": 116.32
+    }
+   ]
+  },
+  {
+   "start": 116.9,
+   "end": 119.76,
+   "text": " Sidenah Husin pun tidak selembut abangnya.",
+   "words": [
+    {
+     "w": " Sidenah",
+     "s": 116.9,
+     "e": 117.56
+    },
+    {
+     "w": " Husin",
+     "s": 117.56,
+     "e": 117.92
+    },
+    {
+     "w": " pun",
+     "s": 117.92,
+     "e": 118.18
+    },
+    {
+     "w": " tidak",
+     "s": 118.18,
+     "e": 118.66
+    },
+    {
+     "w": " selembut",
+     "s": 118.66,
+     "e": 119.28
+    },
+    {
+     "w": " abangnya.",
+     "s": 119.28,
+     "e": 119.76
+    }
+   ]
+  },
+  {
+   "start": 120.38,
+   "end": 131.98,
+   "text": " Bagi Kufah, inilah peluang yang tidak boleh dilepaskan.",
+   "words": [
+    {
+     "w": " Bagi",
+     "s": 120.38,
+     "e": 120.66
+    },
+    {
+     "w": " Kufah,",
+     "s": 120.66,
+     "e": 121.04
+    },
+    {
+     "w": " inilah",
+     "s": 121.18,
+     "e": 121.56
+    },
+    {
+     "w": " peluang",
+     "s": 121.56,
+     "e": 122.06
+    },
+    {
+     "w": " yang",
+     "s": 122.06,
+     "e": 122.22
+    },
+    {
+     "w": " tidak",
+     "s": 122.22,
+     "e": 122.4
+    },
+    {
+     "w": " boleh",
+     "s": 122.4,
+     "e": 125.4
+    },
+    {
+     "w": " dilepaskan.",
+     "s": 125.4,
+     "e": 131.98
+    }
+   ]
+  },
+  {
+   "start": 131.98,
+   "end": 135.68,
+   "text": " Tunggu wafatnya Muawiyah, maka akan bangkit revolusi syiah.",
+   "words": [
+    {
+     "w": " Tunggu",
+     "s": 131.98,
+     "e": 132.46
+    },
+    {
+     "w": " wafatnya",
+     "s": 132.46,
+     "e": 132.94
+    },
+    {
+     "w": " Muawiyah,",
+     "s": 132.94,
+     "e": 133.42
+    },
+    {
+     "w": " maka",
+     "s": 133.52,
+     "e": 134.22
+    },
+    {
+     "w": " akan",
+     "s": 134.22,
+     "e": 134.34
+    },
+    {
+     "w": " bangkit",
+     "s": 134.34,
+     "e": 134.8
+    },
+    {
+     "w": " revolusi",
+     "s": 134.8,
+     "e": 135.32
+    },
+    {
+     "w": " syiah.",
+     "s": 135.32,
+     "e": 135.68
+    }
+   ]
+  },
+  {
+   "start": 136.62,
+   "end": 137.92,
+   "text": " Bagaimana kisah ini berakhir?",
+   "words": [
+    {
+     "w": " Bagaimana",
+     "s": 136.48000000000002,
+     "e": 136.9
+    },
+    {
+     "w": " kisah",
+     "s": 136.9,
+     "e": 137.24
+    },
+    {
+     "w": " ini",
+     "s": 137.24,
+     "e": 137.42
+    },
+    {
+     "w": " berakhir?",
+     "s": 137.42,
+     "e": 137.92
+    }
+   ]
+  },
+  {
+   "start": 138.0,
+   "end": 139.68,
+   "text": " Ia bermula di Karbala.",
+   "words": [
+    {
+     "w": " Ia",
+     "s": 138.0,
+     "e": 138.5
+    },
+    {
+     "w": " bermula",
+     "s": 138.5,
+     "e": 139.0
+    },
+    {
+     "w": " di",
+     "s": 139.0,
+     "e": 139.18
+    },
+    {
+     "w": " Karbala.",
+     "s": 139.18,
+     "e": 139.68
+    }
+   ]
+  },
+  {
+   "start": 140.52,
+   "end": 141.94,
+   "text": " Al-Fusanatin.",
+   "words": [
+    {
+     "w": " Al",
+     "s": 140.52,
+     "e": 141.36
+    },
+    {
+     "w": "-Fusanatin.",
+     "s": 141.36,
+     "e": 141.94
+    }
+   ]
+  },
+  {
+   "start": 142.42,
+   "end": 145.12,
+   "text": " Ismasa dari Khalifah Osman ke Khalifah Osmaniyah.",
+   "words": [
+    {
+     "w": " Ismasa",
+     "s": 142.42,
+     "e": 142.8
+    },
+    {
+     "w": " dari",
+     "s": 142.8,
+     "e": 142.94
+    },
+    {
+     "w": " Khalifah",
+     "s": 142.94,
+     "e": 143.5
+    },
+    {
+     "w": " Osman",
+     "s": 143.5,
+     "e": 143.72
+    },
+    {
+     "w": " ke",
+     "s": 143.72,
+     "e": 144.06
+    },
+    {
+     "w": " Khalifah",
+     "s": 144.06,
+     "e": 144.48
+    },
+    {
+     "w": " Osmaniyah.",
+     "s": 144.48,
+     "e": 145.12
+    }
+   ]
+  },
+  {
+   "start": 145.12,
+   "end": 146.3,
+   "text": " Karya Ibn Rijal.",
+   "words": [
+    {
+     "w": " Karya",
+     "s": 145.12,
+     "e": 145.6
+    },
+    {
+     "w": " Ibn",
+     "s": 145.6,
+     "e": 145.9
+    },
+    {
+     "w": " Rijal.",
+     "s": 145.9,
+     "e": 146.3
+    }
+   ]
+  },
+  {
+   "start": 146.96,
+   "end": 150.46,
+   "text": " Seribu tahun sejarah dalam bahasa yang santai dan mudah difahami.",
+   "words": [
+    {
+     "w": " Seribu",
+     "s": 146.82,
+     "e": 147.2
+    },
+    {
+     "w": " tahun",
+     "s": 147.2,
+     "e": 147.36
+    },
+    {
+     "w": " sejarah",
+     "s": 147.36,
+     "e": 147.8
+    },
+    {
+     "w": " dalam",
+     "s": 147.8,
+     "e": 148.48
+    },
+    {
+     "w": " bahasa",
+     "s": 148.48,
+     "e": 148.88
+    },
+    {
+     "w": " yang",
+     "s": 148.88,
+     "e": 149.12
+    },
+    {
+     "w": " santai",
+     "s": 149.12,
+     "e": 149.6
+    },
+    {
+     "w": " dan",
+     "s": 149.6,
+     "e": 149.7
+    },
+    {
+     "w": " mudah",
+     "s": 149.7,
+     "e": 150.06
+    },
+    {
+     "w": " difahami.",
+     "s": 150.06,
+     "e": 150.46
+    }
+   ]
+  },
+  {
+   "start": 150.52,
+   "end": 152.14,
+   "text": " Dapatkan sekarang tekan bek kuning.",
+   "words": [
+    {
+     "w": " Dapatkan",
+     "s": 150.52,
+     "e": 150.88
+    },
+    {
+     "w": " sekarang",
+     "s": 150.88,
+     "e": 151.16
+    },
+    {
+     "w": " tekan",
+     "s": 151.16,
+     "e": 151.6
+    },
+    {
+     "w": " bek",
+     "s": 151.6,
+     "e": 151.76
+    },
+    {
+     "w": " kuning.",
+     "s": 151.76,
+     "e": 152.14
+    }
+   ]
+  },
+  {
+   "start": 152.94,
+   "end": 153.7,
+   "text": " Terima kasih kerana menonton!",
+   "words": [
+    {
+     "w": " Terima",
+     "s": 152.94,
+     "e": 153.7
+    },
+    {
+     "w": " kasih",
+     "s": 153.7,
+     "e": 153.7
+    },
+    {
+     "w": " kerana",
+     "s": 153.7,
+     "e": 153.7
+    },
+    {
+     "w": " menonton!",
+     "s": 153.7,
+     "e": 153.7
+    }
+   ]
+  }
+ ]
+}

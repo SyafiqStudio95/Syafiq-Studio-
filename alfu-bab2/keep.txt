@@ -1,28 +1,41 @@
-# Alfu Sanatin Bab 1 · Ali vs Muawiyah (voice only). Dropped: 12.56-15.32 "Tahun 39 Hijrah, diwarnai darah" (heard as 39, script says 36),
-# 34.38-36.32 "Namun, dari celahan" (restart), 49.10 "Abdullah bin Rahman" (slip before Abdul Rahman bin Muljam),
-# 85.02-89.36 "Tekan beg kuning... bahan bacaan. Sejarah." (stumble, retaken 90.18)
-c1 0.84 2.92 . |
-c1 3.34 12.12 . | *WARAK*, kuat / *BERIBADAH*|tapi dia yang / *MENIKAM* Sayidina Ali|ketika *SOLAT* *SUBUH*|umat Islam / *BERTEMPUR*|*SESAMA* *SENDIRI?*
-c1 15.64 23.56 . | *RIBUAN* nyawa / terkorban|Sayidina Ali / & *MUAWIYAH*|tapi *KASIH* *SAYANG*|dua sahabat Nabi / masih *TERIKAT*
-c1 23.82 25.08   | ada *RIWAYAT* / menyebut
-c1 25.62 28.88 . | *ROM* tawar tentera|bawa *KEPALA* Ali
-c1 29.16 30.24 . | Muawiyah *MEMBALAS*
-c1 30.70 34.06 . | "dua *SAUDARA* / bertelingkah,|*SIAPA* *KAMU* / nak masuk campur?"
-c1 36.64 37.14   | namun,
-c1 37.40 40.80 . | dari celah *PERBALAHAN*|lahir golongan / lebih *PARAH*
-c1 41.16 41.98 . | *KHAWARIJ*
-c1 42.22 44.46 . | semua orang / *SALAH*
-c1 44.86 46.00 . | hanya mereka / yang *BENAR*
-c1 46.34 48.68 . | rancang bunuh / *TIGA* *SAHABAT* serentak
-c1 50.98 53.78 . | *IBNU* *MULJAM*|→ Sayidina *ALI*
-c1 54.02 56.36 . | *BURAK* bin Abdullah|→ *MUAWIYAH*
-c1 56.58 58.02   | *IBNU* *BAKR* / al-Tamimi
-c1 58.42 60.02 . | → *AMR* bin al-As
-c1 60.56 64.26 . | *DUA* *GAGAL*|tapi Ibnu Muljam / *BERJAYA*
-c1 64.48 69.24   | hingga akhir hayat|dia yakin / perbuatannya *MULIA*|dan *PENYAKIT* ini
-c1 69.52 71.06 . | masih wujud / *HARI* *INI*
-c1 71.76 79.00   | dikupas dalam / *BAB* *1*|*ALFU* *SANATIN*|Khalifah Uthman / ke *UTHMANIYYAH*
-c1 79.32 80.54 . | karya *IBNU* *RIJAL*
-c1 81.04 84.58 . | *FAHAMI* sejarah|supaya tak *ULANG* / kesilapannya
-c1 90.18 91.06   | tekan *BEG* *KUNING*
-c1 91.30 94.42 . | *BELI* *SEKARANG*|bacaan sejarah / *ISLAM*
+# Alfu Sanatin Bab 2 · Jalan ke Karbala (voice only). Dropped: 23.02-24.32 "Muawiyah ahli-" (restart),
+# 37.24-49.52 three false starts of "Strategi rapi kapal perang..." + Whisper "Terima kasih" on a breath,
+# 70.52-73.30 + 79.10-82.28 extra Mujahid takes ("secara" / "backup plan"): line spliced from take 2 + "pelan sandaran" of take 1,
+# 90.64-95.88 unfinished "Walaupun belum berjaya", 103.26-105.64 "Namun apabila Yazid melantik puteranya" (slip),
+# 120.48-127.04 four restarts of "Bagi penduduk Kufah", 140.54 breath.
+c1 0.96 2.90   |
+c1 2.95 5.20 . | pemerintahan diteruskan / oleh *HASAN*
+c1 5.50 6.74   | namun hanya / *6* *BULAN*
+c1 7.18 8.04   | beliau *MENYERAHKAN*
+c1 8.36 10.88 . | *KEKHALIFAHAN* / kepada *MUAWIYAH*|*MENGAPA?*
+c1 11.16 17.28 . | kerana beliau tahu|itulah *SATU-SATUNYA* cara|menamatkan / *PERSENGKETAAN*|yang sudah / *BERTAHUN-TAHUN* lamanya
+c1 17.52 19.76   | penduduk *KUFAH* / berasa *DIKHIANATI*
+c1 20.08 21.58   | tetapi mereka / *MENAHAN* *MARAH*
+c1 21.86 22.78 . | dan *MENUNGGU* *MASA*
+c1 24.74 26.56   | *MUAWIYAH* / ahli politik yang *BIJAK*
+c1 27.24 29.42   | mahu menunjukkan / *BUKTI* yang *BESAR*
+c1 29.90 36.50 . | dengan membebaskan|*KONSTANTINOPEL*|kota kubu / *TIGA* *LAPIS*|yang *TIDAK* *PERNAH* / ditewaskan
+c1 50.22 53.84 . | strategi *RAPI* / *KAPAL* *PERANG*|dibina di / Kepulauan *RAUDHAH*
+c1 54.52 57.44   | *MESIR* membekalkan / *KAYU* terbaik|& teknologi *PAKU*
+c1 57.76 61.48 . | penduduk *SYAM*|yang biasa / dengan *ROM*|menjadi / *ARKITEK* *KAPAL*
+c1 62.38 63.92   | pasukan *PENGINTIP* / dihantar ke
+c1 64.42 70.24 . | *CYPRUS* & *RHODES*|dapatkan *MAKLUMAT* / & bina *KUBU*
+c1 75.36 77.48   | dan *MUJAHID* bin Jabr|dihantar / *BERDAKWAH* sebagai
+c1 73.35 74.26 . | *PELAN* *SANDARAN*
+c1 83.26 88.18 . | ramai *SAHABAT* *NABI* / turut serta|termasuk *ABU* *AYYUB* / al-Ansari|yang akhirnya / gugur *SYAHID*
+c1 88.56 90.24 . | kota itu dikepung / *6* *BULAN*
+c1 97.00 102.52 . | walaupun *BELUM* *BERJAYA*|misi itu membuktikan|Konstantinopel / *BUKAN* *MUSTAHIL*|ditawan
+c1 105.66 109.84   | namun apabila Muawiyah|melantik puteranya / *YAZID*|sebagai *PEWARIS*
+c1 110.18 112.20 . | penduduk Kufah / kembali *BERGELORA*
+c1 112.86 116.72 . | *BELUM* *PERNAH* / pemimpin Islam|mewariskan *TAKHTA*|kepada *ANAK* *SENDIRI!*
+c1 117.24 119.92 . | Sayidina *HUSIN* pun|tidak *SELEMBUT* / abangnya
+c1 128.56 132.04 . | bagi penduduk Kufah|inilah *PELUANG*|yang tidak boleh / *DILEPASKAN*
+c1 132.28 133.58   | tunggu *WAFATNYA* / Muawiyah
+c1 133.96 135.84 . | maka akan bangkit / *REVOLUSI* *SYIAH*
+c1 136.62 138.06 . | bagaimana kisah ini / *BERAKHIR?*
+c1 138.36 139.94 . | ia bermula di / *KARBALA*
+c1 141.24 145.14 . | *ALFU* *SANATIN*|garis masa / Khalifah Uthman|ke *UTHMANIYYAH*
+c1 145.46 146.46 . | karya *IBNU* *RIJAL*
+c1 146.92 147.86   | *SERIBU* *TAHUN* sejarah
+c1 148.42 150.40   | dalam bahasa yang / *SANTAI*|& mudah difahami
+c1 150.46 152.30 . | dapatkan *SEKARANG*|tekan *BEG* *KUNING*
