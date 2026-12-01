@@ -72,6 +72,14 @@ watermark under the ground line, closing card "TEKAN BEG KUNING" + Like/Komen/Si
 - Stutter check before showing: re-transcribe the *cut* audio verbatim (prompt with "sa- saya" fillers,
   `condition_on_previous_text=False`) and transcribe suspicious starts on their own (found "Dan… dalam").
 - Render of 137 s took ~10 min; social copy ≈ 15 MB.
+- **Bab 2 (Dec 2026) lessons:** clips can be 1920×1080 now; with 35+ cuts the full-res video trim gets OOM-killed, so
+  set `"voiceOnly": true` in edit.json (tools/cut.py then bakes audio only on a black picture, plus highpass 70 Hz +
+  light afftdn). make_edl.py cannot express a backwards splice: keep hand-set boundaries in `tools/fixups.py`.
+  Check the first word on a spectrogram (`showspectrumpic`): Bab 2 opened with a 1.4 s hummed "emmm" that Whisper
+  folded into "Selepas", and the first panel's whoosh sat on the first word (no whoosh on panel 1).
+  Stutter re-check: 7 s windows, prompt = names only; never put the suspected stutter in the prompt.
+  The user wants ~1:30 per bab and picks "cut what isn't needed" — drop side details, keep the story spine + CTA.
+  Handoff notes per bab live in `alfu-bab2/NEXT.md`.
 
 ## Gotchas already paid for
 
