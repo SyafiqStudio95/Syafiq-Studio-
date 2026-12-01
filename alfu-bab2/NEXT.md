@@ -2,7 +2,8 @@
 
 **Status (1 Dis 2026):** diluluskan & dirender. 1:30 (90 s), 1080×1920, 30 fps, suara sahaja + animasi "review bab".
 - Render: `renders/alfu-bab2-jalan-ke-karbala-master.mp4` dan `-social.mp4` (-14 LUFS) — tidak masuk git (`renders/` diabaikan).
-  Salinan social dimuat naik ke folder Google Drive Bab 2 (lihat di bawah) bila boleh.
+  Social: 90.1 s, 10 MB, -14 LUFS. Terlalu besar untuk connector Drive (had 10 MB setiap panggilan): pengguna simpan sendiri.
+- Caption + hashtag TikTok: `CAPTION.txt`.
 - Preview (Artifact peribadi): https://claude.ai/artifact/4JZ5oHZN7Lu8L4NvZ7WK7p
 - Branch git: `ccr-d5c22b94-9xsaqs` (repo SyafiqStudio95/Syafiq-Studio-). Bab 1 (`alfu-bab1/`, `alfu-bab1-ali/`) juga ada dalam branch ini.
 - Sumber: folder Drive https://drive.google.com/drive/folders/1tL3jePdOqOiKrqHYWZ6_Swyujca1mA8O
