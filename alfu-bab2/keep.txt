@@ -1,0 +1,28 @@
+# Alfu Sanatin Bab 1 · Ali vs Muawiyah (voice only). Dropped: 12.56-15.32 "Tahun 39 Hijrah, diwarnai darah" (heard as 39, script says 36),
+# 34.38-36.32 "Namun, dari celahan" (restart), 49.10 "Abdullah bin Rahman" (slip before Abdul Rahman bin Muljam),
+# 85.02-89.36 "Tekan beg kuning... bahan bacaan. Sejarah." (stumble, retaken 90.18)
+c1 0.84 2.92 . |
+c1 3.34 12.12 . | *WARAK*, kuat / *BERIBADAH*|tapi dia yang / *MENIKAM* Sayidina Ali|ketika *SOLAT* *SUBUH*|umat Islam / *BERTEMPUR*|*SESAMA* *SENDIRI?*
+c1 15.64 23.56 . | *RIBUAN* nyawa / terkorban|Sayidina Ali / & *MUAWIYAH*|tapi *KASIH* *SAYANG*|dua sahabat Nabi / masih *TERIKAT*
+c1 23.82 25.08   | ada *RIWAYAT* / menyebut
+c1 25.62 28.88 . | *ROM* tawar tentera|bawa *KEPALA* Ali
+c1 29.16 30.24 . | Muawiyah *MEMBALAS*
+c1 30.70 34.06 . | "dua *SAUDARA* / bertelingkah,|*SIAPA* *KAMU* / nak masuk campur?"
+c1 36.64 37.14   | namun,
+c1 37.40 40.80 . | dari celah *PERBALAHAN*|lahir golongan / lebih *PARAH*
+c1 41.16 41.98 . | *KHAWARIJ*
+c1 42.22 44.46 . | semua orang / *SALAH*
+c1 44.86 46.00 . | hanya mereka / yang *BENAR*
+c1 46.34 48.68 . | rancang bunuh / *TIGA* *SAHABAT* serentak
+c1 50.98 53.78 . | *IBNU* *MULJAM*|→ Sayidina *ALI*
+c1 54.02 56.36 . | *BURAK* bin Abdullah|→ *MUAWIYAH*
+c1 56.58 58.02   | *IBNU* *BAKR* / al-Tamimi
+c1 58.42 60.02 . | → *AMR* bin al-As
+c1 60.56 64.26 . | *DUA* *GAGAL*|tapi Ibnu Muljam / *BERJAYA*
+c1 64.48 69.24   | hingga akhir hayat|dia yakin / perbuatannya *MULIA*|dan *PENYAKIT* ini
+c1 69.52 71.06 . | masih wujud / *HARI* *INI*
+c1 71.76 79.00   | dikupas dalam / *BAB* *1*|*ALFU* *SANATIN*|Khalifah Uthman / ke *UTHMANIYYAH*
+c1 79.32 80.54 . | karya *IBNU* *RIJAL*
+c1 81.04 84.58 . | *FAHAMI* sejarah|supaya tak *ULANG* / kesilapannya
+c1 90.18 91.06   | tekan *BEG* *KUNING*
+c1 91.30 94.42 . | *BELI* *SEKARANG*|bacaan sejarah / *ISLAM*

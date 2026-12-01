@@ -1,0 +1,71 @@
+{
+ "sources": {
+  "c1": "assets/video/c1.mp4"
+ },
+ "theme": {
+  "fonts": [
+   [
+    "Poppins",
+    "assets/fonts/Poppins-600.woff2",
+    600
+   ],
+   [
+    "Poppins",
+    "assets/fonts/Poppins-800.woff2",
+    800
+   ],
+   [
+    "Inter",
+    "assets/fonts/Inter-400.woff2",
+    400
+   ],
+   [
+    "Inter",
+    "assets/fonts/Inter-700.woff2",
+    700
+   ]
+  ],
+  "tokens": {
+   "--ink": "#0f2a20",
+   "--paper": "#f4ead2",
+   "--gold": "#e2ad45",
+   "--gold-deep": "#b8862c",
+   "--ember": "#c9472f",
+   "--serif": "Poppins, sans-serif",
+   "--sans": "Poppins, sans-serif"
+  }
+ },
+ "captionStyle": "headline",
+ "frame": {
+  "pill": "BAB 2 · JALAN KE KARBALA|MUAWIYAH & KONSTANTINOPEL",
+  "watermark": "SYAFIQ STUDIO",
+  "pillStyle": "--pill-top: 186px; --pill-r: 30px; font-size: 34px; padding: 16px 40px 15px",
+  "bigTitle": {
+   "kicker": "Bab 2 · Alfu Sanatin",
+   "lines": [
+    "Jalan ke",
+    "<em>Karbala</em>"
+   ],
+   "sub": "Muawiyah & Konstantinopel",
+   "until": 2.0
+  }
+ },
+ "grade": {
+  "base": {},
+  "exposure": {},
+  "bakedLut": null
+ },
+ "hook": {
+  "clips": [],
+  "lines": []
+ },
+ "edl": [],
+ "tail": {
+  "src": "c1",
+  "in": 0.0,
+  "dur": 2.0
+ },
+ "cards": [],
+ "sfx": [],
+ "panels": []
+}
