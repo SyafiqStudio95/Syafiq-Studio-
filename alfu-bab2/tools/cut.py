@@ -40,7 +40,7 @@ for r, (src, segs) in enumerate(runs):
             a, b = fr(s["in"]), fr(s["out"])
             parts.append(f"[0:a]atrim=start={a}:end={b},asetpts=PTS-STARTPTS,afade=t=in:d=0.012,afade=t=out:st={max(0, b - a - 0.015):.3f}:d=0.015[a{k}]")
             labels += f"[a{k}]"
-        parts.append(f"{labels}concat=n={len(segs)}:v=0:a=1[a]")
+        parts.append(f"{labels}concat=n={len(segs)}:v=0:a=1,highpass=f=70,afftdn=nf=-50:nr=6[a]")
         dur = sum(fr(s["out"]) - fr(s["in"]) for s in segs)
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", path, "-f", "lavfi", "-i", f"color=c=black:s=1080x1920:r={FPS}:d={dur:.4f}",
                         "-filter_complex", ";".join(parts), "-map", "1:v", "-map", "[a]", "-c:v", "libx264", "-preset", "veryfast",

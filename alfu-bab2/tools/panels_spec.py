@@ -28,7 +28,7 @@ P = [
      dict(t="nail", x=470, s=0.8, at=c(56.6), label="paku", labelStyle="solid", labelAbove=True),
      dict(t="person", kind="man", x=800, face="smile", s=0.8, at=c(57.9), label="Syam", arm="point", flip=True),
      TAG("arkitek kapal", "line", 540, 640, c(60.3))]),
- ("intip", c(62.33), c(75.31), [dict(t="eye", x=540, y=820, s=1.0, at=c(62.5), outAt=c(66.0)),
+ ("intip", c(64.40), c(75.31), [dict(t="eye", x=540, y=820, s=1.0, at=c(64.5), outAt=c(66.0)),
      dict(t="island", x=290, s=0.75, at=c(66.0), label="Cyprus", labelStyle="solid", labelAbove=True),
      dict(t="island", x=790, s=0.75, at=c(66.8), label="Rhodes", labelStyle="solid", labelAbove=True),
      TAG("maklumat", "solid", 290, 640, c(67.6)), TAG("bina kubu", "solid", 790, 640, c(68.9))]),
@@ -65,7 +65,8 @@ for pid, a, b, items in P:
     for it in items:
         if it.get("at") is None: it.pop("at", None)
     panels.append(dict(id=pid, **{"in": a, "out": b}, items=items))
-    sfx.append(dict(file="whoosh.mp3", at=a, lead=0.13, dur=0.6, vol=0.18))
+    if pid != "hasan":  # no whoosh over the first spoken word
+        sfx.append(dict(file="whoosh.mp3", at=a, lead=0.13, dur=0.6, vol=0.18))
     for it in items:
         if it.get("at") and it["t"] in ("tag", "calendar"):
             sfx.append(dict(file="pop.mp3", at=it["at"], lead=0.1, dur=0.4, vol=0.22))

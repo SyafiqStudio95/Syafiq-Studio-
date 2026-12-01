@@ -1,4 +1,5 @@
 # Alfu Sanatin Bab 2 · Jalan ke Karbala (voice only). Dropped: 23.02-24.32 "Muawiyah ahli-" (restart),
+# 0.08-0.91 handling noise + throat sound before "Selepas", 32.63-33.83 "kota, ku-" stutter, 62.38-63.92 first "Pasukan pengintip dihantar ke",
 # 37.24-49.52 three false starts of "Strategi rapi kapal perang..." + Whisper "Terima kasih" on a breath,
 # 70.52-73.30 + 79.10-82.28 extra Mujahid takes ("secara" / "backup plan"): line spliced from take 2 + "pelan sandaran" of take 1,
 # 90.64-95.88 unfinished "Walaupun belum berjaya", 103.26-105.64 "Namun apabila Yazid melantik puteranya" (slip),
@@ -14,12 +15,12 @@ c1 20.08 21.58   | tetapi mereka / *MENAHAN* *MARAH*
 c1 21.86 22.78 . | dan *MENUNGGU* *MASA*
 c1 24.74 26.56   | *MUAWIYAH* / ahli politik yang *BIJAK*
 c1 27.24 29.42   | mahu menunjukkan / *BUKTI* yang *BESAR*
-c1 29.90 36.50 . | dengan membebaskan|*KONSTANTINOPEL*|kota kubu / *TIGA* *LAPIS*|yang *TIDAK* *PERNAH* / ditewaskan
+c1 29.90 32.62   | dengan membebaskan|*KONSTANTINOPEL*
+c1 33.86 36.50 . | kota kubu / *TIGA* *LAPIS*|yang *TIDAK* *PERNAH* / ditewaskan
 c1 50.22 53.84 . | strategi *RAPI* / *KAPAL* *PERANG*|dibina di / Kepulauan *RAUDHAH*
 c1 54.52 57.44   | *MESIR* membekalkan / *KAYU* terbaik|& teknologi *PAKU*
 c1 57.76 61.48 . | penduduk *SYAM*|yang biasa / dengan *ROM*|menjadi / *ARKITEK* *KAPAL*
-c1 62.38 63.92   | pasukan *PENGINTIP* / dihantar ke
-c1 64.42 70.24 . | *CYPRUS* & *RHODES*|dapatkan *MAKLUMAT* / & bina *KUBU*
+c1 64.45 69.88 . | pasukan *PENGINTIP* / dihantar ke|*CYPRUS* & *RHODES*|dapatkan *MAKLUMAT* / & bina *KUBU*
 c1 75.36 77.48   | dan *MUJAHID* bin Jabr|dihantar / *BERDAKWAH* sebagai
 c1 73.35 74.26 . | *PELAN* *SANDARAN*
 c1 83.26 88.18 . | ramai *SAHABAT* *NABI* / turut serta|termasuk *ABU* *AYYUB* / al-Ansari|yang akhirnya / gugur *SYAHID*

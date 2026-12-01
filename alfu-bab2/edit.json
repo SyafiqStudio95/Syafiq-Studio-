@@ -173,12 +173,22 @@
   {
    "src": "c1",
    "in": 29.85,
-   "out": 36.66,
+   "out": 32.63,
    "a": 29.9,
+   "b": 32.62,
+   "z": 1.0,
+   "note": "dengan membebaskan KONSTANTINOPEL",
+   "cap": "dengan membebaskan|*KONSTANTINOPEL*"
+  },
+  {
+   "src": "c1",
+   "in": 33.83,
+   "out": 36.56,
+   "a": 33.86,
    "b": 36.5,
    "z": 1.0,
-   "note": "dengan membebaskan KONSTANTINOPEL kota kubu / TIGA LAPIS yang TIDAK PERNAH / ditewaskan",
-   "cap": "dengan membebaskan|*KONSTANTINOPEL*|kota kubu / *TIGA* *LAPIS*|yang *TIDAK* *PERNAH* / ditewaskan"
+   "note": "kota kubu / TIGA LAPIS yang TIDAK PERNAH / ditewaskan",
+   "cap": "kota kubu / *TIGA* *LAPIS*|yang *TIDAK* *PERNAH* / ditewaskan"
   },
   {
    "src": "c1",
@@ -207,28 +217,18 @@
    "a": 57.76,
    "b": 61.48,
    "z": 1.08,
-   "note": "penduduk SYAM / yang biasa dengan ROM menjadi / ARKITEK KAPAL",
+   "note": "penduduk SYAM yang biasa / dengan ROM menjadi / ARKITEK KAPAL",
    "cap": "penduduk *SYAM*|yang biasa / dengan *ROM*|menjadi / *ARKITEK* *KAPAL*"
   },
   {
    "src": "c1",
-   "in": 62.33,
-   "out": 64.0,
-   "a": 62.38,
-   "b": 63.92,
+   "in": 64.4,
+   "out": 69.96,
+   "a": 64.45,
+   "b": 69.88,
    "z": 1.0,
-   "note": "pasukan PENGINTIP / dihantar ke",
-   "cap": "pasukan *PENGINTIP* / dihantar ke"
-  },
-  {
-   "src": "c1",
-   "in": 64.37,
-   "out": 70.4,
-   "a": 64.42,
-   "b": 70.24,
-   "z": 1.14,
-   "note": "CYPRUS & RHODES dapatkan MAKLUMAT / & bina KUBU",
-   "cap": "*CYPRUS* & *RHODES*|dapatkan *MAKLUMAT* / & bina *KUBU*"
+   "note": "pasukan PENGINTIP / dihantar ke CYPRUS & RHODES dapatkan MAKLUMAT / & bina KUBU",
+   "cap": "pasukan *PENGINTIP* / dihantar ke|*CYPRUS* & *RHODES*|dapatkan *MAKLUMAT* / & bina *KUBU*"
   },
   {
    "src": "c1",
@@ -237,7 +237,7 @@
    "a": 75.36,
    "b": 77.48,
    "z": 1.0,
-   "note": "dan MUJAHID bin Jabr dihantar BERDAKWAH / sebagai",
+   "note": "dan MUJAHID bin Jabr dihantar / BERDAKWAH sebagai",
    "cap": "dan *MUJAHID* bin Jabr|dihantar / *BERDAKWAH* sebagai"
   },
   {
@@ -429,16 +429,6 @@
  "cards": [],
  "sfx": [
   {
-   "file": "whoosh.mp3",
-   "at": [
-    "c1",
-    0.91
-   ],
-   "lead": 0.13,
-   "dur": 0.6,
-   "vol": 0.18
-  },
-  {
    "file": "pop.mp3",
    "at": [
     "c1",
@@ -592,7 +582,7 @@
    "file": "whoosh.mp3",
    "at": [
     "c1",
-    62.33
+    64.4
    ],
    "lead": 0.13,
    "dur": 0.6,
@@ -1360,7 +1350,7 @@
    "id": "intip",
    "in": [
     "c1",
-    62.33
+    64.4
    ],
    "out": [
     "c1",
@@ -1374,7 +1364,7 @@
      "s": 1.0,
      "at": [
       "c1",
-      62.5
+      64.5
      ],
      "outAt": [
       "c1",
