@@ -77,12 +77,12 @@
   </div>
   <script>
     const tl = gsap.timeline({ paused: true });
-    tl.fromTo("#kota-0-lab", {opacity: 0, y: 10}, {opacity: 1, y: 0, duration: 0.3, ease: "expo.out"}, 1.1333);
-    tl.fromTo("#kota-0", {opacity: 0, y: 40, scale: 0.85}, {opacity: 1, y: 0, scale: 1, duration: 0.45, ease: "back.out(1.7)"}, 0.9667);
+    tl.fromTo("#kota-0-lab", {opacity: 0, y: 10}, {opacity: 1, y: 0, duration: 0.3, ease: "expo.out"}, 1.0667);
+    tl.fromTo("#kota-0", {opacity: 0, y: 40, scale: 0.85}, {opacity: 1, y: 0, scale: 1, duration: 0.45, ease: "back.out(1.7)"}, 0.9333);
     tl.fromTo("#kota-1", {opacity: 0, y: 40, scale: 0.85}, {opacity: 1, y: 0, scale: 1, duration: 0.45, ease: "back.out(1.7)"}, 3.3333);
-    tl.fromTo("#kota-2", {opacity: 0, y: 40, scale: 0.85}, {opacity: 1, y: 0, scale: 1, duration: 0.45, ease: "back.out(1.7)"}, 4.4333);
-    tl.fromTo("#kota-2", {x: -8}, {x: 8, duration: 0.06, yoyo: true, repeat: 5, ease: "none"}, 4.6333);
-    tl.set("#kota-2", {x: 0}, 5.0333);
+    tl.fromTo("#kota-2", {opacity: 0, y: 40, scale: 0.85}, {opacity: 1, y: 0, scale: 1, duration: 0.45, ease: "back.out(1.7)"}, 4.1333);
+    tl.fromTo("#kota-2", {x: -8}, {x: 8, duration: 0.06, yoyo: true, repeat: 5, ease: "none"}, 4.3333);
+    tl.set("#kota-2", {x: 0}, 4.7333);
     tl.to("#kota-wrap", {opacity: 0, duration: 0.2, ease: "power2.in"}, 5.3);
     window.__timelines["kota"] = tl;
   </script>

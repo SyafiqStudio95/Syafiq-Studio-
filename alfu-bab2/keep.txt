@@ -1,5 +1,6 @@
 # Alfu Sanatin Bab 2 · Jalan ke Karbala (voice only). Dropped: 23.02-24.32 "Muawiyah ahli-" (restart),
 # 0.08-1.41 hum ("emmm", ~355 Hz) before "Selepas", 32.63-33.83 "kota, ku-" stutter, 62.38-63.92 first "Pasukan pengintip dihantar ke",
+# Cut for 1:30 (user): "tetapi mereka menahan marah", "penduduk Syam ... arkitek kapal", "Sayidina Husin pun tidak selembut abangnya".
 # 37.24-49.52 three false starts of "Strategi rapi kapal perang..." + Whisper "Terima kasih" on a breath,
 # 70.52-73.30 + 79.10-82.28 extra Mujahid takes ("secara" / "backup plan"): line spliced from take 2 + "pelan sandaran" of take 1,
 # 90.64-95.88 unfinished "Walaupun belum berjaya", 103.26-105.64 "Namun apabila Yazid melantik puteranya" (slip),
@@ -11,7 +12,6 @@ c1 7.18 8.04   | beliau *MENYERAHKAN*
 c1 8.36 10.88 . | *KEKHALIFAHAN* / kepada *MUAWIYAH*|*MENGAPA?*
 c1 11.16 17.28 . | kerana beliau tahu|itulah *SATU-SATUNYA* cara|menamatkan / *PERSENGKETAAN*|yang sudah / *BERTAHUN-TAHUN* lamanya
 c1 17.52 19.76   | penduduk *KUFAH* / berasa *DIKHIANATI*
-c1 20.08 21.58   | tetapi mereka / *MENAHAN* *MARAH*
 c1 21.86 22.78 . | dan *MENUNGGU* *MASA*
 c1 24.74 26.56   | *MUAWIYAH* / ahli politik yang *BIJAK*
 c1 27.24 29.42   | mahu menunjukkan / *BUKTI* yang *BESAR*
@@ -19,7 +19,6 @@ c1 29.90 32.62   | dengan membebaskan|*KONSTANTINOPEL*
 c1 33.86 36.50 . | kota kubu / *TIGA* *LAPIS*|yang *TIDAK* *PERNAH* / ditewaskan
 c1 50.22 53.84 . | strategi *RAPI* / *KAPAL* *PERANG*|dibina di / Kepulauan *RAUDHAH*
 c1 54.52 57.44   | *MESIR* membekalkan / *KAYU* terbaik|& teknologi *PAKU*
-c1 57.76 61.48 . | penduduk *SYAM*|yang biasa / dengan *ROM*|menjadi / *ARKITEK* *KAPAL*
 c1 64.45 69.88 . | pasukan *PENGINTIP* / dihantar ke|*CYPRUS* & *RHODES*|dapatkan *MAKLUMAT* / & bina *KUBU*
 c1 75.36 77.48   | dan *MUJAHID* bin Jabr|dihantar / *BERDAKWAH* sebagai
 c1 73.35 74.26 . | *PELAN* *SANDARAN*
@@ -29,7 +28,6 @@ c1 97.00 102.52 . | walaupun *BELUM* *BERJAYA*|misi itu membuktikan|Konstantinop
 c1 105.66 109.84   | namun apabila Muawiyah|melantik puteranya / *YAZID*|sebagai *PEWARIS*
 c1 110.18 112.20 . | penduduk Kufah / kembali *BERGELORA*
 c1 112.86 116.72 . | *BELUM* *PERNAH* / pemimpin Islam|mewariskan *TAKHTA*|kepada *ANAK* *SENDIRI!*
-c1 117.24 119.92 . | Sayidina *HUSIN* pun|tidak *SELEMBUT* / abangnya
 c1 128.56 132.04 . | bagi penduduk Kufah|inilah *PELUANG*|yang tidak boleh / *DILEPASKAN*
 c1 132.28 133.58   | tunggu *WAFATNYA* / Muawiyah
 c1 133.96 135.84 . | maka akan bangkit / *REVOLUSI* *SYIAH*

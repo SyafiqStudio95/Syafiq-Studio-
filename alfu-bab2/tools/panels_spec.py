@@ -5,7 +5,7 @@ def c(t, s="c1"): return [s, t]
 L = lambda x, y, name, at=None, s=0.6, **k: dict(t="light", x=x, y=y, s=s, at=at, label=name, labelStyle="solid", **k)
 CR = lambda x, face="angry", at=None, **k: dict(t="person", kind="crowd", x=x, face=face, at=at, **k)
 TAG = lambda text, style, x, y, at, **k: dict(t="tag", text=text, style=style, x=x, y=y, at=at, **k)
-TOTAL = 103.3
+TOTAL = 90.0
 P = [
  ("hasan", c(1.41), c(8.31), [L(540, 1060, "Sayidina Ali r.a.", c(1.45), outAt=c(2.9)),
      L(300, 1060, "Sayidina Hasan r.a.", c(3.3)),
@@ -21,13 +21,11 @@ P = [
  ("muawiyah", c(24.69), c(29.85), [L(300, 1060, "Muawiyah r.a.", c(24.7)), TAG("ahli politik bijak", "solid", 300, 640, c(25.6)),
      dict(t="flag", x=780, s=1.0, at=c(28.2))]),
  ("kota", c(29.85), c(50.17), [dict(t="walls", x=540, s=1.15, at=c(30.8), label="Konstantinopel", labelStyle="solid", labelAbove=True),
-     TAG("3 lapis", "solid", 540, 600, c(34.4)), TAG("tak pernah tewas", "red", 540, 690, c(35.5), shake=c(35.7))]),
+     TAG("3 lapis", "solid", 540, 600, c(34.4)), TAG("tak pernah tewas", "red", 540, 690, c(35.2), shake=c(35.4))]),
  ("kapal", c(50.17), c(54.47), [dict(t="ship", x=380, s=1.05, at=c(50.6)),
      dict(t="island", x=820, s=0.75, at=c(52.5), label="Kepulauan Raudhah", labelStyle="solid", labelAbove=True)]),
- ("bekal", c(54.47), c(62.33), [dict(t="logs", x=230, s=0.9, at=c(55.3), label="kayu Mesir", labelStyle="solid", labelAbove=True),
-     dict(t="nail", x=470, s=0.8, at=c(56.6), label="paku", labelStyle="solid", labelAbove=True),
-     dict(t="person", kind="man", x=800, face="smile", s=0.8, at=c(57.9), label="Syam", arm="point", flip=True),
-     TAG("arkitek kapal", "line", 540, 640, c(60.3))]),
+ ("bekal", c(54.47), c(62.33), [dict(t="logs", x=360, s=0.9, at=c(55.3), label="kayu Mesir", labelStyle="solid", labelAbove=True),
+     dict(t="nail", x=720, s=0.8, at=c(56.6), label="paku", labelStyle="solid", labelAbove=True)]),
  ("intip", c(64.40), c(75.31), [dict(t="eye", x=540, y=820, s=1.0, at=c(64.5), outAt=c(66.0)),
      dict(t="island", x=290, s=0.75, at=c(66.0), label="Cyprus", labelStyle="solid", labelAbove=True),
      dict(t="island", x=790, s=0.75, at=c(66.8), label="Rhodes", labelStyle="solid", labelAbove=True),
@@ -46,7 +44,6 @@ P = [
      TAG("Kufah bergelora", "red", 540, 640, c(110.6), shake=c(110.8))]),
  ("takhta", c(112.81), c(117.19), [dict(t="crown", x=540, y=1100, s=1.2, at=c(112.9)), TAG("belum pernah!", "red", 540, 620, c(113.1), shake=c(113.3)),
      TAG("ayah → anak", "solid", 540, 720, c(115.4))]),
- ("husin", c(117.19), c(128.51), [L(540, 1060, "Sayidina Husin r.a.", c(117.3)), TAG("tak selembut abangnya", "line", 540, 640, c(118.5))]),
  ("peluang", c(128.51), c(136.57), [CR(220, "sly", c(128.6), s=0.75, label="Kufah"), CR(400, "sly", c(128.75), s=0.75),
      TAG("peluang", "solid", 320, 660, c(129.6), outAt=c(132.2)),
      L(760, 1040, "Muawiyah r.a.", c(132.3), s=0.45, outAt=c(133.85)),
@@ -58,7 +55,7 @@ P = [
      dict(t="cover", image="assets/images/cover1.jpg", x=700, y=1300, h=560, at=c(145.45)), TAG("karya Ibnu Rijal", "solid", 700, 640, c(145.5), outAt=c(146.8)),
      TAG("1000 tahun sejarah", "line", 700, 640, c(146.9))]),
  ("cta", c(150.42), TOTAL, [dict(t="cta", y=560, name="Syafiq Studio", sub="Review buku · Alfu Sanatin", button="TEKAN BEG KUNING 🛒", at=c(150.5), pulseAt=c(151.2)),
-     dict(t="icons", x=540, y=1100, at=c(151.9))]),
+     dict(t="icons", x=540, y=1100, at=c(150.9))]),
 ]
 panels, sfx = [], []
 for pid, a, b, items in P:
@@ -70,10 +67,10 @@ for pid, a, b, items in P:
     for it in items:
         if it.get("at") and it["t"] in ("tag", "calendar"):
             sfx.append(dict(file="pop.mp3", at=it["at"], lead=0.1, dur=0.4, vol=0.22))
-for at in (c(18.7), c(35.5), c(113.1), c(134.8), c(139.18)):
+for at in (c(18.7), c(35.2), c(113.1), c(134.8), c(139.18)):
     sfx.append(dict(file="impact-bass-1.mp3", at=at, lead=0.04, dur=1.2, vol=0.3))
 E = json.load(open("edit.json"))
 E["panels"], E["sfx"] = panels, sfx
-E["tail"] = {"src": "c1", "in": 0.0, "dur": 2.0}
+E["tail"] = {"src": "c1", "in": 0.0, "dur": 1.0}
 json.dump(E, open("edit.json", "w"), ensure_ascii=False, indent=1)
 print(len(panels), "panels", len(sfx), "sfx")
