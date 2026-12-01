@@ -67,7 +67,7 @@
     .pw { position: absolute; inset: 0; }
 
   </style>
-  <div id="root" data-composition-id="hasan" data-start="0" data-duration="6.8333" data-width="1080" data-height="1920">
+  <div id="root" data-composition-id="hasan" data-start="0" data-duration="6.3333" data-width="1080" data-height="1920">
     <div id="hasan-wrap" class="pw">
       <div id="hasan-0" class="it" style="left:450px; top:844px; width:180px; height:216px"><svg viewBox="0 0 300 360" width="180" height="216"><defs><radialGradient id="lg" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#fff3c8"/><stop offset=".35" stop-color="#f3cd6a" stop-opacity=".85"/><stop offset="1" stop-color="#f3cd6a" stop-opacity="0"/></radialGradient></defs><circle cx="150" cy="170" r="150" fill="url(#lg)" class="pulse"/><circle cx="150" cy="170" r="46" fill="#fff6dc"/></svg></div>
       <div id="hasan-0-lab" class="tag solid" style="left:540px; top:1078px">Sayidina Ali r.a.</div>
@@ -78,15 +78,15 @@
   </div>
   <script>
     const tl = gsap.timeline({ paused: true });
-    tl.fromTo("#hasan-0-lab", {opacity: 0, y: 10}, {opacity: 1, y: 0, duration: 0.3, ease: "expo.out"}, 0.2667);
-    tl.fromTo("#hasan-0 .pulse", {scale: 0.9, transformOrigin: "50% 50%"}, {scale: 1.08, duration: 1.1, ease: "sine.inOut", yoyo: true, repeat: 6}, 0.1);
-    tl.fromTo("#hasan-0", {opacity: 0, y: 40, scale: 0.85}, {opacity: 1, y: 0, scale: 1, duration: 0.45, ease: "back.out(1.7)"}, 0.1);
-    tl.to(["#hasan-0", "#hasan-0-lab"], {opacity: 0, duration: 0.25, ease: "power2.in"}, 2.0);
-    tl.fromTo("#hasan-1-lab", {opacity: 0, y: 10}, {opacity: 1, y: 0, duration: 0.3, ease: "expo.out"}, 2.5333);
-    tl.fromTo("#hasan-1 .pulse", {scale: 0.9, transformOrigin: "50% 50%"}, {scale: 1.08, duration: 1.1, ease: "sine.inOut", yoyo: true, repeat: 6}, 2.4);
-    tl.fromTo("#hasan-1", {opacity: 0, y: 40, scale: 0.85}, {opacity: 1, y: 0, scale: 1, duration: 0.45, ease: "back.out(1.7)"}, 2.4);
-    tl.fromTo("#hasan-2", {opacity: 0, y: 40, scale: 0.85}, {opacity: 1, y: 0, scale: 1, duration: 0.45, ease: "back.out(1.7)"}, 4.9333);
-    tl.to("#hasan-wrap", {opacity: 0, duration: 0.2, ease: "power2.in"}, 6.6333);
+    tl.fromTo("#hasan-0-lab", {opacity: 0, y: 10}, {opacity: 1, y: 0, duration: 0.3, ease: "expo.out"}, 0.1667);
+    tl.fromTo("#hasan-0 .pulse", {scale: 0.9, transformOrigin: "50% 50%"}, {scale: 1.08, duration: 1.1, ease: "sine.inOut", yoyo: true, repeat: 5}, 0.0333);
+    tl.fromTo("#hasan-0", {opacity: 0, y: 40, scale: 0.85}, {opacity: 1, y: 0, scale: 1, duration: 0.45, ease: "back.out(1.7)"}, 0.0333);
+    tl.to(["#hasan-0", "#hasan-0-lab"], {opacity: 0, duration: 0.25, ease: "power2.in"}, 1.5);
+    tl.fromTo("#hasan-1-lab", {opacity: 0, y: 10}, {opacity: 1, y: 0, duration: 0.3, ease: "expo.out"}, 2.0333);
+    tl.fromTo("#hasan-1 .pulse", {scale: 0.9, transformOrigin: "50% 50%"}, {scale: 1.08, duration: 1.1, ease: "sine.inOut", yoyo: true, repeat: 5}, 1.9);
+    tl.fromTo("#hasan-1", {opacity: 0, y: 40, scale: 0.85}, {opacity: 1, y: 0, scale: 1, duration: 0.45, ease: "back.out(1.7)"}, 1.9);
+    tl.fromTo("#hasan-2", {opacity: 0, y: 40, scale: 0.85}, {opacity: 1, y: 0, scale: 1, duration: 0.45, ease: "back.out(1.7)"}, 4.4333);
+    tl.to("#hasan-wrap", {opacity: 0, duration: 0.2, ease: "power2.in"}, 6.1333);
     window.__timelines["hasan"] = tl;
   </script>
 </template>

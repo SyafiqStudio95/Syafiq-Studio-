@@ -1,10 +1,10 @@
 # Alfu Sanatin Bab 2 · Jalan ke Karbala (voice only). Dropped: 23.02-24.32 "Muawiyah ahli-" (restart),
-# 0.08-0.91 handling noise + throat sound before "Selepas", 32.63-33.83 "kota, ku-" stutter, 62.38-63.92 first "Pasukan pengintip dihantar ke",
+# 0.08-1.41 hum ("emmm", ~355 Hz) before "Selepas", 32.63-33.83 "kota, ku-" stutter, 62.38-63.92 first "Pasukan pengintip dihantar ke",
 # 37.24-49.52 three false starts of "Strategi rapi kapal perang..." + Whisper "Terima kasih" on a breath,
 # 70.52-73.30 + 79.10-82.28 extra Mujahid takes ("secara" / "backup plan"): line spliced from take 2 + "pelan sandaran" of take 1,
 # 90.64-95.88 unfinished "Walaupun belum berjaya", 103.26-105.64 "Namun apabila Yazid melantik puteranya" (slip),
 # 120.48-127.04 four restarts of "Bagi penduduk Kufah", 140.54 breath.
-c1 0.96 2.90   |
+c1 1.44 2.90   |
 c1 2.95 5.20 . | pemerintahan diteruskan / oleh *HASAN*
 c1 5.50 6.74   | namun hanya / *6* *BULAN*
 c1 7.18 8.04   | beliau *MENYERAHKAN*

@@ -7,7 +7,7 @@ CR = lambda x, face="angry", at=None, **k: dict(t="person", kind="crowd", x=x, f
 TAG = lambda text, style, x, y, at, **k: dict(t="tag", text=text, style=style, x=x, y=y, at=at, **k)
 TOTAL = 103.3
 P = [
- ("hasan", c(0.91), c(8.31), [L(540, 1060, "Sayidina Ali r.a.", c(1.0), outAt=c(2.9)),
+ ("hasan", c(1.41), c(8.31), [L(540, 1060, "Sayidina Ali r.a.", c(1.45), outAt=c(2.9)),
      L(300, 1060, "Sayidina Hasan r.a.", c(3.3)),
      dict(t="calendar", num="6", unit="BULAN", x=740, s=0.85, at=c(5.9))]),
  ("serah", c(8.31), c(17.47), [L(230, 1060, "Hasan r.a.", c(8.32), s=0.5), L(850, 1060, "Muawiyah r.a.", c(9.3), s=0.5),
