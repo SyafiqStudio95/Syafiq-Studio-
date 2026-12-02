@@ -85,7 +85,7 @@
     <div class="notes">
       <section>
         <h2>Ringkasan suntingan</h2>
-        <div class="stats"><div class="stat"><div class="v">47.3s</div><div class="k">daripada 58.6s voice-over</div></div><div class="stat"><div class="v">21</div><div class="k">potongan</div></div><div class="stat"><div class="v">9:16</div><div class="k">1080×1920, 30 fps</div></div>
+        <div class="stats"><div class="stat"><div class="v">46.4s</div><div class="k">daripada 58.6s voice-over</div></div><div class="stat"><div class="v">21</div><div class="k">potongan</div></div><div class="stat"><div class="v">9:16</div><div class="k">1080×1920, 30 fps</div></div>
         </div>
       </section>
 
@@ -97,7 +97,7 @@
       <section>
         <h2>Cara disunting</h2>
         <ul class="list">
-          <li>Voice-over folder Video 5 (ikut skrip dalam dokumen folder itu). Dibuang: permulaan tersasul <q>Mouse semurah…</q> (diulang terus selepasnya), dua ulangan <q>Harga murah, ciri menarik</q>, dan <q>sebelum stok…</q> yang terputus. Penutup kini satu ayat lancar: <q>Tekan beg kuning, dapatkan sekarang</q> (ambilan pertama) + <q>sementara stok masih ada</q> (ambilan kedua), tanpa <q>dapatkan</q> berulang.</li>
+          <li>Voice-over folder Video 5 (ikut skrip dalam dokumen folder itu). Dibuang: <q>Melalui…</q> yang pertama (diulang terus jadi <q>Melalui Bluetooth</q>), permulaan tersasul <q>Mouse semurah…</q> (diulang terus selepasnya), dua ulangan <q>Harga murah, ciri menarik</q>, dan <q>sebelum stok…</q> yang terputus. Penutup kini satu ayat lancar: <q>Tekan beg kuning, dapatkan sekarang</q> (ambilan pertama) + <q>sementara stok masih ada</q> (ambilan kedua), tanpa <q>dapatkan</q> berulang.</li>
           <li>Jeda janggal antara frasa dipendekkan; senyap di awal dan hujung dibuang.</li>
           <li>Semua visual ialah footage produk dari folder (b-roll penuh skrin): pairing Bluetooth di telefon, laptop, LED, kotak, beg. Skrin TikTok (penyanyi) tidak digunakan.</li>
           <li>Infografik produk untuk kad ciri: dua mod, banyak peranti, 92 g, nipis/masuk beg, senyap, pilihan warna.</li>
@@ -127,13 +127,13 @@
     [0.0, "Hook", "Mouse semurah ini, boleh connect telefon?"],
     [4.08, "Ingatkan biasa", "Mouse murah mesti biasa-biasa"],
     [6.71, "Teruja", "Bila dah cuba"],
-    [9.0, "Bluetooth", "Banyak peranti: laptop, PC, tablet, telefon, TV"],
-    [17.8, "Banyak guna", "Satu mouse, banyak kegunaan"],
-    [19.63, "Ringan", "92 g, ergonomik, nipis, masuk beg"],
-    [27.91, "LED", "Sentiasa bertukar warna"],
-    [31.62, "Senyap & cas", "Klik tak berbunyi, kabel dalam kotak"],
-    [36.78, "Warna", "Banyak pilihan"],
-    [39.96, "Penutup", "Harga murah, ciri menarik · Tekan beg kuning"]
+    [8.97, "Bluetooth", "Banyak peranti: laptop, PC, tablet, telefon, TV"],
+    [16.9, "Banyak guna", "Satu mouse, banyak kegunaan"],
+    [18.73, "Ringan", "92 g, ergonomik, nipis, masuk beg"],
+    [27.01, "LED", "Sentiasa bertukar warna"],
+    [30.72, "Senyap & cas", "Klik tak berbunyi, kabel dalam kotak"],
+    [35.88, "Warna", "Banyak pilihan"],
+    [39.06, "Penutup", "Harga murah, ciri menarik · Tekan beg kuning"]
   ];
   const player = document.getElementById("player");
   const status = document.getElementById("status");
@@ -156,7 +156,7 @@
 
   player.addEventListener("ready", () => {
     const d = player.duration;
-    status.innerHTML = `Sedia · <b>${Number.isFinite(d) ? d.toFixed(1) : "47.3"}s</b> · tekan main untuk tonton dengan bunyi`;
+    status.innerHTML = `Sedia · <b>${Number.isFinite(d) ? d.toFixed(1) : "46.4"}s</b> · tekan main untuk tonton dengan bunyi`;
   });
   player.addEventListener("error", (e) => {
     status.textContent = "Filem gagal dimuat. Muat semula halaman untuk cuba lagi.";

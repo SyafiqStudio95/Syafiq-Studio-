@@ -38,7 +38,7 @@ E["hook"] = {"overVoice": True,
 B = [
  (7.28, "a2", 0.0),     # ingat mouse murah biasa-biasa (unboxing)
  (10.14, "a9", 8.0),    # bila cuba, teruja (lights up)
- (13.08, "a1", 8.0),    # melalui Bluetooth (pairing list)
+ (14.00, "a1", 8.0),    # melalui Bluetooth (pairing list)
  (15.34, "a11", 0.5),   # laptop, komputer
  (18.98, "a6", 0.0),    # tablet, telefon, Smart TV (phone + mouse)
  (22.50, "a5", 30.0),   # satu mouse banyak kegunaan
@@ -76,7 +76,7 @@ c = lambda t: ["c1", t]
 E["cards"] = [
  {"id": "t-biasa", "kind": "title", "in": c(7.3), "out": c(9.85), "kicker": "Mula-mula ingat", "title": "Biasa-biasa?", "sub": "mouse murah…", "y": 330},
  {"id": "t-teruja", "kind": "title", "in": c(10.16), "out": c(12.35), "kicker": "Bila dah cuba", "title": "Teruja!", "sub": "GOOJODOQ · 2 mod", "y": 330},
- {"id": "f-duamod", "kind": "feature", "in": c(13.1), "out": c(15.1), "image": "assets/images/p-duamod.jpg", "pos": "50% 50%", "stat": "Bluetooth", "label": "+ receiver 2.4G", "statSize": 96},
+ {"id": "f-duamod", "kind": "feature", "in": c(14.02), "out": c(15.1), "image": "assets/images/p-duamod.jpg", "pos": "50% 50%", "stat": "Bluetooth", "label": "+ receiver 2.4G", "statSize": 96},
  {"id": "f-peranti", "kind": "feature", "in": c(15.36), "out": c(18.8), "image": "assets/images/p-peranti.jpg", "pos": "50% 55%", "stat": "Banyak Peranti", "label": "laptop · PC · tablet · telefon · TV", "statSize": 84},
  {"id": "t-guna", "kind": "title", "in": c(22.52), "out": c(24.25), "kicker": "Satu mouse", "title": "Banyak Guna", "sub": "di mana-mana", "y": 330},
  {"id": "f-ringan", "kind": "feature", "in": c(26.92), "out": c(29.3), "image": "assets/images/p-ringan.jpg", "pos": "50% 50%", "stat": "92 g", "label": "ringan & ergonomik"},

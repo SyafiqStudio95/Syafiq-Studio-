@@ -1,11 +1,12 @@
 # src start end [. = sentence end] | caption groups (*word* = emphasis)
 # dropped: 0.00-2.48 false start ("Mouse semurah…", restarted), 46.58-51.86 repeated "Harga murah, ciri menarik" takes,
 #          53.4-56.3 "sebelum stok…" (cut off) and the retaken "Dapatkan sekarang"
+#          13.08-13.80 first "Melalui…" (said again at 14.00 with "Bluetooth")
 c1 2.88 5.60 | Mouse *semurah* ini,|tapi boleh connect|dengan *telefon*?
 c1 5.98 7.00 . | Saya memang *tak* *sangka*!
 c1 7.28 9.78 | Mula-mula saya ingat|mouse murah mesti|*biasa-biasa* je.
 c1 10.14 12.22 . | Tapi bila saya cuba,|memang *teruja*!
-c1 13.08 15.06 | Melalui *Bluetooth*,
+c1 14.00 15.06 | Melalui *Bluetooth*,
 c1 15.34 18.70 | ia boleh disambung|ke *banyak* *peranti*,|laptop, komputer,
 c1 18.98 19.58 | tablet,
 c1 19.86 22.12 . | telefon, malah *Smart* *TV*|yang ada Bluetooth.
