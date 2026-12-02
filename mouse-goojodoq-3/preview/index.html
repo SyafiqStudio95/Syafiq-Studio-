@@ -85,7 +85,7 @@
     <div class="notes">
       <section>
         <h2>Ringkasan suntingan</h2>
-        <div class="stats"><div class="stat"><div class="v">48.0s</div><div class="k">daripada 60.2s voice-over</div></div><div class="stat"><div class="v">19</div><div class="k">potongan</div></div><div class="stat"><div class="v">9:16</div><div class="k">1080×1920, 30 fps</div></div>
+        <div class="stats"><div class="stat"><div class="v">48.4s</div><div class="k">daripada 60.2s voice-over</div></div><div class="stat"><div class="v">19</div><div class="k">potongan</div></div><div class="stat"><div class="v">9:16</div><div class="k">1080×1920, 30 fps</div></div>
         </div>
       </section>
 
@@ -98,7 +98,7 @@
         <h2>Cara disunting</h2>
         <ul class="list">
           <li>Voice-over folder Video 3. Dibuang: <q>Bentuknya ergonomik dan tak…</q> dan <q>Bentuknya ergonomik… dan</q> (diulang; ambil yang ketiga, lengkap <q>jadi tangan tak cepat lenguh</q>), <q>Kabel pengecasan</q> yang tersasul dua kali, dan perkataan <q>pernah</q> sebelum <q>pasti alami</q>.</li>
-          <li><q>Kalau mahu guna, guna receiver</q> dipendekkan jadi <q>Kalau mahu, guna receiver</q> (ikut skrip). Kalau dengar ada sisa bunyi di situ, beritahu saya.</li>
+          <li><b>Dibetulkan (v2):</b> <q>Kalau mahu guna, guna receiver</q> kini disimpan penuh seperti dituturkan (potongan lama memotong perkataan <q>guna</q>), dan hujung <q>Muat dalam beg</q> tidak lagi terbawa awal perkataan seterusnya. Semua titik potong kini jatuh pada senyap.</li>
           <li>Jeda janggal dipendekkan; senyap di awal dan hujung dibuang.</li>
           <li>Semua visual ialah footage produk dari folder (b-roll penuh skrin). Skrin rakaman TikTok (penyanyi) dan gambar yang ada wanita tidak digunakan.</li>
           <li>Gambar: meja bersepah untuk <q>wayar bersepah</q>, receiver USB untuk <q>port USB tak cukup</q>, lelaki bekerja dengan laptop untuk <q>rumah · kafe</q>, lelaki stress untuk <q>pasti alami</q>; infografik produk untuk kad ciri.</li>
@@ -130,11 +130,11 @@
     [8.23, "Siapa", "Kerja dari rumah, belajar di kafe"],
     [12.3, "Tanpa wayar", "Bluetooth, tak perlu port USB"],
     [17.63, "Receiver", "Tersimpan di bawah mouse"],
-    [21.13, "Banyak peranti", "Laptop, tablet, telefon, Smart TV"],
-    [27.33, "Reka bentuk", "Nipis, 92 g, muat dalam beg, ergonomik"],
-    [34.33, "LED & senyap", "Tukar warna, klik tak berbunyi"],
-    [39.53, "Kabel cas", "Turut diberikan"],
-    [41.87, "Penutup", "Ruang kerja lebih kemas · Tekan beg kuning"]
+    [21.67, "Banyak peranti", "Laptop, tablet, telefon, Smart TV"],
+    [27.87, "Reka bentuk", "Nipis, 92 g, muat dalam beg, ergonomik"],
+    [34.73, "LED & senyap", "Tukar warna, klik tak berbunyi"],
+    [39.93, "Kabel cas", "Turut diberikan"],
+    [42.27, "Penutup", "Ruang kerja lebih kemas · Tekan beg kuning"]
   ];
   const player = document.getElementById("player");
   const status = document.getElementById("status");
@@ -157,7 +157,7 @@
 
   player.addEventListener("ready", () => {
     const d = player.duration;
-    status.innerHTML = `Sedia · <b>${Number.isFinite(d) ? d.toFixed(1) : "48.0"}s</b> · tekan main untuk tonton dengan bunyi`;
+    status.innerHTML = `Sedia · <b>${Number.isFinite(d) ? d.toFixed(1) : "48.4"}s</b> · tekan main untuk tonton dengan bunyi`;
   });
   player.addEventListener("error", (e) => {
     status.textContent = "Filem gagal dimuat. Muat semula halaman untuk cuba lagi.";
