@@ -53,22 +53,12 @@
   {
    "src": "c1",
    "in": 16.95,
-   "out": 20.48,
-   "a": 17.0,
-   "b": 20.32,
-   "z": 1.08,
-   "note": "Dengan Bluetooth, anda tak perlu guna port USB langsung.",
-   "cap": "Dengan *Bluetooth*,|anda tak perlu guna|port USB *langsung*."
-  },
-  {
-   "src": "c1",
-   "in": 20.67,
    "out": 21.72,
-   "a": 20.72,
+   "a": 17.0,
    "b": 21.64,
-   "z": 1.0,
-   "note": "Kalau mahu guna,",
-   "cap": "Kalau mahu guna,"
+   "z": 1.08,
+   "note": "Dengan Bluetooth, anda tak perlu guna port USB langsung. Malah, kalau mahu guna,",
+   "cap": "Dengan *Bluetooth*,|anda tak perlu guna|port USB *langsung*.|*Malah*, kalau mahu guna,"
   },
   {
    "src": "c1",
@@ -406,7 +396,7 @@
    "mode": "full",
    "src": "a5",
    "in": 9.0,
-   "dur": 3.5333,
+   "dur": 3.7333,
    "at": [
     "c1",
     17.05
