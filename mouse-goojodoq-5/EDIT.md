@@ -1,6 +1,6 @@
-# Mouse Goojodoq (Video 5) — edit sheet
+# Alfu Sanatin — edit sheet
 
-Film length: 47.70s (21 cuts)
+Film length: 47.30s (21 cuts)
 
 | # | film in | dur | source | src in | src out | note |
 |---|---|---|---|---|---|---|
@@ -23,5 +23,5 @@ Film length: 47.70s (21 cuts)
 | 16 | 36.73 | 0.93 | c1 | 43.23 | 44.18 | Nak pilih warna? |
 | 17 | 37.67 | 2.23 | c1 | 44.51 | 46.74 | Banyak pilihan, ikut citarasa anda. |
 | 18 | 39.90 | 1.77 | c1 | 46.99 | 48.78 | Harga murah, ciri menarik. |
-| 19 | 41.67 | 0.90 | c1 | 51.97 | 52.88 | Tekan beg kuning, |
-| 20 | 42.57 | 2.93 | c1 | 55.13 | 58.08 | dapatkan sekarang sementara stok masih ada! |
+| 19 | 41.67 | 1.70 | c1 | 51.97 | 53.65 | Tekan beg kuning, dapatkan sekarang |
+| 20 | 43.37 | 1.73 | c1 | 56.33 | 58.08 | sementara stok masih ada! |

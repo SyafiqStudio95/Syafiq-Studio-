@@ -193,22 +193,22 @@
   {
    "src": "c1",
    "in": 51.97,
-   "out": 52.88,
+   "out": 53.65,
    "a": 52.02,
-   "b": 52.8,
+   "b": 53.57,
    "z": 1.14,
-   "note": "Tekan beg kuning,",
-   "cap": "Tekan *beg* *kuning*,"
+   "note": "Tekan beg kuning, dapatkan sekarang",
+   "cap": "Tekan *beg* *kuning*,|dapatkan *sekarang*"
   },
   {
    "src": "c1",
-   "in": 55.13,
+   "in": 56.33,
    "out": 58.08,
-   "a": 55.18,
+   "a": 56.38,
    "b": 57.92,
    "z": 1.0,
-   "note": "dapatkan sekarang sementara stok masih ada!",
-   "cap": "dapatkan *sekarang*|sementara stok masih ada!"
+   "note": "sementara stok masih ada!",
+   "cap": "sementara stok|masih ada!"
   }
  ],
  "sources": {
@@ -566,7 +566,7 @@
    "mode": "full",
    "src": "a18",
    "in": 4.3,
-   "dur": 3.7667,
+   "dur": 3.3667,
    "at": [
     "c1",
     52.02
@@ -771,7 +771,7 @@
    ],
    "pulseAt": [
     "c1",
-    55.4
+    56.45
    ],
    "kicker": "Murah · menarik",
    "title": "GOOJODOQ",
@@ -1075,7 +1075,7 @@
    "file": "impact-bass-1.mp3",
    "at": [
     "c1",
-    55.4
+    56.45
    ],
    "lead": 0.04,
    "dur": 2.1,

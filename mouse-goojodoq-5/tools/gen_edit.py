@@ -85,7 +85,7 @@ E["cards"] = [
  {"id": "f-senyap", "kind": "feature", "in": c(37.82), "out": c(39.3), "image": "assets/images/p-senyap.jpg", "pos": "50% 50%", "stat": "Senyap", "label": "klik tak berbunyi"},
  {"id": "f-warna", "kind": "feature", "in": c(43.3), "out": c(46.7), "image": "assets/images/p-warna.jpg", "pos": "50% 50%", "stat": "Pilih Warna", "label": "ikut citarasa anda", "statSize": 88},
  {"id": "t-harga", "kind": "title", "in": c(47.06), "out": c(48.75), "kicker": "Harga murah", "title": "Ciri Menarik", "sub": "berbaloi!", "y": 330},
- {"id": "cta", "kind": "cta", "in": c(52.02), "buttonAt": c(52.3), "pulseAt": c(55.4), "kicker": "Murah · menarik", "title": "GOOJODOQ", "by": "Wireless Bluetooth Mouse", "button": "Tekan beg kuning"},
+ {"id": "cta", "kind": "cta", "in": c(52.02), "buttonAt": c(52.3), "pulseAt": c(56.45), "kicker": "Murah · menarik", "title": "GOOJODOQ", "by": "Wireless Bluetooth Mouse", "button": "Tekan beg kuning"},
 ]
 S = [{"file": "whoosh.mp3", "at": 0.0, "dur": 0.57, "vol": 0.25},
      {"file": "impact-bass-1.mp3", "at": 3.25, "lead": 0.04, "dur": 2.1, "vol": 0.3}]
@@ -98,7 +98,7 @@ for cd in E["cards"]:
 S += [{"file": "sparkle.mp3", "at": c(10.3), "dur": 1.8, "vol": 0.25},
       {"file": "sparkle.mp3", "at": c(34.0), "dur": 1.8, "vol": 0.22},
       {"file": "pop.mp3", "at": c(52.3), "lead": 0.1, "dur": 0.72, "vol": 0.35},
-      {"file": "impact-bass-1.mp3", "at": c(55.4), "lead": 0.04, "dur": 2.1, "vol": 0.35}]
+      {"file": "impact-bass-1.mp3", "at": c(56.45), "lead": 0.04, "dur": 2.1, "vol": 0.35}]
 E["sfx"] = S
 json.dump(E, open(P, "w", encoding="utf8"), ensure_ascii=False, indent=1)
 print(f"film {END:.2f}s + tail; {len(ov)} overlays, {len(E['cards'])} cards, {len(S)} sfx")

@@ -35,7 +35,7 @@
     .w.em { font: var(--em-style, italic) 700 70px/1.0 var(--serif); color: var(--gold); letter-spacing: 0; }
 
   </style>
-  <div id="root" data-composition-id="captions" data-start="0" data-duration="41.4333" data-width="1080" data-height="1920">
+  <div id="root" data-composition-id="captions" data-start="0" data-duration="41.0333" data-width="1080" data-height="1920">
     <div id="cap-0" class="grp"><div class="line"><span class="w">Mula-mula</span> <span class="w">saya</span> <span class="w">ingat</span></div></div>
     <div id="cap-1" class="grp"><div class="line"><span class="w">mouse</span> <span class="w">murah</span> <span class="w">mesti</span></div></div>
     <div id="cap-2" class="grp"><div class="line"><span class="w em">biasa-biasa</span> <span class="w">je.</span></div></div>
@@ -72,7 +72,8 @@
     <div id="cap-33" class="grp"><div class="line"><span class="w">ciri</span> <span class="w em">menarik.</span></div></div>
     <div id="cap-34" class="grp"><div class="line"><span class="w">Tekan</span> <span class="w em">beg</span> <span class="w em">kuning,</span></div></div>
     <div id="cap-35" class="grp"><div class="line"><span class="w">dapatkan</span> <span class="w em">sekarang</span></div></div>
-    <div id="cap-36" class="grp"><div class="line"><span class="w">sementara</span> <span class="w">stok</span> <span class="w">masih</span> <span class="w">ada!</span></div></div>
+    <div id="cap-36" class="grp"><div class="line"><span class="w">sementara</span> <span class="w">stok</span></div></div>
+    <div id="cap-37" class="grp"><div class="line"><span class="w">masih</span> <span class="w">ada!</span></div></div>
   </div>
   <script>
     const tl = gsap.timeline({ paused: true });
@@ -214,16 +215,20 @@
     tl.set("#cap-33", {opacity: 0, visibility: "hidden"}, 37.6);
     tl.fromTo("#cap-34", {opacity: 0}, {opacity: 1, duration: 0.01}, 37.6);
     tl.fromTo("#cap-34 .w", {opacity: 0, y: 18, filter: "blur(6px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.18, ease: "power4.out", stagger: 0.06}, 37.6);
-    tl.to("#cap-34", {opacity: 0, duration: 0.1, ease: "power2.in"}, 38.4);
-    tl.set("#cap-34", {opacity: 0, visibility: "hidden"}, 38.5);
-    tl.fromTo("#cap-35", {opacity: 0}, {opacity: 1, duration: 0.01}, 38.5);
-    tl.fromTo("#cap-35 .w", {opacity: 0, y: 18, filter: "blur(6px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.18, ease: "power4.out", stagger: 0.06}, 38.5);
-    tl.to("#cap-35", {opacity: 0, duration: 0.1, ease: "power2.in"}, 39.5667);
-    tl.set("#cap-35", {opacity: 0, visibility: "hidden"}, 39.6667);
-    tl.fromTo("#cap-36", {opacity: 0}, {opacity: 1, duration: 0.01}, 39.6667);
-    tl.fromTo("#cap-36 .w", {opacity: 0, y: 18, filter: "blur(6px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.18, ease: "power4.out", stagger: 0.06}, 39.6667);
-    tl.to("#cap-36", {opacity: 0, duration: 0.1, ease: "power2.in"}, 41.3333);
-    tl.set("#cap-36", {opacity: 0, visibility: "hidden"}, 41.4333);
+    tl.to("#cap-34", {opacity: 0, duration: 0.1, ease: "power2.in"}, 38.3);
+    tl.set("#cap-34", {opacity: 0, visibility: "hidden"}, 38.4);
+    tl.fromTo("#cap-35", {opacity: 0}, {opacity: 1, duration: 0.01}, 38.4);
+    tl.fromTo("#cap-35 .w", {opacity: 0, y: 18, filter: "blur(6px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.18, ease: "power4.out", stagger: 0.06}, 38.4);
+    tl.to("#cap-35", {opacity: 0, duration: 0.1, ease: "power2.in"}, 39.2);
+    tl.set("#cap-35", {opacity: 0, visibility: "hidden"}, 39.3);
+    tl.fromTo("#cap-36", {opacity: 0}, {opacity: 1, duration: 0.01}, 39.3);
+    tl.fromTo("#cap-36 .w", {opacity: 0, y: 18, filter: "blur(6px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.18, ease: "power4.out", stagger: 0.06}, 39.3);
+    tl.to("#cap-36", {opacity: 0, duration: 0.1, ease: "power2.in"}, 40.1);
+    tl.set("#cap-36", {opacity: 0, visibility: "hidden"}, 40.2);
+    tl.fromTo("#cap-37", {opacity: 0}, {opacity: 1, duration: 0.01}, 40.2);
+    tl.fromTo("#cap-37 .w", {opacity: 0, y: 18, filter: "blur(6px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.18, ease: "power4.out", stagger: 0.06}, 40.2);
+    tl.to("#cap-37", {opacity: 0, duration: 0.1, ease: "power2.in"}, 40.9333);
+    tl.set("#cap-37", {opacity: 0, visibility: "hidden"}, 41.0333);
     window.__timelines["captions"] = tl;
   </script>
 </template>
