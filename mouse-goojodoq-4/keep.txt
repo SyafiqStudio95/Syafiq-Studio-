@@ -1,5 +1,5 @@
 # src start end [. = sentence end] | caption groups (*word* = emphasis)
-c1 2.05 4.52 . | Mouse yang bagus|tidak semestinya *mahal*.
+c1 1.75 4.52 . | Mouse yang bagus|tidak semestinya *mahal*.
 c1 4.76 7.32 . | Ia hanya perlu menyelesaikan|*masalah* anda.
 c1 7.90 9.42 . | Ini *5* *kelebihan* mouse ini.
 c1 9.80 10.38 | *Pertama*,

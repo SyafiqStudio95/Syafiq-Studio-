@@ -85,7 +85,7 @@
     <div class="notes">
       <section>
         <h2>Ringkasan suntingan</h2>
-        <div class="stats"><div class="stat"><div class="v">45.4s</div><div class="k">daripada 53.2s voice-over</div></div><div class="stat"><div class="v">21</div><div class="k">potongan</div></div><div class="stat"><div class="v">9:16</div><div class="k">1080×1920, 30 fps</div></div>
+        <div class="stats"><div class="stat"><div class="v">45.7s</div><div class="k">daripada 53.2s voice-over</div></div><div class="stat"><div class="v">21</div><div class="k">potongan</div></div><div class="stat"><div class="v">9:16</div><div class="k">1080×1920, 30 fps</div></div>
         </div>
       </section>
 
@@ -107,7 +107,7 @@
       <section>
         <h2>Rupa &amp; bunyi</h2>
         <ul class="list">
-          <li><b>Hook 5.4s dengan suara dari saat pertama:</b> <q>Mouse yang bagus tidak semestinya mahal. Ia hanya perlu menyelesaikan masalah anda.</q> → teks <q>MOUSE BAGUS · tak semestinya mahal</q> → <q>SELESAI MASALAH</q>, atas 5 shot pantas mouse dan LED.</li>
+          <li><b>Hook 5.7s, tempo lebih tenang:</b> 0.4s ruang sebelum suara masuk, 3 shot lebih panjang (bukan 5), teks muncul berperingkat. <q>Mouse yang bagus tidak semestinya mahal. Ia hanya perlu menyelesaikan masalah anda.</q> → teks <q>MOUSE BAGUS · tak semestinya mahal</q> → <q>SELESAI MASALAH</q>, atas 5 shot pantas mouse dan LED.</li>
           <li><b>Struktur senarai:</b> kad <q>5 Kelebihan</q> → #1 2 Mod (+ Tersimpan) → #2 5 Peranti → #3 Senyap → #4 92 g → #5 Lampu LED → Bonus (3 Tahap DPI, Banyak Warna) → CTA.</li>
           <li><b>Gaya sama macam Video 1:</b> highlight kuning, kad tajuk + kad ciri bergambar infografik, whoosh pada setiap tukar shot, pop pada kad, butang kuning.</li>
           <li><b>Color grade Teal-Amber</b> sama seperti Video 1; klip gelap (laptop, beg) dinaikkan sedikit.</li>
@@ -124,14 +124,14 @@
 <script>
   const CHAPTERS = [
     [0.0, "Hook", "Mouse bagus tak semestinya mahal"],
-    [5.45, "5 Kelebihan", "Ini 5 kelebihan mouse ini"],
-    [7.18, "#1 Dua mod", "Bluetooth 5.0 + Receiver 2.4G tersimpan"],
-    [14.68, "#2 Banyak peranti", "Laptop, PC, tablet, telefon, Smart TV"],
-    [21.58, "#3 Senyap", "Klik tak berbunyi"],
-    [24.55, "#4 Ringan", "92 g, nipis, ergonomik, mudah dibawa"],
-    [30.11, "#5 LED", "Sentiasa bertukar warna"],
-    [34.68, "Bonus", "3 tahap DPI, boleh dicas, banyak warna"],
-    [42.41, "Penutup", "Tekan beg kuning sebelum stok habis"]
+    [5.73, "5 Kelebihan", "Ini 5 kelebihan mouse ini"],
+    [7.46, "#1 Dua mod", "Bluetooth 5.0 + Receiver 2.4G tersimpan"],
+    [14.96, "#2 Banyak peranti", "Laptop, PC, tablet, telefon, Smart TV"],
+    [21.86, "#3 Senyap", "Klik tak berbunyi"],
+    [24.83, "#4 Ringan", "92 g, nipis, ergonomik, mudah dibawa"],
+    [30.39, "#5 LED", "Sentiasa bertukar warna"],
+    [34.96, "Bonus", "3 tahap DPI, boleh dicas, banyak warna"],
+    [42.69, "Penutup", "Tekan beg kuning sebelum stok habis"]
   ];
   const player = document.getElementById("player");
   const status = document.getElementById("status");
@@ -154,7 +154,7 @@
 
   player.addEventListener("ready", () => {
     const d = player.duration;
-    status.innerHTML = `Sedia · <b>${Number.isFinite(d) ? d.toFixed(1) : "47.6"}s</b> · tekan main untuk tonton dengan bunyi`;
+    status.innerHTML = `Sedia · <b>${Number.isFinite(d) ? d.toFixed(1) : "47.9"}s</b> · tekan main untuk tonton dengan bunyi`;
   });
   player.addEventListener("error", (e) => {
     status.textContent = "Filem gagal dimuat. Muat semula halaman untuk cuba lagi.";

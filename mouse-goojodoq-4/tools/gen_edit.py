@@ -27,12 +27,11 @@ E["grade"] = {
  "exposure": {**{f"a{i}": 0.0 for i in range(1, 19)}, "c1": 0.0, "a2": 0.12, "a14": 0.12, "a12": 0.08, "a10": 0.05, "a15": 0.1},
  "bakedLut": "grading/teal-amber.cube"}
 E["hook"] = {"overVoice": True,
- "clips": [{"src": "a9", "in": 0.4, "out": 1.5}, {"src": "a13", "in": 3.0, "out": 4.1}, {"src": "a2", "in": 0.3, "out": 1.4},
-           {"src": "a16", "in": 30.0, "out": 31.1}, {"src": "a8", "in": 2.0, "out": 3.05}],
- "lines": [{"text": "MOUSE BAGUS", "style": "kicker", "y": 560, "in": 0.05, "out": 2.68},
-           {"text": "tak semestinya mahal", "style": "question", "y": 640, "in": 0.1, "out": 2.68},
-           {"text": "ia hanya perlu", "style": "kicker", "y": 560, "in": 2.75, "out": 5.45},
-           {"text": "SELESAI MASALAH", "style": "slam", "y": 660, "in": 3.4, "out": 5.45}]}
+ "clips": [{"src": "a9", "in": 0.4, "out": 2.4}, {"src": "a13", "in": 3.0, "out": 4.9}, {"src": "a16", "in": 30.0, "out": 31.83}],
+ "lines": [{"text": "MOUSE BAGUS", "style": "kicker", "y": 560, "in": 0.3, "out": 2.97},
+           {"text": "tak semestinya mahal", "style": "question", "y": 640, "in": 0.75, "out": 2.97},
+           {"text": "ia hanya perlu", "style": "kicker", "y": 560, "in": 3.05, "out": 5.73},
+           {"text": "SELESAI MASALAH", "style": "slam", "y": 660, "in": 3.75, "out": 5.73}]}
 
 # ---- full-frame b-roll over the voice (source time on c1 -> clip, in point)
 B = [
@@ -89,8 +88,8 @@ E["cards"] = [
  {"id": "t-warna", "kind": "title", "in": c(45.08), "out": c(49.2), "kicker": "Bonus", "title": "Banyak Warna", "sub": "+ kabel cas dalam kotak", "y": 330},
  {"id": "cta", "kind": "cta", "in": c(49.42), "buttonAt": c(50.1), "pulseAt": c(50.8), "kicker": "Sebelum stok habis", "title": "GOOJODOQ", "by": "Wireless Bluetooth Mouse", "button": "Tekan beg kuning"},
 ]
-S = [{"file": "whoosh.mp3", "at": 0.0, "dur": 0.57, "vol": 0.25},
-     {"file": "impact-bass-1.mp3", "at": 3.4, "lead": 0.04, "dur": 2.1, "vol": 0.3}]
+S = [{"file": "whoosh.mp3", "at": 0.1, "dur": 0.57, "vol": 0.16},
+     {"file": "impact-bass-1.mp3", "at": 3.75, "lead": 0.04, "dur": 2.1, "vol": 0.3}]
 for st, src, i in B:
     S.append({"file": "whoosh.mp3", "at": c(st), "lead": 0.13, "dur": 0.57, "vol": 0.22})
 for cd in E["cards"]:

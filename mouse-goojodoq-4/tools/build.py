@@ -134,7 +134,7 @@ for n, L in enumerate(lines):
     if cls == "slam":
         js.append(f'    tl.fromTo("#{lid}", {{opacity: 0, scale: 1.35, filter: "blur(14px)"}}, {{opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.32, ease: "expo.out"}}, {a});')
     else:
-        js.append(f'    tl.fromTo("#{lid} .w", {{opacity: 0, filter: "blur(8px)"}}, {{opacity: 1, filter: "blur(0px)", duration: 0.16, ease: "power4.out", stagger: 0.07}}, {a});')
+        js.append(f'    tl.fromTo("#{lid} .w", {{opacity: 0, y: 18, filter: "blur(8px)"}}, {{opacity: 1, y: 0, filter: "blur(0px)", duration: 0.4, ease: "power3.out", stagger: 0.12}}, {a});')
     js.append(f'    tl.to("#{lid}", {{opacity: 0, filter: "blur(10px)", duration: 0.16, ease: "power2.in"}}, {fr(b - 0.16)});')
     js.append(f'    tl.set("#{lid}", {{opacity: 0}}, {b});')
 css = """
