@@ -4,7 +4,8 @@ c1 5.74 9.70 . | Wayar yang *bersepah*|dan port *USB*|yang tidak cukup|memang *m
 c1 10.10 13.00 | Ramai yang bekerja|dari rumah atau|belajar di *kafe*,
 c1 13.78 14.64 . | *pasti* *alami*.
 c1 15.00 16.56 . | Mouse ini *tanpa* *wayar*.
-c1 17.00 21.64 | Dengan *Bluetooth*,|anda tak perlu guna|port USB *langsung*.|*Malah*, kalau mahu guna,
+c1 17.00 19.80 . | Dengan *Bluetooth*,|anda tak perlu guna|port USB *langsung*.
+c1 20.72 21.64 | Kalau mahu guna,
 c1 22.12 24.88 . | guna *receiver*|yang *tersimpan*|di bahagian bawah mouse.
 c1 25.30 26.04 | *Satu* mouse,
 c1 26.36 28.68 | boleh guna pada|*banyak* *peranti*,|contoh laptop,
