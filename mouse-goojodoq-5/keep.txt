@@ -1,0 +1,24 @@
+# src start end [. = sentence end] | caption groups (*word* = emphasis)
+# dropped: 0.00-2.48 false start ("Mouse semurah…", restarted), 46.58-51.86 repeated "Harga murah, ciri menarik" takes,
+#          52.9-54.42 "Dapatkan sekarang sebelum stok…" (cut off, retaken at 55.18)
+c1 2.88 5.60 | Mouse *semurah* ini,|tapi boleh connect|dengan *telefon*?
+c1 5.98 7.00 . | Saya memang *tak* *sangka*!
+c1 7.28 9.78 | Mula-mula saya ingat|mouse murah mesti|*biasa-biasa* je.
+c1 10.14 12.22 . | Tapi bila saya cuba,|memang *teruja*!
+c1 13.08 15.06 | Melalui *Bluetooth*,
+c1 15.34 18.70 | ia boleh disambung|ke *banyak* *peranti*,|laptop, komputer,
+c1 18.98 19.58 | tablet,
+c1 19.86 22.12 . | telefon, malah *Smart* *TV*|yang ada Bluetooth.
+c1 22.50 24.12 . | Satu mouse,|*banyak* *kegunaan*!
+c1 24.36 26.50 | Bila dipegang,|ia terasa *ringan*.
+c1 26.90 29.16 | Hanya *92* *gram*|dan *ergonomik*,
+c1 29.56 30.58 | selesa di tangan.
+c1 31.00 33.26 . | Saiznya *nipis* dan padat,|senang nak masuk *beg*.
+c1 33.80 37.38 | Paling menarik,|lampu *LED* di sekelilingnya|sentiasa *bertukar*.
+c1 37.80 39.16 | Klik pula|*tidak* *berbunyi*.
+c1 39.42 42.88 . | Boleh *dicas* semula|dan kabel pengecasan|ada dalam *kotak*.
+c1 43.28 44.10 | Nak pilih *warna*?
+c1 44.56 46.58 . | *Banyak* *pilihan*,|ikut citarasa anda.
+c1 47.04 48.62 . | Harga *murah*,|ciri *menarik*.
+c1 52.02 52.80 | Tekan *beg* *kuning*,
+c1 55.18 57.92 . | dapatkan *sekarang*|sementara stok masih ada!
