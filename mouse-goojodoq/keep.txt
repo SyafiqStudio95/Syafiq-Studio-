@@ -1,0 +1,24 @@
+# src start end [. = sentence end] | caption groups (*word* = emphasis)
+c1 1.70 3.50 | Asyik *receiver* mouse hilang,
+c1 4.08 6.00 . | lepas tu terus|beli mouse *baru*?
+c1 6.58 7.30 . | Jangan risau.
+c1 7.60 8.70 . | Mouse ni ada *2* *mod*!
+c1 9.32 11.60 . | Ramai yang pernah alami|situasi macam ni.
+c1 11.92 14.72 . | *Receiver*, alat kecil|yang dicucuk pada laptop.
+c1 15.04 17.80 | Mudah *terjatuh* atau *hilang*.|Bila hilang,
+c1 18.22 21.18 . | mouse dah tak boleh guna|dan akhirnya terpaksa|*beli* yang baru.
+c1 21.42 22.66 | Tapi dengan mouse ini,
+c1 22.94 24.08 . | anda *tak* *perlu* *risau*.
+c1 24.48 25.54 | Kalau receiver hilang,
+c1 25.86 27.50 . | anda masih boleh guna|*Bluetooth*.
+c1 29.20 34.22 . | Dan bila mahu guna receiver,|ia *tersimpan* di bahagian|bawah mouse.|Tak mudah hilang.
+c1 34.48 39.32 | *Bluetooth* pula boleh disambung|ke *banyak* *peranti*|seperti laptop, komputer,
+c1 39.74 42.14 . | tablet, telefon|dan *Smart* *TV*|yang ada Bluetooth.
+c1 42.86 44.22 . | Bentuknya *nipis* dan padat.
+c1 44.46 45.78 . | Hanya *92* *gram*.
+c1 46.16 47.60 . | Dengan reka bentuk|*ergonomik*.
+c1 47.90 51.02 . | Lampu *LED* di sekelilingnya|sentiasa *bertukar* *warna*.
+c1 51.38 53.54 . | Klik *tak* *berbunyi*|dan boleh *dicas* semula.
+c1 53.92 55.72 . | Kabel pengecasan|ada dalam *kotak*.
+c1 56.10 58.60 . | Satu mouse, *dua* *mod*.|Tak perlu risau lagi.
+c1 63.00 65.24 . | Tekan *beg* *kuning*|dan dapatkan hari ini!
