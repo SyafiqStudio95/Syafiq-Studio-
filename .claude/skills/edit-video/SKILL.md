@@ -61,6 +61,13 @@ That project is the reference: copy its decisions, read its `edit.json`, `EDIT.m
 
 ## Gotchas already paid for
 
+- `fetch_drive.py` does **not** go into subfolders. When the user names a subfolder ("voice over dari folder Video 1"),
+  find its id with the Google Drive connector (`search_files`: `'<parent id>' in ancestors and mimeType = 'application/vnd.google-apps.folder'`)
+  and fetch it separately. A bare `.wav` voice-over becomes the A-roll as a black video:
+  `ffmpeg -f lavfi -i color=c=black:s=1080x1920:r=30 -i vo.wav -shortest … assets/video/c1.mp4`; name footage `a1…aN`
+  and cover the whole A-roll with `"mode": "full"` overlays (see `mouse-goojodoq/tools/gen_edit.py`, which sizes
+  each overlay from film time so nothing black shows).
+
 - HyperFrames **secondaries and hue curves blotch** dark and grey areas (macro-block patches): don't use them.
   Use adjust + wheels + details in `data-color-grading` and bake hue work into the LUT (cut.py does).
 - The runtime did **not** load `.cube` files (`lut` key drops the whole grade): keep `grade.bakedLut`, not `grade.base.lut`.
