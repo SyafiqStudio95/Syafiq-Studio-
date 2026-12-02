@@ -1,0 +1,20 @@
+# src start end [. = sentence end] | caption groups (*word* = emphasis)
+c1 1.22 5.06 . | Meja yang *kemas*|boleh bantu fikiran|anda jadi *tenang*.
+c1 5.74 9.70 . | Wayar yang *bersepah*|dan port *USB*|yang tidak cukup|memang *menyusahkan*.
+c1 10.10 13.00 | Ramai yang bekerja|dari rumah atau|belajar di *kafe*,
+c1 13.78 14.64 . | *pasti* *alami*.
+c1 15.00 16.56 . | Mouse ini *tanpa* *wayar*.
+c1 17.00 20.32 . | Dengan *Bluetooth*,|tak perlu guna|port USB *langsung*.
+c1 20.72 21.12 | Kalau mahu,
+c1 22.12 24.88 . | guna *receiver*|yang *tersimpan*|di bawah mouse.
+c1 25.30 26.04 | *Satu* mouse,
+c1 26.36 28.68 | boleh guna pada|*banyak* *peranti*,|contoh laptop,
+c1 29.42 32.08 . | tablet, telefon|dan *Smart* *TV*|yang ada Bluetooth.
+c1 32.52 35.34 . | Saiznya *nipis* dan padat,|hanya *92* *gram*.
+c1 35.80 36.66 . | Muat dalam *beg*.
+c1 41.64 44.30 . | Bentuknya *ergonomik*,|jadi tangan|tak cepat *lenguh*.
+c1 44.60 47.96 . | Lampu *LED* di sekeliling|sentiasa *bertukar* *warna*.
+c1 48.18 49.56 . | Dan klik *tak* *berbunyi*.
+c1 52.80 54.92 . | Kabel *pengecasan*|turut diberikan.
+c1 55.24 57.44 . | Mulakan ruang kerja|yang lebih *kemas*.
+c1 57.98 59.28 . | Tekan *beg* *kuning*|sekarang!
