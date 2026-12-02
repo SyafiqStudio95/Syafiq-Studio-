@@ -85,7 +85,7 @@
     <div class="notes">
       <section>
         <h2>Ringkasan suntingan</h2>
-        <div class="stats"><div class="stat"><div class="v">51.8s</div><div class="k">daripada 56.9s voice-over</div></div><div class="stat"><div class="v">22</div><div class="k">potongan</div></div><div class="stat"><div class="v">9:16</div><div class="k">1080×1920, 30 fps</div></div>
+        <div class="stats"><div class="stat"><div class="v">50.4s</div><div class="k">daripada 56.9s voice-over</div></div><div class="stat"><div class="v">22</div><div class="k">potongan</div></div><div class="stat"><div class="v">9:16</div><div class="k">1080×1920, 30 fps</div></div>
         </div>
       </section>
 
@@ -97,7 +97,7 @@
       <section>
         <h2>Cara disunting</h2>
         <ul class="list">
-          <li>Voice-over folder Video 2, ikut skrip (hook: <q>Pernah tak rasa terganggu dengan klik mouse orang lain?</q>). Rakaman bersih: tiada frasa diulang, hanya senyap di awal (2 s) dan jeda janggal dipendekkan.</li>
+          <li>Voice-over folder Video 2, ikut skrip (hook: <q>Pernah tak rasa terganggu dengan klik mouse orang lain?</q>). Dibuang: <q>sele–</q> yang tergagap sebelum <q>Selesa digenggam</q>, dan bunyi nafas/permulaan lemah sebelum <q>Mouse ni lain</q>, <q>Kerja tetap lancar</q> dan <q>Boleh guna</q>. Senyap di awal (2 s) dan jeda janggal dipendekkan.</li>
           <li>Semua visual ialah footage produk dari folder (b-roll penuh skrin) atas voice-over; skrin rakaman TikTok (penyanyi) dan feed telefon tidak digunakan.</li>
           <li>Gambar: lelaki stress untuk <q>hilang fokus</q>, perpustakaan, wanita belajar tenang untuk <q>orang sekeliling pun selesa</q>; infografik produk untuk kad ciri (senyap, 92 g, 2 mod, tersimpan, 2.4G, 5 peranti, boleh dicas).</li>
           <li>Ejaan caption: <q>Beraknya</q> → <q>Beratnya</q>, <q>Rengka</q> → <q>Reka</q>.</li>
@@ -127,13 +127,13 @@
     [3.55, "Masalah", "Bunyi klik buat hilang fokus"],
     [6.98, "Perpustakaan · pejabat", "Bunyi klik jadi masalah"],
     [11.02, "Senyap", "Klik tak berbunyi, semua selesa"],
-    [17.25, "Ringan", "Hanya 92 gram"],
-    [20.32, "Ergonomik", "Selesa digenggam lama"],
-    [25.18, "2 Mod", "Bluetooth atau receiver 2.4G, tersimpan"],
-    [33.05, "5 peranti", "Laptop, PC, tablet, telefon, Smart TV"],
-    [38.88, "LED", "Sentiasa bertukar warna"],
-    [42.72, "Boleh dicas", "Kabel dalam kotak"],
-    [46.68, "Penutup", "Mahu kerja lebih tenang? Tekan beg kuning"]
+    [16.75, "Ringan", "Hanya 92 gram"],
+    [19.82, "Ergonomik", "Selesa digenggam lama"],
+    [23.98, "2 Mod", "Bluetooth atau receiver 2.4G, tersimpan"],
+    [31.85, "5 peranti", "Laptop, PC, tablet, telefon, Smart TV"],
+    [37.35, "LED", "Sentiasa bertukar warna"],
+    [41.18, "Boleh dicas", "Kabel dalam kotak"],
+    [45.15, "Penutup", "Mahu kerja lebih tenang? Tekan beg kuning"]
 ];
   const player = document.getElementById("player");
   const status = document.getElementById("status");
@@ -156,7 +156,7 @@
 
   player.addEventListener("ready", () => {
     const d = player.duration;
-    status.innerHTML = `Sedia · <b>${Number.isFinite(d) ? d.toFixed(1) : "51.8"}s</b> · tekan main untuk tonton dengan bunyi`;
+    status.innerHTML = `Sedia · <b>${Number.isFinite(d) ? d.toFixed(1) : "50.4"}s</b> · tekan main untuk tonton dengan bunyi`;
   });
   player.addEventListener("error", (e) => {
     status.textContent = "Filem gagal dimuat. Muat semula halaman untuk cuba lagi.";

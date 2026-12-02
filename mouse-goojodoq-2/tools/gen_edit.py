@@ -37,19 +37,19 @@ B = [
  (6.12, "a11", 3.0),   # bunyi kecil berulang (klik)
  (9.90, "a10", 6.0),   # perpustakaan / pejabat
  (11.96, "a11", 9.0),  # bunyi klik jadi masalah
- (14.14, "a9", 0.0),   # mouse ni lain
+ (14.42, "a9", 0.0),   # mouse ni lain
  (15.3, "a11", 18.0),  # klik tak berbunyi
- (17.24, "a11", 13.0), # kerja tetap lancar
+ (17.46, "a11", 13.0), # kerja tetap lancar
  (18.86, "a11", 24.0), # orang sekeliling selesa
  (20.54, "a16", 45.0), # 92 gram
  (22.72, "a16", 48.0), # ringan di tangan
  (23.92, "a16", 27.0), # ergonomik
- (25.84, "a16", 30.0), # selesa digenggam
+ (26.53, "a16", 30.0), # selesa digenggam
  (29.02, "a9", 6.0),   # 2 cara sambungan
  (30.66, "a5", 6.0),   # Bluetooth (phone)
  (32.58, "a4", 0.0),   # receiver tersimpan di bawah
  (34.70, "a10", 13.2), # receiver 2.4G dicucuk
- (37.24, "a11", 0.5),  # laptop, komputer
+ (37.55, "a11", 0.5),  # laptop, komputer
  (39.72, "a5", 31.0),  # tablet, telefon, Smart TV
  (44.18, "a13", 2.0),  # LED bertukar warna
  (48.24, "a16", 4.0),  # boleh dicas
