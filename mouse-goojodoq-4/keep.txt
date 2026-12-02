@@ -1,0 +1,22 @@
+# src start end [. = sentence end] | caption groups (*word* = emphasis)
+c1 2.05 4.52 . | Mouse yang bagus|tidak semestinya *mahal*.
+c1 4.76 7.32 . | Ia hanya perlu menyelesaikan|*masalah* anda.
+c1 7.90 9.42 . | Ini *5* *kelebihan* mouse ini.
+c1 9.80 10.38 | *Pertama*,
+c1 10.80 12.22 | *dua* *cara* sambungannya.
+c1 14.18 15.82 | *Bluetooth* *5.0*
+c1 16.16 19.42 . | atau *Receiver* *2.4G*|yang disimpan|di bawah mouse.
+c1 19.74 21.90 . | Yang *kedua*,|boleh guna pada|*banyak* *peranti*.
+c1 22.16 22.88 | Laptop,
+c1 23.10 23.96 | komputer,
+c1 24.22 25.54 | tablet, telefon
+c1 25.84 29.84 . | dan *Smart* *TV*|yang ada Bluetooth.|Yang *ketiga*,|bila klik *tak* *berbunyi*.
+c1 30.16 33.92 . | Yang *keempat*, ringan,|*92* *gram*,|nipis dan ergonomik.
+c1 34.22 35.60 . | Selesa dan|mudah *dibawa*.
+c1 35.96 40.32 . | Dan yang *kelima*,|lampu *LED* di sekeliling mouse|yang sentiasa|*bertukar* *warna*.
+c1 40.94 41.50 | *Bonus*,
+c1 41.78 43.32 . | ada *3* *tahap* *DPI*,
+c1 43.72 44.82 | boleh *dicas* semula,
+c1 45.08 46.58 | dan banyak|pilihan *warna*,
+c1 46.86 49.08 . | dan kabel pengecasan|dalam *kotak*.
+c1 49.42 52.24 . | Tekan *beg* *kuning*.|Dapatkan sekarang|sebelum *stok* *habis*!
