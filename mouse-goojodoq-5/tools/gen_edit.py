@@ -38,7 +38,7 @@ E["hook"] = {"overVoice": True,
 B = [
  (7.28, "a2", 0.0),     # ingat mouse murah biasa-biasa (unboxing)
  (10.14, "a9", 8.0),    # bila cuba, teruja (lights up)
- (14.00, "a1", 8.0),    # melalui Bluetooth (pairing list)
+ (14.00, "a5", 8.0),    # melalui Bluetooth (phone Bluetooth menu + mouse; a1 has a black frame here)
  (15.34, "a11", 0.5),   # laptop, komputer
  (18.98, "a6", 0.0),    # tablet, telefon, Smart TV (phone + mouse)
  (22.50, "a5", 30.0),   # satu mouse banyak kegunaan
