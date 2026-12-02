@@ -1,0 +1,23 @@
+# src start end [. = sentence end] | caption groups (*word* = emphasis)
+c1 2.08 5.36 . | Pernah tak rasa *terganggu*|dengan *klik* mouse|orang lain?
+c1 6.12 9.34 . | Bunyi kecil yang berulang-ulang|boleh buat kita|*hilang* *fokus*.
+c1 9.90 11.68 | Di *perpustakaan*|atau *pejabat*,
+c1 11.96 13.88 . | bunyi klik pun dah boleh|jadi *masalah*.
+c1 14.14 17.02 . | Mouse ni lain.|Bila anda klik,|*tak* *berbunyi*.
+c1 17.24 18.54 . | Kerja tetap *lancar*.
+c1 18.86 20.28 . | Orang sekeliling pun *selesa*.
+c1 20.54 22.32 . | Beratnya hanya *92* *gram*.
+c1 22.72 23.58 . | *Ringan* di tangan.
+c1 23.92 25.46 . | Reka bentuknya *ergonomik*.
+c1 25.84 28.76 . | Selesa digenggam|walaupun digunakan *lama*.
+c1 29.02 30.40 . | Ia ada *2* cara sambungan.
+c1 30.66 32.22 . | *Bluetooth*|atau *Receiver*.
+c1 32.58 34.36 . | Ia *tersimpan* di bahagian|bawah mouse.
+c1 34.70 36.98 . | Itulah yang dipanggil *2.4G*.
+c1 37.24 39.36 | Boleh guna pada|laptop, komputer,
+c1 39.72 43.08 . | tablet, telefon,|malah *Smart* *TV*|yang ada Bluetooth|pun boleh pakai.
+c1 44.18 47.80 . | Dan lihat lampu *LED*|di sekelilingnya|yang sentiasa *bertukar* *warna*.
+c1 48.24 49.46 . | Boleh *dicas* semula.
+c1 49.72 52.06 . | Dengan kabel pengecasan|yang ada dalam *kotak*.
+c1 52.74 53.82 . | Mahu kerja lebih *tenang*?
+c1 54.26 55.80 . | Tekan *beg* *kuning*,|beli sekarang!
