@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<title>Kem Hafiz To Be 2026 — MUST</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Kaushan+Script&family=Poppins:wght@400;500;600;700;800&family=Courgette&display=block" rel="stylesheet">
+<style>
+  :root{
+    --g900:#0b3a22; --g800:#0f4a2c; --g700:#135c36; --g600:#1b7343;
+    --gold:#d9a72b; --gold2:#f6d77a; --cream:#f8f2e2; --red:#d8343a;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{width:1080px;height:1080px;overflow:hidden}
+  body{font-family:Poppins,sans-serif;color:var(--g900);background:var(--cream)}
+  .poster{position:relative;width:1080px;height:1080px;overflow:hidden;
+    background:
+      radial-gradient(circle at 20% 18%, #fffaf0 0%, rgba(255,250,240,0) 55%),
+      linear-gradient(160deg,#fbf6e8 0%,#f2e8cf 100%);}
+  /* arabesque pattern */
+  .pattern{position:absolute;inset:0;opacity:.55;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='90' height='90' viewBox='0 0 90 90'%3E%3Cg fill='none' stroke='%23d8c79a' stroke-width='1'%3E%3Cpath d='M45 5 L56 34 L85 45 L56 56 L45 85 L34 56 L5 45 L34 34Z'/%3E%3Ccircle cx='45' cy='45' r='11'/%3E%3Cpath d='M0 0 L11 11 M90 0 L79 11 M0 90 L11 79 M90 90 L79 79'/%3E%3C/g%3E%3C/svg%3E");
+    -webkit-mask-image:linear-gradient(100deg,#000 0%,#000 45%,transparent 70%);}
+
+  /* ---------- photos (right) ---------- */
+  .photos{position:absolute;right:0;top:0;width:560px;height:640px}
+  .photos::before{content:"";position:absolute;inset:0;
+    background:radial-gradient(ellipse at 70% 40%, rgba(19,92,54,.20), transparent 65%)}
+  .arch{position:absolute;padding:7px;border-radius:999px 999px 26px 26px;
+    background:linear-gradient(160deg,#fbe39a,#c48d1c 45%,#f4d27a 70%,#a87612);
+    box-shadow:0 18px 30px rgba(11,58,34,.35)}
+  .arch .img{width:100%;height:100%;border-radius:999px 999px 20px 20px;overflow:hidden;
+    border:4px solid #fff;background:#ddd}
+  .arch img{width:100%;height:100%;object-fit:cover;display:block}
+  .arch .tag{position:absolute;left:50%;bottom:-16px;transform:translateX(-50%);white-space:nowrap;
+    background:var(--g800);color:#fff;font:700 13px Poppins;letter-spacing:1.6px;text-transform:uppercase;
+    padding:7px 18px;border-radius:30px;border:2px solid var(--gold);box-shadow:0 6px 14px rgba(0,0,0,.25)}
+  .a-main{right:40px;top:24px;width:320px;height:326px}
+  .a-main img{object-position:50% 70%;transform:scale(1.45);transform-origin:50% 62%}
+  .a-left{right:316px;top:270px;width:215px;height:250px;z-index:2}
+  .a-left img{transform:scale(1.18);transform-origin:50% 60%}
+  .a-right{right:26px;top:392px;width:232px;height:166px;z-index:2;border-radius:28px}
+  .a-right .img{border-radius:22px}
+  .a-right img{transform:scale(1.15);transform-origin:55% 70%}
+
+  /* ---------- header ---------- */
+  .brand{position:absolute;left:44px;top:36px;display:flex;align-items:center;gap:16px}
+  .logo{width:112px;height:112px;border-radius:50%;background:#fff;display:grid;place-items:center;
+    box-shadow:0 0 0 4px var(--gold),0 0 0 9px #fff,0 10px 24px rgba(11,58,34,.3)}
+  .logo img{width:96px}
+  .brand .t1{font:700 15px Poppins;letter-spacing:2.5px;color:var(--g700)}
+  .brand .t2{font:800 22px Poppins;letter-spacing:1px;color:var(--g900);line-height:1.15}
+  .brand .t2 b{color:var(--gold)}
+
+  .title{position:absolute;left:40px;top:166px;width:600px}
+  .kem{font:400 58px 'Kaushan Script';line-height:1;
+    background:linear-gradient(180deg,#f3cf6a 0%,#c58c17 55%,#8d6210 100%);-webkit-background-clip:text;color:transparent;
+    filter:drop-shadow(0 3px 0 rgba(255,255,255,.9)) drop-shadow(0 6px 8px rgba(120,80,0,.25));padding-left:6px}
+  .pill{display:inline-block;margin:10px 0 0 8px;background:var(--g800);color:var(--gold2);
+    font:800 17px Poppins;letter-spacing:9px;padding:6px 14px 6px 22px;border-radius:8px;
+    box-shadow:inset 0 0 0 2px var(--gold)}
+  .hafiz{font:900 146px/0.95 Cinzel;letter-spacing:-2px;color:var(--g800);margin-top:6px;
+    -webkit-text-stroke:3px #e2b44a;paint-order:stroke fill;
+    text-shadow:0 4px 0 #9b6f14,0 12px 18px rgba(11,58,34,.35)}
+  .row2{display:flex;align-items:center;gap:16px;margin-top:-4px;padding-left:8px}
+  .tobe{font:400 62px 'Kaushan Script';color:var(--g700);
+    text-shadow:0 3px 0 #fff,0 6px 10px rgba(0,0,0,.15)}
+  .year{font:900 98px/1 Cinzel;
+    background:linear-gradient(180deg,#fff1b3 0%,#f1c44f 35%,#b77e11 70%,#f3d27a 100%);-webkit-background-clip:text;color:transparent;
+    filter:drop-shadow(0 3px 0 #7e5609) drop-shadow(0 8px 10px rgba(0,0,0,.25))}
+  .divider{width:480px;margin:6px 0 0 8px;font:400 22px Courgette;color:var(--g700);display:flex;align-items:center;gap:10px}.divider::after{content:"";flex:1;height:2px;background:linear-gradient(90deg,var(--gold),transparent)}
+
+  /* ---------- date bar ---------- */
+  .date{position:absolute;left:36px;right:36px;top:588px;height:70px;border-radius:40px;
+    background:linear-gradient(180deg,var(--g700),var(--g900));display:flex;align-items:center;gap:20px;
+    padding:0 12px 0 16px;box-shadow:0 0 0 3px var(--gold),0 14px 26px rgba(11,58,34,.35);z-index:3}
+  .ico{width:52px;height:52px;border-radius:50%;background:linear-gradient(160deg,#f9dc84,#c48d1c);display:grid;place-items:center;flex:none}
+  .date .d{font:700 30px Poppins;color:#fff;letter-spacing:.5px}
+  .date .h{font:700 16px Poppins;color:var(--g900);background:var(--gold2);padding:3px 14px;border-radius:20px}
+  .date .badge{margin-left:auto;background:var(--red);color:#fff;font:800 20px Poppins;padding:10px 22px;border-radius:30px;
+    box-shadow:inset 0 -3px 0 rgba(0,0,0,.2)}
+
+  /* ---------- info (left) ---------- */
+  .info{position:absolute;left:40px;top:676px;width:390px;display:flex;flex-direction:column}
+  .it{display:flex;align-items:center;gap:16px;padding:7px 0;border-bottom:1.5px solid rgba(201,160,60,.55)}
+  .it:last-child{border:0}
+  .ci{width:62px;height:62px;border-radius:50%;flex:none;display:grid;place-items:center;
+    background:radial-gradient(circle at 35% 30%,var(--g600),var(--g900));box-shadow:0 0 0 3px #fff,0 0 0 5px var(--gold)}
+  .it .s{font:500 16px Poppins;color:var(--g800);line-height:1.2}
+  .it .b{font:800 25px Poppins;color:var(--g900);line-height:1.1}
+  .it .big{font:800 40px/1 Poppins;color:var(--g900)}
+  .it .big small{font-size:20px;color:var(--red);font-weight:800;margin-left:6px}
+
+  /* ---------- activities card ---------- */
+  .card{position:absolute;left:446px;top:690px;width:600px;height:226px;border-radius:24px;
+    background:#fffdf6;box-shadow:0 0 0 3px var(--g700),0 14px 26px rgba(11,58,34,.25);padding:22px 22px 8px;z-index:2}
+  .card .hd{position:absolute;top:-19px;left:50%;transform:translateX(-50%);white-space:nowrap;
+    background:linear-gradient(180deg,#fbe39a,#d9a72b);color:var(--g900);font:800 19px Poppins;letter-spacing:1px;
+    padding:5px 22px;border-radius:24px;box-shadow:0 0 0 3px var(--g700)}
+  .acts{display:grid;grid-template-columns:1fr 1fr;column-gap:16px}
+  .a{display:flex;align-items:flex-start;gap:11px;padding:10px 0;border-bottom:1.5px dashed #d9cfae}
+  .a:nth-last-child(-n+2){border:0}
+  .ai{width:44px;height:44px;border-radius:11px;flex:none;display:grid;place-items:center}
+  .a .n{font:700 17px/1.2 Poppins;color:var(--g900)}
+  .a .x{font:400 13.5px/1.35 Poppins;color:#55624f;margin-top:2px}
+
+  /* ---------- footer ---------- */
+  .foot{position:absolute;left:0;right:0;bottom:0;height:112px;z-index:1;
+    background:linear-gradient(180deg,var(--g700),var(--g900));}
+  .foot::before{content:"";position:absolute;left:-20px;right:-20px;top:-22px;height:50px;
+    background:var(--g700);border-radius:50% 50% 0 0/100% 100% 0 0;border-top:4px solid var(--gold)}
+  .fc{position:absolute;left:40px;bottom:20px;display:flex;align-items:center;gap:18px;z-index:3}
+  .wa{width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 0 0 3px #fff}
+  .fc .lbl{font:600 14px Poppins;color:var(--gold2);letter-spacing:2px}
+  .fc .ph{font:800 34px/1 Poppins;color:#fff}
+  .sep{width:2px;height:54px;background:var(--gold)}
+  .web{font:600 19px Poppins;color:#fff}
+  .web small{display:block;font:700 13px Poppins;color:#fff;background:var(--red);padding:3px 12px;border-radius:6px;margin-top:6px;letter-spacing:1.5px;width:max-content}
+  .tag-line{position:absolute;left:40px;bottom:94px;font:400 0 Courgette}
+  .qr{position:absolute;right:30px;bottom:12px;width:132px;background:#fff;border-radius:14px;padding:8px 8px 4px;z-index:4;
+    box-shadow:0 0 0 3px var(--gold),0 10px 20px rgba(0,0,0,.35);text-align:center}
+  .qr img{width:116px;display:block}
+  .qr span{display:block;font:800 9.5px/1.6 Poppins;color:var(--red);letter-spacing:.3px;white-space:nowrap}
+  .slogan{position:absolute;left:0;right:190px;bottom:96px;text-align:center;z-index:2;
+    font:400 21px Courgette;color:var(--gold2);text-shadow:0 2px 3px rgba(0,0,0,.4)}
+</style>
+</head>
+<body>
+<div class="poster">
+  <div class="pattern"></div>
+
+  <!-- photos -->
+  <div class="photos">
+    <div class="arch a-main"><div class="img"><img src="assets/turki.png"></div><div class="tag">Sistem Hafazan Turki</div></div>
+    <div class="arch a-left"><div class="img"><img src="assets/halaqah.png"></div><div class="tag">Halaqah Al-Quran</div></div>
+    <div class="arch a-right"><div class="img"><img src="assets/ilmu.png"></div><div class="tag">Aktiviti Ilmu</div></div>
+  </div>
+
+  <!-- header -->
+  <div class="brand">
+    <div class="logo"><img src="assets/logo_cut.png"></div>
+    <div>
+      <div class="t1">MADRASAH UTHMANIYAH</div>
+      <div class="t2">SMART TAHFIZ <b>(MUST)</b></div>
+    </div>
+  </div>
+
+  <div class="title">
+    <div class="kem">Kem Cuti Sekolah</div>
+    <div class="pill">TEMUDUGA</div>
+    <div class="hafiz">HAFIZ</div>
+    <div class="row2"><span class="tobe">to be</span><span class="year">2026</span></div>
+    <div class="divider">Bersama Membina Generasi Qur'ani</div>
+  </div>
+
+  <!-- date -->
+  <div class="date">
+    <div class="ico"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0b3a22" stroke-width="2.2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M3 10h18M8 3v4M16 3v4"/><path d="M7.5 14h2M11 14h2M14.5 14h2M7.5 17.5h2M11 17.5h2" stroke-width="2.6"/></svg></div>
+    <span class="d">16 Disember</span><span class="h">hingga</span><span class="d">18 Disember 2026</span>
+    <span class="badge">3 HARI 2 MALAM</span>
+  </div>
+
+  <!-- info -->
+  <div class="info">
+    <div class="it">
+      <div class="ci"><svg width="38" height="38" viewBox="0 0 24 24" fill="#fff"><circle cx="12" cy="7" r="4"/><path d="M8 4.2c0-1.3 1.8-2.2 4-2.2s4 .9 4 2.2V6H8z" fill="#f6d77a"/><path d="M4 21c0-4.4 3.6-7.5 8-7.5s8 3.1 8 7.5z"/></svg></div>
+      <div><div class="s">Penyertaan</div><div class="b">LELAKI SAHAJA</div></div>
+    </div>
+    <div class="it">
+      <div class="ci"><svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"><path d="M3 12.5V4h8.5L21 13.5 13.5 21z"/><circle cx="7.5" cy="8" r="1.6" fill="#f6d77a" stroke="none"/><text x="10.6" y="15.2" font-size="5.2" font-family="Poppins" font-weight="800" fill="#fff" stroke="none" transform="rotate(45 12 13)">RM</text></svg></div>
+      <div><div class="s">Yuran Penyertaan</div><div class="big">RM100<small>SAHAJA</small></div></div>
+    </div>
+    <div class="it">
+      <div class="ci"><svg width="36" height="36" viewBox="0 0 24 24" fill="#fff"><rect x="3" y="9" width="18" height="4" rx="1"/><rect x="4.5" y="13" width="15" height="8" rx="1"/><rect x="11" y="9" width="2" height="12" fill="#d8343a"/><path d="M12 9C10 5 6.5 5 7 7.2 7.4 9 12 9 12 9zM12 9c2-4 5.5-4 5-1.8C16.6 9 12 9 12 9z" fill="#f6d77a"/></svg></div>
+      <div><div class="s">Hadiah Menarik</div><div class="b">UNTUK PESERTA</div></div>
+    </div>
+  </div>
+
+  <!-- activities -->
+  <div class="card">
+    <div class="hd">✦ PENGISIAN MENARIK ✦</div>
+    <div class="acts">
+      <div class="a"><div class="ai" style="background:#1b7343"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M2 5c3-1 7-1 10 1 3-2 7-2 10-1v14c-3-1-7-1-10 1-3-2-7-2-10-1z"/><path d="M12 6v14"/></svg></div>
+        <div><div class="n">Penghayatan Al-Quran</div><div class="x">Zikir Pagi, Yasin, Al‑Mulk, Al‑Kahfi &amp; Juzuk 30 berjemaah</div></div></div>
+      <div class="a"><div class="ai" style="background:#d8343a"><svg width="26" height="18" viewBox="0 0 30 20"><rect width="30" height="20" rx="2" fill="#d8343a"/><circle cx="12" cy="10" r="5" fill="#fff"/><circle cx="13.4" cy="10" r="4" fill="#d8343a"/><path d="M19 10l-3.2 1.1 2-2.7v3.2l-2-2.7z" fill="#fff"/></svg></div>
+        <div><div class="n">Pengenalan Sistem Hafazan Turki</div><div class="x">Kaedah hafazan yang diamalkan di Turki</div></div></div>
+      <div class="a"><div class="ai" style="background:#e39b16"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.8.8 1 1.6 1 2.5h6c0-.9.2-1.7 1-2.5A6 6 0 0 0 12 3z"/></svg></div>
+        <div><div class="n">Aktiviti Ilmu &amp; Fardu Ain</div><div class="x">Interaktif: Fiqh, Sirah, Adab &amp; Aqidah</div></div></div>
+      <div class="a"><div class="ai" style="background:#6b3fa0"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><circle cx="8" cy="8" r="3"/><circle cx="16.5" cy="8" r="3"/><path d="M2 20c0-3.3 2.7-6 6-6s6 2.7 6 6M13 14.3c.9-.2 2.3-.3 3.5-.3 3 0 5.5 2.7 5.5 6"/></svg></div>
+        <div><div class="n">Halaqah Al-Quran</div><div class="x">Bacaan &amp; hafazan secara berkumpulan</div></div></div>
+    </div>
+  </div>
+
+  <!-- footer -->
+  <div class="foot"></div>
+  <div class="fc">
+    <div class="wa"><svg width="34" height="34" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg></div>
+    <div><div class="lbl">DAFTAR SEKARANG</div><div class="ph">011-2069 3250</div></div>
+    <div class="sep"></div>
+    <div class="web">must4u.com.my<small>TEMPAT ADALAH TERHAD!</small></div>
+  </div>
+  <div class="qr"><img src="assets/qr_clean.png"><span>IMBAS UNTUK DAFTAR</span></div>
+</div>
+</body>
+</html>
