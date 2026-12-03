@@ -26,9 +26,9 @@
   .photos{position:absolute;right:0;top:0;width:640px;height:600px}
   .pimg{position:absolute;background-size:cover;
     -webkit-mask-composite:source-in;mask-composite:intersect}
-  .ph-top{right:0;top:0;width:640px;height:400px;background-image:url(assets/hero.jpg);background-position:50% 8%;
+  .ph-top{right:0;top:56px;width:640px;height:360px;background-image:url(assets/hero.jpg);background-position:50% 8%;
     -webkit-mask-image:linear-gradient(90deg,transparent 0%,transparent 12%,#000 48%),linear-gradient(180deg,#000 62%,transparent 100%)}
-  .ph-bot{right:0;top:300px;width:600px;height:300px;background-image:url(assets/halaqah.jpg);background-position:50% 55%;
+  .ph-bot{right:0;top:320px;width:600px;height:260px;background-image:url(assets/halaqah.jpg);background-position:50% 55%;
     -webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 40%),linear-gradient(180deg,transparent 0%,#000 30%,#000 80%,transparent 100%)}
   .photos::after{content:"";position:absolute;inset:0;pointer-events:none;
     background:linear-gradient(90deg,rgba(248,242,226,.0) 60%,rgba(248,242,226,0) 100%),
@@ -36,48 +36,54 @@
   .ptag{position:absolute;right:22px;font:700 12px Poppins;letter-spacing:1.5px;color:#fff;background:rgba(11,58,34,.85);
     padding:5px 14px;border-radius:20px;border:1.5px solid var(--gold);text-transform:uppercase}
 
+  /* ---------- hook band ---------- */
+  .hook{position:absolute;left:0;right:0;top:0;height:56px;z-index:5;display:flex;align-items:center;justify-content:center;gap:16px;
+    background:linear-gradient(90deg,#9e0f17,#e1262d 30%,#e1262d 70%,#9e0f17);border-bottom:3px solid var(--gold);
+    box-shadow:0 6px 14px rgba(120,0,0,.3);font:900 27px Poppins;color:#fff;letter-spacing:1.2px;white-space:nowrap;
+    text-shadow:0 2px 0 rgba(0,0,0,.25)}
+  .hook b{color:var(--gold2);font-weight:900}
   /* ---------- header ---------- */
-  .brand{position:absolute;left:44px;top:36px;display:flex;align-items:center;gap:16px}
-  .logo{width:112px;height:112px;border-radius:50%;background:#fff;display:grid;place-items:center;
+  .brand{position:absolute;left:44px;top:74px;display:flex;align-items:center;gap:16px}
+  .logo{width:92px;height:92px;border-radius:50%;background:#fff;display:grid;place-items:center;
     box-shadow:0 0 0 4px var(--gold),0 0 0 9px #fff,0 10px 24px rgba(11,58,34,.3)}
-  .logo img{width:96px}
+  .logo img{width:80px}
   .brand .t1{font:700 15px Poppins;letter-spacing:2.5px;color:var(--g700)}
   .brand .t2{font:800 22px Poppins;letter-spacing:1px;color:var(--g900);line-height:1.15}
   .brand .t2 b{color:var(--gold)}
 
-  .title{position:absolute;left:40px;top:160px;width:600px}
-  .kem{font:900 48px/1.05 Poppins;letter-spacing:.3px;white-space:nowrap;padding-left:6px;
-    background:linear-gradient(180deg,#ffb02e 0%,#f36f21 50%,#d8262e 100%);-webkit-background-clip:text;color:transparent;
-    filter:drop-shadow(0 2px 0 #fff) drop-shadow(0 -1px 0 #fff) drop-shadow(2px 0 0 #fff) drop-shadow(-2px 0 0 #fff) drop-shadow(0 4px 0 #8f1c1c) drop-shadow(0 8px 10px rgba(120,30,0,.3))}
-  .pill{display:inline-block;margin:10px 0 0 8px;background:var(--g800);color:var(--gold2);
+  .title{position:absolute;left:40px;top:178px;width:600px}
+  .kem{font:900 47px/1.05 Poppins;letter-spacing:.3px;white-space:nowrap;padding-left:6px;
+    background:linear-gradient(180deg,#fff6b8 0%,#ffd43b 40%,#f7a400 75%,#ffcf4a 100%);-webkit-background-clip:text;color:transparent;
+    filter:drop-shadow(0 2px 0 #0b3a22) drop-shadow(0 -2px 0 #0b3a22) drop-shadow(2px 0 0 #0b3a22) drop-shadow(-2px 0 0 #0b3a22) drop-shadow(0 4px 0 #0b3a22) drop-shadow(0 8px 10px rgba(0,0,0,.3))}
+  .pill{display:inline-block;margin:8px 0 0 8px;background:var(--g800);color:var(--gold2);
     font:800 17px Poppins;letter-spacing:9px;padding:6px 14px 6px 22px;border-radius:8px;
     box-shadow:inset 0 0 0 2px var(--gold)}
-  .hafiz{font:900 146px/0.95 Cinzel;letter-spacing:-2px;color:var(--g800);margin-top:6px;
+  .hafiz{font:900 134px/0.95 Cinzel;letter-spacing:-2px;color:var(--g800);margin-top:6px;
     -webkit-text-stroke:3px #e2b44a;paint-order:stroke fill;
     text-shadow:0 4px 0 #9b6f14,0 12px 18px rgba(11,58,34,.35)}
   .row2{display:flex;align-items:center;gap:16px;margin-top:-4px;padding-left:8px}
-  .tobe{font:400 62px 'Kaushan Script';color:var(--g700);
+  .tobe{font:400 58px 'Kaushan Script';color:var(--g700);
     text-shadow:0 3px 0 #fff,0 6px 10px rgba(0,0,0,.15)}
-  .year{font:900 98px/1 Cinzel;
+  .year{font:900 90px/1 Cinzel;
     background:linear-gradient(180deg,#fff1b3 0%,#f1c44f 35%,#b77e11 70%,#f3d27a 100%);-webkit-background-clip:text;color:transparent;
     filter:drop-shadow(0 3px 0 #7e5609) drop-shadow(0 8px 10px rgba(0,0,0,.25))}
   .divider{width:480px;margin:6px 0 0 8px;font:400 22px Courgette;color:var(--g700);display:flex;align-items:center;gap:10px}.divider::after{content:"";flex:1;height:2px;background:linear-gradient(90deg,var(--gold),transparent)}
 
   /* ---------- date bar ---------- */
-  .date{position:absolute;left:36px;right:36px;top:580px;height:82px;border-radius:44px;
+  .date{position:absolute;left:36px;right:36px;top:572px;height:76px;border-radius:40px;
     background:linear-gradient(180deg,var(--g700),var(--g900));display:flex;align-items:center;gap:14px;white-space:nowrap;
     padding:0 12px 0 14px;box-shadow:0 0 0 3px var(--gold),0 14px 26px rgba(11,58,34,.35);z-index:3}
-  .ico{width:62px;height:62px;border-radius:50%;background:linear-gradient(160deg,#f9dc84,#c48d1c);display:grid;place-items:center;flex:none}
+  .ico{width:58px;height:58px;border-radius:50%;background:linear-gradient(160deg,#f9dc84,#c48d1c);display:grid;place-items:center;flex:none}
   .date .d{font:800 33px Poppins;color:#fff;letter-spacing:.5px}
   .date .h{font:700 18px Poppins;color:var(--g900);background:var(--gold2);padding:4px 16px;border-radius:20px}
   .date .badge{margin-left:auto;background:var(--red);color:#fff;font:800 23px Poppins;padding:11px 22px;border-radius:34px;
     box-shadow:inset 0 -3px 0 rgba(0,0,0,.2)}
 
   /* ---------- info (left) ---------- */
-  .info{position:absolute;left:36px;top:678px;width:400px;display:flex;flex-direction:column}
-  .it{display:flex;align-items:center;gap:16px;padding:6px 0;border-bottom:1.5px solid rgba(201,160,60,.55)}
+  .info{position:absolute;left:36px;top:662px;width:400px;display:flex;flex-direction:column}
+  .it{display:flex;align-items:center;gap:16px;padding:5px 0;border-bottom:1.5px solid rgba(201,160,60,.55)}
   .it:last-child{border:0}
-  .ci{width:70px;height:70px;border-radius:50%;flex:none;display:grid;place-items:center;
+  .ci{width:66px;height:66px;border-radius:50%;flex:none;display:grid;place-items:center;
     background:radial-gradient(circle at 35% 30%,var(--g600),var(--g900));box-shadow:0 0 0 3px #fff,0 0 0 5px var(--gold)}
   .it .s{font:600 17px Poppins;color:var(--g700);line-height:1.15}
   .it .b{font:900 30px Poppins;color:var(--g900);line-height:1.05}
@@ -85,7 +91,7 @@
   .it .big small{font-size:21px;color:var(--g900);letter-spacing:0;font-weight:800;margin-left:6px}
 
   /* ---------- activities card ---------- */
-  .card{position:absolute;left:452px;top:692px;width:598px;height:230px;border-radius:24px;
+  .card{position:absolute;left:452px;top:678px;width:598px;height:228px;border-radius:24px;
     background:#fffdf6;box-shadow:0 0 0 3px var(--g700),0 14px 26px rgba(11,58,34,.25);padding:26px 12px 12px;z-index:2}
   .card .hd{position:absolute;top:-21px;left:50%;transform:translateX(-50%);white-space:nowrap;
     background:linear-gradient(180deg,#fbe39a,#d9a72b);color:var(--g900);font:800 20px Poppins;letter-spacing:1.5px;
@@ -101,36 +107,35 @@
   .a .x b{color:var(--c2);font-weight:700}
 
   /* ---------- footer ---------- */
-  .foot{position:absolute;left:0;right:0;bottom:0;height:112px;z-index:1;
+  .foot{position:absolute;left:0;right:0;bottom:0;height:126px;z-index:1;
     background:linear-gradient(180deg,var(--g700),var(--g900));}
   .foot::before{content:"";position:absolute;left:-20px;right:-20px;top:-22px;height:50px;
     background:var(--g700);border-radius:50% 50% 0 0/100% 100% 0 0;border-top:4px solid var(--gold)}
-  .fc{position:absolute;left:40px;bottom:20px;display:flex;align-items:center;gap:18px;z-index:3}
-  .wa{width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 0 0 3px #fff}
-  .fc .lbl{font:600 14px Poppins;color:var(--gold2);letter-spacing:2px}
-  .fc .ph{font:800 34px/1 Poppins;color:#fff}
-  .sep{width:2px;height:54px;background:var(--gold)}
-  .web{font:600 19px Poppins;color:#fff}
-  .web small{display:block;font:700 13px Poppins;color:#fff;background:var(--red);padding:3px 12px;border-radius:6px;margin-top:6px;letter-spacing:1.5px;width:max-content}
-  .tag-line{position:absolute;left:40px;bottom:94px;font:400 0 Courgette}
-  .qr{position:absolute;right:30px;bottom:12px;width:132px;background:#fff;border-radius:14px;padding:8px 8px 4px;z-index:4;
+  .fc{position:absolute;left:34px;bottom:18px;display:flex;align-items:center;gap:16px;z-index:3}
+  .wa{width:72px;height:72px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 0 0 3px #fff}
+  .fc .lbl{font:800 17px Poppins;color:var(--gold2);letter-spacing:1.5px}.fc .lbl i{font-style:normal;color:#fff;font-weight:600}
+  .fc .ph{font:900 46px/1.05 Poppins;color:#fff;letter-spacing:.5px;text-shadow:0 3px 0 rgba(0,0,0,.25)}
+  .sep{width:2px;height:70px;background:var(--gold)}
+  .web{font:700 22px Poppins;color:#fff}
+  .web small{display:block;font:800 15px Poppins;color:#fff;background:var(--red);padding:3px 12px;border-radius:6px;margin-top:6px;letter-spacing:1.5px;width:max-content}
+  .qr{position:absolute;right:28px;bottom:12px;width:140px;background:#fff;border-radius:14px;padding:8px 8px 4px;z-index:4;
     box-shadow:0 0 0 3px var(--gold),0 10px 20px rgba(0,0,0,.35);text-align:center}
-  .qr img{width:116px;display:block}
-  .qr span{display:block;font:800 9.5px/1.6 Poppins;color:var(--red);letter-spacing:.3px;white-space:nowrap}
-  .slogan{position:absolute;left:0;right:190px;bottom:96px;text-align:center;z-index:2;
-    font:400 21px Courgette;color:var(--gold2);text-shadow:0 2px 3px rgba(0,0,0,.4)}
+  .qr img{width:124px;display:block}
+  .qr span{display:block;font:800 10.5px/1.6 Poppins;color:var(--red);letter-spacing:.3px;white-space:nowrap}
 </style>
 </head>
 <body>
 <div class="poster">
   <div class="pattern"></div>
 
+  <div class="hook"><svg width="34" height="34" viewBox="0 0 32 32"><circle cx="16" cy="16" r="15" fill="#fff"/><circle cx="16" cy="16" r="13" fill="#e1262d"/><circle cx="14" cy="16" r="7" fill="#fff"/><circle cx="16" cy="16" r="5.6" fill="#e1262d"/><path d="M23.5 16l-4 1.4 2.5-3.4v4l-2.5-3.4z" fill="#fff"/></svg><span>SISTEM HAFAZAN <b>OTTOMAN TURKI</b> DI MALAYSIA</span><svg width="34" height="34" viewBox="0 0 32 32"><circle cx="16" cy="16" r="15" fill="#fff"/><circle cx="16" cy="16" r="13" fill="#e1262d"/><circle cx="14" cy="16" r="7" fill="#fff"/><circle cx="16" cy="16" r="5.6" fill="#e1262d"/><path d="M23.5 16l-4 1.4 2.5-3.4v4l-2.5-3.4z" fill="#fff"/></svg></div>
+
   <!-- photos -->
   <div class="photos">
     <div class="pimg ph-top"></div>
     <div class="pimg ph-bot"></div>
-    <div class="ptag" style="top:300px">Anak Didik MUST</div>
-    <div class="ptag" style="top:540px">Halaqah Al-Quran</div>
+    <div class="ptag" style="top:318px">Anak Didik MUST</div>
+    <div class="ptag" style="top:526px">Halaqah Al-Quran</div>
   </div>
 
   <!-- header -->
@@ -195,8 +200,8 @@
   <!-- footer -->
   <div class="foot"></div>
   <div class="fc">
-    <div class="wa"><svg width="34" height="34" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg></div>
-    <div><div class="lbl">DAFTAR SEKARANG</div><div class="ph">011-2069 3250</div></div>
+    <div class="wa"><svg width="42" height="42" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg></div>
+    <div><div class="lbl">DAFTAR SEKARANG <i>via WhatsApp</i></div><div class="ph">011-2069 3250</div></div>
     <div class="sep"></div>
     <div class="web">must4u.com.my<small>TEMPAT ADALAH TERHAD!</small></div>
   </div>
