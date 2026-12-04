@@ -1,6 +1,6 @@
 # Alfu Sanatin Bab 3 · Tragedi Karbala — status & cara sambung
 
-**Status (4 Dis 2026):** preview sahaja, belum dirender. 2:10 (130.3 s), 1080×1920, 30 fps, suara sahaja + animasi "review bab" (gaya Bab 2).
+**Status (4 Dis 2026):** diluluskan & dirender: `renders/alfu-bab3-tragedi-karbala-master.mp4` + `-social.mp4` (13 MB, -14 LUFS; renders/ tidak masuk git). Thumbnail `thumbnail/cover.jpg` (`python3 tools/make_thumbnail.py`), caption `CAPTION.txt`. 2:10 (130.3 s), 1080×1920, 30 fps, suara sahaja + animasi "review bab" (gaya Bab 2).
 - Preview (Artifact peribadi): https://claude.ai/artifact/VrHdgZhFbqzgZtrJcopTXu
 - Sumber: folder Drive "Karbala" https://drive.google.com/drive/folders/1mpZRbc0W2WimnTl1PTf0w_2v2TigpNk3
   (`Recorder - 20261204-1016.wav` + Google Doc skrip). Bab 2 (rujukan gaya) ada dalam branch `ccr-d5c22b94-9xsaqs`.
