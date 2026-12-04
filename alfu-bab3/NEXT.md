@@ -26,4 +26,4 @@ Prop baharu Bab 3 dalam `tools/story.py`: cup, chains, spear, letters, palm, hor
 - Sahabat & Ahlul Bait tidak dilukis (Husin, Ali, Hasan, Muslim bin Aqil, Nu'man bin Basyir): cahaya + nama.
 - Pembunuhan tidak ditunjukkan: cahaya Sayidina Husin malap.
 - Panjang belum dipendekkan ke ~1:30 (menunggu pengguna).
-- Babak syahid: alunan sayu `sad-pad.mp3` + loceng `bell-toll.mp3` (dihasilkan oleh tools/make_sad_sfx.py), tiada whoosh/pop di situ.
+- Babak syahid: degupan jantung `heartbeat.mp3` (berhenti pada "memancung"), alunan sayu `sad-pad.mp3` (biola + koir + cello, vol 0.55) + loceng `bell-toll.mp3`; semua dihasilkan oleh `python3 tools/make_sad_sfx.py assets/sfx`. Tiada whoosh/pop di situ.
