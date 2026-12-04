@@ -1097,36 +1097,6 @@
    "lead": 0.04,
    "dur": 1.2,
    "vol": 0.3
-  },
-  {
-   "file": "heartbeat.mp3",
-   "at": [
-    "c1",
-    119.73
-   ],
-   "lead": 0.0,
-   "dur": 6.0,
-   "vol": 0.5
-  },
-  {
-   "file": "sad-pad.mp3",
-   "at": [
-    "c1",
-    124.59
-   ],
-   "lead": 0.0,
-   "dur": 13.7,
-   "vol": 0.55
-  },
-  {
-   "file": "bell-toll.mp3",
-   "at": [
-    "c1",
-    127.32
-   ],
-   "lead": 0.0,
-   "dur": 6.0,
-   "vol": 0.42
   }
  ],
  "panels": [
@@ -2804,5 +2774,34 @@
    ]
   }
  ],
- "voiceOnly": true
+ "voiceOnly": true,
+ "bed": [
+  {
+   "file": "heartbeat.mp3",
+   "at": [
+    "c1",
+    119.73
+   ],
+   "dur": 6.0,
+   "vol": 0.6
+  },
+  {
+   "file": "sad-pad.mp3",
+   "at": [
+    "c1",
+    124.59
+   ],
+   "dur": 13.7,
+   "vol": 0.7
+  },
+  {
+   "file": "bell-toll.mp3",
+   "at": [
+    "c1",
+    127.32
+   ],
+   "dur": 6.0,
+   "vol": 0.5
+  }
+ ]
 }

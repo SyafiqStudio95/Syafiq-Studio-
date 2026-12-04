@@ -101,9 +101,10 @@ for at in (c(23.3), c(57.3), c(67.6), c(84.2), c(122.9)):
 # sad part (synthesised in-house, no licence issue): a slow D-minor string pad from "Sinnan bin Anas memancung..."
 # through "...gugur syahid di tanah Karbala", and one low bell toll in the pause after "...kepala Sayidina Husin".
 # (tools/make_sad_sfx.py) A heartbeat that slows from "bersama Sinnan" and stops on "memancung" comes first.
-sfx.append(dict(file="heartbeat.mp3", at=c(119.73), lead=0.0, dur=6.0, vol=0.5))
-sfx.append(dict(file="sad-pad.mp3", at=c(124.59), lead=0.0, dur=13.7, vol=0.55))
-sfx.append(dict(file="bell-toll.mp3", at=c(127.32), lead=0.0, dur=6.0, vol=0.42))
+# Baked into the A-roll audio by tools/mix_bed.py (not <audio> clips), so the preview always plays them.
+E["bed"] = [dict(file="heartbeat.mp3", at=c(119.73), dur=6.0, vol=0.6),
+            dict(file="sad-pad.mp3", at=c(124.59), dur=13.7, vol=0.7),
+            dict(file="bell-toll.mp3", at=c(127.32), dur=6.0, vol=0.5)]
 E["panels"], E["sfx"] = panels, sfx
 E["tail"] = {"src": "c1", "in": 0.0, "dur": 1.0}
 json.dump(E, open("edit.json", "w"), ensure_ascii=False, indent=1)
