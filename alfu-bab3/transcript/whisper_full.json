@@ -1,0 +1,1774 @@
+{
+ "c1": [
+  {
+   "start": 0.0,
+   "end": 2.94,
+   "text": " Bagaimana tragedi Karbala boleh berlaku?",
+   "words": [
+    {
+     "w": " Bagaimana",
+     "s": 0.0,
+     "e": 1.18
+    },
+    {
+     "w": " tragedi",
+     "s": 1.18,
+     "e": 1.7
+    },
+    {
+     "w": " Karbala",
+     "s": 1.7,
+     "e": 2.22
+    },
+    {
+     "w": " boleh",
+     "s": 2.22,
+     "e": 2.4
+    },
+    {
+     "w": " berlaku?",
+     "s": 2.4,
+     "e": 2.94
+    }
+   ]
+  },
+  {
+   "start": 3.9200000000000026,
+   "end": 11.82,
+   "text": " Yazid bin Muawiyah, khalifah Umayyah di Damsyik, baru menaiki tahta, manakala penduduk Kufah mahu merampas kuasa.",
+   "words": [
+    {
+     "w": " Yazid",
+     "s": 3.9200000000000026,
+     "e": 4.72
+    },
+    {
+     "w": " bin",
+     "s": 4.72,
+     "e": 4.86
+    },
+    {
+     "w": " Muawiyah,",
+     "s": 4.86,
+     "e": 5.4
+    },
+    {
+     "w": " khalifah",
+     "s": 5.48,
+     "e": 6.1
+    },
+    {
+     "w": " Umayyah",
+     "s": 6.1,
+     "e": 6.46
+    },
+    {
+     "w": " di",
+     "s": 6.46,
+     "e": 6.6
+    },
+    {
+     "w": " Damsyik,",
+     "s": 6.6,
+     "e": 7.02
+    },
+    {
+     "w": " baru",
+     "s": 7.12,
+     "e": 7.54
+    },
+    {
+     "w": " menaiki",
+     "s": 7.54,
+     "e": 7.9
+    },
+    {
+     "w": " tahta,",
+     "s": 7.9,
+     "e": 8.36
+    },
+    {
+     "w": " manakala",
+     "s": 8.54,
+     "e": 9.54
+    },
+    {
+     "w": " penduduk",
+     "s": 9.54,
+     "e": 10.42
+    },
+    {
+     "w": " Kufah",
+     "s": 10.42,
+     "e": 10.7
+    },
+    {
+     "w": " mahu",
+     "s": 10.7,
+     "e": 10.94
+    },
+    {
+     "w": " merampas",
+     "s": 10.94,
+     "e": 11.48
+    },
+    {
+     "w": " kuasa.",
+     "s": 11.48,
+     "e": 11.82
+    }
+   ]
+  },
+  {
+   "start": 12.64,
+   "end": 17.96,
+   "text": " Mereka menghantar ratusan surat kepada Sayidina Husin, datanglah, pimpinlah kami.",
+   "words": [
+    {
+     "w": " Mereka",
+     "s": 12.520000000000001,
+     "e": 12.92
+    },
+    {
+     "w": " menghantar",
+     "s": 12.92,
+     "e": 13.46
+    },
+    {
+     "w": " ratusan",
+     "s": 13.46,
+     "e": 13.9
+    },
+    {
+     "w": " surat",
+     "s": 13.9,
+     "e": 14.58
+    },
+    {
+     "w": " kepada",
+     "s": 14.58,
+     "e": 14.8
+    },
+    {
+     "w": " Sayidina",
+     "s": 14.8,
+     "e": 15.34
+    },
+    {
+     "w": " Husin,",
+     "s": 15.34,
+     "e": 15.78
+    },
+    {
+     "w": " datanglah,",
+     "s": 15.92,
+     "e": 16.96
+    },
+    {
+     "w": " pimpinlah",
+     "s": 17.02,
+     "e": 17.72
+    },
+    {
+     "w": " kami.",
+     "s": 17.72,
+     "e": 17.96
+    }
+   ]
+  },
+  {
+   "start": 19.080000000000002,
+   "end": 26.52,
+   "text": " Sayidina Husin masih ragu kerana ayahnya Sayidina Ali dibunuh di Kufah dan abangnya Sayidina Hasan diracun di sana.",
+   "words": [
+    {
+     "w": " Sayidina",
+     "s": 18.92,
+     "e": 19.32
+    },
+    {
+     "w": " Husin",
+     "s": 19.32,
+     "e": 19.64
+    },
+    {
+     "w": " masih",
+     "s": 19.64,
+     "e": 19.84
+    },
+    {
+     "w": " ragu",
+     "s": 19.84,
+     "e": 20.4
+    },
+    {
+     "w": " kerana",
+     "s": 20.4,
+     "e": 21.12
+    },
+    {
+     "w": " ayahnya",
+     "s": 21.12,
+     "e": 21.64
+    },
+    {
+     "w": " Sayidina",
+     "s": 21.64,
+     "e": 22.02
+    },
+    {
+     "w": " Ali",
+     "s": 22.02,
+     "e": 22.26
+    },
+    {
+     "w": " dibunuh",
+     "s": 22.26,
+     "e": 23.76
+    },
+    {
+     "w": " di",
+     "s": 23.76,
+     "e": 23.86
+    },
+    {
+     "w": " Kufah",
+     "s": 23.86,
+     "e": 24.22
+    },
+    {
+     "w": " dan",
+     "s": 24.22,
+     "e": 24.46
+    },
+    {
+     "w": " abangnya",
+     "s": 24.46,
+     "e": 24.98
+    },
+    {
+     "w": " Sayidina",
+     "s": 24.98,
+     "e": 25.34
+    },
+    {
+     "w": " Hasan",
+     "s": 25.34,
+     "e": 25.62
+    },
+    {
+     "w": " diracun",
+     "s": 25.62,
+     "e": 26.16
+    },
+    {
+     "w": " di",
+     "s": 26.16,
+     "e": 26.28
+    },
+    {
+     "w": " sana.",
+     "s": 26.28,
+     "e": 26.52
+    }
+   ]
+  },
+  {
+   "start": 26.52,
+   "end": 30.74,
+   "text": " Maka beliau menghantar sepupunya, Muslim bin Aqil, untuk menyiasat.",
+   "words": [
+    {
+     "w": " Maka",
+     "s": 26.52,
+     "e": 27.36
+    },
+    {
+     "w": " beliau",
+     "s": 27.36,
+     "e": 27.78
+    },
+    {
+     "w": " menghantar",
+     "s": 27.78,
+     "e": 28.2
+    },
+    {
+     "w": " sepupunya,",
+     "s": 28.2,
+     "e": 28.64
+    },
+    {
+     "w": " Muslim",
+     "s": 28.8,
+     "e": 29.32
+    },
+    {
+     "w": " bin",
+     "s": 29.32,
+     "e": 29.56
+    },
+    {
+     "w": " Aqil,",
+     "s": 29.56,
+     "e": 29.96
+    },
+    {
+     "w": " untuk",
+     "s": 30.02,
+     "e": 30.24
+    },
+    {
+     "w": " menyiasat.",
+     "s": 30.24,
+     "e": 30.74
+    }
+   ]
+  },
+  {
+   "start": 31.520000000000003,
+   "end": 35.8,
+   "text": " Gibnul Kufah ketika itu, Nu'man bin Basyir tidak bertindak tegas.",
+   "words": [
+    {
+     "w": " Gibnul",
+     "s": 31.520000000000003,
+     "e": 32.28
+    },
+    {
+     "w": " Kufah",
+     "s": 32.28,
+     "e": 32.62
+    },
+    {
+     "w": " ketika",
+     "s": 32.62,
+     "e": 32.96
+    },
+    {
+     "w": " itu,",
+     "s": 32.96,
+     "e": 33.24
+    },
+    {
+     "w": " Nu'man",
+     "s": 33.4,
+     "e": 33.82
+    },
+    {
+     "w": " bin",
+     "s": 33.82,
+     "e": 33.96
+    },
+    {
+     "w": " Basyir",
+     "s": 33.96,
+     "e": 34.4
+    },
+    {
+     "w": " tidak",
+     "s": 34.4,
+     "e": 34.86
+    },
+    {
+     "w": " bertindak",
+     "s": 34.86,
+     "e": 35.48
+    },
+    {
+     "w": " tegas.",
+     "s": 35.48,
+     "e": 35.8
+    }
+   ]
+  },
+  {
+   "start": 36.12,
+   "end": 40.8,
+   "text": " Pembesar Umayyah mengadu kepada Yazid bahawa penduduk Kufah sudah berani mengangkat kepala.",
+   "words": [
+    {
+     "w": " Pembesar",
+     "s": 36.12,
+     "e": 36.88
+    },
+    {
+     "w": " Umayyah",
+     "s": 36.88,
+     "e": 37.3
+    },
+    {
+     "w": " mengadu",
+     "s": 37.3,
+     "e": 37.68
+    },
+    {
+     "w": " kepada",
+     "s": 37.68,
+     "e": 37.84
+    },
+    {
+     "w": " Yazid",
+     "s": 37.84,
+     "e": 38.26
+    },
+    {
+     "w": " bahawa",
+     "s": 38.26,
+     "e": 38.74
+    },
+    {
+     "w": " penduduk",
+     "s": 38.74,
+     "e": 39.16
+    },
+    {
+     "w": " Kufah",
+     "s": 39.16,
+     "e": 39.44
+    },
+    {
+     "w": " sudah",
+     "s": 39.44,
+     "e": 39.62
+    },
+    {
+     "w": " berani",
+     "s": 39.62,
+     "e": 40.08
+    },
+    {
+     "w": " mengangkat",
+     "s": 40.08,
+     "e": 40.46
+    },
+    {
+     "w": " kepala.",
+     "s": 40.46,
+     "e": 40.8
+    }
+   ]
+  },
+  {
+   "start": 41.0,
+   "end": 47.42,
+   "text": " Maka Yazid memecahnya dan melantik Ubaidillah bin Ziyad, Gibnul Basrah, supaya Kufah kembali aman.",
+   "words": [
+    {
+     "w": " Maka",
+     "s": 41.0,
+     "e": 41.76
+    },
+    {
+     "w": " Yazid",
+     "s": 41.76,
+     "e": 42.42
+    },
+    {
+     "w": " memecahnya",
+     "s": 42.42,
+     "e": 42.98
+    },
+    {
+     "w": " dan",
+     "s": 42.98,
+     "e": 43.1
+    },
+    {
+     "w": " melantik",
+     "s": 43.1,
+     "e": 43.52
+    },
+    {
+     "w": " Ubaidillah",
+     "s": 43.52,
+     "e": 44.02
+    },
+    {
+     "w": " bin",
+     "s": 44.02,
+     "e": 44.24
+    },
+    {
+     "w": " Ziyad,",
+     "s": 44.24,
+     "e": 44.58
+    },
+    {
+     "w": " Gibnul",
+     "s": 44.7,
+     "e": 45.24
+    },
+    {
+     "w": " Basrah,",
+     "s": 45.24,
+     "e": 45.62
+    },
+    {
+     "w": " supaya",
+     "s": 45.78,
+     "e": 46.5
+    },
+    {
+     "w": " Kufah",
+     "s": 46.5,
+     "e": 46.86
+    },
+    {
+     "w": " kembali",
+     "s": 46.86,
+     "e": 47.28
+    },
+    {
+     "w": " aman.",
+     "s": 47.28,
+     "e": 47.42
+    }
+   ]
+  },
+  {
+   "start": 47.74,
+   "end": 50.82,
+   "text": " Ubaidillah mengitip dan menangkap penyokong Sayidina Husin.",
+   "words": [
+    {
+     "w": " Ubaidillah",
+     "s": 47.74,
+     "e": 48.5
+    },
+    {
+     "w": " mengitip",
+     "s": 48.5,
+     "e": 49.08
+    },
+    {
+     "w": " dan",
+     "s": 49.08,
+     "e": 49.16
+    },
+    {
+     "w": " menangkap",
+     "s": 49.16,
+     "e": 49.64
+    },
+    {
+     "w": " penyokong",
+     "s": 49.64,
+     "e": 50.1
+    },
+    {
+     "w": " Sayidina",
+     "s": 50.1,
+     "e": 50.42
+    },
+    {
+     "w": " Husin.",
+     "s": 50.42,
+     "e": 50.82
+    }
+   ]
+  },
+  {
+   "start": 51.04,
+   "end": 54.74,
+   "text": " Ribuan orang di Kufah telah berjanji setia kepada Muslim bin Aqil.",
+   "words": [
+    {
+     "w": " Ribuan",
+     "s": 51.04,
+     "e": 51.7
+    },
+    {
+     "w": " orang",
+     "s": 51.7,
+     "e": 51.94
+    },
+    {
+     "w": " di",
+     "s": 51.94,
+     "e": 52.18
+    },
+    {
+     "w": " Kufah",
+     "s": 52.18,
+     "e": 52.48
+    },
+    {
+     "w": " telah",
+     "s": 52.48,
+     "e": 52.76
+    },
+    {
+     "w": " berjanji",
+     "s": 52.76,
+     "e": 53.18
+    },
+    {
+     "w": " setia",
+     "s": 53.18,
+     "e": 53.5
+    },
+    {
+     "w": " kepada",
+     "s": 53.5,
+     "e": 53.74
+    },
+    {
+     "w": " Muslim",
+     "s": 53.74,
+     "e": 54.2
+    },
+    {
+     "w": " bin",
+     "s": 54.2,
+     "e": 54.34
+    },
+    {
+     "w": " Aqil.",
+     "s": 54.34,
+     "e": 54.74
+    }
+   ]
+  },
+  {
+   "start": 54.74,
+   "end": 58.82,
+   "text": " Tetapi apabila Muslim dibunuh, tiada seorang pun berani membantu.",
+   "words": [
+    {
+     "w": " Tetapi",
+     "s": 54.74,
+     "e": 55.46
+    },
+    {
+     "w": " apabila",
+     "s": 55.46,
+     "e": 55.92
+    },
+    {
+     "w": " Muslim",
+     "s": 55.92,
+     "e": 56.16
+    },
+    {
+     "w": " dibunuh,",
+     "s": 56.16,
+     "e": 56.76
+    },
+    {
+     "w": " tiada",
+     "s": 56.78,
+     "e": 57.28
+    },
+    {
+     "w": " seorang",
+     "s": 57.28,
+     "e": 57.76
+    },
+    {
+     "w": " pun",
+     "s": 57.76,
+     "e": 57.94
+    },
+    {
+     "w": " berani",
+     "s": 57.94,
+     "e": 58.26
+    },
+    {
+     "w": " membantu.",
+     "s": 58.26,
+     "e": 58.82
+    }
+   ]
+  },
+  {
+   "start": 59.56,
+   "end": 65.6,
+   "text": " Para sahabat Nabi menasihati, jangan pergi. Namun rombongan keluarga Sayidina Husin sudah bertolak.",
+   "words": [
+    {
+     "w": " Para",
+     "s": 59.36,
+     "e": 59.72
+    },
+    {
+     "w": " sahabat",
+     "s": 59.72,
+     "e": 60.22
+    },
+    {
+     "w": " Nabi",
+     "s": 60.22,
+     "e": 60.42
+    },
+    {
+     "w": " menasihati,",
+     "s": 60.42,
+     "e": 61.18
+    },
+    {
+     "w": " jangan",
+     "s": 61.3,
+     "e": 61.82
+    },
+    {
+     "w": " pergi.",
+     "s": 61.82,
+     "e": 62.24
+    },
+    {
+     "w": " Namun",
+     "s": 62.52,
+     "e": 63.24
+    },
+    {
+     "w": " rombongan",
+     "s": 63.24,
+     "e": 63.74
+    },
+    {
+     "w": " keluarga",
+     "s": 63.74,
+     "e": 64.16
+    },
+    {
+     "w": " Sayidina",
+     "s": 64.16,
+     "e": 64.44
+    },
+    {
+     "w": " Husin",
+     "s": 64.44,
+     "e": 64.8
+    },
+    {
+     "w": " sudah",
+     "s": 64.8,
+     "e": 65.02
+    },
+    {
+     "w": " bertolak.",
+     "s": 65.02,
+     "e": 65.6
+    }
+   ]
+  },
+  {
+   "start": 66.94,
+   "end": 68.58,
+   "text": " Mereka di Kepun Karbala.",
+   "words": [
+    {
+     "w": " Mereka",
+     "s": 66.94,
+     "e": 67.66
+    },
+    {
+     "w": " di",
+     "s": 67.66,
+     "e": 67.78
+    },
+    {
+     "w": " Kepun",
+     "s": 67.78,
+     "e": 68.04
+    },
+    {
+     "w": " Karbala.",
+     "s": 68.04,
+     "e": 68.58
+    }
+   ]
+  },
+  {
+   "start": 68.9,
+   "end": 71.64,
+   "text": " Panglima Hurru bin Yazid menghalang rombongan itu.",
+   "words": [
+    {
+     "w": " Panglima",
+     "s": 68.9,
+     "e": 69.62
+    },
+    {
+     "w": " Hurru",
+     "s": 69.62,
+     "e": 69.98
+    },
+    {
+     "w": " bin",
+     "s": 69.98,
+     "e": 70.12
+    },
+    {
+     "w": " Yazid",
+     "s": 70.12,
+     "e": 70.48
+    },
+    {
+     "w": " menghalang",
+     "s": 70.48,
+     "e": 71.0
+    },
+    {
+     "w": " rombongan",
+     "s": 71.0,
+     "e": 71.42
+    },
+    {
+     "w": " itu.",
+     "s": 71.42,
+     "e": 71.64
+    }
+   ]
+  },
+  {
+   "start": 71.9,
+   "end": 79.38,
+   "text": " Umar bin Sa'ad bin Abi Waqas, ketua polis Kufah, membenarkan Sayidina Husin bertemu Yazid dan Ubaidillah bin Ziyad bersetuju.",
+   "words": [
+    {
+     "w": " Umar",
+     "s": 71.9,
+     "e": 72.54
+    },
+    {
+     "w": " bin",
+     "s": 72.54,
+     "e": 72.66
+    },
+    {
+     "w": " Sa",
+     "s": 72.66,
+     "e": 72.92
+    },
+    {
+     "w": "'ad",
+     "s": 72.92,
+     "e": 73.04
+    },
+    {
+     "w": " bin",
+     "s": 73.04,
+     "e": 73.2
+    },
+    {
+     "w": " Abi",
+     "s": 73.2,
+     "e": 73.36
+    },
+    {
+     "w": " Waqas,",
+     "s": 73.36,
+     "e": 73.8
+    },
+    {
+     "w": " ketua",
+     "s": 73.9,
+     "e": 74.26
+    },
+    {
+     "w": " polis",
+     "s": 74.26,
+     "e": 74.54
+    },
+    {
+     "w": " Kufah,",
+     "s": 74.54,
+     "e": 74.86
+    },
+    {
+     "w": " membenarkan",
+     "s": 74.94,
+     "e": 75.5
+    },
+    {
+     "w": " Sayidina",
+     "s": 75.5,
+     "e": 75.92
+    },
+    {
+     "w": " Husin",
+     "s": 75.92,
+     "e": 76.28
+    },
+    {
+     "w": " bertemu",
+     "s": 76.28,
+     "e": 76.68
+    },
+    {
+     "w": " Yazid",
+     "s": 76.68,
+     "e": 77.04
+    },
+    {
+     "w": " dan",
+     "s": 77.04,
+     "e": 77.68
+    },
+    {
+     "w": " Ubaidillah",
+     "s": 77.68,
+     "e": 78.34
+    },
+    {
+     "w": " bin",
+     "s": 78.34,
+     "e": 78.62
+    },
+    {
+     "w": " Ziyad",
+     "s": 78.62,
+     "e": 78.9
+    },
+    {
+     "w": " bersetuju.",
+     "s": 78.9,
+     "e": 79.38
+    }
+   ]
+  },
+  {
+   "start": 79.7,
+   "end": 84.72,
+   "text": " Tetapi, pekawai khas Gabenor, Syams bin Zihawshan, menghasut surat,",
+   "words": [
+    {
+     "w": " Tetapi,",
+     "s": 79.7,
+     "e": 80.42
+    },
+    {
+     "w": " pekawai",
+     "s": 80.42,
+     "e": 81.24
+    },
+    {
+     "w": " khas",
+     "s": 81.24,
+     "e": 81.58
+    },
+    {
+     "w": " Gabenor,",
+     "s": 81.58,
+     "e": 81.98
+    },
+    {
+     "w": " Syams",
+     "s": 82.08,
+     "e": 82.7
+    },
+    {
+     "w": " bin",
+     "s": 82.7,
+     "e": 82.98
+    },
+    {
+     "w": " Zihawshan,",
+     "s": 82.98,
+     "e": 83.78
+    },
+    {
+     "w": " menghasut",
+     "s": 83.88,
+     "e": 84.62
+    },
+    {
+     "w": " surat,",
+     "s": 84.62,
+     "e": 84.72
+    }
+   ]
+  },
+  {
+   "start": 84.74,
+   "end": 85.84,
+   "text": " supaya beliau ditangkap.",
+   "words": [
+    {
+     "w": " supaya",
+     "s": 84.74,
+     "e": 84.98
+    },
+    {
+     "w": " beliau",
+     "s": 84.98,
+     "e": 85.34
+    },
+    {
+     "w": " ditangkap.",
+     "s": 85.34,
+     "e": 85.84
+    }
+   ]
+  },
+  {
+   "start": 86.66,
+   "end": 92.14,
+   "text": " Tugas itu diserahkan kepada Syams dan Umar bin Sa'ad ditukar ke cawangan lain.",
+   "words": [
+    {
+     "w": " Tugas",
+     "s": 86.66,
+     "e": 87.34
+    },
+    {
+     "w": " itu",
+     "s": 87.34,
+     "e": 87.48
+    },
+    {
+     "w": " diserahkan",
+     "s": 87.48,
+     "e": 88.0
+    },
+    {
+     "w": " kepada",
+     "s": 88.0,
+     "e": 88.28
+    },
+    {
+     "w": " Syams",
+     "s": 88.28,
+     "e": 88.68
+    },
+    {
+     "w": " dan",
+     "s": 88.68,
+     "e": 89.32
+    },
+    {
+     "w": " Umar",
+     "s": 89.32,
+     "e": 89.88
+    },
+    {
+     "w": " bin",
+     "s": 89.88,
+     "e": 90.02
+    },
+    {
+     "w": " Sa",
+     "s": 90.02,
+     "e": 90.28
+    },
+    {
+     "w": "'ad",
+     "s": 90.28,
+     "e": 90.42
+    },
+    {
+     "w": " ditukar",
+     "s": 90.42,
+     "e": 91.38
+    },
+    {
+     "w": " ke",
+     "s": 91.38,
+     "e": 91.5
+    },
+    {
+     "w": " cawangan",
+     "s": 91.5,
+     "e": 91.86
+    },
+    {
+     "w": " lain.",
+     "s": 91.86,
+     "e": 92.14
+    }
+   ]
+  },
+  {
+   "start": 92.3,
+   "end": 98.42,
+   "text": " Kerana mereka tahu anak Sa'ad bin Abi Waqas itu tidak akan berani menghayung pedang ke tubuh cucu Nabi.",
+   "words": [
+    {
+     "w": " Kerana",
+     "s": 92.3,
+     "e": 92.88
+    },
+    {
+     "w": " mereka",
+     "s": 92.88,
+     "e": 93.1
+    },
+    {
+     "w": " tahu",
+     "s": 93.1,
+     "e": 93.46
+    },
+    {
+     "w": " anak",
+     "s": 93.46,
+     "e": 94.16
+    },
+    {
+     "w": " Sa",
+     "s": 94.16,
+     "e": 94.52
+    },
+    {
+     "w": "'ad",
+     "s": 94.52,
+     "e": 94.66
+    },
+    {
+     "w": " bin",
+     "s": 94.66,
+     "e": 94.82
+    },
+    {
+     "w": " Abi",
+     "s": 94.82,
+     "e": 95.02
+    },
+    {
+     "w": " Waqas",
+     "s": 95.02,
+     "e": 95.44
+    },
+    {
+     "w": " itu",
+     "s": 95.44,
+     "e": 95.66
+    },
+    {
+     "w": " tidak",
+     "s": 95.66,
+     "e": 95.94
+    },
+    {
+     "w": " akan",
+     "s": 95.94,
+     "e": 96.12
+    },
+    {
+     "w": " berani",
+     "s": 96.12,
+     "e": 96.56
+    },
+    {
+     "w": " menghayung",
+     "s": 96.56,
+     "e": 97.02
+    },
+    {
+     "w": " pedang",
+     "s": 97.02,
+     "e": 97.38
+    },
+    {
+     "w": " ke",
+     "s": 97.38,
+     "e": 97.46
+    },
+    {
+     "w": " tubuh",
+     "s": 97.46,
+     "e": 97.86
+    },
+    {
+     "w": " cucu",
+     "s": 97.86,
+     "e": 98.16
+    },
+    {
+     "w": " Nabi.",
+     "s": 98.16,
+     "e": 98.42
+    }
+   ]
+  },
+  {
+   "start": 100.18,
+   "end": 106.1,
+   "text": " Sayidina Husin menyuruh nama penduduk Kufah yang pernah menulis surat kepadanya.",
+   "words": [
+    {
+     "w": " Sayidina",
+     "s": 100.18,
+     "e": 100.86
+    },
+    {
+     "w": " Husin",
+     "s": 100.86,
+     "e": 101.22
+    },
+    {
+     "w": " menyuruh",
+     "s": 101.22,
+     "e": 101.6
+    },
+    {
+     "w": " nama",
+     "s": 101.6,
+     "e": 103.7
+    },
+    {
+     "w": " penduduk",
+     "s": 103.7,
+     "e": 104.16
+    },
+    {
+     "w": " Kufah",
+     "s": 104.16,
+     "e": 104.44
+    },
+    {
+     "w": " yang",
+     "s": 104.44,
+     "e": 104.58
+    },
+    {
+     "w": " pernah",
+     "s": 104.58,
+     "e": 104.78
+    },
+    {
+     "w": " menulis",
+     "s": 104.78,
+     "e": 105.26
+    },
+    {
+     "w": " surat",
+     "s": 105.26,
+     "e": 105.58
+    },
+    {
+     "w": " kepadanya.",
+     "s": 105.58,
+     "e": 106.1
+    }
+   ]
+  },
+  {
+   "start": 106.14,
+   "end": 107.06,
+   "text": " Mana kamu semua?",
+   "words": [
+    {
+     "w": " Mana",
+     "s": 106.14,
+     "e": 106.48
+    },
+    {
+     "w": " kamu",
+     "s": 106.48,
+     "e": 106.72
+    },
+    {
+     "w": " semua?",
+     "s": 106.72,
+     "e": 107.06
+    }
+   ]
+  },
+  {
+   "start": 107.89999999999999,
+   "end": 110.88,
+   "text": " Ada yang bersembunyi, ada yang berdiri di pihak musuh.",
+   "words": [
+    {
+     "w": " Ada",
+     "s": 107.67999999999999,
+     "e": 108.02
+    },
+    {
+     "w": " yang",
+     "s": 108.02,
+     "e": 108.24
+    },
+    {
+     "w": " bersembunyi,",
+     "s": 108.24,
+     "e": 108.86
+    },
+    {
+     "w": " ada",
+     "s": 108.92,
+     "e": 109.44
+    },
+    {
+     "w": " yang",
+     "s": 109.44,
+     "e": 109.68
+    },
+    {
+     "w": " berdiri",
+     "s": 109.68,
+     "e": 110.08
+    },
+    {
+     "w": " di",
+     "s": 110.08,
+     "e": 110.18
+    },
+    {
+     "w": " pihak",
+     "s": 110.18,
+     "e": 110.42
+    },
+    {
+     "w": " musuh.",
+     "s": 110.42,
+     "e": 110.88
+    }
+   ]
+  },
+  {
+   "start": 111.41999999999999,
+   "end": 112.54,
+   "text": " Tiada tentera berani.",
+   "words": [
+    {
+     "w": " Tiada",
+     "s": 111.22,
+     "e": 111.56
+    },
+    {
+     "w": " tentera",
+     "s": 111.56,
+     "e": 112.18
+    },
+    {
+     "w": " berani.",
+     "s": 112.18,
+     "e": 112.54
+    }
+   ]
+  },
+  {
+   "start": 113.46000000000001,
+   "end": 114.14,
+   "text": " Manakala,",
+   "words": [
+    {
+     "w": " Manakala,",
+     "s": 113.46000000000001,
+     "e": 114.14
+    }
+   ]
+  },
+  {
+   "start": 114.14,
+   "end": 118.72,
+   "text": " tiada tentera berani memulakan serangan sehingga Syams bin Zihawshan marah.",
+   "words": [
+    {
+     "w": " tiada",
+     "s": 114.14,
+     "e": 114.52
+    },
+    {
+     "w": " tentera",
+     "s": 114.52,
+     "e": 115.08
+    },
+    {
+     "w": " berani",
+     "s": 115.08,
+     "e": 115.5
+    },
+    {
+     "w": " memulakan",
+     "s": 115.5,
+     "e": 115.96
+    },
+    {
+     "w": " serangan",
+     "s": 115.96,
+     "e": 116.52
+    },
+    {
+     "w": " sehingga",
+     "s": 116.52,
+     "e": 117.24
+    },
+    {
+     "w": " Syams",
+     "s": 117.24,
+     "e": 117.6
+    },
+    {
+     "w": " bin",
+     "s": 117.6,
+     "e": 117.78
+    },
+    {
+     "w": " Zihawshan",
+     "s": 117.78,
+     "e": 118.32
+    },
+    {
+     "w": " marah.",
+     "s": 118.32,
+     "e": 118.72
+    }
+   ]
+  },
+  {
+   "start": 118.84,
+   "end": 124.08,
+   "text": " Bersama Sinan, mereka mengangkat senjata lalu tentera menyerbu serentak.",
+   "words": [
+    {
+     "w": " Bersama",
+     "s": 118.84,
+     "e": 119.7
+    },
+    {
+     "w": " Sinan,",
+     "s": 119.7,
+     "e": 120.24
+    },
+    {
+     "w": " mereka",
+     "s": 120.36,
+     "e": 120.82
+    },
+    {
+     "w": " mengangkat",
+     "s": 120.82,
+     "e": 121.38
+    },
+    {
+     "w": " senjata",
+     "s": 121.38,
+     "e": 121.78
+    },
+    {
+     "w": " lalu",
+     "s": 121.78,
+     "e": 122.42
+    },
+    {
+     "w": " tentera",
+     "s": 122.42,
+     "e": 123.02
+    },
+    {
+     "w": " menyerbu",
+     "s": 123.02,
+     "e": 123.52
+    },
+    {
+     "w": " serentak.",
+     "s": 123.52,
+     "e": 124.08
+    }
+   ]
+  },
+  {
+   "start": 124.68,
+   "end": 127.12,
+   "text": " Sinan bin Anas memancung kepala Sayidina Husin.",
+   "words": [
+    {
+     "w": " Sinan",
+     "s": 124.53,
+     "e": 124.96
+    },
+    {
+     "w": " bin",
+     "s": 124.96,
+     "e": 125.1
+    },
+    {
+     "w": " Anas",
+     "s": 125.1,
+     "e": 125.5
+    },
+    {
+     "w": " memancung",
+     "s": 125.5,
+     "e": 125.96
+    },
+    {
+     "w": " kepala",
+     "s": 125.96,
+     "e": 126.34
+    },
+    {
+     "w": " Sayidina",
+     "s": 126.34,
+     "e": 126.74
+    },
+    {
+     "w": " Husin.",
+     "s": 126.74,
+     "e": 127.12
+    }
+   ]
+  },
+  {
+   "start": 127.62,
+   "end": 130.98,
+   "text": " Kepala yang sering diusap Nabi satu ketika dahulu,",
+   "words": [
+    {
+     "w": " Kepala",
+     "s": 127.62,
+     "e": 128.48
+    },
+    {
+     "w": " yang",
+     "s": 128.48,
+     "e": 128.72
+    },
+    {
+     "w": " sering",
+     "s": 128.72,
+     "e": 129.14
+    },
+    {
+     "w": " diusap",
+     "s": 129.14,
+     "e": 129.5
+    },
+    {
+     "w": " Nabi",
+     "s": 129.5,
+     "e": 129.78
+    },
+    {
+     "w": " satu",
+     "s": 129.78,
+     "e": 130.02
+    },
+    {
+     "w": " ketika",
+     "s": 130.02,
+     "e": 130.54
+    },
+    {
+     "w": " dahulu,",
+     "s": 130.54,
+     "e": 130.98
+    }
+   ]
+  },
+  {
+   "start": 131.7,
+   "end": 134.1,
+   "text": " wajahnya yang dulu sering dikucup oleh baginda,",
+   "words": [
+    {
+     "w": " wajahnya",
+     "s": 131.67,
+     "e": 132.1
+    },
+    {
+     "w": " yang",
+     "s": 132.1,
+     "e": 132.24
+    },
+    {
+     "w": " dulu",
+     "s": 132.24,
+     "e": 132.5
+    },
+    {
+     "w": " sering",
+     "s": 132.5,
+     "e": 132.98
+    },
+    {
+     "w": " dikucup",
+     "s": 132.98,
+     "e": 133.48
+    },
+    {
+     "w": " oleh",
+     "s": 133.48,
+     "e": 133.68
+    },
+    {
+     "w": " baginda,",
+     "s": 133.68,
+     "e": 134.1
+    }
+   ]
+  },
+  {
+   "start": 134.3,
+   "end": 136.62,
+   "text": " kini terputus daripada badan.",
+   "words": [
+    {
+     "w": " kini",
+     "s": 134.3,
+     "e": 135.0
+    },
+    {
+     "w": " terputus",
+     "s": 135.0,
+     "e": 135.74
+    },
+    {
+     "w": " daripada",
+     "s": 135.74,
+     "e": 136.14
+    },
+    {
+     "w": " badan.",
+     "s": 136.14,
+     "e": 136.62
+    }
+   ]
+  },
+  {
+   "start": 136.66,
+   "end": 138.98,
+   "text": " Gugur syahid di tanah Karbala.",
+   "words": [
+    {
+     "w": " Gugur",
+     "s": 136.66,
+     "e": 137.44
+    },
+    {
+     "w": " syahid",
+     "s": 137.44,
+     "e": 138.02
+    },
+    {
+     "w": " di",
+     "s": 138.02,
+     "e": 138.14
+    },
+    {
+     "w": " tanah",
+     "s": 138.14,
+     "e": 138.48
+    },
+    {
+     "w": " Karbala.",
+     "s": 138.48,
+     "e": 138.98
+    }
+   ]
+  },
+  {
+   "start": 139.8,
+   "end": 142.82,
+   "text": " Kisah lengkapnya ada dalam Al-Fusanatin,",
+   "words": [
+    {
+     "w": " Kisah",
+     "s": 139.60999999999999,
+     "e": 140.04
+    },
+    {
+     "w": " lengkapnya",
+     "s": 140.04,
+     "e": 140.62
+    },
+    {
+     "w": " ada",
+     "s": 140.62,
+     "e": 141.42
+    },
+    {
+     "w": " dalam",
+     "s": 141.42,
+     "e": 141.86
+    },
+    {
+     "w": " Al",
+     "s": 141.86,
+     "e": 142.14
+    },
+    {
+     "w": "-Fusanatin,",
+     "s": 142.14,
+     "e": 142.82
+    }
+   ]
+  },
+  {
+   "start": 142.82,
+   "end": 144.28,
+   "text": " karya Ibnu Rijad.",
+   "words": [
+    {
+     "w": " karya",
+     "s": 142.82,
+     "e": 143.5
+    },
+    {
+     "w": " Ibnu",
+     "s": 143.5,
+     "e": 143.9
+    },
+    {
+     "w": " Rijad.",
+     "s": 143.9,
+     "e": 144.28
+    }
+   ]
+  },
+  {
+   "start": 144.34,
+   "end": 146.3,
+   "text": " Dapatkan sekarang tekan bit kuning.",
+   "words": [
+    {
+     "w": " Dapatkan",
+     "s": 144.34,
+     "e": 144.96
+    },
+    {
+     "w": " sekarang",
+     "s": 144.96,
+     "e": 145.24
+    },
+    {
+     "w": " tekan",
+     "s": 145.24,
+     "e": 145.82
+    },
+    {
+     "w": " bit",
+     "s": 145.82,
+     "e": 145.92
+    },
+    {
+     "w": " kuning.",
+     "s": 145.92,
+     "e": 146.3
+    }
+   ]
+  },
+  {
+   "start": 146.4,
+   "end": 146.92,
+   "text": " Terima kasih kerana menonton!",
+   "words": [
+    {
+     "w": " Terima",
+     "s": 146.4,
+     "e": 146.92
+    },
+    {
+     "w": " kasih",
+     "s": 146.92,
+     "e": 146.92
+    },
+    {
+     "w": " kerana",
+     "s": 146.92,
+     "e": 146.92
+    },
+    {
+     "w": " menonton!",
+     "s": 146.92,
+     "e": 146.92
+    }
+   ]
+  }
+ ]
+}

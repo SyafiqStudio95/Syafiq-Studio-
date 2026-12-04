@@ -1,0 +1,47 @@
+# Alfu Sanatin Bab 3 · Tragedi Karbala (voice only, Recorder - 20261204-1016.wav).
+# Dropped: 0.00-0.16 Whisper "Terima kasih" on room tone, 99.28-99.46 breath ("Terima kasih" hallucination),
+# 100.34-102.16 false start "Sayidina Husin menyeru kepada..." (restarted at 102.50),
+# 111.44-113.00 false start "Tiada tentera berani" (restarted at 113.70 "Manakala, tiada tentera berani memulakan serangan").
+# Spelling fixed in captions: takhta, gabenor, mengintip, dikepung, Syamr, menghayun, beg kuning.
+c1 0.48 3.24 . |
+c1 4.20 7.12   | *YAZID* bin Muawiyah|khalifah *UMAYYAH* / di *DAMSYIK*
+c1 7.40 8.68 . | baru menaiki *TAKHTA*
+c1 9.18 16.00 . | manakala penduduk *KUFAH*|mahu *MERAMPAS* *KUASA*|mereka menghantar / *RATUSAN* *SURAT*|kepada Sayidina *HUSIN*
+c1 16.52 17.04 . | *"DATANGLAH!*
+c1 17.38 18.34 . | *PIMPINLAH* *KAMI!"*
+c1 18.76 20.54 . | Sayidina Husin / masih *RAGU*
+c1 20.90 22.60   | kerana ayahnya / Sayidina *ALI*
+c1 23.18 31.00 . | *DIBUNUH* di Kufah|dan abangnya Sayidina *HASAN* / *DIRACUN* di sana|maka beliau menghantar sepupunya|*MUSLIM* *BIN* *AQIL*|untuk *MENYIASAT*
+c1 31.44 36.04 . | di Kufah ketika itu|*NU'MAN* bin Basyir|*TIDAK* bertindak *TEGAS*
+c1 36.46 41.04 . | pembesar Umayyah / *MENGADU* kepada Yazid|penduduk Kufah sudah *BERANI*|*MENGANGKAT* *KEPALA*
+c1 41.26 44.66   | maka Yazid *MEMECATNYA*|dan melantik *UBAIDILLAH* bin Ziyad
+c1 45.02 47.72 . | *GABENOR* *BASRAH*|supaya Kufah kembali *AMAN*
+c1 48.18 50.98 . | Ubaidillah *MENGINTIP*|dan *MENANGKAP* penyokong Sayidina Husin
+c1 51.40 54.86 . | *RIBUAN* orang di Kufah|telah *BERJANJI* *SETIA*|kepada Muslim bin Aqil
+c1 55.12 56.80   | tetapi apabila Muslim / *DIBUNUH*
+c1 57.16 59.02 . | *TIADA* *SEORANG* *PUN*|berani membantu
+c1 59.36 62.64 . | para *SAHABAT* *NABI* menasihati|*"JANGAN* *PERGI!"*
+c1 62.98 65.66 . | namun rombongan keluarga Sayidina Husin|sudah *BERTOLAK*
+c1 67.38 68.82 . | mereka *DIKEPUNG* / di *KARBALA*
+c1 69.22 71.88 . | panglima *HURRU* bin Yazid|*MENGHALANG* rombongan itu
+c1 72.26 79.54 . | *UMAR* bin Saad bin Abi Waqqas|ketua *POLIS* Kufah|*MEMBENARKAN* Sayidina Husin|bertemu Yazid|dan Ubaidillah bin Ziyad / *BERSETUJU*
+c1 79.90 83.96   | tetapi pegawai khas gabenor|*SYAMR* bin Zihaushan
+c1 84.18 85.90 . | *MENGHASUT* supaya / beliau *DITANGKAP*
+c1 87.02 90.50   | tugas itu diserahkan / kepada *SYAMR*|dan Umar bin Saad
+c1 90.94 92.34 . | *DITUKAR* / ke cawangan lain
+c1 92.76 93.74   | kerana mereka tahu
+c1 94.06 98.62 . | anak Saad bin Abi Waqqas itu|*TIDAK* *AKAN* *BERANI*|menghayun *PEDANG*|ke tubuh *CUCU* *NABI*
+c1 102.50 107.40 . | Sayidina Husin menyeru nama|penduduk Kufah|yang pernah *MENULIS* *SURAT* kepadanya|*"MANA* *KAMU* *SEMUA?"*
+c1 107.92 109.02   | ada yang *BERSEMBUNYI*
+c1 109.34 110.92 . | ada yang berdiri / di pihak *MUSUH*
+c1 113.70 118.76 . | manakala tiada tentera|*BERANI* memulakan serangan|sehingga *SYAMR* bin Zihaushan|*MARAH*
+c1 119.26 124.16 . | bersama *SINNAN*|mereka *MENGANGKAT* *SENJATA*|lalu tentera|*MENYERBU* *SERENTAK*
+c1 124.64 127.30 . | Sinnan bin Anas|memancung kepala / Sayidina *HUSIN*
+c1 128.20 131.16 . | kepala yang sering / *DIUSAP* *NABI*|satu ketika dahulu
+c1 131.64 134.38 . | wajahnya yang dulu|sering *DIKUCUP* oleh baginda
+c1 134.78 136.70 . | kini *TERPUTUS* / daripada badan
+c1 137.08 139.20 . | gugur *SYAHID*|di tanah *KARBALA*
+c1 139.44 140.86   | kisah *LENGKAPNYA*
+c1 141.28 143.04 . | ada dalam / *ALFU* *SANATIN*
+c1 143.30 144.32 . | karya *IBNU* *RIJAL*
+c1 144.66 146.56 . | dapatkan *SEKARANG*|tekan *BEG* *KUNING*
