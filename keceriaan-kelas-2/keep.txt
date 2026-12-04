@@ -1,0 +1,18 @@
+# src start end [. = sentence end] | caption groups (*word* = emphasis)
+# 0.00-0.38 "Terima kasih kerana menonton" = Whisper hallucination on silence, dropped
+c1 0.76 2.38 . | Hari pertama|*persekolahan*.
+c1 2.70 4.92 . | Murid masuk kelas|dengan hati *berdebar*.
+c1 5.20 7.90 | Tapi bila nampak kelas|yang *ceria* dan|*berwarna-warni*,
+c1 8.30 9.82 . | *senyuman* mula terukir.
+c1 10.34 13.52 . | Dari pintu ada|*Selamat* *Datang*|dan *Peraturan* *Kelas*.
+c1 13.80 15.46 | Di dinding ada|*Jadual* *Waktu*,
+c1 15.76 18.26 . | *Jadual* *Tugasan*|dan *Carta* *Organisasi*.
+c1 18.96 20.62 | Ada juga|*Carta* *Hari* *Lahir*,
+c1 20.92 22.74 . | *Parking* *Lot*|dan *Carta* *Ganjaran*.
+c1 23.34 25.72 . | Pilih daripada|*43* *design*|yang cantik!
+c1 26.04 27.62 | Cikgu boleh guna|duit *sendiri*,
+c1 27.90 32.12 . | atau kutip yuran|*2-3* *ringgit*|supaya murid rasa lebih|*bertanggungjawab*.
+c1 32.56 33.58 | Klik *beg* *kuning*,
+c1 33.84 35.36 . | atau simpan dalam|*troli* dulu.
+c1 35.80 36.56 | Kelas *Ceria*,
+c1 36.78 38.78 . | Anak Murid *Teruja*,|Cikgu *Meroket*!
