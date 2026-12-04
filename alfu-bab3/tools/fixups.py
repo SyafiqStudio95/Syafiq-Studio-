@@ -1,4 +1,4 @@
-"""Hand fixes make_edl.py cannot express. Bab 3 needs none: every cut sits on a measured pause."""
+"""Hand fixes make_edl.py cannot express. This edit needs none: every cut sits on a measured pause."""
 import json
 E = json.load(open("edit.json"))
 E["tail"]["dur"] = 1.0

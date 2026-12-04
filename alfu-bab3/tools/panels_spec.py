@@ -1,4 +1,4 @@
-"""Panels for Alfu Sanatin Bab 3 · Tragedi Karbala (writes edit.json 'panels' and 'sfx'). Cues: (src, t) source anchors.
+"""Panels for Alfu Sanatin Bab 2 · Tragedi Karbala (writes edit.json 'panels' and 'sfx'). Cues: (src, t) source anchors.
 Sahabah / Ahlul Bait are never drawn: they are lights with a name tag (Husin, Ali, Hasan, Muslim bin Aqil, Nu'man bin Basyir).
 The killing is never shown: Husin's light dims out."""
 import json

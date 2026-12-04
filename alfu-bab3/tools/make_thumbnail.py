@@ -31,7 +31,7 @@ body {{ margin:0; width:1080px; height:1920px; overflow:hidden; font-family:Popp
 .wm {{ position:absolute; bottom:300px; width:100%; text-align:center; font:600 30px/1 Poppins; letter-spacing:.3em; color:#d9c9a0; }}
 </style></head><body>
 <div class="board"></div><div class="frame"></div>
-<div class="k"><span class="pill">Bab 3 · Alfu Sanatin</span></div>
+<div class="k"><span class="pill">Bab 2 · Alfu Sanatin</span></div>
 <div class="t">Tragedi<em>Karbala</em></div>
 <div class="q">Cucu Nabi dibunuh oleh <b>umat Islam sendiri?</b></div>
 {light}{tent}{crowd(190, 0.62)}{crowd(330, 0.55)}{ubaid}
