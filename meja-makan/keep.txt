@@ -1,0 +1,16 @@
+# VO = c18 (rakaman audio folder Video 1, Skrip 1 "Family Gathering"); cuts on chunk times
+c18 0.32 2.42   | *Cuti* *sekolah* dah mula…
+c18 2.64 4.96 . | Tapi family makan|atas *lantai* lagi ke?
+c18 5.68 9.08 . | Cuti sekolah ni masa paling *best*|nak berkumpul *satu* *family*.
+c18 9.42 12.18  | Dengan *LAVIN* *STOCK*|Set Meja Makan Rattan *6* *Seater*,
+c18 12.42 16.50 | semua boleh duduk sekali,|makan sekali, *bersembang* sekali.|Yang penting,
+c18 16.88 19.48   | kualiti dia memang *terjamin*!|Meja *kukuh*,
+c18 19.70 20.84   | kerusi *stabil*,
+c18 21.16 23.70 . | kemasan *kemas*|dan *tahan* kegunaan harian.
+c18 24.28 28.58 . | Design *rattan* minimalis moden,|buat rumah terus|nampak *mewah*.
+c18 28.96 32.16 . | Tukar awal meja makan *sekarang*.|Lepas ni dah nak *puasa*,
+c18 32.46 34.44   | tak perlu fikir|nak beli meja lagi,
+c18 34.72 37.72 . | terus boleh *berbuka* dengan selesa.|*Beli* *sekali*,
+c18 37.98 39.12 . | guna *bertahun-tahun*.
+c18 39.40 41.22 . | *Stok* *terhad* sempena cuti sekolah!
+c18 41.62 44.34 . | Klik *beg* *kuning*,|*Beli* *Sekarang* sebelum habis!

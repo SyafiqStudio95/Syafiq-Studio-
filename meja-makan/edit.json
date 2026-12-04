@@ -1,0 +1,905 @@
+{
+ "sources": {
+  "c1": "assets/video/c1.mp4",
+  "c2": "assets/video/c2.mp4",
+  "c3": "assets/video/c3.mp4",
+  "c4": "assets/video/c4.mp4",
+  "c5": "assets/video/c5.mp4",
+  "c6": "assets/video/c6.mp4",
+  "c7": "assets/video/c7.mp4",
+  "c8": "assets/video/c8.mp4",
+  "c9": "assets/video/c9.mp4",
+  "c10": "assets/video/c10.mp4",
+  "c11": "assets/video/c11.mp4",
+  "c12": "assets/video/c12.mp4",
+  "c13": "assets/video/c13.mp4",
+  "c14": "assets/video/c14.mp4",
+  "c15": "assets/video/c15.mp4",
+  "c16": "assets/video/c16.mp4",
+  "c18": "assets/video/c18.mp4"
+ },
+ "theme": {
+  "fonts": [
+   [
+    "Poppins",
+    "assets/fonts/Poppins-600.woff2",
+    600
+   ],
+   [
+    "Poppins",
+    "assets/fonts/Poppins-800.woff2",
+    800
+   ],
+   [
+    "Inter",
+    "assets/fonts/Inter-400.woff2",
+    400
+   ],
+   [
+    "Inter",
+    "assets/fonts/Inter-700.woff2",
+    700
+   ]
+  ],
+  "tokens": {
+   "--ink": "#0b1a12",
+   "--paper": "#ffffff",
+   "--gold": "#ffd23f",
+   "--gold-deep": "#ffb400",
+   "--gold-hi": "#ffe680",
+   "--btn-ink": "#1d1400",
+   "--ember": "#e0582c",
+   "--serif": "\"Poppins\", Arial, sans-serif",
+   "--sans": "\"Inter\", Arial, sans-serif",
+   "--em-style": "normal",
+   "--cap-right": "300px",
+   "--cta-size": "96px",
+   "--title-size": "96px",
+   "--slam-size": "130px",
+   "--hook-scrim": ".40",
+   "--panel": "440px"
+  }
+ },
+ "grade": {
+  "note": "Bilik putih, meja kayu walnut, kerusi rattan: LUT teal-amber hangatkan kayu & rattan, putih kekal bersih.",
+  "base": {
+   "intensity": 1,
+   "adjust": {
+    "contrast": 0.1,
+    "highlights": -0.14,
+    "shadows": 0.08,
+    "whites": 0.02,
+    "blacks": -0.03,
+    "temperature": 0.02,
+    "vibrance": 0.12,
+    "saturation": 0.03
+   },
+   "wheels": {
+    "highlights": {
+     "hue": 45,
+     "amount": 0.04,
+     "level": 0
+    }
+   },
+   "details": {
+    "vignette": 0.08,
+    "vignetteFeather": 0.75
+   }
+  },
+  "exposure": {
+   "c11": 0.1,
+   "c15": 0.05,
+   "c16": 0.05,
+   "c4": 0.03
+  },
+  "bakedLut": "grading/teal-amber.cube"
+ },
+ "hook": {
+  "overVoice": true,
+  "clips": [
+   {
+    "src": "c13",
+    "in": 0.3,
+    "out": 1.04
+   },
+   {
+    "src": "c15",
+    "in": 27.2,
+    "out": 27.94
+   },
+   {
+    "src": "c16",
+    "in": 0.4,
+    "out": 1.14
+   }
+  ],
+  "lines": [
+   {
+    "text": "CUTI SEKOLAH",
+    "style": "kicker",
+    "y": 560,
+    "in": 0.05,
+    "out": 2.2
+   },
+   {
+    "text": "dah mula…",
+    "style": "question",
+    "y": 640,
+    "in": 0.5,
+    "out": 2.2
+   },
+   {
+    "text": "JOM KUMPUL!",
+    "style": "slam",
+    "y": 760,
+    "in": 1.4,
+    "out": 2.2
+   }
+  ]
+ },
+ "edl": [
+  {
+   "src": "c18",
+   "in": 0.27,
+   "out": 2.5,
+   "a": 0.32,
+   "b": 2.42,
+   "z": 1.0,
+   "note": "Cuti sekolah dah mula…",
+   "cap": "*Cuti* *sekolah* dah mula…"
+  },
+  {
+   "src": "c18",
+   "in": 2.59,
+   "out": 5.12,
+   "a": 2.64,
+   "b": 4.96,
+   "z": 1.08,
+   "note": "Tapi family makan atas lantai lagi ke?",
+   "cap": "Tapi family makan|atas *lantai* lagi ke?"
+  },
+  {
+   "src": "c18",
+   "in": 5.63,
+   "out": 9.24,
+   "a": 5.68,
+   "b": 9.08,
+   "z": 1.0,
+   "note": "Cuti sekolah ni masa paling best nak berkumpul satu family.",
+   "cap": "Cuti sekolah ni masa paling *best*|nak berkumpul *satu* *family*."
+  },
+  {
+   "src": "c18",
+   "in": 9.37,
+   "out": 12.26,
+   "a": 9.42,
+   "b": 12.18,
+   "z": 1.14,
+   "note": "Dengan LAVIN STOCK Set Meja Makan Rattan 6 Seater,",
+   "cap": "Dengan *LAVIN* *STOCK*|Set Meja Makan Rattan *6* *Seater*,"
+  },
+  {
+   "src": "c18",
+   "in": 12.37,
+   "out": 16.58,
+   "a": 12.42,
+   "b": 16.5,
+   "z": 1.0,
+   "note": "semua boleh duduk sekali, makan sekali, bersembang sekali. Yang penting,",
+   "cap": "semua boleh duduk sekali,|makan sekali, *bersembang* sekali.|Yang penting,"
+  },
+  {
+   "src": "c18",
+   "in": 16.83,
+   "out": 19.56,
+   "a": 16.88,
+   "b": 19.48,
+   "z": 1.08,
+   "note": "kualiti dia memang terjamin! Meja kukuh,",
+   "cap": "kualiti dia memang *terjamin*!|Meja *kukuh*,"
+  },
+  {
+   "src": "c18",
+   "in": 19.65,
+   "out": 20.92,
+   "a": 19.7,
+   "b": 20.84,
+   "z": 1.0,
+   "note": "kerusi stabil,",
+   "cap": "kerusi *stabil*,"
+  },
+  {
+   "src": "c18",
+   "in": 21.11,
+   "out": 23.86,
+   "a": 21.16,
+   "b": 23.7,
+   "z": 1.14,
+   "note": "kemasan kemas dan tahan kegunaan harian.",
+   "cap": "kemasan *kemas*|dan *tahan* kegunaan harian."
+  },
+  {
+   "src": "c18",
+   "in": 24.23,
+   "out": 28.74,
+   "a": 24.28,
+   "b": 28.58,
+   "z": 1.0,
+   "note": "Design rattan minimalis moden, buat rumah terus nampak mewah.",
+   "cap": "Design *rattan* minimalis moden,|buat rumah terus|nampak *mewah*."
+  },
+  {
+   "src": "c18",
+   "in": 28.91,
+   "out": 32.32,
+   "a": 28.96,
+   "b": 32.16,
+   "z": 1.08,
+   "note": "Tukar awal meja makan sekarang. Lepas ni dah nak puasa,",
+   "cap": "Tukar awal meja makan *sekarang*.|Lepas ni dah nak *puasa*,"
+  },
+  {
+   "src": "c18",
+   "in": 32.41,
+   "out": 34.52,
+   "a": 32.46,
+   "b": 34.44,
+   "z": 1.0,
+   "note": "tak perlu fikir nak beli meja lagi,",
+   "cap": "tak perlu fikir|nak beli meja lagi,"
+  },
+  {
+   "src": "c18",
+   "in": 34.67,
+   "out": 37.88,
+   "a": 34.72,
+   "b": 37.72,
+   "z": 1.14,
+   "note": "terus boleh berbuka dengan selesa. Beli sekali,",
+   "cap": "terus boleh *berbuka* dengan selesa.|*Beli* *sekali*,"
+  },
+  {
+   "src": "c18",
+   "in": 37.93,
+   "out": 39.28,
+   "a": 37.98,
+   "b": 39.12,
+   "z": 1.0,
+   "note": "guna bertahun-tahun.",
+   "cap": "guna *bertahun-tahun*."
+  },
+  {
+   "src": "c18",
+   "in": 39.35,
+   "out": 41.38,
+   "a": 39.4,
+   "b": 41.22,
+   "z": 1.08,
+   "note": "Stok terhad sempena cuti sekolah!",
+   "cap": "*Stok* *terhad* sempena cuti sekolah!"
+  },
+  {
+   "src": "c18",
+   "in": 41.57,
+   "out": 44.5,
+   "a": 41.62,
+   "b": 44.34,
+   "z": 1.0,
+   "note": "Klik beg kuning, Beli Sekarang sebelum habis!",
+   "cap": "Klik *beg* *kuning*,|*Beli* *Sekarang* sebelum habis!"
+  }
+ ],
+ "overlays": [
+  {
+   "mode": "full",
+   "src": "c1",
+   "in": 1.0,
+   "dur": 2.53,
+   "at": [
+    "c18",
+    2.59
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c13",
+   "in": 14.3,
+   "dur": 1.87,
+   "at": [
+    "c18",
+    5.63
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c16",
+   "in": 5.5,
+   "dur": 1.73,
+   "at": [
+    "c18",
+    7.5
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c15",
+   "in": 27.0,
+   "dur": 2.9,
+   "at": [
+    "c18",
+    9.37
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c16",
+   "in": 0.0,
+   "dur": 1.83,
+   "at": [
+    "c18",
+    12.37
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c16",
+   "in": 6.0,
+   "dur": 1.27,
+   "at": [
+    "c18",
+    14.2
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c7",
+   "in": 4.0,
+   "dur": 1.1,
+   "at": [
+    "c18",
+    15.48
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c8",
+   "in": 0.5,
+   "dur": 1.47,
+   "at": [
+    "c18",
+    16.83
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c11",
+   "in": 2.0,
+   "dur": 1.27,
+   "at": [
+    "c18",
+    18.3
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c15",
+   "in": 9.0,
+   "dur": 1.27,
+   "at": [
+    "c18",
+    19.65
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c15",
+   "in": 15.0,
+   "dur": 1.4,
+   "at": [
+    "c18",
+    21.11
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c15",
+   "in": 6.0,
+   "dur": 1.37,
+   "at": [
+    "c18",
+    22.5
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c15",
+   "in": 20.0,
+   "dur": 1.77,
+   "at": [
+    "c18",
+    24.23
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c16",
+   "in": 9.0,
+   "dur": 1.5,
+   "at": [
+    "c18",
+    26.0
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c15",
+   "in": 18.0,
+   "dur": 1.23,
+   "at": [
+    "c18",
+    27.5
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c16",
+   "in": 1.5,
+   "dur": 1.6,
+   "at": [
+    "c18",
+    28.91
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c15",
+   "in": 0.0,
+   "dur": 1.83,
+   "at": [
+    "c18",
+    30.5
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c15",
+   "in": 3.0,
+   "dur": 2.13,
+   "at": [
+    "c18",
+    32.41
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c13",
+   "in": 2.2,
+   "dur": 1.93,
+   "at": [
+    "c18",
+    34.67
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c16",
+   "in": 3.5,
+   "dur": 1.27,
+   "at": [
+    "c18",
+    36.6
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c15",
+   "in": 12.0,
+   "dur": 1.33,
+   "at": [
+    "c18",
+    37.93
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c16",
+   "in": 0.0,
+   "dur": 4.97,
+   "at": [
+    "c18",
+    39.35
+   ]
+  }
+ ],
+ "tail": {
+  "src": "c16",
+  "in": 5.0,
+  "dur": 2.4
+ },
+ "cards": [
+  {
+   "id": "p-lantai",
+   "kind": "photo",
+   "in": [
+    "c18",
+    2.64
+   ],
+   "out": [
+    "c18",
+    5.0
+   ],
+   "image": "assets/images/lantai.jpg",
+   "pos": "50% 70%",
+   "tag": "Makan atas lantai lagi?"
+  },
+  {
+   "id": "p-family",
+   "kind": "photo",
+   "in": [
+    "c18",
+    5.7
+   ],
+   "out": [
+    "c18",
+    9.2
+   ],
+   "image": "assets/images/family.jpg",
+   "pos": "50% 40%",
+   "tag": "Berkumpul satu family"
+  },
+  {
+   "id": "title-main",
+   "kind": "title",
+   "in": [
+    "c18",
+    9.42
+   ],
+   "out": [
+    "c18",
+    12.24
+   ],
+   "kicker": "Kenalkan",
+   "title": "LAVIN STOCK",
+   "sub": "Set Meja Makan Rattan 6 Seater",
+   "y": 330
+  },
+  {
+   "id": "f-seater",
+   "kind": "feature",
+   "in": [
+    "c18",
+    12.42
+   ],
+   "out": [
+    "c18",
+    15.45
+   ],
+   "image": "assets/images/set.jpg",
+   "pos": "50% 60%",
+   "stat": "6 Seater",
+   "label": "duduk · makan · sembang"
+  },
+  {
+   "id": "t-kualiti",
+   "kind": "title",
+   "in": [
+    "c18",
+    15.48
+   ],
+   "out": [
+    "c18",
+    20.9
+   ],
+   "kicker": "Yang penting",
+   "title": "Kualiti",
+   "sub": "terjamin · kukuh · stabil",
+   "y": 330
+  },
+  {
+   "id": "f-rattan",
+   "kind": "feature",
+   "in": [
+    "c18",
+    24.28
+   ],
+   "out": [
+    "c18",
+    28.7
+   ],
+   "image": "assets/images/kerusi.jpg",
+   "pos": "30% 50%",
+   "stat": "Rattan",
+   "label": "minimalis moden · mewah"
+  },
+  {
+   "id": "p-puasa",
+   "kind": "photo",
+   "in": [
+    "c18",
+    30.35
+   ],
+   "out": [
+    "c18",
+    32.38
+   ],
+   "image": "assets/images/puasa.jpg",
+   "pos": "50% 50%",
+   "tag": "Dah nak puasa!"
+  },
+  {
+   "id": "p-berbuka",
+   "kind": "photo",
+   "in": [
+    "c18",
+    34.72
+   ],
+   "out": [
+    "c18",
+    36.55
+   ],
+   "image": "assets/images/berbuka.jpg",
+   "pos": "50% 50%",
+   "tag": "Berbuka dengan selesa"
+  },
+  {
+   "id": "t-tahun",
+   "kind": "title",
+   "in": [
+    "c18",
+    36.6
+   ],
+   "out": [
+    "c18",
+    39.28
+   ],
+   "kicker": "Beli sekali",
+   "title": "Tahan Lama",
+   "sub": "guna bertahun-tahun",
+   "y": 330
+  },
+  {
+   "id": "cta",
+   "kind": "cta",
+   "in": [
+    "c18",
+    39.4
+   ],
+   "buttonAt": [
+    "c18",
+    41.62
+   ],
+   "pulseAt": [
+    "c18",
+    42.8
+   ],
+   "kicker": "Stok terhad",
+   "title": "LAVIN STOCK",
+   "by": "Meja Makan Rattan 6 Seater",
+   "button": "Tekan beg kuning"
+  }
+ ],
+ "sfx": [
+  {
+   "file": "whoosh.mp3",
+   "at": 0.0,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": 1.4,
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c18",
+    2.64
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c18",
+    5.7
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": [
+    "c18",
+    9.42
+   ],
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.3
+  },
+  {
+   "file": "sparkle.mp3",
+   "at": [
+    "c18",
+    9.6
+   ],
+   "dur": 1.8,
+   "vol": 0.25
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c18",
+    12.42
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c18",
+    15.48
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c18",
+    16.83
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c18",
+    18.3
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c18",
+    19.65
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c18",
+    21.11
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c18",
+    24.23
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c18",
+    24.28
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c18",
+    28.91
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c18",
+    30.5
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c18",
+    32.41
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c18",
+    34.72
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c18",
+    36.6
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c18",
+    37.93
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c18",
+    39.35
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c18",
+    41.62
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.35
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": [
+    "c18",
+    42.8
+   ],
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.35
+  }
+ ]
+}
