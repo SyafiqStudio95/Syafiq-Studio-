@@ -19,69 +19,37 @@
       #root { position: relative; width: 100%; height: 100%; overflow: hidden; font-family: var(--sans); }
       .scene { position: absolute; inset: 0; overflow: hidden; }
 
-      /* ---------- A: CCTV ---------- */
-      #roomWrap { position: absolute; inset: 0; filter: grayscale(1) contrast(1.18) brightness(.82); transform-origin: 540px 760px; }
-      #persp { position: absolute; inset: 0; perspective: 1500px; perspective-origin: 540px 200px; }
-      .floor { position: absolute; left: -900px; top: -200px; width: 2880px; height: 3000px; transform-origin: 50% 0%; transform: rotateX(44deg);
-               background-color: #8d8a82;
-               background-image: repeating-linear-gradient(0deg, rgba(0,0,0,.28) 0 4px, transparent 4px 180px),
-                                 repeating-linear-gradient(90deg, rgba(0,0,0,.28) 0 4px, transparent 4px 180px); }
-      .wall { position: absolute; left: 0; top: 0; width: 1080px; height: 330px; background: linear-gradient(180deg, #c9c6bd, #a9a69d); border-bottom: 10px solid #6f6c64; }
-      .door { position: absolute; right: 90px; top: 40px; width: 210px; height: 300px; background: #5b544a; border: 10px solid #3b362f; }
-      .door::after { content: ""; position: absolute; left: 22px; top: 140px; width: 22px; height: 22px; border-radius: 50%; background: #ddd; }
-      .board { position: absolute; left: 90px; top: 60px; width: 380px; height: 200px; background: #e8e6df; border: 10px solid #77736a; }
-      .board i { position: absolute; left: 30px; height: 12px; background: #9a978e; border-radius: 6px; }
-      .desk { position: absolute; left: 150px; top: 560px; width: 780px; height: 620px; transform-origin: 50% 0%; transform: rotateX(38deg);
-              background: linear-gradient(90deg, #6d533a, #8a6a49 30%, #7a5d40 60%, #8c6c4b);
-              border-radius: 10px; box-shadow: 0 30px 0 #3c2d1f, 0 60px 60px rgba(0,0,0,.5); }
-      .desk::before { content: ""; position: absolute; inset: 0; border-radius: 10px;
-              background: repeating-linear-gradient(90deg, rgba(0,0,0,.06) 0 3px, transparent 3px 26px); }
-      .doc { position: absolute; left: 230px; top: 70px; width: 330px; height: 467px; transform: rotate(-5deg); background: #fff;
-             box-shadow: 6px 10px 18px rgba(0,0,0,.45); overflow: hidden; }
-      #docImg { width: 100%; height: 100%; display: block; filter: blur(10px); }
-      .stamp { position: absolute; left: 40px; top: 170px; transform: rotate(-18deg); }
-      .mug { position: absolute; right: 70px; top: 90px; width: 100px; height: 100px; border-radius: 50%; background: radial-gradient(circle, #3a2414 0 55%, #eee 56% 100%); box-shadow: 4px 8px 10px rgba(0,0,0,.4); }
-      .books { position: absolute; left: 40px; top: 120px; width: 150px; height: 210px; background: #2e5a3e; border-radius: 6px; box-shadow: 8px 8px 0 #1d3a28, 4px 10px 16px rgba(0,0,0,.4); }
-      .pen { position: absolute; left: 600px; top: 380px; width: 150px; height: 14px; background: #123; border-radius: 7px; transform: rotate(32deg); }
-      #intruder { position: absolute; left: 0; top: 820px; width: 1080px; height: 1100px; }
-      #arms { transform-box: view-box; }
-      #noise { position: absolute; inset: -40px; background: url("assets/images/noise.png"); background-size: 1080px 1920px; opacity: .16; mix-blend-mode: overlay; }
-      #scan { position: absolute; inset: 0; background: repeating-linear-gradient(0deg, rgba(0,0,0,.22) 0 2px, transparent 2px 6px); }
-      #tint { position: absolute; inset: 0; background: rgba(60,120,80,.16); mix-blend-mode: multiply; }
-      #vig { position: absolute; inset: 0; background: radial-gradient(ellipse 75% 60% at 50% 48%, transparent 55%, rgba(0,0,0,.75) 100%); }
+      /* ---------- A: CCTV (AI footage) ---------- */
+      #camv { position: absolute; inset: 0; transform-origin: 540px 520px; }
+      #camv video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+      #hud { position: absolute; left: 0; right: 0; top: 0; height: 260px; background: linear-gradient(180deg, #000 0 150px, rgba(0,0,0,0) 260px); }
+      #noise { position: absolute; inset: -40px; background: url("assets/images/noise.png"); background-size: 1080px 1920px; opacity: .10; mix-blend-mode: overlay; }
+      #scan { position: absolute; inset: 0; background: repeating-linear-gradient(0deg, rgba(0,0,0,.13) 0 2px, transparent 2px 6px); }
+      #vig { position: absolute; inset: 0; background: radial-gradient(ellipse 80% 65% at 50% 45%, transparent 60%, rgba(0,0,0,.55) 100%); }
       .ui { position: absolute; font: 700 38px/1 var(--ui); color: #f2f2f2; text-shadow: 0 2px 4px #000; letter-spacing: .04em; font-variant-numeric: tabular-nums; }
-      #rec { left: 70px; top: 150px; display: flex; align-items: center; gap: 14px; }
+      #rec { left: 60px; top: 70px; display: flex; align-items: center; gap: 14px; }
       #recDot { width: 30px; height: 30px; border-radius: 50%; background: #ff2b2b; box-shadow: 0 0 16px #ff2b2b; }
-      #cam { right: 70px; top: 150px; }
-      #clock { left: 70px; bottom: 140px; font-size: 36px; }
-      #camtag { right: 70px; bottom: 140px; font-size: 32px; opacity: .85; }
-      .corner { position: absolute; width: 90px; height: 90px; border: 6px solid rgba(255,255,255,.75); }
-      #alert { position: absolute; inset: 0; border: 22px solid var(--red); background: rgba(227,38,47,.18); opacity: 0; }
-      #alertBar { position: absolute; left: 0; right: 0; top: 230px; text-align: center; opacity: 0; }
-      #alertBar span { display: inline-block; background: var(--red); color: #fff; font: 800 46px/1 var(--sans); padding: 16px 34px; letter-spacing: .08em; }
+      #cam { right: 60px; top: 70px; }
+      #clock { left: 60px; bottom: 120px; font-size: 34px; }
+      #alert { position: absolute; inset: 0; border: 22px solid var(--red); background: rgba(227,38,47,.12); opacity: 0; }
+      #alertBar { position: absolute; left: 100px; right: 180px; top: 180px; text-align: center; opacity: 0; }
+      #alertBar span { display: inline-block; background: var(--red); color: #fff; font: 800 44px/1 var(--sans); padding: 16px 30px; letter-spacing: .06em; }
       #flash { position: absolute; inset: 0; background: #fff; opacity: 0; }
-
-      /* hook */
-      #hookScrim { position: absolute; left: 0; right: 0; top: 0; height: 900px; background: linear-gradient(180deg, rgba(0,0,0,.85), rgba(0,0,0,.6) 65%, transparent); }
-      #hookText { position: absolute; left: 100px; right: 180px; top: 300px; text-align: center; }
+      #hookScrim { position: absolute; left: 0; right: 0; top: 820px; height: 700px; opacity: 0; background: linear-gradient(180deg, transparent, rgba(0,0,0,.78) 30%, rgba(0,0,0,.78) 75%, transparent); }
+      #hookText { position: absolute; left: 100px; right: 180px; top: 930px; text-align: center; }
       #hookKick { display: inline-block; background: var(--red); color: #fff; font: 800 38px/1 var(--sans); padding: 14px 26px; border-radius: 10px; letter-spacing: .06em; }
-      .hl { font: 800 96px/1.02 var(--sans); color: #fff; text-shadow: 0 8px 30px rgba(0,0,0,.8); margin-top: 24px; }
+      .hl { font: 800 92px/1.02 var(--sans); color: #fff; text-shadow: 0 8px 30px rgba(0,0,0,.8); margin-top: 20px; }
       .hl em { font-style: normal; color: var(--gold); }
-
-      /* captions */
-      .cap { position: absolute; left: 110px; right: 180px; top: 1080px; text-align: center; opacity: 0; }
-      .cap span { display: inline-block; background: #fff; color: #111; font: 800 52px/1.22 var(--sans); padding: 16px 30px; border-radius: 18px; box-shadow: 0 12px 30px rgba(0,0,0,.45); }
-
-      #kantoi { position: absolute; left: 90px; right: 170px; top: 560px; text-align: center; opacity: 0; }
+      .cap { position: absolute; left: 100px; right: 180px; top: 1100px; text-align: center; opacity: 0; }
+      .cap span { display: inline-block; background: #fff; color: #111; font: 800 54px/1.22 var(--sans); padding: 16px 30px; border-radius: 18px; box-shadow: 0 12px 30px rgba(0,0,0,.45); }
+      #kantoi { position: absolute; left: 90px; right: 170px; top: 960px; text-align: center; opacity: 0; }
       #kantoiWord { display: inline-block; font: 800 170px/1 var(--sans); color: var(--red); -webkit-text-stroke: 10px #fff; paint-order: stroke fill; text-shadow: 0 18px 50px rgba(0,0,0,.8); transform: rotate(-6deg); }
-      #kantoiSub { display: inline-block; margin-top: 30px; background: var(--gold); color: #111; font: 800 54px/1 var(--sans); padding: 18px 30px; border-radius: 14px; }
-      #bang { position: absolute; left: 640px; top: 1060px; font: 800 170px/1 var(--sans); color: var(--red); -webkit-text-stroke: 8px #fff; paint-order: stroke fill; opacity: 0; transform-origin: 50% 100%; }
+      #kantoiSub { display: inline-block; margin-top: 26px; background: var(--gold); color: #111; font: 800 56px/1 var(--sans); padding: 18px 30px; border-radius: 14px; }
       #zoomUi { position: absolute; left: 100px; right: 180px; top: 300px; text-align: center; opacity: 0; }
       #zoomUi .z1 { display: inline-block; font: 700 44px/1 var(--ui); color: #7dff8a; background: rgba(0,0,0,.7); padding: 14px 24px; border: 3px solid #7dff8a; letter-spacing: .08em; }
       #zbar { margin: 22px auto 0; width: 600px; height: 22px; border: 3px solid #7dff8a; background: rgba(0,0,0,.6); }
       #zfill { width: 100%; height: 100%; background: #7dff8a; transform-origin: 0 50%; transform: scaleX(0); }
       #sweepLine { position: absolute; left: 0; right: 0; top: 0; height: 8px; background: #7dff8a; box-shadow: 0 0 30px #7dff8a; opacity: 0; }
-
       /* ---------- B/C/D: poster ---------- */
       .bgPoster { position: absolute; inset: 0; transform: scale(1.15); background: url("assets/images/poster.jpg") center/cover; filter: blur(34px) brightness(.55) saturate(1.2); }
       #posterCard { position: absolute; left: 180px; top: 610px; width: 720px; height: 1019px; border-radius: 20px; overflow: hidden;
@@ -125,84 +93,37 @@
     </style>
   </head>
   <body>
-    <div id="root" data-composition-id="main" data-start="0" data-duration="33" data-fps="30" data-width="1080" data-height="1920">
+    <div id="root" data-composition-id="main" data-start="0" data-duration="29.6" data-fps="30" data-width="1080" data-height="1920">
 
-      <!-- ================= A: CCTV kantoi (0 - 12.4) ================= -->
-      <div id="sA" class="scene clip" data-start="0" data-duration="13.4" data-track-index="0">
-        <div id="roomWrap">
-          <div id="persp">
-            <div class="floor"></div>
-          </div>
-          <div class="wall"><div class="board"><i style="top:40px;width:300px"></i><i style="top:80px;width:240px"></i><i style="top:120px;width:280px"></i></div><div class="door"></div></div>
-          <div id="persp2" style="position:absolute;inset:0;perspective:1500px;perspective-origin:540px 200px;">
-            <div class="desk">
-              <div class="books"></div>
-              <div id="doc" class="doc"><img id="docImg" src="assets/images/poster.jpg" alt="" /><img class="stamp" src="assets/images/sulit.png" alt="" style="width:250px;height:100px" /></div>
-              <div class="mug"></div>
-              <div class="pen"></div>
-            </div>
-          </div>
-          <svg id="intruder" viewBox="0 0 1080 1100">
-            <g id="person">
-              <g id="arms">
-                <path d="M330 760 C 340 600, 420 470, 470 360" stroke="#151515" stroke-width="74" fill="none" stroke-linecap="round" />
-                <path d="M750 760 C 740 600, 660 470, 610 360" stroke="#151515" stroke-width="74" fill="none" stroke-linecap="round" />
-                <g id="phone">
-                  <rect x="430" y="110" width="220" height="400" rx="30" fill="#0b0b0b" />
-                  <clipPath id="scr"><rect x="444" y="124" width="192" height="372" rx="20" /></clipPath>
-                  <g clip-path="url(#scr)">
-                    <rect x="444" y="124" width="192" height="372" fill="#333" />
-                    <image href="assets/images/poster.jpg" x="452" y="170" width="176" height="249" preserveAspectRatio="xMidYMid slice" style="filter: blur(7px)" />
-                    <circle cx="540" cy="465" r="20" fill="none" stroke="#fff" stroke-width="5" />
-                    <path d="M460 140 h28 M460 140 v28 M620 140 h-28 M620 140 v28 M460 450 v-28 M620 450 v-28" stroke="#ffd400" stroke-width="5" fill="none" />
-                  </g>
-                </g>
-                <ellipse cx="455" cy="380" rx="44" ry="40" fill="#1c1c1c" />
-                <ellipse cx="625" cy="380" rx="44" ry="40" fill="#1c1c1c" />
-              </g>
-              <path d="M140 1100 C 150 820, 330 690, 540 690 C 750 690, 930 820, 940 1100 Z" fill="#121212" />
-              <rect x="490" y="600" width="100" height="110" fill="#161616" />
-              <circle cx="540" cy="560" r="118" fill="#1b1b1b" />
-              <path d="M422 535 L 430 450 Q 540 420 650 450 L 658 535 Q 540 505 422 535 Z" fill="#050505" />
-            </g>
-          </svg>
-        </div>
+      <!-- ================= A: AI footage kantoi (0 - 10) ================= -->
+      <div id="camv"><video id="kv" class="clip" src="assets/video/kantoi.mp4" data-start="0" data-duration="10" data-media-start="0" data-track-index="0" data-has-audio="true"></video></div>
+      <div id="sA" class="scene clip" data-start="0" data-duration="10" data-track-index="10">
         <div id="noise"></div>
         <div id="scan"></div>
-        <div id="tint"></div>
         <div id="vig"></div>
-        <div class="corner" style="left:50px;top:110px;border-right:0;border-bottom:0"></div>
-        <div class="corner" style="right:50px;top:110px;border-left:0;border-bottom:0"></div>
-        <div class="corner" style="left:50px;bottom:100px;border-right:0;border-top:0"></div>
-        <div class="corner" style="right:50px;bottom:100px;border-left:0;border-top:0"></div>
+        <div id="hud"></div>
         <div id="rec" class="ui"><div id="recDot"></div>REC</div>
-        <div id="cam" class="ui">CAM-03 &middot; PEJABAT</div>
+        <div id="cam" class="ui">CAM-03 &middot; PEJABAT MUST</div>
         <div id="clock" class="ui">05-12-2026 &nbsp;<span id="hh">23:59:</span><span id="ss">20</span></div>
-        <div id="camtag" class="ui">MUST CCTV</div>
         <div id="alert"></div>
         <div id="alertBar"><span>&#9888; GERAKAN DIKESAN</span></div>
         <div id="flash"></div>
-
         <div id="hookScrim"></div>
         <div id="hookText">
           <div id="hookKick">&#128680; RAKAMAN CCTV MADRASAH</div>
-          <div id="hl1" class="hl">KANTOI CURI</div>
-          <div id="hl2" class="hl">SOALAN <em>TEMUDUGA HAFIZ?!</em></div>
+          <div id="hl1" class="hl">KANTOI CURI SOALAN</div>
+          <div id="hl2" class="hl"><em>TEMUDUGA HAFIZ?!</em></div>
         </div>
-
-        <div id="cap1" class="cap"><span>11:59 malam&hellip; ada orang menyelinap masuk &#128064;</span></div>
-        <div id="cap2" class="cap"><span>Terus snap kertas &ldquo;SULIT&rdquo; atas meja &#128248;</span></div>
-        <div id="cap3" class="cap"><span>Tiba-tiba&hellip;</span></div>
-        <div id="bang">!!</div>
-        <div id="kantoi"><div id="kantoiWord">KANTOI!!</div><br /><div id="kantoiSub">DIA PERASAN CCTV &#128563;</div></div>
-        <div id="cap4" class="cap"><span>Cabut lari&hellip; kertas tertinggal &#128514;</span></div>
-        <div id="cap5" class="cap"><span>Apa sebenarnya kertas tu? &#129300;</span></div>
+        <div id="cap1" class="cap"><span>Snap kertas atas meja &#128248;</span></div>
+        <div id="cap2" class="cap"><span>&ldquo;Alamak!&rdquo; &#128563;</span></div>
+        <div id="kantoi"><div id="kantoiWord">KANTOI!!</div><br /><div id="kantoiSub">&ldquo;Ada CCTV!&rdquo; &#128561;</div></div>
+        <div id="cap4" class="cap"><span>Cabut lari! &#128514;</span></div>
+        <div id="cap5" class="cap"><span>Kertas apa tu? &#129300;</span></div>
         <div id="zoomUi"><div class="z1">ZOOM x4 &middot; MENGANALISIS&hellip;</div><div id="zbar"><div id="zfill"></div></div></div>
         <div id="sweepLine"></div>
       </div>
-
       <!-- ================= C: reveal (12.4 - 15.6) ================= -->
-      <div id="sC" class="scene clip" data-start="13.4" data-duration="3.2" data-track-index="0">
+      <div id="sC" class="scene clip" data-start="10" data-duration="3.2" data-track-index="0">
         <div class="bgPoster"></div>
         <div id="posterCard"><img src="assets/images/poster.jpg" alt="Poster Kem Cuti Sekolah" /></div>
         <div id="revealText">
@@ -212,7 +133,7 @@
       </div>
 
       <!-- ================= D: details (15.6 - 22.2) ================= -->
-      <div id="sD" class="scene clip" data-start="16.6" data-duration="10.4" data-track-index="0">
+      <div id="sD" class="scene clip" data-start="13.2" data-duration="10.4" data-track-index="0">
         <div class="bgPoster"></div>
         <div id="h1" class="dHead"><div class="dKick">SISTEM HAFAZAN TURKI</div><div class="dBig"><em>Hafiz To Be</em> 2026</div></div>
         <div id="c1" class="dCard" style="left:150px;right:150px;top:720px"><img src="assets/images/title.jpg" alt="" /></div>
@@ -225,7 +146,7 @@
       </div>
 
       <!-- ================= E: CTA (22.2 - 28) ================= -->
-      <div id="sE" class="scene clip" data-start="27" data-duration="6" data-track-index="0">
+      <div id="sE" class="scene clip" data-start="23.6" data-duration="6" data-track-index="0">
         <div class="pattern"></div>
         <div id="brand"><img src="assets/images/logo.jpg" alt="MUST" /><div>Madrasah Uthmaniyah<br />Smart Tahfiz (MUST)<small>Bersama Membina Generasi Qur'ani</small></div></div>
         <div id="daftar">DAFTAR SEGERA!</div>
@@ -241,101 +162,87 @@
         <div id="web">must4u.com.my</div>
       </div>
 
-      <div id="whiteout" class="clip" data-start="0" data-duration="33" data-track-index="5"></div>
+      <div id="whiteout" class="clip" data-start="0" data-duration="29.6" data-track-index="5"></div>
 
       <!-- ================= sound ================= -->
-      <audio id="a_hum" class="clip" src="assets/sfx/hum.mp3" data-start="0" data-duration="12.5" data-volume="0.55" data-track-index="2"></audio>
-      <audio id="a_imp0" class="clip" src="assets/sfx/impact-bass-1.mp3" data-start="0" data-duration="2.1" data-volume="0.45" data-track-index="3"></audio>
-      <audio id="a_gl0" class="clip" src="assets/sfx/glitch.mp3" data-start="0" data-duration="0.48" data-volume="0.35" data-track-index="4"></audio>
-      <audio id="a_hb" class="clip" src="assets/sfx/heartbeat.mp3" data-start="0.6" data-duration="3.6" data-volume="0.8" data-track-index="5"></audio>
-      <audio id="a_wh1" class="clip" src="assets/sfx/whoosh.mp3" data-start="3.6" data-duration="0.57" data-volume="0.2" data-track-index="3"></audio>
-      <audio id="a_hb2" class="clip" src="assets/sfx/heartbeat.mp3" data-start="4.3" data-duration="3.6" data-volume="0.9" data-track-index="6"></audio>
-      <audio id="a_sh1" class="clip" src="assets/sfx/shutter.mp3" data-start="6.2" data-duration="0.18" data-volume="0.9" data-track-index="4"></audio>
-      <audio id="a_sh2" class="clip" src="assets/sfx/shutter.mp3" data-start="6.8" data-duration="0.18" data-volume="0.9" data-track-index="4"></audio>
-      <audio id="a_al" class="clip" src="assets/sfx/alarm.mp3" data-start="8.4" data-duration="1.44" data-volume="0.4" data-track-index="4"></audio>
-      <audio id="a_imp1" class="clip" src="assets/sfx/impact-bass-2.mp3" data-start="8.36" data-duration="2.59" data-volume="0.55" data-track-index="3"></audio>
-      <audio id="a_pop1" class="clip" src="assets/sfx/pop.mp3" data-start="8.4" data-duration="0.72" data-volume="0.35" data-track-index="7"></audio>
-      <audio id="a_wh2" class="clip" src="assets/sfx/whoosh.mp3" data-start="10" data-duration="0.57" data-volume="0.4" data-track-index="5"></audio>
-      <audio id="a_sw" class="clip" src="assets/sfx/sweep.mp3" data-start="11.6" data-duration="0.5" data-volume="0.3" data-track-index="5"></audio>
-      <audio id="a_gl1" class="clip" src="assets/sfx/glitch.mp3" data-start="13.2" data-duration="0.48" data-volume="0.45" data-track-index="6"></audio>
-      <audio id="a_sp" class="clip" src="assets/sfx/sparkle.mp3" data-start="13.4" data-duration="1.8" data-volume="0.4" data-track-index="3"></audio>
-      <audio id="a_imp2" class="clip" src="assets/sfx/impact-bass-1.mp3" data-start="13.36" data-duration="2.1" data-volume="0.4" data-track-index="4"></audio>
-      <audio id="a_pop2" class="clip" src="assets/sfx/pop.mp3" data-start="14" data-duration="0.72" data-volume="0.3" data-track-index="5"></audio>
-      <audio id="a_w3" class="clip" src="assets/sfx/whoosh.mp3" data-start="16.47" data-duration="0.57" data-volume="0.25" data-track-index="5"></audio>
-      <audio id="a_w4" class="clip" src="assets/sfx/whoosh.mp3" data-start="19.07" data-duration="0.57" data-volume="0.25" data-track-index="5"></audio>
-      <audio id="a_w5" class="clip" src="assets/sfx/whoosh.mp3" data-start="21.67" data-duration="0.57" data-volume="0.25" data-track-index="5"></audio>
-      <audio id="a_w6" class="clip" src="assets/sfx/whoosh.mp3" data-start="24.27" data-duration="0.57" data-volume="0.25" data-track-index="5"></audio>
-      <audio id="a_w7" class="clip" src="assets/sfx/whoosh.mp3" data-start="26.87" data-duration="0.57" data-volume="0.25" data-track-index="6"></audio>
-      <audio id="a_p3" class="clip" src="assets/sfx/pop.mp3" data-start="27.6" data-duration="0.72" data-volume="0.3" data-track-index="3"></audio>
-      <audio id="a_sp2" class="clip" src="assets/sfx/sparkle.mp3" data-start="28.1" data-duration="1.8" data-volume="0.3" data-track-index="4"></audio>
-      <audio id="a_p4" class="clip" src="assets/sfx/pop.mp3" data-start="29.1" data-duration="0.72" data-volume="0.3" data-track-index="7"></audio>
-      <audio id="a_imp3" class="clip" src="assets/sfx/impact-bass-1.mp3" data-start="29.86" data-duration="2.1" data-volume="0.35" data-track-index="5"></audio>
+      <audio id="a_imp0" class="clip" src="assets/sfx/impact-bass-1.mp3" data-start="0" data-duration="2.1" data-volume="0.4" data-track-index="3"></audio>
+      <audio id="a_gl0" class="clip" src="assets/sfx/glitch.mp3" data-start="0" data-duration="0.48" data-volume="0.3" data-track-index="4"></audio>
+      <audio id="a_hb" class="clip" src="assets/sfx/heartbeat.mp3" data-start="0.3" data-duration="3.6" data-volume="0.55" data-track-index="5"></audio>
+      <audio id="a_al" class="clip" src="assets/sfx/alarm.mp3" data-start="3.95" data-duration="1.44" data-volume="0.18" data-track-index="4"></audio>
+      <audio id="a_imp1" class="clip" src="assets/sfx/impact-bass-2.mp3" data-start="6.4" data-duration="2.59" data-volume="0.4" data-track-index="3"></audio>
+      <audio id="a_wh2" class="clip" src="assets/sfx/whoosh.mp3" data-start="7.45" data-duration="0.57" data-volume="0.3" data-track-index="5"></audio>
+      <audio id="a_sw" class="clip" src="assets/sfx/sweep.mp3" data-start="8.8" data-duration="0.5" data-volume="0.3" data-track-index="6"></audio>
+      <audio id="a_gl1" class="clip" src="assets/sfx/glitch.mp3" data-start="9.8" data-duration="0.48" data-volume="0.45" data-track-index="6"></audio>
+      <audio id="a_sp" class="clip" src="assets/sfx/sparkle.mp3" data-start="10" data-duration="1.8" data-volume="0.4" data-track-index="3"></audio>
+      <audio id="a_imp2" class="clip" src="assets/sfx/impact-bass-1.mp3" data-start="9.96" data-duration="2.1" data-volume="0.4" data-track-index="4"></audio>
+      <audio id="a_pop2" class="clip" src="assets/sfx/pop.mp3" data-start="10.6" data-duration="0.72" data-volume="0.3" data-track-index="5"></audio>
+      <audio id="a_w3" class="clip" src="assets/sfx/whoosh.mp3" data-start="13.07" data-duration="0.57" data-volume="0.25" data-track-index="5"></audio>
+      <audio id="a_w4" class="clip" src="assets/sfx/whoosh.mp3" data-start="15.67" data-duration="0.57" data-volume="0.25" data-track-index="5"></audio>
+      <audio id="a_w5" class="clip" src="assets/sfx/whoosh.mp3" data-start="18.27" data-duration="0.57" data-volume="0.25" data-track-index="5"></audio>
+      <audio id="a_w6" class="clip" src="assets/sfx/whoosh.mp3" data-start="20.87" data-duration="0.57" data-volume="0.25" data-track-index="5"></audio>
+      <audio id="a_w7" class="clip" src="assets/sfx/whoosh.mp3" data-start="23.47" data-duration="0.57" data-volume="0.25" data-track-index="6"></audio>
+      <audio id="a_p3" class="clip" src="assets/sfx/pop.mp3" data-start="24.2" data-duration="0.72" data-volume="0.3" data-track-index="3"></audio>
+      <audio id="a_sp2" class="clip" src="assets/sfx/sparkle.mp3" data-start="24.7" data-duration="1.8" data-volume="0.3" data-track-index="4"></audio>
+      <audio id="a_p4" class="clip" src="assets/sfx/pop.mp3" data-start="25.7" data-duration="0.72" data-volume="0.3" data-track-index="7"></audio>
+      <audio id="a_imp3" class="clip" src="assets/sfx/impact-bass-1.mp3" data-start="26.46" data-duration="2.1" data-volume="0.35" data-track-index="5"></audio>
     </div>
 
     <script>
       const tl = gsap.timeline({ paused: true });
       const P = (sel, from, to, at) => tl.fromTo(sel, from, Object.assign({ immediateRender: false }, to), at);
 
-      /* --- CCTV ambience: noise jitter, REC blink, clock --- */
-      for (let i = 0; i < 134; i++) tl.set("#noise", { x: (i * 37) % 40 - 20, y: (i * 53) % 40 - 20 }, i * 0.1);
-      for (let i = 0; i < 14; i++) { tl.set("#recDot", { opacity: 1 }, i); tl.set("#recDot", { opacity: 0.15 }, i + 0.5); }
-      for (let s = 0; s < 14; s++) tl.set("#ss", { textContent: String(20 + s).padStart(2, "0") }, s);
+      /* --- CCTV HUD: noise jitter, REC blink, clock --- */
+      for (let i = 0; i < 100; i++) tl.set("#noise", { x: (i * 37) % 40 - 20, y: (i * 53) % 40 - 20 }, i * 0.1);
+      for (let i = 0; i < 10; i++) { tl.set("#recDot", { opacity: 1 }, i); tl.set("#recDot", { opacity: 0.15 }, i + 0.5); }
+      for (let s = 0; s < 10; s++) tl.set("#ss", { textContent: String(20 + s).padStart(2, "0") }, s);
 
-      /* --- hook 0-3 --- */
-      P("#roomWrap", { scale: 1.18 }, { scale: 1.0, duration: 3.2, ease: "power2.out" }, 0);
+      /* --- hook 0-2.3 (over the footage) --- */
+      P("#camv", { scale: 1.15 }, { scale: 1.0, duration: 2.0, ease: "power2.out" }, 0);
+      P("#hookScrim", { opacity: 0 }, { opacity: 1, duration: 0.2 }, 0);
       P("#hookKick", { opacity: 0, y: -30 }, { opacity: 1, y: 0, duration: 0.3, ease: "back.out(2)" }, 0.0);
       P("#hl1", { opacity: 0, scale: 1.6, filter: "blur(10px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.35, ease: "expo.out" }, 0.08);
       P("#hl2", { opacity: 0, scale: 1.6, filter: "blur(10px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.35, ease: "expo.out" }, 0.4);
       tl.to("#hookText", { x: 8, duration: 0.05, yoyo: true, repeat: 5, ease: "none" }, 0.45);
-      tl.to(["#hookText", "#hookScrim"], { opacity: 0, duration: 0.3, ease: "power2.in" }, 2.8);
-
-      /* intruder creeps in from the bottom, arms+phone hidden behind the body */
-      tl.set("#person", { y: 700 }, 0);
-      tl.set("#arms", { y: 420 }, 0);
-      P("#person", { y: 700 }, { y: 120, duration: 2.6, ease: "power1.inOut" }, 0.4);
-      P("#person", { y: 120 }, { y: 0, duration: 0.8, ease: "power2.out" }, 3.0);
-      P("#arms", { y: 420 }, { y: 0, duration: 0.7, ease: "back.out(1.3)" }, 3.8);
-      tl.to("#person", { x: -10, duration: 0.5, yoyo: true, repeat: 5, ease: "sine.inOut" }, 4.6);
+      tl.to(["#hookText", "#hookScrim"], { opacity: 0, duration: 0.2, ease: "power2.in" }, 2.15);
 
       /* captions */
       const cap = (id, a, b) => { P(id, { opacity: 0, y: 30, scale: 0.9 }, { opacity: 1, y: 0, scale: 1, duration: 0.25, ease: "back.out(2)" }, a); tl.to(id, { opacity: 0, duration: 0.15 }, b); };
-      cap("#cap1", 3.0, 5.6); cap("#cap2", 5.75, 7.85); cap("#cap3", 7.9, 8.38); cap("#cap4", 10.1, 11.55); cap("#cap5", 11.6, 13.25);
+      cap("#cap1", 2.35, 3.85); cap("#cap2", 4.4, 6.25); cap("#cap4", 7.75, 8.75); cap("#cap5", 8.8, 9.95);
 
-      /* snaps */
-      [6.2, 6.8].forEach(t => { tl.set("#flash", { opacity: 0.9 }, t + 0.02); tl.to("#flash", { opacity: 0, duration: 0.25, ease: "power2.out" }, t + 0.06);
-                                tl.to("#phone", { scale: 0.96, transformOrigin: "540px 310px", duration: 0.06, yoyo: true, repeat: 1 }, t); });
+      /* snap flash on the footage's shutter sound */
+      tl.set("#flash", { opacity: 0.85 }, 2.58);
+      tl.to("#flash", { opacity: 0, duration: 0.25, ease: "power2.out" }, 2.62);
 
-      /* KANTOI at 8.4 */
-      const K = 8.4;
-      tl.set("#alert", { opacity: 1 }, K);
-      for (let i = 0; i < 6; i++) tl.set("#alert", { opacity: i % 2 ? 1 : 0.25 }, K + i * 0.18 + 0.18);
-      tl.set("#alert", { opacity: 0 }, K + 1.8);
-      P("#alertBar", { opacity: 0, y: -20 }, { opacity: 1, y: 0, duration: 0.2 }, K + 0.05);
-      tl.to("#alertBar", { opacity: 0, duration: 0.2 }, K + 1.6);
-      P("#bang", { opacity: 0, scale: 0.2 }, { opacity: 1, scale: 1, duration: 0.25, ease: "back.out(3)" }, K);
-      tl.to("#bang", { opacity: 0, duration: 0.15 }, K + 1.55);
-      P("#person", { y: 0 }, { y: -50, duration: 0.12, ease: "power2.out" }, K);
-      P("#person", { y: -50 }, { y: 0, duration: 0.3, ease: "bounce.out" }, K + 0.12);
-      P("#arms", { y: 0, rotation: 0 }, { y: -80, rotation: 6, transformOrigin: "540px 700px", duration: 0.15 }, K);
-      P("#kantoi", { opacity: 0, scale: 2.4 }, { opacity: 1, scale: 1, duration: 0.28, ease: "expo.out" }, K + 0.05);
-      tl.to("#kantoi", { x: 14, duration: 0.04, yoyo: true, repeat: 9, ease: "none" }, K + 0.33);
-      tl.to("#roomWrap", { x: 12, duration: 0.04, yoyo: true, repeat: 9, ease: "none" }, K);
-      tl.to("#kantoi", { opacity: 0, scale: 0.9, duration: 0.2 }, K + 1.5);
-      /* runs off */
-      P("#person", { x: 0, rotation: 0 }, { x: -1300, rotation: -14, transformOrigin: "540px 1000px", duration: 0.45, ease: "power3.in" }, K + 1.6);
+      /* he looks up at the camera: alert + punch-in on his face */
+      const A = 3.95;
+      tl.set("#alert", { opacity: 1 }, A);
+      for (let i = 0; i < 8; i++) tl.set("#alert", { opacity: i % 2 ? 1 : 0.2 }, A + i * 0.2 + 0.2);
+      tl.set("#alert", { opacity: 0 }, 7.6);
+      P("#alertBar", { opacity: 0, y: -20 }, { opacity: 1, y: 0, duration: 0.2 }, A + 0.05);
+      tl.to("#alertBar", { opacity: 0, duration: 0.2 }, 7.4);
+      P("#camv", { scale: 1.0 }, { scale: 1.3, duration: 0.35, ease: "expo.out" }, A);
+      tl.to("#camv", { x: 10, duration: 0.04, yoyo: true, repeat: 5, ease: "none" }, A);
+      tl.set("#camv", { scale: 1.0 }, 6.4);
 
-      /* zoom + enhance 11.6-13.4 */
-      const Z = 11.6;
-      P("#roomWrap", { scale: 1 }, { scale: 2.6, duration: 1.5, ease: "power3.inOut" }, Z);
-      P("#docImg", { filter: "blur(10px)" }, { filter: "blur(4px)", duration: 1.5, ease: "power2.in" }, Z);
-      P("#zoomUi", { opacity: 0 }, { opacity: 1, duration: 0.2 }, Z + 0.05);
-      P("#zfill", { scaleX: 0 }, { scaleX: 1, duration: 1.4, ease: "power1.inOut" }, Z + 0.1);
-      P("#sweepLine", { opacity: 1, y: 200 }, { y: 1700, duration: 1.3, ease: "none" }, Z + 0.1);
-      tl.set("#sweepLine", { opacity: 0 }, Z + 1.4);
-      for (let i = 0; i < 4; i++) tl.set("#roomWrap", { x: (i % 2 ? -1 : 1) * 24, skewX: (i % 2 ? -3 : 3) }, 13.05 + i * 0.08);
+      /* "Kantoi, ada CCTV!" at 6.4 */
+      const K = 6.4;
+      P("#kantoi", { opacity: 0, scale: 2.4 }, { opacity: 1, scale: 1, duration: 0.28, ease: "expo.out" }, K);
+      tl.to("#kantoi", { x: 14, duration: 0.04, yoyo: true, repeat: 9, ease: "none" }, K + 0.28);
+      tl.to("#camv", { x: 12, duration: 0.04, yoyo: true, repeat: 9, ease: "none" }, K);
+      tl.to("#kantoi", { opacity: 0, scale: 0.9, duration: 0.2 }, 7.6);
 
-      /* --- reveal 13.4 --- */
-      const R = 13.4;
+      /* empty room: zoom into the papers left on the desk */
+      const Z = 8.3;
+      tl.set("#camv", { transformOrigin: "260px 1250px", x: 0 }, Z);
+      P("#camv", { scale: 1 }, { scale: 2.4, duration: 1.6, ease: "power3.inOut" }, Z);
+      P("#zoomUi", { opacity: 0 }, { opacity: 1, duration: 0.2 }, Z + 0.4);
+      P("#zfill", { scaleX: 0 }, { scaleX: 1, duration: 1.1, ease: "power1.inOut" }, Z + 0.45);
+      P("#sweepLine", { opacity: 1, y: 300 }, { y: 1700, duration: 1.1, ease: "none" }, Z + 0.45);
+      tl.set("#sweepLine", { opacity: 0 }, Z + 1.55);
+      for (let i = 0; i < 3; i++) tl.set("#camv", { x: (i % 2 ? -1 : 1) * 24, skewX: (i % 2 ? -3 : 3) }, 9.72 + i * 0.08);
+
+      /* --- reveal 10.0 --- */
+      const R = 10.0;
       tl.set("#whiteout", { opacity: 1 }, R - 0.04);
       tl.to("#whiteout", { opacity: 0, duration: 0.45, ease: "power2.out" }, R + 0.02);
       P("#posterCard", { scale: 1.5, rotation: -6 }, { scale: 1, rotation: 0, duration: 0.6, ease: "expo.out" }, R);
@@ -343,7 +250,7 @@
       P("#rv2", { opacity: 0, scale: 1.4 }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2.2)" }, R + 0.6);
       P("#posterCard", { y: 0 }, { y: -20, duration: 2.4, ease: "sine.inOut" }, R + 0.6);
 
-      /* --- details 16.6-27.0 --- */
+      /* --- details 13.2-23.6 --- */
       const det = (h, c, a, b) => {
         P(h, { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.35, ease: "back.out(1.8)" }, a);
         P(c, { opacity: 0, x: 600, rotation: 6 }, { opacity: 1, x: 0, rotation: 0, duration: 0.45, ease: "expo.out" }, a + 0.05);
@@ -351,10 +258,10 @@
         tl.to(h, { opacity: 0, y: -30, duration: 0.18, ease: "power2.in" }, b - 0.18);
         tl.to(c, { opacity: 0, x: -600, duration: 0.2, ease: "power2.in" }, b - 0.2);
       };
-      det("#h1", "#c1", 16.6, 19.2); det("#h2", "#c2", 19.2, 21.8); det("#h3", "#c3", 21.8, 24.4); det("#h4", "#c4", 24.4, 27.05);
+      det("#h1", "#c1", 13.2, 15.8); det("#h2", "#c2", 15.8, 18.4); det("#h3", "#c3", 18.4, 21.0); det("#h4", "#c4", 21.0, 23.65);
 
-      /* --- CTA 27-33 --- */
-      const C = 27.0;
+      /* --- CTA 23.6-29.6 --- */
+      const C = 23.6;
       P("#brand", { opacity: 0, y: -30 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, C + 0.05);
       P("#daftar", { opacity: 0, scale: 1.8 }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(2)" }, C + 0.3);
       P("#qrCard", { opacity: 0, scale: 0.4, rotation: -10 }, { opacity: 1, scale: 1, rotation: 0, duration: 0.5, ease: "back.out(1.8)" }, C + 0.6);
