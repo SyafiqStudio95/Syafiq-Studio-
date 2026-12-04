@@ -1012,26 +1012,6 @@
    "file": "whoosh.mp3",
    "at": [
     "c1",
-    124.64
-   ],
-   "lead": 0.13,
-   "dur": 0.6,
-   "vol": 0.14
-  },
-  {
-   "file": "whoosh.mp3",
-   "at": [
-    "c1",
-    128.2
-   ],
-   "lead": 0.13,
-   "dur": 0.6,
-   "vol": 0.14
-  },
-  {
-   "file": "whoosh.mp3",
-   "at": [
-    "c1",
     139.44
    ],
    "lead": 0.13,
@@ -1119,14 +1099,24 @@
    "vol": 0.3
   },
   {
-   "file": "impact-bass-2.mp3",
+   "file": "sad-pad.mp3",
    "at": [
     "c1",
-    124.7
+    124.45
    ],
-   "lead": 0.04,
-   "dur": 1.6,
-   "vol": 0.22
+   "lead": 0.0,
+   "dur": 15.0,
+   "vol": 0.3
+  },
+  {
+   "file": "bell-toll.mp3",
+   "at": [
+    "c1",
+    127.32
+   ],
+   "lead": 0.0,
+   "dur": 6.0,
+   "vol": 0.38
   }
  ],
  "panels": [

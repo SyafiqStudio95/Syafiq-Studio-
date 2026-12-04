@@ -91,14 +91,17 @@ for pid, a, b, items in P:
         if it.get("at") is None: it.pop("at", None)
         if it.get("label") is None: it.pop("label", None)
     panels.append(dict(id=pid, **{"in": a, "out": b}, items=items))
-    if pid != "soalan":  # no whoosh over the first spoken word
-        sfx.append(dict(file="whoosh.mp3", at=a, lead=0.13, dur=0.6, vol=0.14 if pid in ("syahid", "usap") else 0.18))
+    if pid not in ("soalan", "syahid", "usap"):  # no whoosh over the first word, none in the solemn part
+        sfx.append(dict(file="whoosh.mp3", at=a, lead=0.13, dur=0.6, vol=0.18))
     for it in items:
         if it.get("at") and it["t"] in ("tag", "bubble") and pid not in ("syahid", "usap"):
             sfx.append(dict(file="pop.mp3", at=it["at"], lead=0.1, dur=0.4, vol=0.22))
 for at in (c(23.3), c(57.3), c(67.6), c(84.2), c(122.9)):
     sfx.append(dict(file="impact-bass-1.mp3", at=at, lead=0.04, dur=1.2, vol=0.3))
-sfx.append(dict(file="impact-bass-2.mp3", at=c(124.7), lead=0.04, dur=1.6, vol=0.22))
+# sad part (synthesised in-house, no licence issue): a slow D-minor string pad from "Sinnan bin Anas memancung..."
+# through "...gugur syahid di tanah Karbala", and one low bell toll in the pause after "...kepala Sayidina Husin".
+sfx.append(dict(file="sad-pad.mp3", at=c(124.45), lead=0.0, dur=15.0, vol=0.3))
+sfx.append(dict(file="bell-toll.mp3", at=c(127.32), lead=0.0, dur=6.0, vol=0.38))
 E["panels"], E["sfx"] = panels, sfx
 E["tail"] = {"src": "c1", "in": 0.0, "dur": 1.0}
 json.dump(E, open("edit.json", "w"), ensure_ascii=False, indent=1)
