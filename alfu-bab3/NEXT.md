@@ -22,6 +22,7 @@ Ubah potongan: edit `keep.txt` →
 Prop baharu Bab 3 dalam `tools/story.py`: cup, chains, spear, letters, palm, horse, dim (cahaya malap, `fadeAt`).
 
 ## Keputusan
+- Penduduk Kufah = watak munafik (kind "munafik": tudung kepala gelap, muka "fake" → "evil"); Ubaidillah = watak zalim (kind "zalim", muka "evil").
 - Sahabat & Ahlul Bait tidak dilukis (Husin, Ali, Hasan, Muslim bin Aqil, Nu'man bin Basyir): cahaya + nama.
 - Pembunuhan tidak ditunjukkan: cahaya Sayidina Husin malap.
 - Panjang belum dipendekkan ke ~1:30 (menunggu pengguna).

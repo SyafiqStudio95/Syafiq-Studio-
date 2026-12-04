@@ -25,7 +25,7 @@ RED = "#c9472f"
 
 def person(kind="man", body=None, faces=("smile",), label=None, arm="up"):
     """Stick figure, 300 x 640 box, feet at the bottom. One <g class=f-NAME> per face."""
-    body = body or {"man": GREEN, "rebel": "#7a3a2c", "saba": "#2b2a33", "rider": NAVY, "crowd": "#6b4a36", "roman": "#8e2f1e", "khawarij": "#2b2a33"}.get(kind, GREEN)
+    body = body or {"man": GREEN, "rebel": "#7a3a2c", "saba": "#2b2a33", "rider": NAVY, "crowd": "#6b4a36", "roman": "#8e2f1e", "khawarij": "#2b2a33", "munafik": "#3f3d24", "zalim": "#5a1a1a"}.get(kind, GREEN)
     p = []
     # legs
     p.append(f'<line x1="130" y1="440" x2="108" y2="636" class="ln"/><line x1="170" y1="440" x2="192" y2="636" class="ln"/>')
@@ -58,6 +58,13 @@ def person(kind="man", body=None, faces=("smile",), label=None, arm="up"):
     elif kind == "khawarij":  # black headband + black flag-like scarf
         p.append('<path d="M74,146 Q150,112 226,146 L226,170 Q150,138 74,170 Z" fill="#141414"/>'
                  '<path d="M222,156 L262,170 L248,194 Z" fill="#141414"/>')
+    elif kind == "munafik":  # Kufah: dark hood draped to the shoulders, shadow over the eyes
+        p.append('<path d="M52,290 Q34,84 150,70 Q266,84 248,290 Q222,262 218,206 Q214,128 150,124 Q86,128 82,206 Q78,262 52,290 Z" fill="#2f2d1c" class="ol"/>'
+                 '<path d="M84,150 Q150,120 216,150 L216,182 Q150,160 84,182 Z" fill="#000" opacity=".35"/>')
+    elif kind == "zalim":    # Ubaidillah: black turban with red jewel, red cloak
+        p.append(f'<path d="M72,166 Q72,70 150,70 Q228,70 228,166 Q150,126 72,166 Z" fill="#161214" class="ol"/>'
+                 f'<path d="M90,118 Q150,92 210,118" stroke="#3a2a2e" stroke-width="7" fill="none"/><circle cx="150" cy="112" r="13" fill="{RED}" stroke="{GOLD}" stroke-width="4"/>'
+                 '<path d="M150,262 L88,300 L70,470 L118,470 Z M150,262 L212,300 L230,470 L182,470 Z" fill="#2a0c0c" opacity=".85"/>')
     elif kind == "saba":    # hood, face in shadow
         p.append('<path d="M60,250 Q50,90 150,82 Q250,90 240,250 Q205,215 150,212 Q95,215 60,250 Z" fill="#2b2a33" class="ol"/>')
     faces_svg = []
@@ -70,7 +77,10 @@ def person(kind="man", body=None, faces=("smile",), label=None, arm="up"):
         if f == "worry":
             g.append('<line x1="108" y1="168" x2="136" y2="160" stroke="#3b2a1a" stroke-width="6" stroke-linecap="round"/>'
                      '<line x1="192" y1="168" x2="164" y2="160" stroke="#3b2a1a" stroke-width="6" stroke-linecap="round"/>')
-        if f == "sly":
+        if f == "evil":
+            g.append('<path d="M100,154 L140,172" stroke="#1d140c" stroke-width="10" stroke-linecap="round"/>'
+                     '<path d="M200,154 L160,172" stroke="#1d140c" stroke-width="10" stroke-linecap="round"/>')
+        if f in ("sly", "evil", "fake"):
             g.append('<line x1="110" y1="184" x2="134" y2="184" stroke="#3b2a1a" stroke-width="7" stroke-linecap="round"/>'
                      '<line x1="166" y1="184" x2="190" y2="184" stroke="#3b2a1a" stroke-width="7" stroke-linecap="round"/>')
         else:
@@ -80,6 +90,8 @@ def person(kind="man", body=None, faces=("smile",), label=None, arm="up"):
                  "angry": '<path d="M126,232 Q150,212 174,232" stroke="#3b2a1a" stroke-width="7" fill="none" stroke-linecap="round"/>',
                  "shock": '<ellipse cx="150" cy="224" rx="13" ry="17" fill="#3b2a1a"/>',
                  "sly": '<path d="M124,218 Q156,232 180,210" stroke="#3b2a1a" stroke-width="7" fill="none" stroke-linecap="round"/>',
+                 "fake": '<path d="M114,206 Q150,250 190,206 Q150,224 114,206 Z" fill="#3b2a1a"/><path d="M122,210 Q150,222 182,210" stroke="#fff" stroke-width="5" fill="none"/>',
+                 "evil": '<path d="M118,212 Q150,240 186,204" stroke="#3b2a1a" stroke-width="8" fill="none" stroke-linecap="round"/><path d="M168,222 L174,232 L180,218 Z" fill="#fff"/>',
                  "flat": '<line x1="130" y1="222" x2="170" y2="222" stroke="#3b2a1a" stroke-width="7" stroke-linecap="round"/>'}[f]
         g.append(mouth)
         faces_svg.append(f'<g class="face fi{i} f-{f}" style="opacity:{1 if i == 0 else 0}">{"".join(g)}</g>')

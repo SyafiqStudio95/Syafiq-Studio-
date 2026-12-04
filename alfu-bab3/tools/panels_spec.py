@@ -4,7 +4,7 @@ The killing is never shown: Husin's light dims out."""
 import json
 def c(t, s="c1"): return [s, t]
 L = lambda x, y, name, at=None, s=0.6, **k: dict(t="light", x=x, y=y, s=s, at=at, label=name, labelStyle="solid", **k)
-CR = lambda x, face="angry", at=None, **k: dict(t="person", kind="crowd", x=x, face=face, at=at, **k)
+CR = lambda x, face="angry", at=None, **k: dict(t="person", kind="munafik", x=x, face=face, at=at, **k)
 PE = lambda kind, x, face, at, label=None, s=0.8, **k: dict(t="person", kind=kind, x=x, face=face, at=at, s=s, label=label, **k)
 TAG = lambda text, style, x, y, at, **k: dict(t="tag", text=text, style=style, x=x, y=y, at=at, **k)
 E = json.load(open("edit.json"))
@@ -16,7 +16,7 @@ P = [
  ("yazid", c(4.20), c(9.18), [PE("man", 300, "smile", c(4.25), "Yazid bin Muawiyah", arm="down"),
      dict(t="flag", x=780, s=0.9, at=c(5.6), label="Umayyah · Damsyik", labelStyle="solid", labelAbove=True, outAt=c(7.4)),
      dict(t="crown", x=760, y=1240, s=0.9, at=c(7.5)), TAG("naik takhta", "line", 760, 700, c(7.8))]),
- ("surat", c(9.18), c(18.76), [CR(220, "angry", c(9.9), s=0.7, label="Kufah"), CR(400, "angry", c(10.05), s=0.7, arm="point"),
+ ("surat", c(9.18), c(18.76), [CR(220, "sly", c(9.9), s=0.7, label="Kufah", faces=[(c(16.45), "fake")]), CR(400, "sly", c(10.05), s=0.7, arm="point", faces=[(c(16.45), "fake")]),
      TAG("rampas kuasa", "red", 320, 640, c(11.4), shake=c(11.6), outAt=c(13.0)),
      dict(t="letters", x=800, s=0.7, at=c(13.3), outAt=c(15.3), label="ratusan surat", labelStyle="solid", labelAbove=True),
      L(760, 1060, HUSIN, c(15.3), s=0.5),
@@ -32,15 +32,15 @@ P = [
      TAG("mengadu", "solid", 800, 600, c(37.4), outAt=c(39.2)), TAG("berani angkat kepala!", "red", 600, 600, c(39.3), shake=c(39.5))]),
  ("ubaidillah", c(41.26), c(48.18), [PE("man", 280, "angry", c(41.3), "Yazid", arm="point"),
      TAG("dipecat", "red", 540, 600, c(42.4), outAt=c(43.5)),
-     PE("rider", 800, "sly", c(43.6), "Ubaidillah bin Ziyad", flip=True, arm="down"),
+     PE("zalim", 800, "evil", c(43.6), "Ubaidillah bin Ziyad", flip=True, arm="down"),
      TAG("gabenor Basrah", "solid", 540, 600, c(45.1))]),
- ("tangkap", c(48.18), c(51.40), [PE("rider", 300, "sly", c(48.2), "Ubaidillah", arm="point"),
+ ("tangkap", c(48.18), c(51.40), [PE("zalim", 300, "evil", c(48.2), "Ubaidillah", arm="point"),
      dict(t="eye", x=780, y=1000, s=0.9, at=c(48.5), outAt=c(49.6)), dict(t="chains", x=780, s=0.9, at=c(49.6)),
      TAG("penyokong Husin ditangkap", "red", 540, 600, c(49.8))]),
- ("janji", c(51.40), c(55.12), [CR(200, "smile", c(51.45), s=0.65, label="Kufah"), CR(360, "smile", c(51.6), s=0.65, arm="up"), CR(520, "smile", c(51.75), s=0.65, arm="up"),
-     L(760, 1060, "Muslim bin Aqil", c(53.4), s=0.5), TAG("berjanji setia", "solid", 400, 600, c(52.3))]),
+ ("janji", c(51.40), c(55.12), [CR(200, "fake", c(51.45), s=0.65, label="Kufah", faces=[(c(54.0), "evil")]), CR(360, "fake", c(51.6), s=0.65, arm="up", faces=[(c(54.0), "evil")]), CR(520, "fake", c(51.75), s=0.65, arm="up", faces=[(c(54.0), "evil")]),
+     L(760, 1060, "Muslim bin Aqil", c(53.4), s=0.5), TAG("berjanji setia", "solid", 400, 600, c(52.3)), TAG("janji palsu", "red", 400, 690, c(54.1), shake=c(54.3))]),
  ("seorang", c(55.12), c(59.36), [dict(t="dim", x=540, y=1060, s=0.6, at=c(55.2), fadeAt=c(56.0), label="Muslim bin Aqil", labelStyle="solid"),
-     CR(200, "worry", c(57.2), s=0.65), CR(880, "worry", c(57.35), s=0.65),
+     CR(200, "evil", c(57.2), s=0.65, flip=True, arm="down"), CR(880, "evil", c(57.35), s=0.65, arm="down"),
      TAG("tiada seorang pun", "red", 540, 620, c(57.3), shake=c(57.5))]),
  ("nasihat", c(59.36), c(67.38), [L(260, 1000, "Sahabat Nabi", c(59.5), s=0.45, outAt=c(62.95)), L(820, 1000, "Sahabat Nabi", c(59.7), s=0.45, outAt=c(62.95)),
      dict(t="bubble", text="[Jangan pergi!]", x=540, y=600, w=360, tail="50%", at=c(61.2), outAt=c(62.9)),
@@ -52,7 +52,7 @@ P = [
  ("umar", c(72.26), c(79.90), [PE("rider", 280, "smile", c(72.3), "Umar bin Saad"),
      TAG("ketua polis Kufah", "solid", 540, 600, c(74.0), outAt=c(75.9)),
      L(760, 1060, HUSIN, c(75.3), s=0.5), TAG("boleh bertemu Yazid", "line", 540, 600, c(76.0), outAt=c(78.2)),
-     TAG("Ubaidillah setuju", "solid", 540, 600, c(78.3))]),
+     TAG("Ubaidillah setuju", "solid", 540, 600, c(78.3)), PE("zalim", 540, "evil", c(78.4), s=0.55, arm="down")]),
  ("syamr", c(79.90), c(87.02), [PE("khawarij", 300, "sly", c(80.0), "Syamr bin Zihaushan", arm="point"),
      TAG("pegawai khas gabenor", "line", 540, 600, c(80.6), outAt=c(84.1)),
      TAG("menghasut", "red", 640, 600, c(84.2), shake=c(84.4)), dict(t="chains", x=800, s=0.8, at=c(85.1))]),
@@ -64,8 +64,8 @@ P = [
      dict(t="swords", x=780, y=1250, s=0.7, at=c(96.5), outAt=c(97.7)), L(760, 1060, "cucu Nabi", c(97.6), s=0.5)]),
  ("seru", c(102.50), c(113.70), [L(540, 1060, HUSIN, c(102.6)), dict(t="letters", x=540, s=0.45, at=c(104.8), outAt=c(107.8)),
      dict(t="bubble", text="Mana [kamu semua?]", x=540, y=580, w=440, tail="50%", at=c(106.0), outAt=c(107.8)),
-     CR(200, "worry", c(107.95), s=0.6), TAG("bersembunyi", "line", 220, 640, c(108.1)),
-     CR(880, "angry", c(109.4), s=0.6, flip=True), TAG("pihak musuh", "red", 840, 640, c(110.3), shake=c(110.5))]),
+     CR(200, "sly", c(107.95), s=0.6, arm="down"), TAG("bersembunyi", "line", 220, 640, c(108.1)),
+     CR(880, "evil", c(109.4), s=0.6, flip=True, arm="point"), TAG("pihak musuh", "red", 840, 640, c(110.3), shake=c(110.5))]),
  ("tentera", c(113.70), c(119.26), [dict(t="person", kind="rebel", x=200, face="worry", at=c(113.8), s=0.6, arm="down"),
      dict(t="person", kind="rebel", x=370, face="worry", at=c(113.95), s=0.6, arm="down"),
      TAG("tiada yang berani", "line", 290, 640, c(114.8), outAt=c(116.5)),

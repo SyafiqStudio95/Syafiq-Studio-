@@ -709,6 +709,16 @@
    "vol": 0.22
   },
   {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    54.1
+   ],
+   "lead": 0.1,
+   "dur": 0.4,
+   "vol": 0.22
+  },
+  {
    "file": "whoosh.mp3",
    "at": [
     "c1",
@@ -1232,27 +1242,45 @@
    "items": [
     {
      "t": "person",
-     "kind": "crowd",
+     "kind": "munafik",
      "x": 220,
-     "face": "angry",
+     "face": "sly",
      "at": [
       "c1",
       9.9
      ],
      "s": 0.7,
-     "label": "Kufah"
+     "label": "Kufah",
+     "faces": [
+      [
+       [
+        "c1",
+        16.45
+       ],
+       "fake"
+      ]
+     ]
     },
     {
      "t": "person",
-     "kind": "crowd",
+     "kind": "munafik",
      "x": 400,
-     "face": "angry",
+     "face": "sly",
      "at": [
       "c1",
       10.05
      ],
      "s": 0.7,
-     "arm": "point"
+     "arm": "point",
+     "faces": [
+      [
+       [
+        "c1",
+        16.45
+       ],
+       "fake"
+      ]
+     ]
     },
     {
      "t": "tag",
@@ -1597,9 +1625,9 @@
     },
     {
      "t": "person",
-     "kind": "rider",
+     "kind": "zalim",
      "x": 800,
-     "face": "sly",
+     "face": "evil",
      "at": [
       "c1",
       43.6
@@ -1635,9 +1663,9 @@
    "items": [
     {
      "t": "person",
-     "kind": "rider",
+     "kind": "zalim",
      "x": 300,
-     "face": "sly",
+     "face": "evil",
      "at": [
       "c1",
       48.2
@@ -1695,39 +1723,66 @@
    "items": [
     {
      "t": "person",
-     "kind": "crowd",
+     "kind": "munafik",
      "x": 200,
-     "face": "smile",
+     "face": "fake",
      "at": [
       "c1",
       51.45
      ],
      "s": 0.65,
-     "label": "Kufah"
+     "label": "Kufah",
+     "faces": [
+      [
+       [
+        "c1",
+        54.0
+       ],
+       "evil"
+      ]
+     ]
     },
     {
      "t": "person",
-     "kind": "crowd",
+     "kind": "munafik",
      "x": 360,
-     "face": "smile",
+     "face": "fake",
      "at": [
       "c1",
       51.6
      ],
      "s": 0.65,
-     "arm": "up"
+     "arm": "up",
+     "faces": [
+      [
+       [
+        "c1",
+        54.0
+       ],
+       "evil"
+      ]
+     ]
     },
     {
      "t": "person",
-     "kind": "crowd",
+     "kind": "munafik",
      "x": 520,
-     "face": "smile",
+     "face": "fake",
      "at": [
       "c1",
       51.75
      ],
      "s": 0.65,
-     "arm": "up"
+     "arm": "up",
+     "faces": [
+      [
+       [
+        "c1",
+        54.0
+       ],
+       "evil"
+      ]
+     ]
     },
     {
      "t": "light",
@@ -1750,6 +1805,21 @@
      "at": [
       "c1",
       52.3
+     ]
+    },
+    {
+     "t": "tag",
+     "text": "janji palsu",
+     "style": "red",
+     "x": 400,
+     "y": 690,
+     "at": [
+      "c1",
+      54.1
+     ],
+     "shake": [
+      "c1",
+      54.3
      ]
     }
    ]
@@ -1783,25 +1853,28 @@
     },
     {
      "t": "person",
-     "kind": "crowd",
+     "kind": "munafik",
      "x": 200,
-     "face": "worry",
+     "face": "evil",
      "at": [
       "c1",
       57.2
      ],
-     "s": 0.65
+     "s": 0.65,
+     "flip": true,
+     "arm": "down"
     },
     {
      "t": "person",
-     "kind": "crowd",
+     "kind": "munafik",
      "x": 880,
-     "face": "worry",
+     "face": "evil",
      "at": [
       "c1",
       57.35
      ],
-     "s": 0.65
+     "s": 0.65,
+     "arm": "down"
     },
     {
      "t": "tag",
@@ -2061,6 +2134,18 @@
       "c1",
       78.3
      ]
+    },
+    {
+     "t": "person",
+     "kind": "zalim",
+     "x": 540,
+     "face": "evil",
+     "at": [
+      "c1",
+      78.4
+     ],
+     "s": 0.55,
+     "arm": "down"
     }
    ]
   },
@@ -2311,14 +2396,15 @@
     },
     {
      "t": "person",
-     "kind": "crowd",
+     "kind": "munafik",
      "x": 200,
-     "face": "worry",
+     "face": "sly",
      "at": [
       "c1",
       107.95
      ],
-     "s": 0.6
+     "s": 0.6,
+     "arm": "down"
     },
     {
      "t": "tag",
@@ -2333,15 +2419,16 @@
     },
     {
      "t": "person",
-     "kind": "crowd",
+     "kind": "munafik",
      "x": 880,
-     "face": "angry",
+     "face": "evil",
      "at": [
       "c1",
       109.4
      ],
      "s": 0.6,
-     "flip": true
+     "flip": true,
+     "arm": "point"
     },
     {
      "t": "tag",
