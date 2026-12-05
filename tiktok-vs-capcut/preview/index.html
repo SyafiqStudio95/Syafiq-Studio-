@@ -86,8 +86,8 @@
       <section>
         <h2>Ringkasan suntingan</h2>
         <div class="stats">
-          <div class="stat"><div class="v">1:18</div><div class="k">daripada 1:58 rakaman (2 video)</div></div>
-          <div class="stat"><div class="v">25</div><div class="k">potongan</div></div>
+          <div class="stat"><div class="v">1:06</div><div class="k">daripada 1:58 rakaman (2 video)</div></div>
+          <div class="stat"><div class="v">24</div><div class="k">potongan</div></div>
           <div class="stat"><div class="v">9:16</div><div class="k">1080×1920, 30 fps</div></div>
         </div>
       </section>
@@ -100,6 +100,7 @@
       <section>
         <h2>Yang dibuang</h2>
         <ul class="list">
+          <li><b>Pusingan 2 (buang yang berulang):</b> <q>Okey, kita akan bincangkan</q>; <q>Antara kekurangan dia</q> (ulang <q>ada beberapa kekurangan</q>); <q>biasa-biasalah</q>; <q>kita edit pakai TikTok</q> dalam ayat kelebihan; <q>kita banyak boleh pilih</q> kali kedua; <q>dari sudut lighting dan sebagainya</q> (sama dengan cahaya); <q>yang lebih menarik</q> di hujung ayat muzik; <q>Dua-dua ada kelebihan</q> (dah disebut di awal). Kad VS kini <q>Jom bandingkan!</q> dan CTA <q>Saya edit pakai apa?</q> supaya tak ulang caption.</li>
           <li>Semua jeda janggal dipendekkan ke ~0.13s (0.25s di hujung ayat).</li>
           <li>Ayat yang diulang: <q>Kalau anda nak editing yang lebih cepat… saya cadang guna TikTok</q> (2 take), saya ambil take kedua yang lengkap dengan <q>cepat dan ringkas</q>.</li>
           <li>Bahagian tergagap: <q>kita boleh terus, kita buka telefon, kita buka bahagian gambar tu</q>, <q>boleh shoot, boleh ambil, boleh ambil kita punya shot yang mana</q>, jadi ayatnya <q>sebab kita terus boleh shoot dekat situ, dan terus boleh edit dekat situ</q>.</li>
@@ -129,15 +130,15 @@
 <script>
   const CHAPTERS = [
     [0.00, "Hook", "Edit video pakai TikTok atau CapCut?"],
-    [2.10, "VS", "Mana lagi bagus? Jom bincang"],
-    [6.53, "Bezanya", "Dari sudut masa untuk edit"],
-    [12.20, "TikTok", "Lebih cepat: terus shoot, terus edit"],
-    [18.57, "Kekurangan", "Tools ringkas, output biasa-biasa"],
-    [27.87, "Kelebihan", "Jimat masa, tak perlu render"],
-    [33.17, "CapCut", "Perlu render, tapi lebih advance"],
-    [44.33, "Banyak pilihan", "Filter, font, cahaya, muzik"],
-    [60.23, "Kesimpulan", "Cepat → TikTok · Advance → CapCut"],
-    [70.73, "Penutup", "Anda rasa saya edit pakai apa? Komen!"]
+    [2.10, "VS", "Jom bandingkan"],
+    [5.13, "Bezanya", "Dari sudut masa untuk edit"],
+    [10.80, "TikTok", "Lebih cepat: terus shoot, terus edit"],
+    [17.17, "Kekurangan", "Tools ringkas, output biasa"],
+    [24.80, "Kelebihan", "Jimat masa, tak perlu render"],
+    [27.67, "CapCut", "Perlu render, tapi lebih advance"],
+    [38.83, "Banyak pilihan", "Filter, font, cahaya, muzik"],
+    [49.77, "Kesimpulan", "Cepat → TikTok · Advance → CapCut"],
+    [58.70, "Penutup", "Saya edit pakai apa? Komen!"]
   ];
   const player = document.getElementById("player");
   const status = document.getElementById("status");
@@ -160,7 +161,7 @@
 
   player.addEventListener("ready", () => {
     const d = player.duration;
-    status.innerHTML = `Sedia · <b>${Number.isFinite(d) ? d.toFixed(1) : "78.3"}s</b> · tekan main untuk tonton dengan bunyi`;
+    status.innerHTML = `Sedia · <b>${Number.isFinite(d) ? d.toFixed(1) : "66.2"}s</b> · tekan main untuk tonton dengan bunyi`;
   });
   player.addEventListener("error", (e) => {
     status.textContent = "Filem gagal dimuat. Muat semula halaman untuk cuba lagi.";

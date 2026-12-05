@@ -42,7 +42,7 @@
     .shot img { width: 100%; height: 100%; display: block; transform-origin: 50% 50%; }
 
   </style>
-  <div id="root" data-composition-id="b-pilihan" data-start="0" data-duration="15.8667" data-width="1080" data-height="1920">
+  <div id="root" data-composition-id="b-pilihan" data-start="0" data-duration="10.8333" data-width="1080" data-height="1920">
     <div id="b-pilihan-st" class="st">
       <div id="b-pilihan-h" class="col a" style="position:absolute; left:0; right:0; top:0"><div class="icon" style="width:150px; height:150px; border-radius:36px; background:#fff"><img src="assets/images/icon-capcut.png" alt=""></div><div class="big" style="font-size:64px">Banyak <span class="bx">pilihan</span></div></div><div class="chips" style="position:absolute; left:0; right:0; top:300px; display:flex; flex-direction:column; align-items:center; gap:18px"><div id="b-pilihan-c0" class="chip on a"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Filter</span></div><div id="b-pilihan-c1" class="chip on a"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Font</span></div><div id="b-pilihan-c2" class="chip on a"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Cahaya</span></div><div id="b-pilihan-c3" class="chip on a"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Muzik</span></div></div>
     </div>
@@ -51,11 +51,11 @@
     const tl = gsap.timeline({ paused: true });
     tl.fromTo("#b-pilihan-st", {opacity: 0, scale: 1.05, filter: "blur(12px)"}, {opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.42, ease: "expo.out"}, 0);
     tl.fromTo("#b-pilihan-c0", {opacity: 0, scale: 0.6, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.45, ease: "back.out(1.7)"}, 1.6333);
-    tl.fromTo("#b-pilihan-c1", {opacity: 0, scale: 0.6, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.45, ease: "back.out(1.7)"}, 3.4667);
-    tl.fromTo("#b-pilihan-c2", {opacity: 0, scale: 0.6, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.45, ease: "back.out(1.7)"}, 7.7667);
-    tl.fromTo("#b-pilihan-c3", {opacity: 0, scale: 0.6, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.45, ease: "back.out(1.7)"}, 13.3667);
+    tl.fromTo("#b-pilihan-c1", {opacity: 0, scale: 0.6, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.45, ease: "back.out(1.7)"}, 2.0667);
+    tl.fromTo("#b-pilihan-c2", {opacity: 0, scale: 0.6, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.45, ease: "back.out(1.7)"}, 5.2333);
+    tl.fromTo("#b-pilihan-c3", {opacity: 0, scale: 0.6, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.45, ease: "back.out(1.7)"}, 9.3);
     tl.fromTo("#b-pilihan-h", {opacity: 0, y: 50, filter: "blur(8px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.45, ease: "expo.out"}, 0.05);
-    tl.to("#b-pilihan-st", {opacity: 0, y: -24, filter: "blur(8px)", duration: 0.22, ease: "power2.in"}, 15.6333);
+    tl.to("#b-pilihan-st", {opacity: 0, y: -24, filter: "blur(8px)", duration: 0.22, ease: "power2.in"}, 10.6);
     window.__timelines["b-pilihan"] = tl;
   </script>
 </template>

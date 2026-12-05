@@ -137,7 +137,7 @@
     2.1,
     [
      "c1",
-     6.5
+     4.98
     ]
    ],
    [
@@ -178,18 +178,18 @@
     "in": 2.1,
     "out": [
      "c1",
-     6.5
+     4.98
     ],
     "leftAt": 2.0,
     "rightAt": [
      "c1",
-     3.36
+     2.6
     ],
     "qAt": [
      "c1",
-     3.94
+     3.3
     ],
-    "question": "Mana lagi *bagus?*"
+    "question": "Jom *bandingkan!*"
    },
    {
     "id": "tiktok",
@@ -282,14 +282,14 @@
       "text": "Jimat masa",
       "at": [
        "c2",
-       39.88
+       39.9
       ]
      },
      {
       "text": "Tak perlu render",
       "at": [
        "c2",
-       40.7
+       40.36
       ]
      }
     ]
@@ -356,7 +356,7 @@
     ],
     "out": [
      "c2",
-     72.5
+     71.5
     ],
     "icon": "assets/images/icon-capcut.png",
     "title": "Banyak *pilihan*",
@@ -397,7 +397,7 @@
     "kind": "verdict",
     "in": [
      "c2",
-     77.72
+     86.58
     ],
     "out": [
      "c2",
@@ -406,7 +406,7 @@
     "title": "Dua-dua ada *kelebihan*",
     "titleAt": [
      "c2",
-     77.72
+     86.58
     ],
     "pill": "Kesimpulan",
     "picks": [
@@ -416,7 +416,7 @@
       "pick": "Guna TikTok",
       "at": [
        "c2",
-       89.04
+       88.0
       ]
      },
      {
@@ -439,7 +439,7 @@
     ],
     "out": 999,
     "hold": true,
-    "title": "Cuba *teka*, *komen* kat bawah!",
+    "title": "Saya edit pakai *apa?*",
     "titleAt": [
      "c2",
      98.86
@@ -483,16 +483,6 @@
    "z": 1.0,
    "note": "Edit video pakai TikTok atau edit di CapCut, mana yang lagi bagus?",
    "cap": "Edit video pakai *TikTok*|atau edit di *CapCut*,|mana yang lagi *bagus?*"
-  },
-  {
-   "src": "c1",
-   "in": 5.17,
-   "out": 6.58,
-   "a": 5.22,
-   "b": 6.42,
-   "z": 1.08,
-   "note": "Okey, kita akan bincangkan.",
-   "cap": "Okey, kita akan *bincangkan*."
   },
   {
    "src": "c2",
@@ -547,22 +537,12 @@
   {
    "src": "c2",
    "in": 23.85,
-   "out": 26.06,
+   "out": 26.22,
    "a": 23.9,
    "b": 26.06,
    "z": 1.08,
    "note": "Cuma dia ada beberapa kekurangan.",
    "cap": "Cuma dia ada beberapa *kekurangan*."
-  },
-  {
-   "src": "c2",
-   "in": 26.06,
-   "out": 27.34,
-   "a": 26.06,
-   "b": 27.26,
-   "z": 1.0,
-   "note": "Antara kekurangan dia,",
-   "cap": "Antara kekurangan dia,"
   },
   {
    "src": "c2",
@@ -577,22 +557,32 @@
   {
    "src": "c2",
    "in": 30.52,
-   "out": 34.9,
+   "out": 34.34,
    "a": 30.52,
-   "b": 34.74,
+   "b": 34.18,
    "z": 1.0,
-   "note": "Jadi output kita tak ada yang hebat-hebat sangat, biasa-biasalah.",
-   "cap": "Jadi output kita|tak ada yang *hebat-hebat* sangat,|biasa-biasalah."
+   "note": "Jadi output kita tak ada yang hebat-hebat sangat.",
+   "cap": "Jadi output kita|tak ada yang *hebat-hebat* sangat."
   },
   {
    "src": "c2",
    "in": 36.31,
-   "out": 41.6,
+   "out": 37.4,
    "a": 36.36,
+   "b": 37.32,
+   "z": 1.08,
+   "note": "Kelebihan dekat situ,",
+   "cap": "*Kelebihan* dekat situ,"
+  },
+  {
+   "src": "c2",
+   "in": 39.83,
+   "out": 41.6,
+   "a": 39.88,
    "b": 41.44,
    "z": 1.08,
-   "note": "Kelebihan dekat situ, kita edit pakai TikTok, kita dah jimat masa, tak perlu nak render.",
-   "cap": "Kelebihan dekat situ,|kita edit pakai *TikTok*,|kita dah *jimat* *masa*,|tak perlu nak *render*."
+   "note": "kita dah jimat masa, tak perlu nak render.",
+   "cap": "kita dah *jimat* *masa*,|tak perlu nak *render*."
   },
   {
    "src": "c2",
@@ -627,22 +617,32 @@
   {
    "src": "c2",
    "in": 55.47,
-   "out": 60.6,
+   "out": 57.5,
    "a": 55.52,
-   "b": 60.44,
+   "b": 57.42,
    "z": 1.08,
-   "note": "Dekat situ kita banyak boleh pilih filter, kita banyak boleh pilih font yang menarik.",
-   "cap": "Dekat situ kita banyak boleh pilih *filter*,|kita banyak boleh pilih|*font* yang menarik."
+   "note": "Dekat situ kita banyak boleh pilih filter,",
+   "cap": "Dekat situ kita banyak|boleh pilih *filter*,"
   },
   {
    "src": "c2",
-   "in": 61.05,
-   "out": 66.35,
-   "a": 61.1,
-   "b": 66.32,
+   "in": 58.93,
+   "out": 60.6,
+   "a": 58.98,
+   "b": 60.44,
    "z": 1.0,
-   "note": "Kita banyak boleh adjust dari sudut cahaya, dari sudut lighting dan sebagainya,",
-   "cap": "Kita banyak boleh *adjust*|dari sudut *cahaya*,|dari sudut lighting dan sebagainya,"
+   "note": "font yang menarik.",
+   "cap": "*font* yang menarik."
+  },
+  {
+   "src": "c2",
+   "in": 62.13,
+   "out": 64.76,
+   "a": 62.18,
+   "b": 64.68,
+   "z": 1.14,
+   "note": "Boleh adjust dari sudut cahaya,",
+   "cap": "Boleh *adjust*|dari sudut *cahaya*,"
   },
   {
    "src": "c2",
@@ -657,22 +657,12 @@
   {
    "src": "c2",
    "in": 68.37,
-   "out": 72.46,
+   "out": 71.56,
    "a": 68.42,
-   "b": 72.3,
+   "b": 71.4,
    "z": 1.0,
-   "note": "boleh tambah muzik yang lebih banyak, yang lebih menarik.",
-   "cap": "boleh tambah *muzik*|yang lebih banyak,|yang lebih *menarik*."
-  },
-  {
-   "src": "c2",
-   "in": 77.67,
-   "out": 79.28,
-   "a": 77.72,
-   "b": 79.12,
-   "z": 1.08,
-   "note": "Dua-dua ada kelebihan.",
-   "cap": "Dua-dua ada *kelebihan*."
+   "note": "boleh tambah muzik yang lebih banyak.",
+   "cap": "boleh tambah *muzik*|yang lebih banyak."
   },
   {
    "src": "c2",

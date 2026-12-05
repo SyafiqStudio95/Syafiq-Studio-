@@ -42,7 +42,7 @@
     .shot img { width: 100%; height: 100%; display: block; transform-origin: 50% 50%; }
 
   </style>
-  <div id="root" data-composition-id="b-kurang" data-start="0" data-duration="9.3" data-width="1080" data-height="1920">
+  <div id="root" data-composition-id="b-kurang" data-start="0" data-duration="7.6" data-width="1080" data-height="1920">
     <div id="b-kurang-st" class="st">
       <div id="b-kurang-h" class="col a" style="position:absolute; left:0; right:0; top:0"><div class="icon" style="width:150px; height:150px; border-radius:36px"><img src="assets/images/icon-tiktok.png" alt=""></div><div class="big" style="font-size:64px"><span class="bx">Kekurangan</span></div></div><div class="chips" style="position:absolute; left:0; right:0; top:330px; display:flex; flex-direction:column; align-items:center; gap:18px"><div id="b-kurang-c0" class="chip bad a"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg><span>Tools ringkas</span></div><div id="b-kurang-c1" class="chip bad a"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg><span>Output biasa-biasa</span></div></div>
     </div>
@@ -50,10 +50,10 @@
   <script>
     const tl = gsap.timeline({ paused: true });
     tl.fromTo("#b-kurang-st", {opacity: 0, scale: 1.05, filter: "blur(12px)"}, {opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.42, ease: "expo.out"}, 0);
-    tl.fromTo("#b-kurang-c0", {opacity: 0, scale: 0.6, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.45, ease: "back.out(1.7)"}, 3.7);
-    tl.fromTo("#b-kurang-c1", {opacity: 0, scale: 0.6, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.45, ease: "back.out(1.7)"}, 5.9333);
+    tl.fromTo("#b-kurang-c0", {opacity: 0, scale: 0.6, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.45, ease: "back.out(1.7)"}, 2.6);
+    tl.fromTo("#b-kurang-c1", {opacity: 0, scale: 0.6, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.45, ease: "back.out(1.7)"}, 4.8333);
     tl.fromTo("#b-kurang-h", {opacity: 0, y: 50, filter: "blur(8px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.45, ease: "expo.out"}, 0.05);
-    tl.to("#b-kurang-st", {opacity: 0, y: -24, filter: "blur(8px)", duration: 0.22, ease: "power2.in"}, 9.0667);
+    tl.to("#b-kurang-st", {opacity: 0, y: -24, filter: "blur(8px)", duration: 0.22, ease: "power2.in"}, 7.3667);
     window.__timelines["b-kurang"] = tl;
   </script>
 </template>

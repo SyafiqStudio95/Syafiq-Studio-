@@ -42,7 +42,7 @@
     .shot img { width: 100%; height: 100%; display: block; transform-origin: 50% 50%; }
 
   </style>
-  <div id="root" data-composition-id="b-lebih" data-start="0" data-duration="5.3" data-width="1080" data-height="1920">
+  <div id="root" data-composition-id="b-lebih" data-start="0" data-duration="2.9" data-width="1080" data-height="1920">
     <div id="b-lebih-st" class="st">
       <div id="b-lebih-h" class="col a" style="position:absolute; left:0; right:0; top:0"><div class="icon" style="width:150px; height:150px; border-radius:36px"><img src="assets/images/icon-tiktok.png" alt=""></div><div class="big" style="font-size:64px"><span class="bx">Kelebihan</span></div></div><div class="chips" style="position:absolute; left:0; right:0; top:330px; display:flex; flex-direction:column; align-items:center; gap:18px"><div id="b-lebih-c0" class="chip on a"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Jimat masa</span></div><div id="b-lebih-c1" class="chip on a"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Tak perlu render</span></div></div>
     </div>
@@ -50,10 +50,10 @@
   <script>
     const tl = gsap.timeline({ paused: true });
     tl.fromTo("#b-lebih-st", {opacity: 0, scale: 1.05, filter: "blur(12px)"}, {opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.42, ease: "expo.out"}, 0);
-    tl.fromTo("#b-lebih-c0", {opacity: 0, scale: 0.6, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.45, ease: "back.out(1.7)"}, 3.5);
-    tl.fromTo("#b-lebih-c1", {opacity: 0, scale: 0.6, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.45, ease: "back.out(1.7)"}, 4.3333);
+    tl.fromTo("#b-lebih-c0", {opacity: 0, scale: 0.6, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.45, ease: "back.out(1.7)"}, 1.1333);
+    tl.fromTo("#b-lebih-c1", {opacity: 0, scale: 0.6, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.45, ease: "back.out(1.7)"}, 1.6);
     tl.fromTo("#b-lebih-h", {opacity: 0, y: 50, filter: "blur(8px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.45, ease: "expo.out"}, 0.05);
-    tl.to("#b-lebih-st", {opacity: 0, y: -24, filter: "blur(8px)", duration: 0.22, ease: "power2.in"}, 5.0667);
+    tl.to("#b-lebih-st", {opacity: 0, y: -24, filter: "blur(8px)", duration: 0.22, ease: "power2.in"}, 2.6667);
     window.__timelines["b-lebih"] = tl;
   </script>
 </template>

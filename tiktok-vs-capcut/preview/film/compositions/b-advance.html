@@ -42,7 +42,7 @@
     .shot img { width: 100%; height: 100%; display: block; transform-origin: 50% 50%; }
 
   </style>
-  <div id="root" data-composition-id="b-advance" data-start="0" data-duration="7.0333" data-width="1080" data-height="1920">
+  <div id="root" data-composition-id="b-advance" data-start="0" data-duration="7.0" data-width="1080" data-height="1920">
     <div id="b-advance-st" class="st">
       <div id="b-advance-h" class="a" style="position:absolute; left:0; right:0; top:0; text-align:center"><span class="pill">CapCut · Advance</span></div>
       <div id="b-advance-f" class="shot a" style="position:absolute; left:0px; width:768px; top:90px; aspect-ratio:16 / 9"><img id="b-advance-img" src="assets/images/capcut-timeline.jpg" alt="" style="object-fit:cover; object-position:50% 50%"></div><div class="chips" style="position:absolute; left:0; right:0; top:600px; display:flex; flex-direction:column; align-items:center; gap:18px"><div id="b-advance-c0" class="chip on a"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Editing advance</span></div></div>
@@ -53,9 +53,9 @@
     tl.fromTo("#b-advance-st", {opacity: 0, scale: 1.05, filter: "blur(12px)"}, {opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.42, ease: "expo.out"}, 0);
     tl.fromTo("#b-advance-h", {opacity: 0, y: 50, filter: "blur(8px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.45, ease: "expo.out"}, 0.05);
     tl.fromTo("#b-advance-f", {opacity: 0, y: 60, scale: 0.88, rotation: -2}, {opacity: 1, y: 0, scale: 1, rotation: 0, duration: 0.5, ease: "back.out(1.5)"}, 0.12);
-    tl.fromTo("#b-advance-img", {scale: 1.1}, {scale: 1.0, duration: 7.0333, ease: "power1.out"}, 0);
+    tl.fromTo("#b-advance-img", {scale: 1.1}, {scale: 1.0, duration: 7.0, ease: "power1.out"}, 0);
     tl.fromTo("#b-advance-c0", {opacity: 0, scale: 0.6, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.45, ease: "back.out(1.7)"}, 5.0);
-    tl.to("#b-advance-st", {opacity: 0, y: -24, filter: "blur(8px)", duration: 0.22, ease: "power2.in"}, 6.8);
+    tl.to("#b-advance-st", {opacity: 0, y: -24, filter: "blur(8px)", duration: 0.22, ease: "power2.in"}, 6.7667);
     window.__timelines["b-advance"] = tl;
   </script>
 </template>
