@@ -1,622 +1,673 @@
 {
  "v1": [
   {
-   "start": 0.64,
-   "end": 4.58,
-   "text": " Cuti sekolah dah mula, tapi family makan atas lantai lagi ke?",
+   "start": 0.7000000000000022,
+   "end": 9.12,
+   "text": " Cuti sekolah ni, saudara-mara mesti datang rumah, tapi kerusi tak cukup. Semua makan berdiri. Masa ni lah nak upgrade.",
    "words": [
     {
      "w": " Cuti",
-     "s": 0.64,
-     "e": 1.24
+     "s": 0.7000000000000022,
+     "e": 1.26
     },
     {
      "w": " sekolah",
-     "s": 1.24,
-     "e": 1.62
-    },
-    {
-     "w": " dah",
-     "s": 1.62,
+     "s": 1.26,
      "e": 1.7
     },
     {
-     "w": " mula,",
+     "w": " ni,",
      "s": 1.7,
-     "e": 2.04
+     "e": 1.84
+    },
+    {
+     "w": " saudara",
+     "s": 1.98,
+     "e": 2.86
+    },
+    {
+     "w": "-mara",
+     "s": 2.86,
+     "e": 3.06
+    },
+    {
+     "w": " mesti",
+     "s": 3.06,
+     "e": 3.4
+    },
+    {
+     "w": " datang",
+     "s": 3.4,
+     "e": 3.68
+    },
+    {
+     "w": " rumah,",
+     "s": 3.68,
+     "e": 3.92
     },
     {
      "w": " tapi",
-     "s": 2.18,
-     "e": 2.76
-    },
-    {
-     "w": " family",
-     "s": 2.76,
-     "e": 3.16
-    },
-    {
-     "w": " makan",
-     "s": 3.16,
-     "e": 3.46
-    },
-    {
-     "w": " atas",
-     "s": 3.46,
-     "e": 3.82
-    },
-    {
-     "w": " lantai",
-     "s": 3.82,
-     "e": 4.2
-    },
-    {
-     "w": " lagi",
-     "s": 4.2,
-     "e": 4.4
-    },
-    {
-     "w": " ke?",
-     "s": 4.4,
+     "s": 4.16,
      "e": 4.58
-    }
-   ]
-  },
-  {
-   "start": 5.24,
-   "end": 8.66,
-   "text": " Cuti sekolah ni masa yang paling best nak berkumpul satu family.",
-   "words": [
-    {
-     "w": " Cuti",
-     "s": 5.24,
-     "e": 5.86
-    },
-    {
-     "w": " sekolah",
-     "s": 5.86,
-     "e": 6.3
-    },
-    {
-     "w": " ni",
-     "s": 6.3,
-     "e": 6.38
-    },
-    {
-     "w": " masa",
-     "s": 6.38,
-     "e": 6.6
-    },
-    {
-     "w": " yang",
-     "s": 6.6,
-     "e": 6.9
-    },
-    {
-     "w": " paling",
-     "s": 6.9,
-     "e": 7.18
-    },
-    {
-     "w": " best",
-     "s": 7.18,
-     "e": 7.46
-    },
-    {
-     "w": " nak",
-     "s": 7.46,
-     "e": 7.62
-    },
-    {
-     "w": " berkumpul",
-     "s": 7.62,
-     "e": 8.08
-    },
-    {
-     "w": " satu",
-     "s": 8.08,
-     "e": 8.26
-    },
-    {
-     "w": " family.",
-     "s": 8.26,
-     "e": 8.66
-    }
-   ]
-  },
-  {
-   "start": 9.02,
-   "end": 15.2,
-   "text": " Dengan loving stock set meja makan rattan 6 seater, semua boleh duduk sekali, makan sekali, bersimbang sekali.",
-   "words": [
-    {
-     "w": " Dengan",
-     "s": 9.02,
-     "e": 9.64
-    },
-    {
-     "w": " loving",
-     "s": 9.64,
-     "e": 9.96
-    },
-    {
-     "w": " stock",
-     "s": 9.96,
-     "e": 10.26
-    },
-    {
-     "w": " set",
-     "s": 10.26,
-     "e": 10.52
-    },
-    {
-     "w": " meja",
-     "s": 10.52,
-     "e": 10.78
-    },
-    {
-     "w": " makan",
-     "s": 10.78,
-     "e": 11.02
-    },
-    {
-     "w": " rattan",
-     "s": 11.02,
-     "e": 11.4
-    },
-    {
-     "w": " 6",
-     "s": 11.4,
-     "e": 11.62
-    },
-    {
-     "w": " seater,",
-     "s": 11.62,
-     "e": 11.96
-    },
-    {
-     "w": " semua",
-     "s": 12.08,
-     "e": 12.58
-    },
-    {
-     "w": " boleh",
-     "s": 12.58,
-     "e": 12.9
-    },
-    {
-     "w": " duduk",
-     "s": 12.9,
-     "e": 13.24
-    },
-    {
-     "w": " sekali,",
-     "s": 13.24,
-     "e": 13.4
-    },
-    {
-     "w": " makan",
-     "s": 13.62,
-     "e": 13.82
-    },
-    {
-     "w": " sekali,",
-     "s": 13.82,
-     "e": 14.18
-    },
-    {
-     "w": " bersimbang",
-     "s": 14.54,
-     "e": 14.96
-    },
-    {
-     "w": " sekali.",
-     "s": 14.96,
-     "e": 15.2
-    }
-   ]
-  },
-  {
-   "start": 15.48,
-   "end": 18.04,
-   "text": " Yang penting, kualiti dia memang terjamin.",
-   "words": [
-    {
-     "w": " Yang",
-     "s": 15.48,
-     "e": 15.84
-    },
-    {
-     "w": " penting,",
-     "s": 15.84,
-     "e": 16.42
-    },
-    {
-     "w": " kualiti",
-     "s": 16.46,
-     "e": 17.16
-    },
-    {
-     "w": " dia",
-     "s": 17.16,
-     "e": 17.36
-    },
-    {
-     "w": " memang",
-     "s": 17.36,
-     "e": 17.58
-    },
-    {
-     "w": " terjamin.",
-     "s": 17.58,
-     "e": 18.04
-    }
-   ]
-  },
-  {
-   "start": 18.24,
-   "end": 23.46,
-   "text": " Meja kukuh, kerusi stabil dan kemas dan tahan kegunaan harian.",
-   "words": [
-    {
-     "w": " Meja",
-     "s": 18.24,
-     "e": 18.54
-    },
-    {
-     "w": " kukuh,",
-     "s": 18.54,
-     "e": 19.14
     },
     {
      "w": " kerusi",
-     "s": 19.24,
-     "e": 19.86
-    },
-    {
-     "w": " stabil",
-     "s": 19.86,
-     "e": 20.2
-    },
-    {
-     "w": " dan",
-     "s": 20.2,
-     "e": 21.1
-    },
-    {
-     "w": " kemas",
-     "s": 21.1,
-     "e": 21.92
-    },
-    {
-     "w": " dan",
-     "s": 21.92,
-     "e": 22.08
-    },
-    {
-     "w": " tahan",
-     "s": 22.08,
-     "e": 22.42
-    },
-    {
-     "w": " kegunaan",
-     "s": 22.42,
-     "e": 22.94
-    },
-    {
-     "w": " harian.",
-     "s": 22.94,
-     "e": 23.46
-    }
-   ]
-  },
-  {
-   "start": 23.92,
-   "end": 28.38,
-   "text": " Desain rattan minimalis modern pula, buat rumah nampak terus nampak macam mewah.",
-   "words": [
-    {
-     "w": " Desain",
-     "s": 23.92,
-     "e": 24.54
-    },
-    {
-     "w": " rattan",
-     "s": 24.54,
-     "e": 24.84
-    },
-    {
-     "w": " minimalis",
-     "s": 24.84,
-     "e": 25.48
-    },
-    {
-     "w": " modern",
-     "s": 25.48,
-     "e": 25.7
-    },
-    {
-     "w": " pula,",
-     "s": 25.7,
-     "e": 26.26
-    },
-    {
-     "w": " buat",
-     "s": 26.28,
-     "e": 26.64
-    },
-    {
-     "w": " rumah",
-     "s": 26.64,
-     "e": 26.9
-    },
-    {
-     "w": " nampak",
-     "s": 26.9,
-     "e": 27.28
-    },
-    {
-     "w": " terus",
-     "s": 27.28,
-     "e": 27.48
-    },
-    {
-     "w": " nampak",
-     "s": 27.48,
-     "e": 27.88
-    },
-    {
-     "w": " macam",
-     "s": 27.88,
-     "e": 28.02
-    },
-    {
-     "w": " mewah.",
-     "s": 28.02,
-     "e": 28.38
-    }
-   ]
-  },
-  {
-   "start": 28.38,
-   "end": 34.16,
-   "text": " Wah, tukar awal meja makan sekarang, lepas ni dah nak puasa, lepas tu tak perlu fikir nak beli meja lagi.",
-   "words": [
-    {
-     "w": " Wah,",
-     "s": 28.38,
-     "e": 28.48
-    },
-    {
-     "w": " tukar",
-     "s": 28.5,
-     "e": 29.22
-    },
-    {
-     "w": " awal",
-     "s": 29.22,
-     "e": 29.54
-    },
-    {
-     "w": " meja",
-     "s": 29.54,
-     "e": 29.74
-    },
-    {
-     "w": " makan",
-     "s": 29.74,
-     "e": 29.88
-    },
-    {
-     "w": " sekarang,",
-     "s": 29.88,
-     "e": 30.16
-    },
-    {
-     "w": " lepas",
-     "s": 30.5,
-     "e": 31.06
-    },
-    {
-     "w": " ni",
-     "s": 31.06,
-     "e": 31.18
-    },
-    {
-     "w": " dah",
-     "s": 31.18,
-     "e": 31.36
-    },
-    {
-     "w": " nak",
-     "s": 31.36,
-     "e": 31.46
-    },
-    {
-     "w": " puasa,",
-     "s": 31.46,
-     "e": 31.86
-    },
-    {
-     "w": " lepas",
-     "s": 32.0,
-     "e": 32.62
-    },
-    {
-     "w": " tu",
-     "s": 32.62,
-     "e": 32.7
+     "s": 4.58,
+     "e": 4.96
     },
     {
      "w": " tak",
-     "s": 32.7,
-     "e": 32.84
+     "s": 4.96,
+     "e": 5.14
     },
     {
-     "w": " perlu",
-     "s": 32.84,
-     "e": 33.02
+     "w": " cukup.",
+     "s": 5.14,
+     "e": 5.58
     },
     {
-     "w": " fikir",
-     "s": 33.02,
-     "e": 33.44
+     "w": " Semua",
+     "s": 5.98,
+     "e": 6.54
+    },
+    {
+     "w": " makan",
+     "s": 6.54,
+     "e": 6.74
+    },
+    {
+     "w": " berdiri.",
+     "s": 6.74,
+     "e": 7.28
+    },
+    {
+     "w": " Masa",
+     "s": 7.68,
+     "e": 8.24
+    },
+    {
+     "w": " ni",
+     "s": 8.24,
+     "e": 8.32
+    },
+    {
+     "w": " lah",
+     "s": 8.32,
+     "e": 8.58
     },
     {
      "w": " nak",
-     "s": 33.44,
-     "e": 33.54
+     "s": 8.58,
+     "e": 8.78
     },
     {
-     "w": " beli",
-     "s": 33.54,
-     "e": 33.74
+     "w": " upgrade.",
+     "s": 8.78,
+     "e": 9.12
+    }
+   ]
+  },
+  {
+   "start": 9.740000000000002,
+   "end": 16.56,
+   "text": " Loving Stock, set meja makan rattan, 6 seater, boleh muat satu family sekaligus. Tak perlu lagi bergila-gila nak makan.",
+   "words": [
+    {
+     "w": " Loving",
+     "s": 9.740000000000002,
+     "e": 10.3
+    },
+    {
+     "w": " Stock,",
+     "s": 10.3,
+     "e": 10.6
+    },
+    {
+     "w": " set",
+     "s": 10.76,
+     "e": 10.94
     },
     {
      "w": " meja",
-     "s": 33.74,
-     "e": 34.0
+     "s": 10.94,
+     "e": 11.2
     },
     {
-     "w": " lagi.",
-     "s": 34.0,
-     "e": 34.16
-    }
-   ]
-  },
-  {
-   "start": 34.42,
-   "end": 36.26,
-   "text": " Terus boleh berbuka dengan selesa.",
-   "words": [
+     "w": " makan",
+     "s": 11.2,
+     "e": 11.46
+    },
     {
-     "w": " Terus",
-     "s": 34.42,
-     "e": 34.94
+     "w": " rattan,",
+     "s": 11.46,
+     "e": 11.9
+    },
+    {
+     "w": " 6",
+     "s": 11.98,
+     "e": 12.12
+    },
+    {
+     "w": " seater,",
+     "s": 12.12,
+     "e": 12.52
     },
     {
      "w": " boleh",
-     "s": 34.94,
+     "s": 12.64,
+     "e": 12.94
+    },
+    {
+     "w": " muat",
+     "s": 12.94,
+     "e": 13.28
+    },
+    {
+     "w": " satu",
+     "s": 13.28,
+     "e": 13.44
+    },
+    {
+     "w": " family",
+     "s": 13.44,
+     "e": 13.82
+    },
+    {
+     "w": " sekaligus.",
+     "s": 13.82,
+     "e": 14.52
+    },
+    {
+     "w": " Tak",
+     "s": 14.6,
+     "e": 15.0
+    },
+    {
+     "w": " perlu",
+     "s": 15.0,
+     "e": 15.22
+    },
+    {
+     "w": " lagi",
+     "s": 15.22,
+     "e": 15.46
+    },
+    {
+     "w": " bergila",
+     "s": 15.46,
+     "e": 15.86
+    },
+    {
+     "w": "-gila",
+     "s": 15.86,
+     "e": 16.08
+    },
+    {
+     "w": " nak",
+     "s": 16.08,
+     "e": 16.28
+    },
+    {
+     "w": " makan.",
+     "s": 16.28,
+     "e": 16.56
+    }
+   ]
+  },
+  {
+   "start": 17.1,
+   "end": 25.06,
+   "text": " Bukan cantik je, kualiti pun memang padu. Kerusi kukuh, selamat diduduki tetamu dari budak kecil sampai orang tua.",
+   "words": [
+    {
+     "w": " Bukan",
+     "s": 17.1,
+     "e": 17.66
+    },
+    {
+     "w": " cantik",
+     "s": 17.66,
+     "e": 18.06
+    },
+    {
+     "w": " je,",
+     "s": 18.06,
+     "e": 18.2
+    },
+    {
+     "w": " kualiti",
+     "s": 18.44,
+     "e": 19.16
+    },
+    {
+     "w": " pun",
+     "s": 19.16,
+     "e": 19.44
+    },
+    {
+     "w": " memang",
+     "s": 19.44,
+     "e": 19.64
+    },
+    {
+     "w": " padu.",
+     "s": 19.64,
+     "e": 20.08
+    },
+    {
+     "w": " Kerusi",
+     "s": 20.12,
+     "e": 20.48
+    },
+    {
+     "w": " kukuh,",
+     "s": 20.48,
+     "e": 21.04
+    },
+    {
+     "w": " selamat",
+     "s": 21.2,
+     "e": 22.3
+    },
+    {
+     "w": " diduduki",
+     "s": 22.3,
+     "e": 22.78
+    },
+    {
+     "w": " tetamu",
+     "s": 22.78,
+     "e": 23.4
+    },
+    {
+     "w": " dari",
+     "s": 23.4,
+     "e": 23.52
+    },
+    {
+     "w": " budak",
+     "s": 23.52,
+     "e": 23.94
+    },
+    {
+     "w": " kecil",
+     "s": 23.94,
+     "e": 24.38
+    },
+    {
+     "w": " sampai",
+     "s": 24.38,
+     "e": 24.6
+    },
+    {
+     "w": " orang",
+     "s": 24.6,
+     "e": 24.82
+    },
+    {
+     "w": " tua.",
+     "s": 24.82,
+     "e": 25.06
+    }
+   ]
+  },
+  {
+   "start": 25.06,
+   "end": 33.82,
+   "text": " Desain rattan minimalis modern. Tetamu masuk rumah je terus terpegun. Kualiti yang sama, sesuai juga untuk kafe, restoran dan pejabat.",
+   "words": [
+    {
+     "w": " Desain",
+     "s": 25.06,
+     "e": 25.82
+    },
+    {
+     "w": " rattan",
+     "s": 25.82,
+     "e": 26.06
+    },
+    {
+     "w": " minimalis",
+     "s": 26.06,
+     "e": 26.62
+    },
+    {
+     "w": " modern.",
+     "s": 26.62,
+     "e": 26.86
+    },
+    {
+     "w": " Tetamu",
+     "s": 27.18,
+     "e": 27.78
+    },
+    {
+     "w": " masuk",
+     "s": 27.78,
+     "e": 28.0
+    },
+    {
+     "w": " rumah",
+     "s": 28.0,
+     "e": 28.38
+    },
+    {
+     "w": " je",
+     "s": 28.38,
+     "e": 28.58
+    },
+    {
+     "w": " terus",
+     "s": 28.58,
+     "e": 28.84
+    },
+    {
+     "w": " terpegun.",
+     "s": 28.84,
+     "e": 29.3
+    },
+    {
+     "w": " Kualiti",
+     "s": 29.86,
+     "e": 30.46
+    },
+    {
+     "w": " yang",
+     "s": 30.46,
+     "e": 30.6
+    },
+    {
+     "w": " sama,",
+     "s": 30.6,
+     "e": 30.92
+    },
+    {
+     "w": " sesuai",
+     "s": 31.08,
+     "e": 31.66
+    },
+    {
+     "w": " juga",
+     "s": 31.66,
+     "e": 31.82
+    },
+    {
+     "w": " untuk",
+     "s": 31.82,
+     "e": 32.14
+    },
+    {
+     "w": " kafe,",
+     "s": 32.14,
+     "e": 32.5
+    },
+    {
+     "w": " restoran",
+     "s": 32.68,
+     "e": 33.3
+    },
+    {
+     "w": " dan",
+     "s": 33.3,
+     "e": 33.4
+    },
+    {
+     "w": " pejabat.",
+     "s": 33.4,
+     "e": 33.82
+    }
+   ]
+  },
+  {
+   "start": 34.2,
+   "end": 44.22,
+   "text": " Tukar awal meja makan sekarang, sebab lepas ni dah nak puasa. Masa tu tak perlu fikir nak beli meja. Fokus je pada ibadah dan juadah berbuka.",
+   "words": [
+    {
+     "w": " Tukar",
+     "s": 34.2,
+     "e": 34.8
+    },
+    {
+     "w": " awal",
+     "s": 34.8,
      "e": 35.12
     },
     {
-     "w": " berbuka",
+     "w": " meja",
      "s": 35.12,
-     "e": 35.68
+     "e": 35.26
     },
     {
-     "w": " dengan",
-     "s": 35.68,
-     "e": 35.82
+     "w": " makan",
+     "s": 35.26,
+     "e": 35.42
     },
     {
-     "w": " selesa.",
-     "s": 35.82,
-     "e": 36.26
-    }
-   ]
-  },
-  {
-   "start": 36.6,
-   "end": 41.1,
-   "text": " Beli sekali, guna bertahun-tahun, stok terhad sempena cuti sekolah.",
-   "words": [
-    {
-     "w": " Beli",
-     "s": 36.6,
-     "e": 37.12
+     "w": " sekarang,",
+     "s": 35.42,
+     "e": 35.72
     },
     {
-     "w": " sekali,",
-     "s": 37.12,
-     "e": 37.24
+     "w": " sebab",
+     "s": 35.98,
+     "e": 36.3
     },
     {
-     "w": " guna",
-     "s": 37.56,
-     "e": 38.22
+     "w": " lepas",
+     "s": 36.3,
+     "e": 36.62
     },
     {
-     "w": " bertahun",
-     "s": 38.22,
-     "e": 38.58
+     "w": " ni",
+     "s": 36.62,
+     "e": 36.78
     },
     {
-     "w": "-tahun,",
-     "s": 38.58,
-     "e": 39.04
+     "w": " dah",
+     "s": 36.78,
+     "e": 36.88
     },
     {
-     "w": " stok",
+     "w": " nak",
+     "s": 36.88,
+     "e": 37.0
+    },
+    {
+     "w": " puasa.",
+     "s": 37.0,
+     "e": 37.28
+    },
+    {
+     "w": " Masa",
+     "s": 38.2,
+     "e": 38.8
+    },
+    {
+     "w": " tu",
+     "s": 38.8,
+     "e": 38.84
+    },
+    {
+     "w": " tak",
+     "s": 38.84,
+     "e": 39.06
+    },
+    {
+     "w": " perlu",
      "s": 39.06,
-     "e": 39.7
+     "e": 40.46
     },
     {
-     "w": " terhad",
-     "s": 39.7,
-     "e": 40.0
+     "w": " fikir",
+     "s": 40.46,
+     "e": 40.92
     },
     {
-     "w": " sempena",
-     "s": 40.0,
-     "e": 40.38
-    },
-    {
-     "w": " cuti",
-     "s": 40.38,
-     "e": 40.72
-    },
-    {
-     "w": " sekolah.",
-     "s": 40.72,
-     "e": 41.1
-    }
-   ]
-  },
-  {
-   "start": 41.24,
-   "end": 44.14,
-   "text": " Klik beg kuning, beli sekarang sebelum stok habis.",
-   "words": [
-    {
-     "w": " Klik",
-     "s": 41.24,
-     "e": 41.76
-    },
-    {
-     "w": " beg",
-     "s": 41.76,
-     "e": 41.86
-    },
-    {
-     "w": " kuning,",
-     "s": 41.86,
-     "e": 42.28
+     "w": " nak",
+     "s": 40.92,
+     "e": 41.08
     },
     {
      "w": " beli",
-     "s": 42.3,
-     "e": 42.76
+     "s": 41.08,
+     "e": 41.4
     },
     {
-     "w": " sekarang",
-     "s": 42.76,
-     "e": 42.94
+     "w": " meja.",
+     "s": 41.4,
+     "e": 41.7
     },
     {
-     "w": " sebelum",
-     "s": 42.94,
-     "e": 43.5
+     "w": " Fokus",
+     "s": 41.9,
+     "e": 42.5
     },
     {
-     "w": " stok",
-     "s": 43.5,
-     "e": 43.7
+     "w": " je",
+     "s": 42.5,
+     "e": 42.6
     },
     {
-     "w": " habis.",
-     "s": 43.7,
-     "e": 44.14
+     "w": " pada",
+     "s": 42.6,
+     "e": 42.78
+    },
+    {
+     "w": " ibadah",
+     "s": 42.78,
+     "e": 43.3
+    },
+    {
+     "w": " dan",
+     "s": 43.3,
+     "e": 43.48
+    },
+    {
+     "w": " juadah",
+     "s": 43.48,
+     "e": 43.86
+    },
+    {
+     "w": " berbuka.",
+     "s": 43.86,
+     "e": 44.22
+    }
+   ]
+  },
+  {
+   "start": 44.8,
+   "end": 50.44,
+   "text": " Sebelum saudara-mara sampai, pastikan meja berkualiti dah ada kat rumah.",
+   "words": [
+    {
+     "w": " Sebelum",
+     "s": 44.8,
+     "e": 45.4
+    },
+    {
+     "w": " saudara",
+     "s": 45.4,
+     "e": 45.72
+    },
+    {
+     "w": "-mara",
+     "s": 45.72,
+     "e": 45.94
+    },
+    {
+     "w": " sampai,",
+     "s": 45.94,
+     "e": 46.2
+    },
+    {
+     "w": " pastikan",
+     "s": 46.66,
+     "e": 47.32
+    },
+    {
+     "w": " meja",
+     "s": 47.32,
+     "e": 47.76
+    },
+    {
+     "w": " berkualiti",
+     "s": 47.76,
+     "e": 48.34
+    },
+    {
+     "w": " dah",
+     "s": 48.34,
+     "e": 48.56
+    },
+    {
+     "w": " ada",
+     "s": 48.56,
+     "e": 48.78
+    },
+    {
+     "w": " kat",
+     "s": 48.78,
+     "e": 48.96
+    },
+    {
+     "w": " rumah.",
+     "s": 48.96,
+     "e": 50.44
+    }
+   ]
+  },
+  {
+   "start": 54.14,
+   "end": 54.98,
+   "text": " Klik beli.",
+   "words": [
+    {
+     "w": " Klik",
+     "s": 54.14,
+     "e": 54.64
+    },
+    {
+     "w": " beli.",
+     "s": 54.64,
+     "e": 54.98
+    }
+   ]
+  },
+  {
+   "start": 55.06,
+   "end": 57.6,
+   "text": " Sekarang, Stock terhak sempena cuti sekolah.",
+   "words": [
+    {
+     "w": " Sekarang,",
+     "s": 55.06,
+     "e": 55.48
+    },
+    {
+     "w": " Stock",
+     "s": 55.48,
+     "e": 55.9
+    },
+    {
+     "w": " terhak",
+     "s": 55.9,
+     "e": 56.32
+    },
+    {
+     "w": " sempena",
+     "s": 56.32,
+     "e": 56.76
+    },
+    {
+     "w": " cuti",
+     "s": 56.76,
+     "e": 57.16
+    },
+    {
+     "w": " sekolah.",
+     "s": 57.16,
+     "e": 57.6
     }
    ]
   }
