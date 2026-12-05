@@ -273,9 +273,9 @@
   },
   {
    "src": "v1",
-   "in": 37.93,
+   "in": 39.77,
    "out": 44.72,
-   "a": 37.98,
+   "a": 39.82,
    "b": 44.56,
    "z": 1.0,
    "note": "Masa tu tak perlu fikir nak beli meja. Fokus je pada ibadah dan juadah berbuka.",
@@ -420,43 +420,43 @@
    "mode": "full",
    "src": "c15",
    "in": 8.4,
-   "dur": 1.51,
+   "dur": 1.44,
    "at": 33.14
   },
   {
    "mode": "full",
    "src": "c7",
    "in": 2.0,
-   "dur": 3.9,
-   "at": 34.65
+   "dur": 2.13,
+   "at": 34.58
   },
   {
    "mode": "full",
    "src": "c13",
    "in": 13.0,
    "dur": 2.82,
-   "at": 38.55
+   "at": 36.71
   },
   {
    "mode": "full",
    "src": "c2",
    "in": 0.0,
    "dur": 2.04,
-   "at": 41.37
+   "at": 39.53
   },
   {
    "mode": "full",
    "src": "c15",
    "in": 16.5,
    "dur": 2.54,
-   "at": 43.41
+   "at": 41.57
   },
   {
    "mode": "full",
    "src": "c15",
    "in": 0.0,
    "dur": 3.45,
-   "at": 45.95
+   "at": 44.11
   }
  ],
  "cards": [

@@ -1,12 +1,8 @@
-# Meja Makan 6 Seater (LAVIN STOCK) — edit sheet
+# Alfu Sanatin — edit sheet
 
-Voice-over: Drive folder "Video 3" (Recorder - 20261205-0022.wav, Skrip 3 "Saudara-mara Datang") -> v1. Visuals: full-frame b-roll overlays (c1-c16); c17 (dark) unused.
-Dropped: v1 44.80-49.24, first take of "Sebelum saudara-mara sampai, pastikan meja berkualiti dah ada dah kak" (re-read at 49.50).
-Images (gitignored, from the Drive folder): p-lantai, p-feast, p-doa, p-buka (photo cards), prod-set, prod-kerusi (feature cards).
+Film length: 50.00s (16 cuts)
 
-Film length: 51.83s (16 cuts)
-
-| # | film in | dur | src in | src out | note |
+| # | film in | dur | source | src in | src out | note |
 |---|---|---|---|---|---|
 | 0 | 0.00 | 1.25 | 0.95 | 2.2 | Cuti sekolah ni, |
 | 1 | 1.25 | 1.97 | 2.41 | 4.38 | saudara-mara mesti datang rumah. |
@@ -20,7 +16,7 @@ Film length: 51.83s (16 cuts)
 | 9 | 24.69 | 2.37 | 27.41 | 29.78 | Tetamu masuk rumah je terus terpegun. |
 | 10 | 27.06 | 4.35 | 29.79 | 34.14 | Kualiti yang sama sesuai juga untuk kafe, restoran dan pejabat. |
 | 11 | 31.41 | 3.17 | 34.57 | 37.74 | Tukar awal meja makan sekarang, sebab lepas ni dah nak puasa. |
-| 12 | 34.58 | 6.79 | 37.93 | 44.72 | Masa tu tak perlu fikir nak beli meja. Fokus je pada ibadah dan juadah berbuka. |
-| 13 | 41.37 | 2.01 | 49.45 | 51.46 | Sebelum saudara-mara sampai, |
-| 14 | 43.38 | 2.57 | 51.77 | 54.34 | pastikan meja berkualiti dah ada kat rumah. |
-| 15 | 45.95 | 3.45 | 54.43 | 57.88 | Klik Beli Sekarang. Stok terhad sempena cuti sekolah. |
+| 12 | 34.58 | 4.95 | 39.77 | 44.72 | Masa tu tak perlu fikir nak beli meja. Fokus je pada ibadah dan juadah berbuka. |
+| 13 | 39.53 | 2.01 | 49.45 | 51.46 | Sebelum saudara-mara sampai, |
+| 14 | 41.54 | 2.57 | 51.77 | 54.34 | pastikan meja berkualiti dah ada kat rumah. |
+| 15 | 44.11 | 3.45 | 54.43 | 57.88 | Klik Beli Sekarang. Stok terhad sempena cuti sekolah. |

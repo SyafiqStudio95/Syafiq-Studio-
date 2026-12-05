@@ -1,5 +1,6 @@
 # src start end [. = sentence end] | caption groups (*word* = emphasis)
 # voice over: Drive folder "Video 3" (Recorder - 20261205-0022.wav) -> assets/video/v1.mp4
+# dropped: 37.95-39.30 false starts "Lepas..." + "Masa tu tak p..." (re-read at 39.82)
 # dropped: 44.80-49.24 first take of "Sebelum saudara-mara sampai, pastikan meja ... dah ada dah kak" (re-read at 49.50)
 v1 1.00 2.12 | Cuti sekolah ni,
 v1 2.46 4.22 . | *saudara-mara* mesti|datang rumah.
@@ -13,7 +14,7 @@ v1 18.82 27.24 . | kualiti pun memang *padu*.|Kerusi *kukuh*,|selamat diduduki t
 v1 27.46 29.62 . | Tetamu masuk rumah je|terus *terpegun*.
 v1 29.84 33.98 . | Kualiti yang sama sesuai|juga untuk *kafe*,|*restoran* dan *pejabat*.
 v1 34.62 37.58 . | Tukar awal meja makan|*sekarang*, sebab lepas ni|dah nak *puasa*.
-v1 37.98 44.56 . | Masa tu tak perlu fikir|nak beli meja.|Fokus je pada *ibadah*|dan juadah *berbuka*.
+v1 39.82 44.56 . | Masa tu tak perlu fikir|nak beli meja.|Fokus je pada *ibadah*|dan juadah *berbuka*.
 v1 49.50 51.38 | Sebelum *saudara-mara* sampai,
 v1 51.82 54.18 . | pastikan meja *berkualiti*|dah ada kat rumah.
 v1 54.48 57.72 . | Klik *Beli* *Sekarang*.|Stok *terhad* sempena|cuti sekolah.
