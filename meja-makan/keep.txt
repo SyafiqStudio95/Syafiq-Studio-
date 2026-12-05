@@ -1,0 +1,17 @@
+# src start end [. = sentence end] | caption groups (*word* = emphasis)
+# voice over: Drive folder "Video 3" (Recorder - 20261205-0020.wav) -> assets/video/v1.mp4
+v1 0.32 2.42 . | Cuti sekolah *dah* *mula*.
+v1 2.64 4.96 . | Tapi family makan|atas *lantai* lagi ke?
+v1 5.68 9.08 . | Cuti sekolah ni masa|paling best nak *berkumpul*|satu family.
+v1 9.42 12.18 | Dengan *LAVIN* *STOCK*|set meja makan rattan|*6* *seater*,
+v1 12.42 16.50 | semua boleh duduk sekali,|makan sekali,|bersembang sekali.|Yang penting,
+v1 16.88 19.48 | kualiti dia memang *terjamin*.|Meja *kukuh*,
+v1 19.70 20.84 | kerusi *stabil*
+v1 21.16 23.70 . | dan kemas dan tahan|kegunaan *harian*.
+v1 24.28 28.58 . | Design rattan minimalis|moden pula, buat rumah|nampak terus nampak|macam *mewah*.
+v1 28.96 32.16 . | Tukar awal meja makan|*sekarang*.|Lepas ni dah nak *puasa*.
+v1 32.46 34.44 . | Lepas tu tak perlu fikir|nak beli meja lagi.
+v1 34.72 37.72 . | Terus boleh berbuka|dengan *selesa*.|Beli sekali,
+v1 37.98 39.12 . | guna *bertahun-tahun*.
+v1 39.40 41.22 . | Stok *terhad* sempena|cuti sekolah.
+v1 41.62 44.34 . | Klik *beg* *kuning*.|Beli sekarang|sebelum stok *habis*.
