@@ -1,0 +1,38 @@
+{
+ "c1": {
+  "file": "assets/video/c1.mp4",
+  "original": "Video 3/Recorder - 20261203-1007.wav (voice-over, black picture)"
+ },
+ "a1": {
+  "file": "assets/video/a1.mp4",
+  "original": "VID_20261203_080810.mp4"
+ },
+ "a2": {
+  "file": "assets/video/a2.mp4",
+  "original": "VID_20261203_080819.mp4"
+ },
+ "a3": {
+  "file": "assets/video/a3.mp4",
+  "original": "VID_20261203_080845.mp4"
+ },
+ "a4": {
+  "file": "assets/video/a4.mp4",
+  "original": "VID_20261203_080922.mp4"
+ },
+ "a5": {
+  "file": "assets/video/a5.mp4",
+  "original": "VID_20261203_080945.mp4"
+ },
+ "a6": {
+  "file": "assets/video/a6.mp4",
+  "original": "VID_20261203_080954.mp4"
+ },
+ "a7": {
+  "file": "assets/video/a7.mp4",
+  "original": "VID_20261203_081018.mp4"
+ },
+ "a8": {
+  "file": "assets/video/a8.mp4",
+  "original": "VID_20261203_081046.mp4"
+ }
+}

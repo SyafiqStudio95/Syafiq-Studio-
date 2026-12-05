@@ -1,0 +1,15 @@
+# src start end [. = sentence end] | caption groups (*word* = emphasis)
+c1 0.00 1.62 . | *Cikgu!*
+c1 1.98 2.84 . | Stop *scroll!*
+c1 3.38 5.46 . | Nak kelas *cantik*|tanpa *serabut* kepala?
+c1 5.94 8.40 . | *Set* *Keceriaan* *Kelas*|*2027!*
+c1 8.74 10.62 . | *43* *design*|untuk dipilih!
+c1 10.92 12.36 . | Siap ada *8* *item:*
+c1 12.72 20.56 . | Selamat *Datang!*|Peraturan *Kelas!*|Jadual *Waktu!*|Jadual *Tugasan!*|Carta *Organisasi!*|Carta *Hari* *Lahir!*|Parking *Lot!*|Carta *Ganjaran!*
+c1 20.86 23.10 . | Bahan *tebal,*|tahan *lasak,*|*kalis* *air!*
+c1 23.64 26.18 . | Tulis guna *marker* *pen*|atau tampal *sticker!*
+c1 26.78 30.42 . | Beli guna duit sendiri *boleh,*|kutip yuran *2-3* *ringgit*|pun *boleh!*
+c1 30.68 32.06 . | Murid jadi lebih|*bertanggungjawab!*
+c1 32.32 33.38 . | Klik *beg* *kuning* sekarang!
+c1 33.72 35.38 . | Belum pasti?|Letak dalam *troli* dulu!
+c1 35.74 38.42 . | Kelas *Ceria,*|Anak Murid *Teruja,*|Cikgu *Meroket!*
