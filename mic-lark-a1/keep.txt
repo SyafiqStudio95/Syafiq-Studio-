@@ -1,7 +1,7 @@
 # Mic LARK A1 — kept phrases (cut on chunk times; 105.84-106.39 / 107.33 skip the stumble "untuk dia dengar")
 c1 0.00 4.28 . | Content creator & affiliate,|tolong jangan buat|*kesilapan* yang sama.
 c1 7.18 9.24 | Kesilapan tu adalah
-c1 10.66 12.00 . | *mic*, *mikrofon*.
+c1 11.32 12.00 . | *mikrofon*.
 c1 20.30 22.48 . | Harga setanding|dengan *kualiti*.
 c1 22.88 24.90 | Jadi, sebelum anda beli
 c1 25.78 29.54 | apa-apa mikrofon,|pastikan beli mikrofon yang
