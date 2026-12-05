@@ -1,0 +1,1173 @@
+{
+ "sources": {
+  "c1": "assets/video/c1.mp4"
+ },
+ "theme": {
+  "fonts": [
+   [
+    "Poppins",
+    "assets/fonts/Poppins-600.woff2",
+    600
+   ],
+   [
+    "Poppins",
+    "assets/fonts/Poppins-800.woff2",
+    800
+   ],
+   [
+    "Inter",
+    "assets/fonts/Inter-400.woff2",
+    400
+   ],
+   [
+    "Inter",
+    "assets/fonts/Inter-700.woff2",
+    700
+   ]
+  ],
+  "tokens": {
+   "--ink": "#0b0b0d",
+   "--paper": "#f6efe0",
+   "--gold": "#e2bf5a",
+   "--gold-deep": "#a8842c",
+   "--gold-hi": "#f3d98b",
+   "--btn-ink": "#141108",
+   "--ember": "#c8283a",
+   "--serif": "\"Poppins\", Arial, sans-serif",
+   "--sans": "\"Inter\", Arial, sans-serif",
+   "--em-style": "normal",
+   "--cap-right": "220px",
+   "--title-size": "104px",
+   "--cta-size": "104px",
+   "--slam-size": "150px",
+   "--hook-scrim": ".5",
+   "--btn-size": "38px"
+  }
+ },
+ "grade": {
+  "note": "Car interior, daylight from the windows: light teal-amber LUT, lift the face a touch.",
+  "base": {
+   "intensity": 1,
+   "adjust": {
+    "contrast": 0.08,
+    "highlights": -0.16,
+    "shadows": 0.1,
+    "whites": 0.0,
+    "blacks": -0.03,
+    "temperature": 0.03,
+    "vibrance": 0.08,
+    "saturation": 0.0
+   },
+   "wheels": {
+    "highlights": {
+     "hue": 45,
+     "amount": 0.03,
+     "level": 0
+    }
+   },
+   "details": {
+    "vignette": 0.1,
+    "vignetteFeather": 0.75
+   }
+  },
+  "exposure": {
+   "c1": 0.05
+  },
+  "bakedLut": "grading/teal-amber.cube"
+ },
+ "hook": {
+  "overVoice": true,
+  "clips": [
+   {
+    "src": "c1",
+    "in": 36.3,
+    "out": 37.0
+   },
+   {
+    "src": "c1",
+    "in": 81.4,
+    "out": 82.1
+   },
+   {
+    "src": "c1",
+    "in": 118.0,
+    "out": 118.7
+   }
+  ],
+  "lines": [
+   {
+    "text": "CONTENT CREATOR & AFFILIATE",
+    "style": "kicker",
+    "y": 440,
+    "in": 0.05,
+    "out": 2.1
+   },
+   {
+    "text": "tolong jangan buat",
+    "style": "question",
+    "y": 580,
+    "in": 0.4,
+    "out": 2.1
+   },
+   {
+    "text": "KESILAPAN SAMA!",
+    "style": "slam",
+    "y": 830,
+    "in": 1.2,
+    "out": 2.1
+   }
+  ]
+ },
+ "edl": [
+  {
+   "src": "c1",
+   "in": 0.0,
+   "out": 4.44,
+   "a": 0.0,
+   "b": 4.28,
+   "z": 1.0,
+   "note": "Content creator & affiliate, tolong jangan buat kesilapan yang sama.",
+   "cap": "Content creator & affiliate,|tolong jangan buat|*kesilapan* yang sama."
+  },
+  {
+   "src": "c1",
+   "in": 7.13,
+   "out": 9.32,
+   "a": 7.18,
+   "b": 9.24,
+   "z": 1.08,
+   "note": "Kesilapan tu adalah",
+   "cap": "Kesilapan tu adalah"
+  },
+  {
+   "src": "c1",
+   "in": 10.61,
+   "out": 12.16,
+   "a": 10.66,
+   "b": 12.0,
+   "z": 1.0,
+   "note": "mic, mikrofon.",
+   "cap": "*mic*, *mikrofon*."
+  },
+  {
+   "src": "c1",
+   "in": 20.25,
+   "out": 22.64,
+   "a": 20.3,
+   "b": 22.48,
+   "z": 1.14,
+   "note": "Harga setanding dengan kualiti.",
+   "cap": "Harga setanding|dengan *kualiti*."
+  },
+  {
+   "src": "c1",
+   "in": 22.83,
+   "out": 24.98,
+   "a": 22.88,
+   "b": 24.9,
+   "z": 1.0,
+   "note": "Jadi, sebelum anda beli",
+   "cap": "Jadi, sebelum anda beli"
+  },
+  {
+   "src": "c1",
+   "in": 25.73,
+   "out": 29.62,
+   "a": 25.78,
+   "b": 29.54,
+   "z": 1.08,
+   "note": "apa-apa mikrofon, pastikan beli mikrofon yang",
+   "cap": "apa-apa mikrofon,|pastikan beli mikrofon yang"
+  },
+  {
+   "src": "c1",
+   "in": 30.77,
+   "out": 33.42,
+   "a": 30.82,
+   "b": 33.26,
+   "z": 1.0,
+   "note": "bagus, yang anda boleh pakai lama.",
+   "cap": "*bagus*, yang anda|boleh *pakai lama*."
+  },
+  {
+   "src": "c1",
+   "in": 33.67,
+   "out": 36.5,
+   "a": 33.72,
+   "b": 36.42,
+   "z": 1.14,
+   "note": "Contoh dekat tangan saya ni, saya pakai mikrofon",
+   "cap": "Contoh dekat tangan saya ni,|saya pakai mikrofon"
+  },
+  {
+   "src": "c1",
+   "in": 37.17,
+   "out": 40.06,
+   "a": 37.22,
+   "b": 39.9,
+   "z": 1.0,
+   "note": "Hollyland A1, yang ni bagus.",
+   "cap": "*Hollyland* *A1*,|yang ni bagus."
+  },
+  {
+   "src": "c1",
+   "in": 40.11,
+   "out": 41.0,
+   "a": 40.16,
+   "b": 40.92,
+   "z": 1.08,
+   "note": "Anda nak buat",
+   "cap": "Anda nak buat"
+  },
+  {
+   "src": "c1",
+   "in": 41.41,
+   "out": 43.9,
+   "a": 41.46,
+   "b": 43.74,
+   "z": 1.0,
+   "note": "voice over pun, suara sangat jelas, sangat baik.",
+   "cap": "*voice over* pun,|suara sangat *jelas*, sangat baik."
+  },
+  {
+   "src": "c1",
+   "in": 44.51,
+   "out": 46.14,
+   "a": 44.56,
+   "b": 45.98,
+   "z": 1.14,
+   "note": "Okey, saya bagi contoh.",
+   "cap": "Okey, saya bagi *contoh*."
+  },
+  {
+   "src": "c1",
+   "in": 47.19,
+   "out": 48.2,
+   "a": 47.24,
+   "b": 48.12,
+   "z": 1.0,
+   "note": "Anda beli",
+   "cap": "Anda beli"
+  },
+  {
+   "src": "c1",
+   "in": 48.65,
+   "out": 50.1,
+   "a": 48.7,
+   "b": 49.94,
+   "z": 1.08,
+   "note": "mikrofon A.",
+   "cap": "*mikrofon* *A*."
+  },
+  {
+   "src": "c1",
+   "in": 50.99,
+   "out": 52.8,
+   "a": 51.04,
+   "b": 52.72,
+   "z": 1.0,
+   "note": "Setelah beberapa bulan pakai,",
+   "cap": "Setelah beberapa bulan pakai,"
+  },
+  {
+   "src": "c1",
+   "in": 53.09,
+   "out": 57.06,
+   "a": 53.14,
+   "b": 56.9,
+   "z": 1.14,
+   "note": "anda rasa kurang dekat mikrofon A, anda beli mikrofon B.",
+   "cap": "anda rasa kurang|dekat mikrofon A,|anda beli *mikrofon* *B*."
+  },
+  {
+   "src": "c1",
+   "in": 57.61,
+   "out": 59.54,
+   "a": 57.66,
+   "b": 59.46,
+   "z": 1.0,
+   "note": "Cuba anda campur",
+   "cap": "Cuba anda campur"
+  },
+  {
+   "src": "c1",
+   "in": 59.91,
+   "out": 63.1,
+   "a": 59.96,
+   "b": 62.94,
+   "z": 1.08,
+   "note": "harga mikrofon A campur dengan mikrofon B.",
+   "cap": "harga mikrofon A|*campur* dengan mikrofon B."
+  },
+  {
+   "src": "c1",
+   "in": 63.31,
+   "out": 66.12,
+   "a": 63.36,
+   "b": 66.04,
+   "z": 1.0,
+   "note": "Mungkin harga tu anda akan dapat harga yang",
+   "cap": "Mungkin harga tu|anda akan dapat harga yang"
+  },
+  {
+   "src": "c1",
+   "in": 66.65,
+   "out": 68.78,
+   "a": 66.7,
+   "b": 68.62,
+   "z": 1.14,
+   "note": "boleh dapatkan mikrofon yang lebih baik.",
+   "cap": "boleh dapatkan mikrofon|yang *lebih* *baik*."
+  },
+  {
+   "src": "c1",
+   "in": 69.53,
+   "out": 70.42,
+   "a": 69.58,
+   "b": 70.34,
+   "z": 1.0,
+   "note": "Jadi sebaiknya,",
+   "cap": "Jadi sebaiknya,"
+  },
+  {
+   "src": "c1",
+   "in": 70.55,
+   "out": 74.34,
+   "a": 70.6,
+   "b": 74.18,
+   "z": 1.08,
+   "note": "sebelum beli, buat research dulu, tengok mikrofon apa yang baik.",
+   "cap": "sebelum beli,|buat *research* dulu,|tengok mikrofon apa yang *baik*."
+  },
+  {
+   "src": "c1",
+   "in": 74.67,
+   "out": 77.2,
+   "a": 74.72,
+   "b": 77.04,
+   "z": 1.0,
+   "note": "Jadi sempena sale yang ada sekarang ni,",
+   "cap": "Jadi sempena|*sale* yang ada sekarang ni,"
+  },
+  {
+   "src": "c1",
+   "in": 77.53,
+   "out": 84.44,
+   "a": 77.58,
+   "b": 84.36,
+   "z": 1.14,
+   "note": "anda boleh tengok mikrofon, macam contoh saya pakai Hollyland A1 ni, hanya cas",
+   "cap": "anda boleh tengok mikrofon,|macam contoh saya pakai|*Hollyland* *A1* ni,|hanya cas"
+  },
+  {
+   "src": "c1",
+   "in": 84.59,
+   "out": 88.2,
+   "a": 84.64,
+   "b": 88.04,
+   "z": 1.0,
+   "note": "sekali sebulan sahaja. Saya buat content tiap-tiap hari.",
+   "cap": "*sekali* *sebulan* sahaja.|Saya buat content|*tiap-tiap* *hari*."
+  },
+  {
+   "src": "c1",
+   "in": 90.07,
+   "out": 92.3,
+   "a": 90.12,
+   "b": 92.22,
+   "z": 1.08,
+   "note": "Alhamdulillah, memang sangat…",
+   "cap": "Alhamdulillah, memang sangat…"
+  },
+  {
+   "src": "c1",
+   "in": 92.43,
+   "out": 95.14,
+   "a": 92.48,
+   "b": 95.06,
+   "z": 1.0,
+   "note": "Kita kata dari sudut bateri,",
+   "cap": "Kita kata dari sudut *bateri*,"
+  },
+  {
+   "src": "c1",
+   "in": 95.57,
+   "out": 97.36,
+   "a": 95.62,
+   "b": 97.28,
+   "z": 1.14,
+   "note": "dari sudut audio dia,",
+   "cap": "dari sudut *audio* dia,"
+  },
+  {
+   "src": "c1",
+   "in": 97.67,
+   "out": 100.92,
+   "a": 97.72,
+   "b": 100.84,
+   "z": 1.0,
+   "note": "itu yang paling baik. Audio yang",
+   "cap": "itu yang paling *baik*.|Audio yang"
+  },
+  {
+   "src": "c1",
+   "in": 101.09,
+   "out": 104.0,
+   "a": 101.14,
+   "b": 103.92,
+   "z": 1.08,
+   "note": "menarik. Bila audio yang sedap,",
+   "cap": "menarik. Bila audio|yang *sedap*,"
+  },
+  {
+   "src": "c1",
+   "in": 104.41,
+   "out": 105.66,
+   "a": 104.46,
+   "b": 105.58,
+   "z": 1.0,
+   "note": "ia akan menarik",
+   "cap": "ia akan menarik"
+  },
+  {
+   "src": "c1",
+   "in": 105.79,
+   "out": 106.47,
+   "a": 105.84,
+   "b": 106.39,
+   "z": 1.14,
+   "note": "pendengar,",
+   "cap": "*pendengar*,"
+  },
+  {
+   "src": "c1",
+   "in": 107.28,
+   "out": 110.0,
+   "a": 107.33,
+   "b": 109.84,
+   "z": 1.0,
+   "note": "untuk hasilkan content yang lebih baik.",
+   "cap": "untuk hasilkan content|yang *lebih* *baik*."
+  },
+  {
+   "src": "c1",
+   "in": 110.35,
+   "out": 112.82,
+   "a": 110.4,
+   "b": 112.74,
+   "z": 1.08,
+   "note": "Content yang terbaik datang daripada",
+   "cap": "Content yang *terbaik*|datang daripada"
+  },
+  {
+   "src": "c1",
+   "in": 113.05,
+   "out": 114.3,
+   "a": 113.1,
+   "b": 114.14,
+   "z": 1.0,
+   "note": "audio yang terbaik.",
+   "cap": "*audio* yang *terbaik*."
+  },
+  {
+   "src": "c1",
+   "in": 114.99,
+   "out": 116.94,
+   "a": 115.04,
+   "b": 116.86,
+   "z": 1.14,
+   "note": "Jadi, siapa yang berminat nak dapatkan,",
+   "cap": "Jadi, siapa yang berminat|nak dapatkan,"
+  },
+  {
+   "src": "c1",
+   "in": 117.03,
+   "out": 118.84,
+   "a": 117.08,
+   "b": 118.68,
+   "z": 1.0,
+   "note": "boleh tekan beg kuning.",
+   "cap": "boleh tekan *beg* *kuning*."
+  },
+  {
+   "src": "c1",
+   "in": 119.31,
+   "out": 123.1,
+   "a": 119.36,
+   "b": 122.94,
+   "z": 1.08,
+   "note": "Simpan dulu dalam cart. Tak nak beli sekarang, tunggu ada duit nanti, boleh simpan dulu.",
+   "cap": "Simpan dulu dalam *cart*.|Tak nak beli sekarang,|tunggu ada duit nanti,|boleh simpan dulu."
+  },
+  {
+   "src": "c1",
+   "in": 123.15,
+   "out": 123.9,
+   "a": 123.2,
+   "b": 123.74,
+   "z": 1.0,
+   "note": "Nanti beli.",
+   "cap": "Nanti beli."
+  },
+  {
+   "src": "c1",
+   "in": 124.03,
+   "out": 125.7,
+   "a": 124.08,
+   "b": 125.54,
+   "z": 1.14,
+   "note": "Anda tak akan menyesal.",
+   "cap": "Anda tak akan *menyesal*."
+  },
+  {
+   "src": "c1",
+   "in": 127.17,
+   "out": 132.62,
+   "a": 127.22,
+   "b": 132.46,
+   "z": 1.0,
+   "note": "Beli dengan harga yang berpatutan, yang anda mampu milik.",
+   "cap": "Beli dengan harga|yang *berpatutan*,|yang anda *mampu* *milik*."
+  },
+  {
+   "src": "c1",
+   "in": 133.55,
+   "out": 134.78,
+   "a": 133.6,
+   "b": 134.62,
+   "z": 1.08,
+   "note": "Tekan beg kuning sekarang.",
+   "cap": "Tekan *beg* *kuning* sekarang."
+  }
+ ],
+ "tail": {
+  "src": "c1",
+  "in": 126.2,
+  "dur": 2.4
+ },
+ "cards": [],
+ "bcards": [
+  {
+   "id": "b-silap",
+   "kind": "list",
+   "tone": "bad",
+   "in": [
+    "c1",
+    7.18
+   ],
+   "out": [
+    "c1",
+    12.0
+   ],
+   "kicker": "Kesilapan biasa",
+   "title": "Beli <span class=\"rx\">MIC</span><br>tak berkualiti",
+   "items": [
+    "Suara tak jelas",
+    "Bunyi bising masuk",
+    "Cepat rosak"
+   ],
+   "i0": [
+    "c1",
+    8.6
+   ],
+   "i1": [
+    "c1",
+    10.0
+   ],
+   "i2": [
+    "c1",
+    11.2
+   ]
+  },
+  {
+   "id": "b-harga",
+   "kind": "lower",
+   "in": [
+    "c1",
+    20.3
+   ],
+   "out": [
+    "c1",
+    22.48
+   ],
+   "kicker": "Ingat",
+   "title": "Harga = <span style=\"color:#f3d98b\">Kualiti</span>",
+   "y": 320
+  },
+  {
+   "id": "b-lark",
+   "kind": "list",
+   "tone": "good",
+   "in": [
+    "c1",
+    37.22
+   ],
+   "out": [
+    "c1",
+    43.74
+   ],
+   "kicker": "Mic saya",
+   "title": "Hollyland<br><span class=\"bx\">LARK A1</span>",
+   "image": "assets/images/p-official.jpg",
+   "pos": "50% 40%",
+   "imgW": 520,
+   "imgH": 330,
+   "imgAt": 0.45,
+   "items": [
+    "Voice over jelas",
+    "Sangat baik"
+   ],
+   "i0": [
+    "c1",
+    41.5
+   ],
+   "i1": [
+    "c1",
+    43.0
+   ]
+  },
+  {
+   "id": "b-math",
+   "kind": "math",
+   "in": [
+    "c1",
+    47.24
+   ],
+   "out": [
+    "c1",
+    68.62
+   ],
+   "kicker": "Contoh mudah",
+   "subA": "beli dulu",
+   "subB": "beli lagi",
+   "result": "1 mic lebih baik",
+   "label": "Jimat duit, tak beli dua kali",
+   "aAt": [
+    "c1",
+    48.7
+   ],
+   "xAt": [
+    "c1",
+    53.6
+   ],
+   "plusAt": [
+    "c1",
+    55.3
+   ],
+   "bAt": [
+    "c1",
+    55.9
+   ],
+   "eqAt": [
+    "c1",
+    65.0
+   ]
+  },
+  {
+   "id": "b-research",
+   "kind": "list",
+   "tone": "good",
+   "in": [
+    "c1",
+    69.58
+   ],
+   "out": [
+    "c1",
+    74.18
+   ],
+   "kicker": "Tip",
+   "title": "Buat<br><span class=\"bx\">RESEARCH</span><br>dulu",
+   "items": [
+    "Banding spesifikasi",
+    "Baca review",
+    "Pilih yang tahan lama"
+   ],
+   "i0": [
+    "c1",
+    70.9
+   ],
+   "i1": [
+    "c1",
+    71.7
+   ],
+   "i2": [
+    "c1",
+    72.5
+   ]
+  },
+  {
+   "id": "b-sale",
+   "kind": "sale",
+   "in": [
+    "c1",
+    74.72
+   ],
+   "out": [
+    "c1",
+    77.04
+   ],
+   "kicker": "Sempena sale",
+   "title": "Jualan <span class=\"bx\">Akhir Tahun</span>",
+   "label": "Masa terbaik upgrade mic"
+  },
+  {
+   "id": "b-bateri",
+   "kind": "spec",
+   "in": [
+    "c1",
+    83.1
+   ],
+   "out": [
+    "c1",
+    88.04
+   ],
+   "n": "1",
+   "title": "Bateri<br>tahan lama",
+   "image": "assets/images/p-battery.jpg",
+   "pos": "50% 45%",
+   "stat": "1× sebulan",
+   "label": "content tiap-tiap hari",
+   "chips": [
+    "Sehingga 54 jam"
+   ],
+   "onChip": 0,
+   "statAt": [
+    "c1",
+    84.7
+   ]
+  },
+  {
+   "id": "b-audio",
+   "kind": "spec",
+   "in": [
+    "c1",
+    95.62
+   ],
+   "out": [
+    "c1",
+    100.84
+   ],
+   "n": "2",
+   "title": "Audio<br>jelas & padu",
+   "image": "assets/images/p-noise.jpg",
+   "pos": "50% 50%",
+   "stat": "48kHz",
+   "label": "24-bit · noise cancellation 3 tahap",
+   "chips": [
+    "Strong",
+    "Medium",
+    "Weak"
+   ],
+   "onChip": 0,
+   "statAt": [
+    "c1",
+    96.3
+   ]
+  },
+  {
+   "id": "b-lebih",
+   "kind": "list",
+   "tone": "good",
+   "in": [
+    "c1",
+    101.14
+   ],
+   "out": [
+    "c1",
+    106.39
+   ],
+   "kicker": "Kelebihan LARK A1",
+   "title": "Kecil tapi<br><span class=\"bx\">POWER</span>",
+   "items": [
+    "8g · magnetik",
+    "Wireless 200m",
+    "Gain 6 tahap",
+    "EQ & Reverb"
+   ]
+  },
+  {
+   "id": "b-quote",
+   "kind": "list",
+   "tone": "good",
+   "in": [
+    "c1",
+    110.4
+   ],
+   "out": [
+    "c1",
+    114.14
+   ],
+   "kicker": "Ingat",
+   "title": "Content terbaik<br>datang daripada<br><span class=\"bx\">AUDIO</span><br>terbaik",
+   "items": []
+  },
+  {
+   "id": "b-cta",
+   "kind": "cta",
+   "in": [
+    "c1",
+    115.04
+   ],
+   "kicker": "Sale 12.12",
+   "image": "assets/images/p-overview.jpg",
+   "pos": "50% 50%",
+   "title": "LARK A1",
+   "label": "Simpan dalam cart dulu",
+   "button": "Tekan beg kuning",
+   "buttonAt": [
+    "c1",
+    117.6
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "file": "whoosh.mp3",
+   "at": 0.0,
+   "lead": 0,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": 0.1,
+   "lead": 0,
+   "dur": 0.72,
+   "vol": 0.22
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": 1.2,
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.3
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 2.0,
+   "lead": 0,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    7.18
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    8.6
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    10.0
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    11.2
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    20.3
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    37.22
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    41.5
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    43.0
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    47.24
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    48.7
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    55.9
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    55.3
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.22
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": [
+    "c1",
+    53.6
+   ],
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.25
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": [
+    "c1",
+    65.0
+   ],
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.28
+  },
+  {
+   "file": "sparkle.mp3",
+   "at": [
+    "c1",
+    65.3
+   ],
+   "lead": 0,
+   "dur": 1.8,
+   "vol": 0.18
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    69.58
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    70.9
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    71.7
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    72.5
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    74.72
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": [
+    "c1",
+    74.72
+   ],
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.28
+  },
+  {
+   "file": "sparkle.mp3",
+   "at": [
+    "c1",
+    75.02
+   ],
+   "lead": 0,
+   "dur": 1.8,
+   "vol": 0.18
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    83.1
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": [
+    "c1",
+    84.7
+   ],
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    95.62
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": [
+    "c1",
+    96.3
+   ],
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    101.14
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    110.4
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    115.04
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": [
+    "c1",
+    115.04
+   ],
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.28
+  },
+  {
+   "file": "sparkle.mp3",
+   "at": [
+    "c1",
+    115.34
+   ],
+   "lead": 0,
+   "dur": 1.8,
+   "vol": 0.18
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    117.6
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  }
+ ]
+}

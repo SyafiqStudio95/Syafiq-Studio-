@@ -10,7 +10,7 @@ BG_CSS = """
     .blob { position: absolute; border-radius: 50%; background: radial-gradient(circle, rgba(212,175,55,.26) 0%, rgba(168,132,44,.10) 40%, rgba(0,0,0,0) 70%); }
     .dust { position: absolute; border-radius: 50%; background: #f3d98b; box-shadow: 0 0 10px rgba(243,217,139,.9); }
     .vig { position: absolute; inset: 0; background: radial-gradient(120% 75% at 50% 45%, rgba(0,0,0,0) 55%, rgba(0,0,0,.65) 100%); }
-    .st { position: absolute; left: 120px; width: 768px; top: 300px; height: 900px; }
+    .st { position: absolute; left: 120px; width: 768px; top: 300px; height: 740px; }
     .a { opacity: 0; }
     .row { display: flex; justify-content: center; align-items: center; gap: 22px; }
     .col { display: flex; flex-direction: column; align-items: center; gap: 22px; }
@@ -32,7 +32,7 @@ BG_CSS = """
     .num { display: inline-flex; align-items: center; justify-content: center; width: 120px; height: 120px; border-radius: 30px; flex: none;
            background: linear-gradient(135deg, #f3d98b 0%, #d4af37 45%, #a8842c 100%); color: #141108; font: 800 84px/1 "Poppins", Arial, sans-serif; box-shadow: 0 20px 50px rgba(0,0,0,.35); }
     .ttl { font: 800 62px/1.02 "Poppins", Arial, sans-serif; color: #fff; text-transform: uppercase; text-shadow: 0 8px 30px rgba(0,0,0,.35); }
-    .stat { font: 800 132px/1 "Poppins", Arial, sans-serif; color: #f3d98b; letter-spacing: -.02em; text-align: center; text-shadow: 0 10px 40px rgba(0,0,0,.45); }
+    .stat { font: 800 104px/1 "Poppins", Arial, sans-serif; color: #f3d98b; letter-spacing: -.02em; text-align: center; text-shadow: 0 10px 40px rgba(0,0,0,.45); }
     .lbl { font: 600 40px/1.25 "Inter", Arial, sans-serif; color: #f3ead7; text-align: center; }
 """
 
@@ -129,11 +129,11 @@ def b_spec(cid, c):
     chips = "".join(f'<div id="{cid}-c{k}" class="chip {"on" if k == c.get("onChip", -1) else ""} a">{esc(x)}</div>'
                     for k, x in enumerate(c.get("chips", [])))
     body = _bg(cid) + f"""
-    <div id="{cid}-st" class="st"><div class="col" style="gap:30px">
+    <div id="{cid}-st" class="st"><div class="col" style="gap:18px">
       <div class="row" style="gap:26px; justify-content:flex-start; width:100%">
         <div id="{cid}-n" class="num a">{esc(c["n"])}</div><div id="{cid}-t" class="ttl a">{c["title"]}</div>
       </div>
-      <div id="{cid}-img" class="shot a" style="width:{c.get("imgW", 560)}px; height:{c.get("imgH", 400)}px"><img src="{c["image"]}" alt="" style="object-position:{c.get("pos", "50% 50%")}"></div>
+      <div id="{cid}-img" class="shot a" style="width:{c.get("imgW", 520)}px; height:{c.get("imgH", 320)}px"><img src="{c["image"]}" alt="" style="object-position:{c.get("pos", "50% 50%")}"></div>
       <div id="{cid}-s" class="stat a">{esc(c["stat"])}</div>
       <div id="{cid}-l" class="lbl a">{esc(c["label"])}</div>
       {f'<div class="row" style="gap:16px; flex-wrap:wrap">{chips}</div>' if chips else ""}
@@ -179,9 +179,9 @@ def b_cta(cid, c):
     """Closing call to action to the end of the film: product shot, name, yellow-basket button pulsing."""
     a = T(c["in"]); d = fr(TOTAL - a)
     body = _bg(cid) + f"""
-    <div id="{cid}-st" class="st"><div class="col" style="gap:28px">
+    <div id="{cid}-st" class="st"><div class="col" style="gap:22px">
       <div id="{cid}-k" class="pill a">{esc(c["kicker"])}</div>
-      <div id="{cid}-img" class="shot a" style="width:540px; height:540px"><img src="{c["image"]}" alt="" style="object-position:{c.get("pos", "50% 50%")}"></div>
+      <div id="{cid}-img" class="shot a" style="width:340px; height:340px"><img src="{c["image"]}" alt="" style="object-position:{c.get("pos", "50% 50%")}"></div>
       <div id="{cid}-t" class="big a" style="font-size:96px">{c["title"]}</div>
       <div id="{cid}-l" class="lbl a">{esc(c["label"])}</div>
       <div id="{cid}-btn" class="chip on a" style="font-size:42px; padding:24px 44px">{ICON["cart"]}{esc(c["button"])}</div>
@@ -211,5 +211,46 @@ def b_lower(cid, c):
     scenes[cid] = (a, d, scene(cid, css, body, "\n".join(js + [f'    tl.to("#{cid}-st", {{opacity: 0, y: -20, duration: 0.2, ease: "power2.in"}}, {fr(d - 0.22)});']), d))
 
 
+def b_math(cid, c):
+    """Mic A + Mic B = one better mic: two price tiles, an X on A, then the sum."""
+    a, b = T(c["in"]), T(c["out"]); d = fr(b - a)
+    R = lambda k, dflt: _rel(c, k, a, dflt)
+    tile = lambda tid, name, sub: (f'<div id="{cid}-{tid}" class="mt a"><div class="mi">{ICON["mic"]}</div>'
+                                   f'<div class="mn">{esc(name)}</div><div class="ms">{esc(sub)}</div></div>')
+    body = _bg(cid) + f"""
+    <div id="{cid}-st" class="st"><div class="col" style="gap:24px">
+      <div id="{cid}-k" class="pill a">{esc(c["kicker"])}</div>
+      <div class="row" style="gap:26px; align-items:center">
+        <div style="position:relative">{tile("A", "Mic A", c.get("subA", "beli dulu"))}<div id="{cid}-x" class="mx a">{ICON["x"]}</div></div>
+        <div id="{cid}-plus" class="op a">+</div>
+        {tile("B", "Mic B", c.get("subB", "beli lagi"))}
+      </div>
+      <div id="{cid}-eq" class="op a" style="font-size:84px">=</div>
+      <div id="{cid}-res" class="chip on a" style="font-size:44px; padding:24px 40px">{ICON["ok"]}{esc(c["result"])}</div>
+      <div id="{cid}-l" class="lbl a">{esc(c.get("label", ""))}</div>
+    </div></div>"""
+    css = """
+    .mt { width: 290px; padding: 26px 20px 24px; border-radius: 34px; text-align: center;
+          background: linear-gradient(160deg, #202024 0%, #141417 100%); border: 1.5px solid rgba(212,175,55,.38); box-shadow: 0 30px 80px rgba(0,0,0,.38); }
+    .mi { width: 90px; height: 90px; margin: 0 auto; color: #f3d98b; } .mi svg { width: 100%; height: 100%; }
+    .mn { font: 800 58px/1 "Poppins", Arial, sans-serif; color: #fff; margin-top: 16px; }
+    .ms { font: 600 30px/1.2 "Inter", Arial, sans-serif; color: #a99f8a; margin-top: 10px; }
+    .mx { position: absolute; inset: -16px; color: #ff3b4e; } .mx svg { width: 100%; height: 100%; }
+    .op { font: 800 110px/1 "Poppins", Arial, sans-serif; color: #f3d98b; text-shadow: 0 10px 30px rgba(0,0,0,.4); }
+"""
+    js = _bg_js(cid, d)
+    js.append(_pop(f"#{cid}-k", 0.05))
+    js.append(_pop(f"#{cid}-A", R("aAt", 0.3), "rise"))
+    if c.get("xAt") is not None:
+        js.append(_pop(f"#{cid}-x", R("xAt", 1.0), "slam"))
+    js.append(_pop(f"#{cid}-plus", R("plusAt", 1.2)))
+    js.append(_pop(f"#{cid}-B", R("bAt", 1.4), "rise"))
+    if c.get("eqAt") is not None:
+        js.append(_pop(f"#{cid}-eq", R("eqAt", 2.0)))
+        js.append(_pop(f"#{cid}-res", R("eqAt", 2.0) + 0.3, "slam"))
+        js.append(_pop(f"#{cid}-l", R("eqAt", 2.0) + 0.7, "rise"))
+    _register(cid, a, d, body, css, js)
+
+
 for c in E.get("bcards", []):
-    {"list": b_list, "spec": b_spec, "sale": b_sale, "cta": b_cta, "lower": b_lower}[c["kind"]](c["id"], c)
+    {"list": b_list, "spec": b_spec, "sale": b_sale, "cta": b_cta, "lower": b_lower, "math": b_math}[c["kind"]](c["id"], c)
