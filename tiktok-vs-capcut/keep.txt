@@ -1,0 +1,31 @@
+# src start end [. = sentence end] | caption groups (*word* = emphasis)
+# HOOK + intro (face)
+c1 0.00 4.98 . | Edit video pakai *TikTok*|atau edit di *CapCut*,|mana yang lagi *bagus?*
+c1 5.22 6.42 . | Okey, kita akan *bincangkan*.
+c2 0.00 5.52 . | Dua-dua *bagus*,|yang berbeza adalah dari sudut|*masa* untuk edit.
+# TikTok (voice-over)
+c2 6.12 8.42   | Biasanya edit dekat *TikTok* ni|lebih *cepat*
+c2 8.42 8.82   | sebab
+c2 15.70 17.16 | kita terus boleh *shoot* dekat situ,
+c2 21.94 23.78 . | dan terus boleh *edit* dekat situ.
+c2 23.90 26.06 . | Cuma dia ada beberapa *kekurangan*.
+c2 26.06 27.26   | Antara kekurangan dia,
+c2 29.10 30.52 . | *tools* dia sangat *ringkas*.
+c2 30.52 34.74 . | Jadi output kita|tak ada yang *hebat-hebat* sangat,|biasa-biasalah.
+c2 36.36 41.44 . | Kelebihan dekat situ,|kita edit pakai *TikTok*,|kita dah *jimat* *masa*,|tak perlu nak *render*.
+# CapCut
+c2 42.16 46.08 . | Kalau kita pakai *CapCut*,|kita perlu *render*.
+c2 46.98 49.46   | Tapi kalau kita edit guna *CapCut*,
+c2 51.06 55.26 . | dia fokus untuk editing|yang lebih *advance*.
+c2 55.52 60.44 . | Dekat situ kita banyak boleh pilih *filter*,|kita banyak boleh pilih|*font* yang menarik.
+c2 61.10 66.32   | Kita banyak boleh *adjust*|dari sudut *cahaya*,|dari sudut lighting dan sebagainya,
+c2 66.40 67.66   | dan juga
+c2 68.42 72.30 . | boleh tambah *muzik*|yang lebih banyak,|yang lebih *menarik*.
+# Verdict
+c2 77.72 79.12 . | Dua-dua ada *kelebihan*.
+c2 86.58 90.38 . | Kalau anda nak editing|yang lebih *cepat* dan *ringkas*,|saya cadang guna *TikTok*.
+c2 90.66 95.34 . | Tapi kalau anda nak editing|yang lebih *advance*,|boleh pakai *CapCut*.
+# Ending (face, then CTA)
+c2 96.74 98.56 . | Jadi, anda rasa saya|edit pakai *apa?*
+c2 98.86 100.80 . | Cuba *teka*,|cuba *komen* kat bawah.
+c2 101.96 102.49 . | Terima *kasih*.

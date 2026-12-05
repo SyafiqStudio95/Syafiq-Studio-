@@ -1,0 +1,54 @@
+<template>
+  <style>
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-600.woff2") format("woff2"); font-weight: 600; }
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-800.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-400.woff2") format("woff2"); font-weight: 400; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-700.woff2") format("woff2"); font-weight: 700; }
+      :root {
+        --ink: #0b0b0d;
+        --paper: #f6efe0;
+        --gold: #e2bf5a;
+        --gold-deep: #a8842c;
+        --gold-hi: #f3d98b;
+        --btn-ink: #141108;
+        --ember: #a8842c;
+        --serif: "Poppins", Arial, sans-serif;
+        --sans: "Inter", Arial, sans-serif;
+        --em-style: normal;
+        --cap-right: 192px;
+        --slam-size: 150px;
+        --hook-scrim: .5;
+      }
+    #root { position: absolute; inset: 0; overflow: visible; pointer-events: none; }
+
+    #sw { position: absolute; top: -400px; left: 240px; width: 600px; height: 2700px; opacity: 0;
+          background: linear-gradient(90deg, rgba(243,217,139,0) 0%, rgba(243,217,139,.10) 40%, rgba(255,244,214,.32) 50%, rgba(243,217,139,.10) 60%, rgba(243,217,139,0) 100%);
+          rotate: 16deg; }
+
+  </style>
+  <div id="root" data-composition-id="vo-fx" data-start="0" data-duration="76.2" data-width="1080" data-height="1920">
+    <div id="sw"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#sw", {x: -1500, opacity: 1}, {x: 1500, opacity: 1, duration: 0.55, ease: "power2.inOut", immediateRender: false}, 0.0);
+    tl.set("#sw", {opacity: 0}, 0.5667);
+    tl.fromTo("#sw", {x: -1500, opacity: 1}, {x: 1500, opacity: 1, duration: 0.55, ease: "power2.inOut", immediateRender: false}, 10.1667);
+    tl.set("#sw", {opacity: 0}, 10.7333);
+    tl.fromTo("#sw", {x: -1500, opacity: 1}, {x: 1500, opacity: 1, duration: 0.55, ease: "power2.inOut", immediateRender: false}, 16.5333);
+    tl.set("#sw", {opacity: 0}, 17.1);
+    tl.fromTo("#sw", {x: -1500, opacity: 1}, {x: 1500, opacity: 1, duration: 0.55, ease: "power2.inOut", immediateRender: false}, 25.8333);
+    tl.set("#sw", {opacity: 0}, 26.4);
+    tl.fromTo("#sw", {x: -1500, opacity: 1}, {x: 1500, opacity: 1, duration: 0.55, ease: "power2.inOut", immediateRender: false}, 31.1333);
+    tl.set("#sw", {opacity: 0}, 31.7);
+    tl.fromTo("#sw", {x: -1500, opacity: 1}, {x: 1500, opacity: 1, duration: 0.55, ease: "power2.inOut", immediateRender: false}, 35.2333);
+    tl.set("#sw", {opacity: 0}, 35.8);
+    tl.fromTo("#sw", {x: -1500, opacity: 1}, {x: 1500, opacity: 1, duration: 0.55, ease: "power2.inOut", immediateRender: false}, 42.2667);
+    tl.set("#sw", {opacity: 0}, 42.8333);
+    tl.fromTo("#sw", {x: -1500, opacity: 1}, {x: 1500, opacity: 1, duration: 0.55, ease: "power2.inOut", immediateRender: false}, 58.1667);
+    tl.set("#sw", {opacity: 0}, 58.7333);
+    tl.fromTo("#sw", {x: -1500, opacity: 1}, {x: 1500, opacity: 1, duration: 0.55, ease: "power2.inOut", immediateRender: false}, 70.7333);
+    tl.set("#sw", {opacity: 0}, 71.3);
+    window.__timelines["vo-fx"] = tl;
+  </script>
+</template>

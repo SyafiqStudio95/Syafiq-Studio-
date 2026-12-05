@@ -1,0 +1,89 @@
+<template>
+  <style>
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-600.woff2") format("woff2"); font-weight: 600; }
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-800.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-400.woff2") format("woff2"); font-weight: 400; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-700.woff2") format("woff2"); font-weight: 700; }
+      :root {
+        --ink: #0b0b0d;
+        --paper: #f6efe0;
+        --gold: #e2bf5a;
+        --gold-deep: #a8842c;
+        --gold-hi: #f3d98b;
+        --btn-ink: #141108;
+        --ember: #a8842c;
+        --serif: "Poppins", Arial, sans-serif;
+        --sans: "Inter", Arial, sans-serif;
+        --em-style: normal;
+        --cap-right: 192px;
+        --slam-size: 150px;
+        --hook-scrim: .5;
+      }
+    #root { position: absolute; inset: 0; overflow: visible; pointer-events: none; }
+
+    #vbroot { position: absolute; inset: 0; }
+    .vbg { position: absolute; inset: 0; background: radial-gradient(130% 85% at 50% 8%, #2a2215 0%, #141210 42%, #09090a 72%, #050506 100%); }
+    .lines { position: absolute; inset: 0; opacity: .06;
+             background: repeating-linear-gradient(115deg, rgba(212,175,55,1) 0px, rgba(212,175,55,1) 1px, transparent 1px, transparent 46px); }
+    .blob { position: absolute; border-radius: 50%; background: radial-gradient(circle, rgba(212,175,55,.26) 0%, rgba(168,132,44,.10) 40%, rgba(0,0,0,0) 70%); }
+    .dust { position: absolute; border-radius: 50%; background: #f3d98b; box-shadow: 0 0 10px rgba(243,217,139,.9); }
+    .vig { position: absolute; inset: 0; background: radial-gradient(120% 75% at 50% 45%, rgba(0,0,0,0) 55%, rgba(0,0,0,.65) 100%); }
+
+  </style>
+  <div id="root" data-composition-id="vo-bg1" data-start="0" data-duration="58.3667" data-width="1080" data-height="1920">
+    <div id="vbroot"><div class="vbg"></div><div class="lines"></div>
+    <div id="vb1" class="blob" style="left:-320px; top:-260px; width:1000px; height:1000px"></div>
+    <div id="vb2" class="blob" style="left:480px; top:1000px; width:900px; height:900px; opacity:.6"></div>
+    <div id="dust0" class="dust" style="left:43px; top:11px; width:3px; height:3px; opacity:0.25"></div><div id="dust1" class="dust" style="left:260px; top:400px; width:4px; height:4px; opacity:0.60"></div><div id="dust2" class="dust" style="left:477px; top:789px; width:5px; height:5px; opacity:0.45"></div><div id="dust3" class="dust" style="left:694px; top:1178px; width:6px; height:6px; opacity:0.30"></div><div id="dust4" class="dust" style="left:911px; top:1567px; width:7px; height:7px; opacity:0.65"></div><div id="dust5" class="dust" style="left:88px; top:36px; width:8px; height:8px; opacity:0.50"></div><div id="dust6" class="dust" style="left:305px; top:425px; width:3px; height:3px; opacity:0.35"></div><div id="dust7" class="dust" style="left:522px; top:814px; width:4px; height:4px; opacity:0.70"></div><div id="dust8" class="dust" style="left:739px; top:1203px; width:5px; height:5px; opacity:0.55"></div><div id="dust9" class="dust" style="left:956px; top:1592px; width:6px; height:6px; opacity:0.40"></div><div id="dust10" class="dust" style="left:133px; top:61px; width:7px; height:7px; opacity:0.25"></div><div id="dust11" class="dust" style="left:350px; top:450px; width:8px; height:8px; opacity:0.60"></div><div id="dust12" class="dust" style="left:567px; top:839px; width:3px; height:3px; opacity:0.45"></div><div id="dust13" class="dust" style="left:784px; top:1228px; width:4px; height:4px; opacity:0.30"></div><div id="dust14" class="dust" style="left:1001px; top:1617px; width:5px; height:5px; opacity:0.65"></div><div id="dust15" class="dust" style="left:178px; top:86px; width:6px; height:6px; opacity:0.50"></div><div id="dust16" class="dust" style="left:395px; top:475px; width:7px; height:7px; opacity:0.35"></div><div id="dust17" class="dust" style="left:612px; top:864px; width:8px; height:8px; opacity:0.70"></div><div id="dust18" class="dust" style="left:829px; top:1253px; width:3px; height:3px; opacity:0.55"></div><div id="dust19" class="dust" style="left:6px; top:1642px; width:4px; height:4px; opacity:0.40"></div><div id="dust20" class="dust" style="left:223px; top:111px; width:5px; height:5px; opacity:0.25"></div><div id="dust21" class="dust" style="left:440px; top:500px; width:6px; height:6px; opacity:0.60"></div><div id="dust22" class="dust" style="left:657px; top:889px; width:7px; height:7px; opacity:0.45"></div><div id="dust23" class="dust" style="left:874px; top:1278px; width:8px; height:8px; opacity:0.30"></div><div id="dust24" class="dust" style="left:51px; top:1667px; width:3px; height:3px; opacity:0.65"></div><div id="dust25" class="dust" style="left:268px; top:136px; width:4px; height:4px; opacity:0.50"></div><div id="dust26" class="dust" style="left:485px; top:525px; width:5px; height:5px; opacity:0.35"></div><div id="dust27" class="dust" style="left:702px; top:914px; width:6px; height:6px; opacity:0.70"></div><div id="dust28" class="dust" style="left:919px; top:1303px; width:7px; height:7px; opacity:0.55"></div><div id="dust29" class="dust" style="left:96px; top:1692px; width:8px; height:8px; opacity:0.40"></div><div class="vig"></div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#vbroot", {clipPath: "circle(0% at 50% 45%)"}, {clipPath: "circle(120% at 50% 45%)", duration: 0.6, ease: "power3.inOut"}, 0);
+    tl.to("#vb1", {x: 160, y: 120, duration: 9.00, ease: "sine.inOut"}, 0.00);
+    tl.to("#vb2", {x: -180, y: -140, duration: 9.00, ease: "sine.inOut"}, 0.00);
+    tl.to("#vb1", {x: -160, y: -120, duration: 9.00, ease: "sine.inOut"}, 9.00);
+    tl.to("#vb2", {x: 180, y: 140, duration: 9.00, ease: "sine.inOut"}, 9.00);
+    tl.to("#vb1", {x: 160, y: 120, duration: 9.00, ease: "sine.inOut"}, 18.00);
+    tl.to("#vb2", {x: -180, y: -140, duration: 9.00, ease: "sine.inOut"}, 18.00);
+    tl.to("#vb1", {x: -160, y: -120, duration: 9.00, ease: "sine.inOut"}, 27.00);
+    tl.to("#vb2", {x: 180, y: 140, duration: 9.00, ease: "sine.inOut"}, 27.00);
+    tl.to("#vb1", {x: 160, y: 120, duration: 9.00, ease: "sine.inOut"}, 36.00);
+    tl.to("#vb2", {x: -180, y: -140, duration: 9.00, ease: "sine.inOut"}, 36.00);
+    tl.to("#vb1", {x: -160, y: -120, duration: 9.00, ease: "sine.inOut"}, 45.00);
+    tl.to("#vb2", {x: 180, y: 140, duration: 9.00, ease: "sine.inOut"}, 45.00);
+    tl.to("#vb1", {x: 160, y: 120, duration: 4.37, ease: "sine.inOut"}, 54.00);
+    tl.to("#vb2", {x: -180, y: -140, duration: 4.37, ease: "sine.inOut"}, 54.00);
+    tl.fromTo("#dust0", {y: 0}, {y: -584, duration: 58.3667, ease: "none"}, 0);
+    tl.fromTo("#dust1", {y: 0}, {y: -656, duration: 58.3667, ease: "none"}, 0);
+    tl.fromTo("#dust2", {y: 0}, {y: -728, duration: 58.3667, ease: "none"}, 0);
+    tl.fromTo("#dust3", {y: 0}, {y: -800, duration: 58.3667, ease: "none"}, 0);
+    tl.fromTo("#dust4", {y: 0}, {y: -872, duration: 58.3667, ease: "none"}, 0);
+    tl.fromTo("#dust5", {y: 0}, {y: -944, duration: 58.3667, ease: "none"}, 0);
+    tl.fromTo("#dust6", {y: 0}, {y: -1016, duration: 58.3667, ease: "none"}, 0);
+    tl.fromTo("#dust7", {y: 0}, {y: -1088, duration: 58.3667, ease: "none"}, 0);
+    tl.fromTo("#dust8", {y: 0}, {y: -1160, duration: 58.3667, ease: "none"}, 0);
+    tl.fromTo("#dust9", {y: 0}, {y: -1232, duration: 58.3667, ease: "none"}, 0);
+    tl.fromTo("#dust10", {y: 0}, {y: -1304, duration: 58.3667, ease: "none"}, 0);
+    tl.fromTo("#dust11", {y: 0}, {y: -1376, duration: 58.3667, ease: "none"}, 0);
+    tl.fromTo("#dust12", {y: 0}, {y: -1447, duration: 58.3667, ease: "none"}, 0);
+    tl.fromTo("#dust13", {y: 0}, {y: -1519, duration: 58.3667, ease: "none"}, 0);
+    tl.fromTo("#dust14", {y: 0}, {y: -619, duration: 58.3667, ease: "none"}, 0);
+    tl.fromTo("#dust15", {y: 0}, {y: -691, duration: 58.3667, ease: "none"}, 0);
+    tl.fromTo("#dust16", {y: 0}, {y: -763, duration: 58.3667, ease: "none"}, 0);
+    tl.fromTo("#dust17", {y: 0}, {y: -835, duration: 58.3667, ease: "none"}, 0);
+    tl.fromTo("#dust18", {y: 0}, {y: -907, duration: 58.3667, ease: "none"}, 0);
+    tl.fromTo("#dust19", {y: 0}, {y: -979, duration: 58.3667, ease: "none"}, 0);
+    tl.fromTo("#dust20", {y: 0}, {y: -1051, duration: 58.3667, ease: "none"}, 0);
+    tl.fromTo("#dust21", {y: 0}, {y: -1123, duration: 58.3667, ease: "none"}, 0);
+    tl.fromTo("#dust22", {y: 0}, {y: -1195, duration: 58.3667, ease: "none"}, 0);
+    tl.fromTo("#dust23", {y: 0}, {y: -1267, duration: 58.3667, ease: "none"}, 0);
+    tl.fromTo("#dust24", {y: 0}, {y: -1339, duration: 58.3667, ease: "none"}, 0);
+    tl.fromTo("#dust25", {y: 0}, {y: -1411, duration: 58.3667, ease: "none"}, 0);
+    tl.fromTo("#dust26", {y: 0}, {y: -1483, duration: 58.3667, ease: "none"}, 0);
+    tl.fromTo("#dust27", {y: 0}, {y: -1554, duration: 58.3667, ease: "none"}, 0);
+    tl.fromTo("#dust28", {y: 0}, {y: -654, duration: 58.3667, ease: "none"}, 0);
+    tl.fromTo("#dust29", {y: 0}, {y: -726, duration: 58.3667, ease: "none"}, 0);
+    tl.to("#vbroot", {clipPath: "circle(0% at 50% 45%)", duration: 0.45, ease: "power3.inOut"}, 57.9333);
+    window.__timelines["vo-bg1"] = tl;
+  </script>
+</template>

@@ -21,7 +21,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 import build as B  # noqa: E402  (re-runs build: same timeline maths, same files)
 
-E, fr, T, scene, W, H = B.E, B.fr, B.T, B.scene, B.W, B.H
+E, fr, scene, W, H = B.E, B.fr, B.scene, B.W, B.H
+T = lambda x: min(B.T(x), B.TOTAL)  # 999 = end of film
 VO = E["vo"]
 esc = lambda s: html.escape(s, quote=True)
 GOLD = "linear-gradient(135deg, #f3d98b 0%, #d4af37 45%, #a8842c 100%)"
@@ -30,7 +31,7 @@ TOTAL = B.TOTAL
 
 
 def in_win(t):
-    return any(a - 1e-3 <= t < b - 1e-3 for a, b in WIN)
+    return any(a - 0.2 <= t < b - 0.2 for a, b in WIN)
 
 
 scenes = {}
@@ -83,7 +84,7 @@ def cap_scene(cid, gs, start, dur, css, cls, wcls):
         body.append(f'    <div id="{gid}" class="{cls}">' + (f'<div class="line">{inner}</div>' if cls == "grp" else inner) + "</div>")
         js.append(f'    tl.fromTo("#{gid}", {{opacity: 0}}, {{opacity: 1, duration: 0.01}}, {a});')
         js.append(f'    tl.fromTo("#{gid} .{wcls}", {{opacity: 0, y: 16, filter: "blur(6px)"}}, {{opacity: 1, y: 0, filter: "blur(0px)", duration: 0.17, ease: "power4.out", stagger: 0.05}}, {a});')
-        js.append(f'    tl.to("#{gid}", {{opacity: 0, duration: 0.08, ease: "power2.in"}}, {fr(b - 0.08)});')
+        js.append(f'    tl.to("#{gid}", {{opacity: 0, duration: 0.06, ease: "power2.in"}}, {fr(b - 0.1)});')
         js.append(f'    tl.set("#{gid}", {{opacity: 0, visibility: "hidden"}}, {b});')
     return scene(cid, css, "\n".join(body), "\n".join(js), dur)
 
@@ -163,7 +164,7 @@ if L3:
     a = T(L3["in"])
     d = fr(L3.get("dur", 2.7))
     scenes["lower3"] = (a, d, scene("lower3", """
-    .l3 { position: absolute; left: 120px; top: 985px; display: flex; align-items: center; gap: 22px; padding: 18px 34px 18px 18px;
+    .l3 { position: absolute; left: 120px; top: 300px; display: flex; align-items: center; gap: 22px; padding: 18px 34px 18px 18px;
           border-radius: 26px; background: linear-gradient(160deg, rgba(24,22,20,.92), rgba(12,12,13,.92)); border: 1.5px solid rgba(212,175,55,.55);
           box-shadow: 0 20px 60px rgba(0,0,0,.5); overflow: hidden; }
     .l3 img { width: 92px; height: auto; display: block; }
@@ -245,10 +246,10 @@ def b_scene(c):
     k = c["kind"]
     if k == "versus":
         # two app icons slam in, VS between, question underneath
-        body = f'''      <div id="{cid}-l" class="col a" style="position:absolute; left:0; top:120px; width:340px"><div class="icon"><img src="assets/images/icon-tiktok.png" alt=""></div><div class="lbl">{esc(c.get("left", "TikTok"))}</div></div>
-      <div id="{cid}-r" class="col a" style="position:absolute; right:0; top:120px; width:340px"><div class="icon" style="background:#fff"><img src="assets/images/icon-capcut.png" alt=""></div><div class="lbl">{esc(c.get("right", "CapCut"))}</div></div>
+        body = f'''      <div id="{cid}-l" class="col a" style="position:absolute; left:20px; top:120px; width:300px"><div class="icon"><img src="assets/images/icon-tiktok.png" alt=""></div><div class="lbl">{esc(c.get("left", "TikTok"))}</div></div>
+      <div id="{cid}-r" class="col a" style="position:absolute; right:40px; top:120px; width:300px"><div class="icon" style="background:#fff"><img src="assets/images/icon-capcut.png" alt=""></div><div class="lbl">{esc(c.get("right", "CapCut"))}</div></div>
       <div id="{cid}-vs" class="a" style="position:absolute; left:50%; top:200px; margin-left:-70px; width:140px; height:140px; border-radius:50%; background:{GOLD}; color:#141108; font:800 60px/140px Poppins, Arial, sans-serif; text-align:center; box-shadow:0 0 0 6px rgba(20,17,8,.8), 0 20px 50px rgba(0,0,0,.5)">VS</div>
-      <div id="{cid}-q" class="big a" style="position:absolute; left:-20px; right:-20px; top:540px; font-size:72px">{emph(c.get("question", "Mana *lebih* *baik?*"))}</div>'''
+      <div id="{cid}-q" class="big a" style="position:absolute; left:0; right:40px; top:540px; font-size:72px">{emph(c.get("question", "Mana *lebih* *baik?*"))}</div>'''
         js += [f'    tl.fromTo("#{cid}-l", {{opacity: 0, x: -200, rotation: -8}}, {{opacity: 1, x: 0, rotation: 0, duration: 0.5, ease: "back.out(1.6)"}}, {fr(T(c.get("leftAt", c["in"])) - a + 0.1)});',
                f'    tl.fromTo("#{cid}-r", {{opacity: 0, x: 200, rotation: 8}}, {{opacity: 1, x: 0, rotation: 0, duration: 0.5, ease: "back.out(1.6)"}}, {fr(T(c.get("rightAt", c["in"])) - a + 0.3)});',
                f'    tl.fromTo("#{cid}-vs", {{opacity: 0, scale: 2.2}}, {{opacity: 1, scale: 1, duration: 0.35, ease: "expo.out"}}, {fr(T(c.get("rightAt", c["in"])) - a + 0.55)});',
@@ -314,7 +315,7 @@ def b_scene(c):
         icons = "".join(f'<div id="{cid}-i{i}" class="a" style="display:flex; flex-direction:column; align-items:center; gap:12px; width:140px">'
                         f'<div style="width:120px; height:120px; border-radius:50%; background:{GOLD}; color:#141108; display:flex; align-items:center; justify-content:center; box-shadow:0 16px 40px rgba(0,0,0,.4)">'
                         f'<svg viewBox="0 0 24 24" width="62" height="62" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">{svg[i]}</svg></div>'
-                        f'<div style="font:700 26px/1 Poppins, Arial, sans-serif; color:#f3ead7">{lbl[i]}</div></div>' for i in range(5))
+                        f'<div style="font:700 28px/1 Poppins, Arial, sans-serif; color:#f3ead7">{lbl[i]}</div></div>' for i in range(5))
         body = f'''      <div id="{cid}-t" class="big a" style="position:absolute; left:-20px; right:-20px; top:0; font-size:70px">{emph(c["title"])}</div>
       <div style="position:absolute; left:-40px; right:-40px; top:300px; display:flex; justify-content:center; gap:8px">{icons}</div>
       <div id="{cid}-logo" class="a" style="position:absolute; left:50%; top:560px; margin-left:-150px; width:300px"><img src="assets/images/logo-full.png" alt="" style="width:100%; display:block"></div>
@@ -370,7 +371,7 @@ for cid, (st, d, _) in scenes.items():
 idx = idx.replace("      <!-- sound effects -->", "\n".join(hosts) + "\n      <!-- sound effects -->", 1)
 idx = idx.replace("      #captions { z-index: 20; }", "\n".join(css), 1)
 sfx = [f'      <audio id="vsfx{k:02d}" class="clip" src="assets/sfx/{f}" data-start="{t}" data-duration="{du}" data-volume="{v}" data-track-index="{6 + k % 3}"></audio>'
-       for k, (t, f, v, du) in enumerate(sorted(extra_sfx)) if t < TOTAL - 0.1]
+       for k, (t, f, v, du) in enumerate(sorted(set(extra_sfx))) if t < TOTAL - 0.1]
 idx = idx.replace("    </div>\n    <script>", "\n".join(sfx) + "\n    </div>\n    <script>", 1)
 open(os.path.join(ROOT, "index.html"), "w", encoding="utf8").write(idx)
 print(f"vo layer: {len(WIN)} windows, {len(VO['scenes'])} scenes, {len(vo)} top captions, {len(face)} face captions, {len(sfx)} sfx")

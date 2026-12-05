@@ -1,0 +1,728 @@
+{
+ "sources": {
+  "c1": "assets/video/c1.mp4",
+  "c2": "assets/video/c2.mp4"
+ },
+ "theme": {
+  "fonts": [
+   [
+    "Poppins",
+    "assets/fonts/Poppins-600.woff2",
+    600
+   ],
+   [
+    "Poppins",
+    "assets/fonts/Poppins-800.woff2",
+    800
+   ],
+   [
+    "Inter",
+    "assets/fonts/Inter-400.woff2",
+    400
+   ],
+   [
+    "Inter",
+    "assets/fonts/Inter-700.woff2",
+    700
+   ]
+  ],
+  "tokens": {
+   "--ink": "#0b0b0d",
+   "--paper": "#f6efe0",
+   "--gold": "#e2bf5a",
+   "--gold-deep": "#a8842c",
+   "--gold-hi": "#f3d98b",
+   "--btn-ink": "#141108",
+   "--ember": "#a8842c",
+   "--serif": "\"Poppins\", Arial, sans-serif",
+   "--sans": "\"Inter\", Arial, sans-serif",
+   "--em-style": "normal",
+   "--cap-right": "192px",
+   "--slam-size": "150px",
+   "--hook-scrim": ".5"
+  }
+ },
+ "grade": {
+  "note": "Car interior, flat daylight: teal-amber LUT, slightly darker and warmer face like the reference.",
+  "base": {
+   "intensity": 1,
+   "adjust": {
+    "contrast": 0.1,
+    "highlights": -0.14,
+    "shadows": 0.08,
+    "whites": 0.02,
+    "blacks": -0.03,
+    "temperature": 0.02,
+    "vibrance": 0.12,
+    "saturation": 0.03
+   },
+   "wheels": {
+    "highlights": {
+     "hue": 45,
+     "amount": 0.04,
+     "level": 0
+    }
+   },
+   "details": {
+    "vignette": 0.08,
+    "vignetteFeather": 0.75
+   }
+  },
+  "exposure": {
+   "c1": 0,
+   "c2": 0
+  },
+  "bakedLut": "grading/teal-amber.cube"
+ },
+ "hook": {
+  "overVoice": true,
+  "clips": [
+   {
+    "src": "c2",
+    "in": 10.4,
+    "out": 11.1
+   },
+   {
+    "src": "c2",
+    "in": 19.2,
+    "out": 19.9
+   },
+   {
+    "src": "c2",
+    "in": 64.3,
+    "out": 65.0
+   }
+  ],
+  "lines": [
+   {
+    "text": "EDIT VIDEO PAKAI",
+    "style": "kicker",
+    "y": 560,
+    "in": 0.05,
+    "out": 2.1
+   },
+   {
+    "text": "TikTok?",
+    "style": "slam",
+    "y": 640,
+    "in": 1.45,
+    "out": 2.1
+   }
+  ]
+ },
+ "cards": [],
+ "sfx": [
+  {
+   "at": 0.0,
+   "file": "whoosh.mp3",
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "at": 1.5,
+   "file": "impact-bass-1.mp3",
+   "dur": 2.1,
+   "vol": 0.3,
+   "lead": 0.04
+  }
+ ],
+ "tail": {
+  "src": "c1",
+  "in": 13.0,
+  "dur": 2.6
+ },
+ "vo": {
+  "windows": [
+   [
+    2.1,
+    [
+     "c1",
+     6.5
+    ]
+   ],
+   [
+    [
+     "c2",
+     6.12
+    ],
+    [
+     "c2",
+     95.4
+    ]
+   ],
+   [
+    [
+     "c2",
+     98.86
+    ],
+    999
+   ]
+  ],
+  "hookFlash": 1.5,
+  "brandOut": [
+   "c2",
+   98.7
+  ],
+  "lower3": {
+   "in": [
+    "c2",
+    0.3
+   ],
+   "dur": 2.8,
+   "role": "Video Editor"
+  },
+  "scenes": [
+   {
+    "id": "versus",
+    "kind": "versus",
+    "in": 2.1,
+    "out": [
+     "c1",
+     6.5
+    ],
+    "leftAt": 2.0,
+    "rightAt": [
+     "c1",
+     3.36
+    ],
+    "qAt": [
+     "c1",
+     3.94
+    ],
+    "question": "Mana lagi *bagus?*"
+   },
+   {
+    "id": "tiktok",
+    "kind": "shot",
+    "in": [
+     "c2",
+     6.12
+    ],
+    "out": [
+     "c2",
+     23.9
+    ],
+    "pill": "TikTok Editor",
+    "image": "assets/images/tiktok-editor.jpg",
+    "aspect": "1 / 1",
+    "w": 360,
+    "pos": "50% 60%",
+    "chipsTop": 480,
+    "chips": [
+     {
+      "text": "Lebih cepat",
+      "at": [
+       "c2",
+       7.98
+      ]
+     },
+     {
+      "text": "Terus shoot",
+      "at": [
+       "c2",
+       16.66
+      ]
+     },
+     {
+      "text": "Terus edit",
+      "at": [
+       "c2",
+       23.26
+      ]
+     }
+    ]
+   },
+   {
+    "id": "kurang",
+    "kind": "points",
+    "in": [
+     "c2",
+     23.9
+    ],
+    "out": [
+     "c2",
+     36.36
+    ],
+    "icon": "assets/images/icon-tiktok.png",
+    "title": "*Kekurangan*",
+    "chips": [
+     {
+      "text": "Tools ringkas",
+      "at": [
+       "c2",
+       29.36
+      ],
+      "kind": "bad"
+     },
+     {
+      "text": "Output biasa-biasa",
+      "at": [
+       "c2",
+       31.58
+      ],
+      "kind": "bad"
+     }
+    ]
+   },
+   {
+    "id": "lebih",
+    "kind": "points",
+    "in": [
+     "c2",
+     36.36
+    ],
+    "out": [
+     "c2",
+     42.16
+    ],
+    "icon": "assets/images/icon-tiktok.png",
+    "title": "*Kelebihan*",
+    "chips": [
+     {
+      "text": "Jimat masa",
+      "at": [
+       "c2",
+       39.88
+      ]
+     },
+     {
+      "text": "Tak perlu render",
+      "at": [
+       "c2",
+       40.7
+      ]
+     }
+    ]
+   },
+   {
+    "id": "ccrender",
+    "kind": "shot",
+    "in": [
+     "c2",
+     42.16
+    ],
+    "out": [
+     "c2",
+     46.98
+    ],
+    "pill": "CapCut",
+    "image": "assets/images/capcut-desktop.jpg",
+    "aspect": "4 / 3",
+    "pos": "50% 50%",
+    "chipsTop": 720,
+    "chips": [
+     {
+      "text": "Perlu render",
+      "at": [
+       "c2",
+       45.16
+      ],
+      "kind": "bad"
+     }
+    ]
+   },
+   {
+    "id": "advance",
+    "kind": "shot",
+    "in": [
+     "c2",
+     46.98
+    ],
+    "out": [
+     "c2",
+     55.52
+    ],
+    "pill": "CapCut · Advance",
+    "image": "assets/images/capcut-timeline.jpg",
+    "aspect": "16 / 9",
+    "pos": "50% 50%",
+    "chipsTop": 600,
+    "chips": [
+     {
+      "text": "Editing advance",
+      "at": [
+       "c2",
+       53.46
+      ]
+     }
+    ]
+   },
+   {
+    "id": "pilihan",
+    "kind": "points",
+    "in": [
+     "c2",
+     55.52
+    ],
+    "out": [
+     "c2",
+     72.5
+    ],
+    "icon": "assets/images/icon-capcut.png",
+    "title": "Banyak *pilihan*",
+    "chips": [
+     {
+      "text": "Filter",
+      "at": [
+       "c2",
+       57.14
+      ]
+     },
+     {
+      "text": "Font",
+      "at": [
+       "c2",
+       58.98
+      ]
+     },
+     {
+      "text": "Cahaya",
+      "at": [
+       "c2",
+       63.7
+      ]
+     },
+     {
+      "text": "Muzik",
+      "at": [
+       "c2",
+       69.96
+      ]
+     }
+    ],
+    "chipsTop": 300
+   },
+   {
+    "id": "verdict",
+    "kind": "verdict",
+    "in": [
+     "c2",
+     77.72
+    ],
+    "out": [
+     "c2",
+     95.4
+    ],
+    "title": "Dua-dua ada *kelebihan*",
+    "titleAt": [
+     "c2",
+     77.72
+    ],
+    "pill": "Kesimpulan",
+    "picks": [
+     {
+      "icon": "assets/images/icon-tiktok.png",
+      "for": "Nak cepat & ringkas",
+      "pick": "Guna TikTok",
+      "at": [
+       "c2",
+       89.04
+      ]
+     },
+     {
+      "icon": "assets/images/icon-capcut.png",
+      "for": "Nak lebih advance",
+      "pick": "Guna CapCut",
+      "at": [
+       "c2",
+       93.8
+      ]
+     }
+    ]
+   },
+   {
+    "id": "cta",
+    "kind": "cta",
+    "in": [
+     "c2",
+     98.86
+    ],
+    "out": 999,
+    "hold": true,
+    "title": "Cuba *teka*, *komen* kat bawah!",
+    "titleAt": [
+     "c2",
+     98.86
+    ],
+    "iconsAt": [
+     [
+      "c2",
+      99.46
+     ],
+     [
+      "c2",
+      99.84
+     ],
+     [
+      "c2",
+      100.18
+     ],
+     [
+      "c2",
+      100.48
+     ],
+     [
+      "c2",
+      100.74
+     ]
+    ],
+    "logoAt": [
+     "c2",
+     101.96
+    ]
+   }
+  ]
+ },
+ "edl": [
+  {
+   "src": "c1",
+   "in": 0.0,
+   "out": 5.14,
+   "a": 0.0,
+   "b": 4.98,
+   "z": 1.0,
+   "note": "Edit video pakai TikTok atau edit di CapCut, mana yang lagi bagus?",
+   "cap": "Edit video pakai *TikTok*|atau edit di *CapCut*,|mana yang lagi *bagus?*"
+  },
+  {
+   "src": "c1",
+   "in": 5.17,
+   "out": 6.58,
+   "a": 5.22,
+   "b": 6.42,
+   "z": 1.08,
+   "note": "Okey, kita akan bincangkan.",
+   "cap": "Okey, kita akan *bincangkan*."
+  },
+  {
+   "src": "c2",
+   "in": 0.0,
+   "out": 5.68,
+   "a": 0.0,
+   "b": 5.52,
+   "z": 1.0,
+   "note": "Dua-dua bagus, yang berbeza adalah dari sudut masa untuk edit.",
+   "cap": "Dua-dua *bagus*,|yang berbeza adalah dari sudut|*masa* untuk edit."
+  },
+  {
+   "src": "c2",
+   "in": 6.07,
+   "out": 8.42,
+   "a": 6.12,
+   "b": 8.42,
+   "z": 1.08,
+   "note": "Biasanya edit dekat TikTok ni lebih cepat",
+   "cap": "Biasanya edit dekat *TikTok* ni|lebih *cepat*"
+  },
+  {
+   "src": "c2",
+   "in": 8.42,
+   "out": 8.9,
+   "a": 8.42,
+   "b": 8.82,
+   "z": 1.0,
+   "note": "sebab",
+   "cap": "sebab"
+  },
+  {
+   "src": "c2",
+   "in": 15.65,
+   "out": 17.24,
+   "a": 15.7,
+   "b": 17.16,
+   "z": 1.14,
+   "note": "kita terus boleh shoot dekat situ,",
+   "cap": "kita terus boleh *shoot* dekat situ,"
+  },
+  {
+   "src": "c2",
+   "in": 21.89,
+   "out": 23.85,
+   "a": 21.94,
+   "b": 23.78,
+   "z": 1.0,
+   "note": "dan terus boleh edit dekat situ.",
+   "cap": "dan terus boleh *edit* dekat situ."
+  },
+  {
+   "src": "c2",
+   "in": 23.85,
+   "out": 26.06,
+   "a": 23.9,
+   "b": 26.06,
+   "z": 1.08,
+   "note": "Cuma dia ada beberapa kekurangan.",
+   "cap": "Cuma dia ada beberapa *kekurangan*."
+  },
+  {
+   "src": "c2",
+   "in": 26.06,
+   "out": 27.34,
+   "a": 26.06,
+   "b": 27.26,
+   "z": 1.0,
+   "note": "Antara kekurangan dia,",
+   "cap": "Antara kekurangan dia,"
+  },
+  {
+   "src": "c2",
+   "in": 29.05,
+   "out": 30.52,
+   "a": 29.1,
+   "b": 30.52,
+   "z": 1.14,
+   "note": "tools dia sangat ringkas.",
+   "cap": "*tools* dia sangat *ringkas*."
+  },
+  {
+   "src": "c2",
+   "in": 30.52,
+   "out": 34.9,
+   "a": 30.52,
+   "b": 34.74,
+   "z": 1.0,
+   "note": "Jadi output kita tak ada yang hebat-hebat sangat, biasa-biasalah.",
+   "cap": "Jadi output kita|tak ada yang *hebat-hebat* sangat,|biasa-biasalah."
+  },
+  {
+   "src": "c2",
+   "in": 36.31,
+   "out": 41.6,
+   "a": 36.36,
+   "b": 41.44,
+   "z": 1.08,
+   "note": "Kelebihan dekat situ, kita edit pakai TikTok, kita dah jimat masa, tak perlu nak render.",
+   "cap": "Kelebihan dekat situ,|kita edit pakai *TikTok*,|kita dah *jimat* *masa*,|tak perlu nak *render*."
+  },
+  {
+   "src": "c2",
+   "in": 42.11,
+   "out": 46.24,
+   "a": 42.16,
+   "b": 46.08,
+   "z": 1.0,
+   "note": "Kalau kita pakai CapCut, kita perlu render.",
+   "cap": "Kalau kita pakai *CapCut*,|kita perlu *render*."
+  },
+  {
+   "src": "c2",
+   "in": 46.93,
+   "out": 49.54,
+   "a": 46.98,
+   "b": 49.46,
+   "z": 1.14,
+   "note": "Tapi kalau kita edit guna CapCut,",
+   "cap": "Tapi kalau kita edit guna *CapCut*,"
+  },
+  {
+   "src": "c2",
+   "in": 51.01,
+   "out": 55.42,
+   "a": 51.06,
+   "b": 55.26,
+   "z": 1.0,
+   "note": "dia fokus untuk editing yang lebih advance.",
+   "cap": "dia fokus untuk editing|yang lebih *advance*."
+  },
+  {
+   "src": "c2",
+   "in": 55.47,
+   "out": 60.6,
+   "a": 55.52,
+   "b": 60.44,
+   "z": 1.08,
+   "note": "Dekat situ kita banyak boleh pilih filter, kita banyak boleh pilih font yang menarik.",
+   "cap": "Dekat situ kita banyak boleh pilih *filter*,|kita banyak boleh pilih|*font* yang menarik."
+  },
+  {
+   "src": "c2",
+   "in": 61.05,
+   "out": 66.35,
+   "a": 61.1,
+   "b": 66.32,
+   "z": 1.0,
+   "note": "Kita banyak boleh adjust dari sudut cahaya, dari sudut lighting dan sebagainya,",
+   "cap": "Kita banyak boleh *adjust*|dari sudut *cahaya*,|dari sudut lighting dan sebagainya,"
+  },
+  {
+   "src": "c2",
+   "in": 66.35,
+   "out": 67.74,
+   "a": 66.4,
+   "b": 67.66,
+   "z": 1.14,
+   "note": "dan juga",
+   "cap": "dan juga"
+  },
+  {
+   "src": "c2",
+   "in": 68.37,
+   "out": 72.46,
+   "a": 68.42,
+   "b": 72.3,
+   "z": 1.0,
+   "note": "boleh tambah muzik yang lebih banyak, yang lebih menarik.",
+   "cap": "boleh tambah *muzik*|yang lebih banyak,|yang lebih *menarik*."
+  },
+  {
+   "src": "c2",
+   "in": 77.67,
+   "out": 79.28,
+   "a": 77.72,
+   "b": 79.12,
+   "z": 1.08,
+   "note": "Dua-dua ada kelebihan.",
+   "cap": "Dua-dua ada *kelebihan*."
+  },
+  {
+   "src": "c2",
+   "in": 86.53,
+   "out": 90.54,
+   "a": 86.58,
+   "b": 90.38,
+   "z": 1.0,
+   "note": "Kalau anda nak editing yang lebih cepat dan ringkas, saya cadang guna TikTok.",
+   "cap": "Kalau anda nak editing|yang lebih *cepat* dan *ringkas*,|saya cadang guna *TikTok*."
+  },
+  {
+   "src": "c2",
+   "in": 90.61,
+   "out": 95.5,
+   "a": 90.66,
+   "b": 95.34,
+   "z": 1.14,
+   "note": "Tapi kalau anda nak editing yang lebih advance, boleh pakai CapCut.",
+   "cap": "Tapi kalau anda nak editing|yang lebih *advance*,|boleh pakai *CapCut*."
+  },
+  {
+   "src": "c2",
+   "in": 96.69,
+   "out": 98.72,
+   "a": 96.74,
+   "b": 98.56,
+   "z": 1.0,
+   "note": "Jadi, anda rasa saya edit pakai apa?",
+   "cap": "Jadi, anda rasa saya|edit pakai *apa?*"
+  },
+  {
+   "src": "c2",
+   "in": 98.81,
+   "out": 100.96,
+   "a": 98.86,
+   "b": 100.8,
+   "z": 1.08,
+   "note": "Cuba teka, cuba komen kat bawah.",
+   "cap": "Cuba *teka*,|cuba *komen* kat bawah."
+  },
+  {
+   "src": "c2",
+   "in": 101.91,
+   "out": 102.65,
+   "a": 101.96,
+   "b": 102.49,
+   "z": 1.0,
+   "note": "Terima kasih.",
+   "cap": "Terima *kasih*."
+  }
+ ]
+}

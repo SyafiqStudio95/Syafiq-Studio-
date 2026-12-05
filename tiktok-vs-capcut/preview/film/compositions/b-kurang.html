@@ -1,0 +1,59 @@
+<template>
+  <style>
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-600.woff2") format("woff2"); font-weight: 600; }
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-800.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-400.woff2") format("woff2"); font-weight: 400; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-700.woff2") format("woff2"); font-weight: 700; }
+      :root {
+        --ink: #0b0b0d;
+        --paper: #f6efe0;
+        --gold: #e2bf5a;
+        --gold-deep: #a8842c;
+        --gold-hi: #f3d98b;
+        --btn-ink: #141108;
+        --ember: #a8842c;
+        --serif: "Poppins", Arial, sans-serif;
+        --sans: "Inter", Arial, sans-serif;
+        --em-style: normal;
+        --cap-right: 192px;
+        --slam-size: 150px;
+        --hook-scrim: .5;
+      }
+    #root { position: absolute; inset: 0; overflow: visible; pointer-events: none; }
+
+    .st { position: absolute; left: 120px; width: 768px; top: 470px; height: 860px; }
+    .a { opacity: 0; }
+    .col { display: flex; flex-direction: column; align-items: center; gap: 22px; }
+    .pill { display: inline-block; padding: 12px 28px; border-radius: 999px; background: linear-gradient(135deg, #f3d98b 0%, #d4af37 45%, #a8842c 100%); color: #141108;
+            font: 800 30px/1 "Poppins", Arial, sans-serif; letter-spacing: .12em; text-transform: uppercase; box-shadow: 0 12px 30px rgba(0,0,0,.30); white-space: nowrap; }
+    .big { font: 800 84px/1.02 "Poppins", Arial, sans-serif; color: #fff; text-transform: uppercase; text-align: center; text-shadow: 0 10px 40px rgba(0,0,0,.35); }
+    .bx { display: inline-block; background: linear-gradient(135deg, #f3d98b 0%, #d4af37 45%, #a8842c 100%); color: #141108; border-radius: 16px; padding: 0 16px 4px; text-shadow: none; }
+    .card { background: linear-gradient(160deg, #202024 0%, #141417 100%); border: 1.5px solid rgba(212,175,55,.38); border-radius: 34px;
+             box-shadow: 0 30px 80px rgba(0,0,0,.38); color: #f3ead7; }
+    .chip { display: inline-flex; align-items: center; gap: 14px; padding: 16px 28px; border-radius: 999px; background: rgba(255,255,255,.10);
+             border: 2px solid rgba(212,175,55,.5); color: #f3ead7; font: 700 36px/1 "Poppins", Arial, sans-serif; white-space: nowrap; box-shadow: 0 14px 36px rgba(0,0,0,.25); }
+    .chip.on { background: linear-gradient(135deg, #f3d98b 0%, #d4af37 45%, #a8842c 100%); color: #141108; border-color: #fff; }
+    .chip.bad { background: #6e1a22; border-color: #d04a57; color: #fff; }
+    .chip svg { width: 38px; height: 38px; flex: none; }
+    .lbl { font: 800 36px/1 "Poppins", Arial, sans-serif; color: #fff; letter-spacing: .08em; text-transform: uppercase; text-align: center; }
+    .icon { width: 230px; height: 230px; border-radius: 52px; overflow: hidden; background: #000; box-shadow: 0 30px 70px rgba(0,0,0,.45), 0 0 0 4px rgba(212,175,55,.6); }
+    .icon img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .shot { border-radius: 26px; overflow: hidden; border: 4px solid rgba(212,175,55,.75); box-shadow: 0 30px 80px rgba(0,0,0,.5); background: #000; }
+    .shot img { width: 100%; height: 100%; display: block; transform-origin: 50% 50%; }
+
+  </style>
+  <div id="root" data-composition-id="b-kurang" data-start="0" data-duration="9.3" data-width="1080" data-height="1920">
+    <div id="b-kurang-st" class="st">
+      <div id="b-kurang-h" class="col a" style="position:absolute; left:0; right:0; top:0"><div class="icon" style="width:150px; height:150px; border-radius:36px"><img src="assets/images/icon-tiktok.png" alt=""></div><div class="big" style="font-size:64px"><span class="bx">Kekurangan</span></div></div><div class="chips" style="position:absolute; left:0; right:0; top:330px; display:flex; flex-direction:column; align-items:center; gap:18px"><div id="b-kurang-c0" class="chip bad a"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg><span>Tools ringkas</span></div><div id="b-kurang-c1" class="chip bad a"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg><span>Output biasa-biasa</span></div></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#b-kurang-st", {opacity: 0, scale: 1.05, filter: "blur(12px)"}, {opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.42, ease: "expo.out"}, 0);
+    tl.fromTo("#b-kurang-c0", {opacity: 0, scale: 0.6, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.45, ease: "back.out(1.7)"}, 3.7);
+    tl.fromTo("#b-kurang-c1", {opacity: 0, scale: 0.6, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.45, ease: "back.out(1.7)"}, 5.9333);
+    tl.fromTo("#b-kurang-h", {opacity: 0, y: 50, filter: "blur(8px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.45, ease: "expo.out"}, 0.05);
+    tl.to("#b-kurang-st", {opacity: 0, y: -24, filter: "blur(8px)", duration: 0.22, ease: "power2.in"}, 9.0667);
+    window.__timelines["b-kurang"] = tl;
+  </script>
+</template>

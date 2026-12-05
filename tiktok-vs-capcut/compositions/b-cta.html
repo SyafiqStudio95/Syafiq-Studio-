@@ -1,0 +1,67 @@
+<template>
+  <style>
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-600.woff2") format("woff2"); font-weight: 600; }
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-800.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-400.woff2") format("woff2"); font-weight: 400; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-700.woff2") format("woff2"); font-weight: 700; }
+      :root {
+        --ink: #0b0b0d;
+        --paper: #f6efe0;
+        --gold: #e2bf5a;
+        --gold-deep: #a8842c;
+        --gold-hi: #f3d98b;
+        --btn-ink: #141108;
+        --ember: #a8842c;
+        --serif: "Poppins", Arial, sans-serif;
+        --sans: "Inter", Arial, sans-serif;
+        --em-style: normal;
+        --cap-right: 192px;
+        --slam-size: 150px;
+        --hook-scrim: .5;
+      }
+    #root { position: absolute; inset: 0; overflow: visible; pointer-events: none; }
+
+    .st { position: absolute; left: 120px; width: 768px; top: 470px; height: 860px; }
+    .a { opacity: 0; }
+    .col { display: flex; flex-direction: column; align-items: center; gap: 22px; }
+    .pill { display: inline-block; padding: 12px 28px; border-radius: 999px; background: linear-gradient(135deg, #f3d98b 0%, #d4af37 45%, #a8842c 100%); color: #141108;
+            font: 800 30px/1 "Poppins", Arial, sans-serif; letter-spacing: .12em; text-transform: uppercase; box-shadow: 0 12px 30px rgba(0,0,0,.30); white-space: nowrap; }
+    .big { font: 800 84px/1.02 "Poppins", Arial, sans-serif; color: #fff; text-transform: uppercase; text-align: center; text-shadow: 0 10px 40px rgba(0,0,0,.35); }
+    .bx { display: inline-block; background: linear-gradient(135deg, #f3d98b 0%, #d4af37 45%, #a8842c 100%); color: #141108; border-radius: 16px; padding: 0 16px 4px; text-shadow: none; }
+    .card { background: linear-gradient(160deg, #202024 0%, #141417 100%); border: 1.5px solid rgba(212,175,55,.38); border-radius: 34px;
+             box-shadow: 0 30px 80px rgba(0,0,0,.38); color: #f3ead7; }
+    .chip { display: inline-flex; align-items: center; gap: 14px; padding: 16px 28px; border-radius: 999px; background: rgba(255,255,255,.10);
+             border: 2px solid rgba(212,175,55,.5); color: #f3ead7; font: 700 36px/1 "Poppins", Arial, sans-serif; white-space: nowrap; box-shadow: 0 14px 36px rgba(0,0,0,.25); }
+    .chip.on { background: linear-gradient(135deg, #f3d98b 0%, #d4af37 45%, #a8842c 100%); color: #141108; border-color: #fff; }
+    .chip.bad { background: #6e1a22; border-color: #d04a57; color: #fff; }
+    .chip svg { width: 38px; height: 38px; flex: none; }
+    .lbl { font: 800 36px/1 "Poppins", Arial, sans-serif; color: #fff; letter-spacing: .08em; text-transform: uppercase; text-align: center; }
+    .icon { width: 230px; height: 230px; border-radius: 52px; overflow: hidden; background: #000; box-shadow: 0 30px 70px rgba(0,0,0,.45), 0 0 0 4px rgba(212,175,55,.6); }
+    .icon img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .shot { border-radius: 26px; overflow: hidden; border: 4px solid rgba(212,175,55,.75); box-shadow: 0 30px 80px rgba(0,0,0,.5); background: #000; }
+    .shot img { width: 100%; height: 100%; display: block; transform-origin: 50% 50%; }
+
+  </style>
+  <div id="root" data-composition-id="b-cta" data-start="0" data-duration="5.4667" data-width="1080" data-height="1920">
+    <div id="b-cta-st" class="st">
+      <div id="b-cta-t" class="big a" style="position:absolute; left:-20px; right:-20px; top:0; font-size:70px">Cuba <span class="bx">teka</span>, <span class="bx">komen</span> kat bawah!</div>
+      <div style="position:absolute; left:-40px; right:-40px; top:300px; display:flex; justify-content:center; gap:8px"><div id="b-cta-i0" class="a" style="display:flex; flex-direction:column; align-items:center; gap:12px; width:140px"><div style="width:120px; height:120px; border-radius:50%; background:linear-gradient(135deg, #f3d98b 0%, #d4af37 45%, #a8842c 100%); color:#141108; display:flex; align-items:center; justify-content:center; box-shadow:0 16px 40px rgba(0,0,0,.4)"><svg viewBox="0 0 24 24" width="62" height="62" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6M22 11h-6"/></svg></div><div style="font:700 28px/1 Poppins, Arial, sans-serif; color:#f3ead7">Follow</div></div><div id="b-cta-i1" class="a" style="display:flex; flex-direction:column; align-items:center; gap:12px; width:140px"><div style="width:120px; height:120px; border-radius:50%; background:linear-gradient(135deg, #f3d98b 0%, #d4af37 45%, #a8842c 100%); color:#141108; display:flex; align-items:center; justify-content:center; box-shadow:0 16px 40px rgba(0,0,0,.4)"><svg viewBox="0 0 24 24" width="62" height="62" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z"/></svg></div><div style="font:700 28px/1 Poppins, Arial, sans-serif; color:#f3ead7">Like</div></div><div id="b-cta-i2" class="a" style="display:flex; flex-direction:column; align-items:center; gap:12px; width:140px"><div style="width:120px; height:120px; border-radius:50%; background:linear-gradient(135deg, #f3d98b 0%, #d4af37 45%, #a8842c 100%); color:#141108; display:flex; align-items:center; justify-content:center; box-shadow:0 16px 40px rgba(0,0,0,.4)"><svg viewBox="0 0 24 24" width="62" height="62" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></div><div style="font:700 28px/1 Poppins, Arial, sans-serif; color:#f3ead7">Comment</div></div><div id="b-cta-i3" class="a" style="display:flex; flex-direction:column; align-items:center; gap:12px; width:140px"><div style="width:120px; height:120px; border-radius:50%; background:linear-gradient(135deg, #f3d98b 0%, #d4af37 45%, #a8842c 100%); color:#141108; display:flex; align-items:center; justify-content:center; box-shadow:0 16px 40px rgba(0,0,0,.4)"><svg viewBox="0 0 24 24" width="62" height="62" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 5l7 7-7 7M21 12H9a6 6 0 0 0-6 6"/></svg></div><div style="font:700 28px/1 Poppins, Arial, sans-serif; color:#f3ead7">Share</div></div><div id="b-cta-i4" class="a" style="display:flex; flex-direction:column; align-items:center; gap:12px; width:140px"><div style="width:120px; height:120px; border-radius:50%; background:linear-gradient(135deg, #f3d98b 0%, #d4af37 45%, #a8842c 100%); color:#141108; display:flex; align-items:center; justify-content:center; box-shadow:0 16px 40px rgba(0,0,0,.4)"><svg viewBox="0 0 24 24" width="62" height="62" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v18l-6-4-6 4z"/></svg></div><div style="font:700 28px/1 Poppins, Arial, sans-serif; color:#f3ead7">Save</div></div></div>
+      <div id="b-cta-logo" class="a" style="position:absolute; left:50%; top:560px; margin-left:-150px; width:300px"><img src="assets/images/logo-full.png" alt="" style="width:100%; display:block"></div>
+      <div id="b-cta-gl" style="position:absolute; left:50%; top:560px; margin-left:-150px; width:300px; height:330px; overflow:hidden; opacity:0"><div id="b-cta-gls" style="position:absolute; top:-40px; left:-160px; width:90px; height:420px; transform:rotate(20deg); background:linear-gradient(90deg, rgba(255,244,214,0), rgba(255,244,214,.55), rgba(255,244,214,0))"></div></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#b-cta-st", {opacity: 0, scale: 1.05, filter: "blur(12px)"}, {opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.42, ease: "expo.out"}, 0);
+    tl.fromTo("#b-cta-t", {opacity: 0, y: 50, filter: "blur(8px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.45, ease: "expo.out"}, 0.0);
+    tl.fromTo("#b-cta-i0", {opacity: 0, scale: 0.6, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.45, ease: "back.out(1.7)"}, 0.6);
+    tl.fromTo("#b-cta-i1", {opacity: 0, scale: 0.6, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.45, ease: "back.out(1.7)"}, 0.9667);
+    tl.fromTo("#b-cta-i2", {opacity: 0, scale: 0.6, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.45, ease: "back.out(1.7)"}, 1.3);
+    tl.fromTo("#b-cta-i3", {opacity: 0, scale: 0.6, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.45, ease: "back.out(1.7)"}, 1.6);
+    tl.fromTo("#b-cta-i4", {opacity: 0, scale: 0.6, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.45, ease: "back.out(1.7)"}, 1.8667);
+    tl.fromTo("#b-cta-logo", {opacity: 0, scale: 0.8, filter: "blur(10px)"}, {opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.6, ease: "expo.out"}, 2.1333);
+    tl.set("#b-cta-gl", {opacity: 1}, 2.1333);
+    tl.fromTo("#b-cta-gls", {x: 0}, {x: 560, duration: 1.0, ease: "power2.inOut"}, 2.6333);
+    window.__timelines["b-cta"] = tl;
+  </script>
+</template>

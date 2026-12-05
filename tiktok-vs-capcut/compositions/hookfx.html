@@ -1,0 +1,41 @@
+<template>
+  <style>
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-600.woff2") format("woff2"); font-weight: 600; }
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-800.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-400.woff2") format("woff2"); font-weight: 400; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-700.woff2") format("woff2"); font-weight: 700; }
+      :root {
+        --ink: #0b0b0d;
+        --paper: #f6efe0;
+        --gold: #e2bf5a;
+        --gold-deep: #a8842c;
+        --gold-hi: #f3d98b;
+        --btn-ink: #141108;
+        --ember: #a8842c;
+        --serif: "Poppins", Arial, sans-serif;
+        --sans: "Inter", Arial, sans-serif;
+        --em-style: normal;
+        --cap-right: 192px;
+        --slam-size: 150px;
+        --hook-scrim: .5;
+      }
+    #root { position: absolute; inset: 0; overflow: visible; pointer-events: none; }
+
+    #fl { position: absolute; inset: 0; background: radial-gradient(circle at 50% 45%, rgba(255,246,220,.95), rgba(243,217,139,.5) 45%, rgba(0,0,0,0) 80%); opacity: 0; }
+    #bars i { position: absolute; left: 0; right: 0; height: 120px; background: #000; }
+
+  </style>
+  <div id="root" data-composition-id="hookfx" data-start="0" data-duration="2.2" data-width="1080" data-height="1920">
+    <div id="fl"></div><div id="bars"><i id="bt" style="top:0"></i><i id="bb" style="bottom:0"></i></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#fl", {opacity: 0}, {opacity: 0.85, duration: 0.05, ease: "none"}, 1.5);
+    tl.to("#fl", {opacity: 0, duration: 0.35, ease: "power2.out"}, 1.5333);
+    tl.fromTo("#bt", {y: -120}, {y: 0, duration: 0.4, ease: "expo.out"}, 0);
+    tl.fromTo("#bb", {y: 120}, {y: 0, duration: 0.4, ease: "expo.out"}, 0);
+    tl.to("#bt", {y: -120, duration: 0.3, ease: "power2.in"}, 1.8667);
+    tl.to("#bb", {y: 120, duration: 0.3, ease: "power2.in"}, 1.8667);
+    window.__timelines["hookfx"] = tl;
+  </script>
+</template>
