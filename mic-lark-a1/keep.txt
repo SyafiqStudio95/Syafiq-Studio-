@@ -1,13 +1,13 @@
-# Mic LARK A1 — kept phrases (cut on chunk times; 105.84-106.39 / 107.33 skip the stumble "untuk dia dengar")
+# Mic LARK A1 — kept phrases (cut on chunk times; stutters trimmed by measured silences: 7.56, 58.0, 80.4-81.9, 90.46, 93.68, 98.14, 106.38-107.53)
 c1 0.00 4.28 . | Content creator & affiliate,|tolong jangan buat|*kesilapan* yang sama.
-c1 7.18 9.24 | Kesilapan tu adalah
+c1 7.61 9.24 | Kesilapan tu adalah
 c1 11.32 12.00 . | *mikrofon*.
 c1 20.30 22.48 . | Harga setanding|dengan *kualiti*.
 c1 22.88 24.90 | Jadi, sebelum anda beli
 c1 25.78 29.54 | apa-apa mikrofon,|pastikan beli mikrofon yang
 c1 30.82 33.26 . | *bagus*, yang anda|boleh *pakai lama*.
 c1 33.72 36.42 | Contoh dekat tangan saya ni,|saya pakai mikrofon
-c1 37.22 39.90 . | *Hollyland* *A1*,|yang ni bagus.
+c1 37.22 39.90 . | *Hollyland* *Lark* *A1*,|yang ni bagus.
 c1 40.16 40.92 | Anda nak buat
 c1 41.46 43.74 . | *voice over* pun,|suara sangat *jelas*, sangat baik.
 c1 44.56 45.98 . | Okey, saya bagi *contoh*.
@@ -15,23 +15,24 @@ c1 47.24 48.12 | Anda beli
 c1 48.70 49.94 . | *mikrofon* *A*.
 c1 51.04 52.72 | Setelah beberapa bulan pakai,
 c1 53.14 56.90 . | anda rasa kurang|dekat mikrofon A,|anda beli *mikrofon* *B*.
-c1 57.66 59.46 | Cuba anda campur
+c1 58.05 59.46 | Cuba anda campur
 c1 59.96 62.94 . | harga mikrofon A|*campur* dengan mikrofon B.
 c1 63.36 66.04 | Mungkin harga tu|anda akan dapat harga yang
 c1 66.70 68.62 . | boleh dapatkan mikrofon|yang *lebih* *baik*.
 c1 69.58 70.34 | Jadi sebaiknya,
 c1 70.60 74.18 . | sebelum beli,|buat *research* dulu,|tengok mikrofon apa yang *baik*.
 c1 74.72 77.04 . | Jadi sempena|*sale* yang ada sekarang ni,
-c1 77.58 84.36 | anda boleh tengok mikrofon,|macam contoh saya pakai|*Hollyland* *A1* ni,|hanya cas
+c1 77.58 80.38 | anda boleh tengok mikrofon,|macam contoh saya pakai
+c1 81.91 84.36 | *Hollyland* *Lark* *A1* ni,|hanya cas
 c1 84.64 88.04 . | *sekali* *sebulan* sahaja.|Saya buat content|*tiap-tiap* *hari*.
-c1 90.12 92.22 | Alhamdulillah, memang sangat…
-c1 92.48 95.06 | Kita kata dari sudut *bateri*,
+c1 90.51 92.22 | Alhamdulillah, memang sangat…
+c1 93.73 95.06 | Kita kata dari sudut *bateri*,
 c1 95.62 97.28 | dari sudut *audio* dia,
-c1 97.72 100.84 | itu yang paling *baik*.|Audio yang
+c1 98.19 100.84 | itu yang paling *baik*.|Audio yang
 c1 101.14 103.92 | menarik. Bila audio|yang *sedap*,
 c1 104.46 105.58 | ia akan menarik
-c1 105.84 106.39 | *pendengar*,
-c1 107.33 109.84 . | untuk hasilkan content|yang *lebih* *baik*.
+c1 105.84 106.30 | *pendengar*,
+c1 107.58 109.84 . | untuk hasilkan content|yang *lebih* *baik*.
 c1 110.40 112.74 | Content yang *terbaik*|datang daripada
 c1 113.10 114.14 . | *audio* yang *terbaik*.
 c1 115.04 116.86 | Jadi, siapa yang berminat|nak dapatkan,

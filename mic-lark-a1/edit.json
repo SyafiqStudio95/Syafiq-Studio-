@@ -131,9 +131,9 @@
   },
   {
    "src": "c1",
-   "in": 7.13,
+   "in": 7.56,
    "out": 9.32,
-   "a": 7.18,
+   "a": 7.61,
    "b": 9.24,
    "z": 1.08,
    "note": "Kesilapan tu adalah",
@@ -206,8 +206,8 @@
    "a": 37.22,
    "b": 39.9,
    "z": 1.0,
-   "note": "Hollyland A1, yang ni bagus.",
-   "cap": "*Hollyland* *A1*,|yang ni bagus."
+   "note": "Hollyland Lark A1, yang ni bagus.",
+   "cap": "*Hollyland* *Lark* *A1*,|yang ni bagus."
   },
   {
    "src": "c1",
@@ -281,9 +281,9 @@
   },
   {
    "src": "c1",
-   "in": 57.61,
+   "in": 58.0,
    "out": 59.54,
-   "a": 57.66,
+   "a": 58.05,
    "b": 59.46,
    "z": 1.0,
    "note": "Cuba anda campur",
@@ -352,12 +352,22 @@
   {
    "src": "c1",
    "in": 77.53,
-   "out": 84.44,
+   "out": 80.46,
    "a": 77.58,
-   "b": 84.36,
+   "b": 80.38,
    "z": 1.14,
-   "note": "anda boleh tengok mikrofon, macam contoh saya pakai Hollyland A1 ni, hanya cas",
-   "cap": "anda boleh tengok mikrofon,|macam contoh saya pakai|*Hollyland* *A1* ni,|hanya cas"
+   "note": "anda boleh tengok mikrofon, macam contoh saya pakai",
+   "cap": "anda boleh tengok mikrofon,|macam contoh saya pakai"
+  },
+  {
+   "src": "c1",
+   "in": 81.86,
+   "out": 84.44,
+   "a": 81.91,
+   "b": 84.36,
+   "z": 1.0,
+   "note": "Hollyland Lark A1 ni, hanya cas",
+   "cap": "*Hollyland* *Lark* *A1* ni,|hanya cas"
   },
   {
    "src": "c1",
@@ -371,21 +381,21 @@
   },
   {
    "src": "c1",
-   "in": 90.07,
+   "in": 90.46,
    "out": 92.3,
-   "a": 90.12,
+   "a": 90.51,
    "b": 92.22,
-   "z": 1.08,
+   "z": 1.0,
    "note": "Alhamdulillah, memang sangat…",
    "cap": "Alhamdulillah, memang sangat…"
   },
   {
    "src": "c1",
-   "in": 92.43,
+   "in": 93.68,
    "out": 95.14,
-   "a": 92.48,
+   "a": 93.73,
    "b": 95.06,
-   "z": 1.0,
+   "z": 1.14,
    "note": "Kita kata dari sudut bateri,",
    "cap": "Kita kata dari sudut *bateri*,"
   },
@@ -401,11 +411,11 @@
   },
   {
    "src": "c1",
-   "in": 97.67,
+   "in": 98.14,
    "out": 100.92,
-   "a": 97.72,
+   "a": 98.19,
    "b": 100.84,
-   "z": 1.0,
+   "z": 1.08,
    "note": "itu yang paling baik. Audio yang",
    "cap": "itu yang paling *baik*.|Audio yang"
   },
@@ -432,20 +442,20 @@
   {
    "src": "c1",
    "in": 105.79,
-   "out": 106.47,
+   "out": 106.38,
    "a": 105.84,
-   "b": 106.39,
+   "b": 106.3,
    "z": 1.14,
    "note": "pendengar,",
    "cap": "*pendengar*,"
   },
   {
    "src": "c1",
-   "in": 107.28,
+   "in": 107.53,
    "out": 110.0,
-   "a": 107.33,
+   "a": 107.58,
    "b": 109.84,
-   "z": 1.0,
+   "z": 1.08,
    "note": "untuk hasilkan content yang lebih baik.",
    "cap": "untuk hasilkan content|yang *lebih* *baik*."
   },

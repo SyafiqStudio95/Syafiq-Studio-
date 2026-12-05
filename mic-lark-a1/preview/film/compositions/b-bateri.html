@@ -56,7 +56,7 @@
     .lbl { font: 600 40px/1.25 "Inter", Arial, sans-serif; color: #f3ead7; text-align: center; }
 
   </style>
-  <div id="root" data-composition-id="b-bateri" data-start="0" data-duration="4.8" data-width="1080" data-height="1920">
+  <div id="root" data-composition-id="b-bateri" data-start="0" data-duration="4.7667" data-width="1080" data-height="1920">
     <div id="b-bateri-bg">
       <div class="vbg"></div><div class="lines"></div>
       <div id="b-bateri-b1" class="blob" style="left:-320px; top:-260px; width:1000px; height:1000px"></div>
@@ -77,18 +77,18 @@
   <script>
     const tl = gsap.timeline({ paused: true });
     tl.fromTo("#b-bateri-bg", {opacity: 0}, {opacity: 1, duration: 0.25, ease: "power2.out"}, 0);
-    tl.to("#b-bateri-bg", {opacity: 0, duration: 0.22, ease: "power2.in"}, 4.5667);
-    tl.fromTo("#b-bateri-b1", {x: 0, y: 0}, {x: 120, y: 90, duration: 4.8, ease: "sine.inOut"}, 0);
-    tl.fromTo("#b-bateri-b2", {x: 0, y: 0}, {x: -140, y: -100, duration: 4.8, ease: "sine.inOut"}, 0);
-    tl.fromTo("#b-bateri-bg .dust", {y: 0}, {y: -120, duration: 4.8, ease: "none", stagger: 0.0}, 0);
+    tl.to("#b-bateri-bg", {opacity: 0, duration: 0.22, ease: "power2.in"}, 4.5333);
+    tl.fromTo("#b-bateri-b1", {x: 0, y: 0}, {x: 120, y: 90, duration: 4.7667, ease: "sine.inOut"}, 0);
+    tl.fromTo("#b-bateri-b2", {x: 0, y: 0}, {x: -140, y: -100, duration: 4.7667, ease: "sine.inOut"}, 0);
+    tl.fromTo("#b-bateri-bg .dust", {y: 0}, {y: -120, duration: 4.7667, ease: "none", stagger: 0.0}, 0);
     tl.fromTo("#b-bateri-n", {opacity: 0, scale: 0.6, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.45, ease: "back.out(1.7)"}, 0.0667);
     tl.fromTo("#b-bateri-t", {opacity: 0, y: 50, filter: "blur(8px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.45, ease: "expo.out"}, 0.1667);
     tl.fromTo("#b-bateri-img", {opacity: 0, y: 50, filter: "blur(8px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.45, ease: "expo.out"}, 0.4);
-    tl.fromTo("#b-bateri-img img", {scale: 1.12}, {scale: 1.0, duration: 4.8, ease: "power1.out"}, 0);
+    tl.fromTo("#b-bateri-img img", {scale: 1.12}, {scale: 1.0, duration: 4.7667, ease: "power1.out"}, 0);
     tl.fromTo("#b-bateri-s", {opacity: 0, scale: 1.5, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.4, ease: "back.out(1.7)"}, 1.4333);
     tl.fromTo("#b-bateri-l", {opacity: 0, y: 50, filter: "blur(8px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.45, ease: "expo.out"}, 1.6667);
     tl.fromTo("#b-bateri-c0", {opacity: 0, scale: 0.6, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.45, ease: "back.out(1.7)"}, 2.0333);
-    tl.to("#b-bateri-st", {opacity: 0, y: -24, filter: "blur(8px)", duration: 0.22, ease: "power2.in"}, 4.5667);
+    tl.to("#b-bateri-st", {opacity: 0, y: -24, filter: "blur(8px)", duration: 0.22, ease: "power2.in"}, 4.5333);
     window.__timelines["b-bateri"] = tl;
   </script>
 </template>
