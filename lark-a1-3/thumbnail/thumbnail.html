@@ -1,0 +1,30 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Poppins;src:url(../assets/fonts/Poppins-800.woff2);font-weight:800}
+@font-face{font-family:Poppins;src:url(../assets/fonts/Poppins-600.woff2);font-weight:600}
+@font-face{font-family:Inter;src:url(../assets/fonts/Inter-700.woff2);font-weight:700}
+:root{--y:#ffd23f}
+*{margin:0;box-sizing:border-box}
+body{width:1080px;height:1920px;overflow:hidden;background:#06121a;position:relative;font-family:Poppins,Arial,sans-serif}
+.bg{position:absolute;inset:0;background:url(bg.jpg) center 55%/cover;transform:translateY(200px) scale(1.08)}
+.shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,18,26,.96) 0%,rgba(6,18,26,.88) 30%,rgba(6,18,26,.25) 50%,rgba(6,18,26,0) 60%,rgba(6,18,26,.5) 80%,rgba(6,18,26,.93) 100%)}
+.leak{position:absolute;left:-200px;top:560px;width:1500px;height:260px;transform:rotate(-8deg);mix-blend-mode:screen;opacity:.5;
+ background:linear-gradient(100deg,rgba(255,60,0,0) 5%,rgba(255,110,30,.9) 35%,rgba(255,220,150,.9) 50%,rgba(255,90,20,.8) 65%,rgba(255,40,0,0) 95%);filter:blur(30px)}
+.top{position:absolute;left:90px;right:90px;top:230px;text-align:center}
+.q{font:800 66px/1.1 Poppins;color:#fff;text-shadow:0 6px 30px rgba(0,0,0,.6)}
+.big{margin-top:18px;font:800 220px/.9 Poppins;color:var(--y);letter-spacing:-.03em;text-shadow:0 0 40px rgba(255,210,63,.35),0 14px 50px rgba(0,0,0,.6)}
+.tag{display:inline-block;margin-top:22px;padding:12px 30px;border-radius:14px;background:#fff;color:#06121a;font:800 52px/1 Poppins;transform:rotate(-2deg);box-shadow:0 12px 30px rgba(0,0,0,.45)}
+.chips{position:absolute;left:0;right:0;top:1560px;display:flex;justify-content:center;gap:18px}
+.chip{padding:18px 26px;border-radius:18px;background:rgba(6,18,26,.82);border:3px solid rgba(255,255,255,.3);color:#fff;font:800 44px/1 Poppins;white-space:nowrap}
+.chip b{color:var(--y)}
+.btn{position:absolute;left:50%;top:1680px;transform:translateX(-50%);padding:30px 54px;border-radius:999px;background:linear-gradient(180deg,#ffe45c,#ffb400);color:#1d1400;font:800 54px/1 Poppins;white-space:nowrap;box-shadow:0 18px 50px rgba(0,0,0,.5)}
+</style></head><body>
+<div class="bg"></div><div class="leak"></div><div class="shade"></div>
+<div class="top">
+  <div class="q">Kenapa ramai creator<br>pilih mic ni?</div>
+  <div class="big">5 SEBAB</div>
+  <div class="tag">HOLLYLAND LARK A1</div>
+</div>
+<div class="chips"><div class="chip"><b>3</b> tahap ANC</div><div class="chip"><b>54</b> jam</div><div class="chip"><b>200</b> m</div></div>
+<div class="btn">PROMO 12.12 · TEKAN BEG KUNING</div>
+</body></html>
