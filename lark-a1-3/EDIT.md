@@ -1,6 +1,6 @@
 # lark-a1-3 — edit sheet
 
-Film length: 67.83s (23 cuts)
+Film length: 74.83s (25 cuts)
 
 | # | film in | dur | source | src in | src out | note |
 |---|---|---|---|---|---|---|
@@ -26,4 +26,6 @@ Film length: 67.83s (23 cuts)
 | 19 | 57.47 | 2.67 | c1 | 55.39 | 58.08 | Case pula muat dalam genggaman tangan je, |
 | 20 | 60.13 | 1.57 | c1 | 58.29 | 59.88 | bawa ke mana-mana pun mudah. |
 | 21 | 61.70 | 1.30 | c1 | 60.41 | 61.70 | Cukup beli sekali je. |
-| 22 | 63.00 | 2.63 | c1 | 61.71 | 64.34 | Tekan beg kuning sekarang, letak dulu dalam troli! |
+| 22 | 63.00 | 4.13 | c2 | 82.73 | 86.86 |  |
+| 23 | 67.13 | 2.87 | c2 | 89.73 | 92.60 | Beli waktu promosi dan sale, memang berbaloi! |
+| 24 | 70.00 | 2.63 | c1 | 61.71 | 64.34 | Tekan beg kuning sekarang, letak dulu dalam troli! |

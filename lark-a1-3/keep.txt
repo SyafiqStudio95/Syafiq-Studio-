@@ -21,4 +21,6 @@ c1 52.86 54.88 . | jarak sampai|*200* *meter*.
 c1 55.44 58.00 | Case pula muat|dalam *genggaman* tangan je,
 c1 58.34 59.72 . | bawa ke *mana-mana*|pun mudah.
 c1 60.46 61.54 . | Cukup beli *sekali* je.
+c2 82.78 86.78
+c2 89.78 92.52 | Beli waktu *promosi*|dan *sale*,|memang *berbaloi*!
 c1 61.76 64.18 . | Tekan *beg* *kuning* sekarang,|letak dulu dalam *troli*!

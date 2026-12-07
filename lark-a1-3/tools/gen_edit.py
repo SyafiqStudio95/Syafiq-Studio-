@@ -10,7 +10,7 @@ E = json.load(open(P, encoding="utf8"))
 FPS = 30
 fr = lambda t: round(round(t * FPS) / FPS, 4)
 N = 15
-E["sources"] = {"c1": "assets/video/c1.mp4", **{f"a{i}": f"assets/video/a{i}.mp4" for i in range(1, N + 1)},
+E["sources"] = {"c1": "assets/video/c1.mp4", "c2": "assets/video/c2.mp4", **{f"a{i}": f"assets/video/a{i}.mp4" for i in range(1, N + 1)},
                 **{f"b{i}": f"assets/video/b{i}.mp4" for i in (1, 2, 3)}}
 LEN = {k: float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
                                 os.path.join(ROOT, v)], capture_output=True, text=True).stdout) for k, v in E["sources"].items()}
@@ -28,7 +28,7 @@ E["grade"] = {
           "temperature": 0.02, "vibrance": 0.12, "saturation": 0.03},
           "wheels": {"highlights": {"hue": 45, "amount": 0.04, "level": 0}},
           "details": {"vignette": 0.08, "vignetteFeather": 0.75}},
- "exposure": {**{f"a{i}": 0.0 for i in range(1, N + 1)}, "c1": 0.0, "a10": 0.18, "a9": 0.06, "a1": 0.05, "b1": 0.0, "b2": 0.0, "b3": 0.0},
+ "exposure": {**{f"a{i}": 0.0 for i in range(1, N + 1)}, "c1": 0.0, "c2": 0.0, "a10": 0.18, "a9": 0.06, "a1": 0.05, "b1": 0.0, "b2": 0.0, "b3": 0.0},
  "bakedLut": "grading/teal-amber.cube"}
 E["hook"] = {"overVoice": True,
  "clips": [{"src": "a15", "in": 3.0, "out": 3.9, "crop": {"z": 1.6, "y": 0.34}}, {"src": "a12", "in": 0.3, "out": 1.2}, {"src": "a8", "in": 1.0, "out": 1.9},
@@ -61,8 +61,12 @@ B = [
  (55.39, "a13", 1.5),  # case dalam genggaman
  (58.29, "a10", 0.0),  # bawa ke mana-mana
  (60.41, "a14", 1.5),  # cukup beli sekali je
+ (82.78, "a6", 2.6, "c2"),   # jualan 12.12 (Video 2 VO line; poster card on top)
+ (89.78, "a3", 1.5, "c2"),   # beli waktu promosi dan sale
  (61.71, "a14", 5.0),  # CTA
 ]
+B = [b if len(b) == 4 else (*b, "c1") for b in B]
+VO = ("c1", "c2")
 segs, t = [], 0.0
 for s in E["edl"]:
     d = fr(fr(s["out"]) - fr(s["in"])); segs.append((s["src"], s["in"], s["out"], t, fr(t + d))); t = fr(t + d)
@@ -75,23 +79,23 @@ def film(src, st):
     return [f for sr, a, b, f, _ in segs if sr == src and a > st][0]
 
 
-def run_end(f0):  # end of the c1 run that holds film time f0
+def run_end(f0):  # end of the voice-over run that holds film time f0
     e = f0
     for sr, a, b, f, g in segs:
         if f <= e + 1e-6 and g > e + 1e-6:
-            if sr != "c1": return e
+            if sr not in VO: return e
             e = g
     return e
 
 
 NOFACE = {"z": 1.6, "y": 0.34}  # a15 (collar clip): zoom in below the chin
 ov = []
-for k, (st, src, i) in enumerate(B):
-    f0 = film("c1", st)
-    f1 = min(film("c1", B[k + 1][0]) if k + 1 < len(B) else END, run_end(f0))
+for k, (st, src, i, vo) in enumerate(B):
+    f0 = film(vo, st)
+    f1 = min(film(B[k + 1][3], B[k + 1][0]) if k + 1 < len(B) else END, run_end(f0))
     d = fr(f1 - f0)
     assert i + d <= LEN[src] + 0.01, f"overlay {k} ({src} {i}+{d}) runs past the clip ({LEN[src]:.2f})"
-    ov.append({"mode": "full", "src": src, "in": i, "dur": d, "at": ["c1", st], **({"crop": NOFACE} if src == "a15" else {})})
+    ov.append({"mode": "full", "src": src, "in": i, "dur": d, "at": [vo, st], **({"crop": NOFACE} if src == "a15" else {})})
 E["overlays"] = ov
 E["tail"] = {"src": "a13", "in": 8.0, "dur": 2.2}
 
@@ -117,15 +121,16 @@ E["cards"] = [
  {"id": "w-54", "kind": "bigword", "in": c(49.94), "out": c(52.65), "word": "54 JAM", "sub": "dengan charging case", "y": 360, "ring": "#ffd23f"},
  {"id": "w-200", "kind": "bigword", "in": c(52.86), "out": c(55.0), "word": "200 M", "sub": "jarak tanpa putus", "y": 360, "ring": "#3da0ff"},
  {"id": "b-sekali", "kind": "badge", "in": c(60.46), "out": c(61.68), "icon": "check", "label": "Sekali beli!", "x": 394, "y": 340, "color": "#3dff8a", "glow": "rgba(61,255,138,.6)"},
- {"id": "cta", "kind": "cta", "in": c(61.71), "buttonAt": c(62.0), "pulseAt": c(62.7), "kicker": "5 sebab berbaloi", "title": "LARK A1", "by": "Hollyland Wireless Mic", "button": "Tekan beg kuning"},
+ {"id": "p-1212", "kind": "promo", "in": ["c2", 82.85], "out": ["c2", 86.82], "image": "assets/images/promo-product.jpg", "kicker": "JUALAN", "big": "12.12", "sub": "Akhir Tahun · Disember 2026", "name": "Hollyland Lark A1", "shop": "Di TikTok Shop"},
+ {"id": "cta", "kind": "cta", "in": c(61.71), "buttonAt": c(62.0), "pulseAt": c(62.7), "kicker": "Promosi 12.12", "title": "LARK A1", "by": "Hollyland Wireless Mic", "button": "Tekan beg kuning"},
 ]
 # light-leak flash transitions on each new reason (style reference)
-E["flashes"] = [c(6.11), c(9.99), c(19.37), c(26.55), b3(15.0), c(36.35), c(45.53), c(61.71)]
+E["flashes"] = [c(6.11), c(9.99), c(19.37), c(26.55), b3(15.0), c(36.35), c(45.53), ["c2", 82.78], c(61.71)]
 
 S = [{"file": "whoosh.mp3", "at": 0.0, "dur": 0.57, "vol": 0.25},
      {"file": "impact-bass-1.mp3", "at": 3.15, "lead": 0.04, "dur": 2.1, "vol": 0.3}]
-for st, src, i in B:
-    S.append({"file": "whoosh.mp3", "at": c(st), "lead": 0.13, "dur": 0.57, "vol": 0.22})
+for st, src, i, vo in B:
+    S.append({"file": "whoosh.mp3", "at": [vo, st], "lead": 0.13, "dur": 0.57, "vol": 0.22})
 S.append({"file": "whoosh.mp3", "at": b3(15.0), "lead": 0.13, "dur": 0.57, "vol": 0.22})
 for cd in E["cards"]:
     if cd["kind"] in ("feature", "photo", "badge"):

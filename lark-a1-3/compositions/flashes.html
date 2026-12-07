@@ -32,7 +32,7 @@
                         rgba(255,236,170,1) 56%, rgba(255,110,30,.95) 68%, rgba(255,40,0,0) 92%); }
 
   </style>
-  <div id="root" data-composition-id="flashes" data-start="0" data-duration="58.2" data-width="1080" data-height="1920">
+  <div id="root" data-composition-id="flashes" data-start="0" data-duration="65.2" data-width="1080" data-height="1920">
     <div id="fl0" class="leak"></div>
     <div id="fl1" class="leak"></div>
     <div id="fl2" class="leak"></div>
@@ -41,6 +41,7 @@
     <div id="fl5" class="leak"></div>
     <div id="fl6" class="leak"></div>
     <div id="fl7" class="leak"></div>
+    <div id="fl8" class="leak"></div>
   </div>
   <script>
     const tl = gsap.timeline({ paused: true });
@@ -58,8 +59,10 @@
     tl.to("#fl5", {opacity: 0, x: 700, rotation: 0, duration: 0.3, ease: "power2.out"}, 34.4333);
     tl.fromTo("#fl6", {opacity: 0, x: -700, rotation: -18}, {opacity: 0.95, x: 0, rotation: -8, duration: 0.2, ease: "power2.in"}, 42.9);
     tl.to("#fl6", {opacity: 0, x: 700, rotation: 0, duration: 0.3, ease: "power2.out"}, 43.1);
-    tl.fromTo("#fl7", {opacity: 0, x: -700, rotation: -18}, {opacity: 0.95, x: 0, rotation: -8, duration: 0.2, ease: "power2.in"}, 57.6667);
-    tl.to("#fl7", {opacity: 0, x: 700, rotation: 0, duration: 0.3, ease: "power2.out"}, 57.8667);
+    tl.fromTo("#fl7", {opacity: 0, x: -700, rotation: -18}, {opacity: 0.95, x: 0, rotation: -8, duration: 0.2, ease: "power2.in"}, 57.7333);
+    tl.to("#fl7", {opacity: 0, x: 700, rotation: 0, duration: 0.3, ease: "power2.out"}, 57.9333);
+    tl.fromTo("#fl8", {opacity: 0, x: -700, rotation: -18}, {opacity: 0.95, x: 0, rotation: -8, duration: 0.2, ease: "power2.in"}, 64.6667);
+    tl.to("#fl8", {opacity: 0, x: 700, rotation: 0, duration: 0.3, ease: "power2.out"}, 64.8667);
     window.__timelines["flashes"] = tl;
   </script>
 </template>
