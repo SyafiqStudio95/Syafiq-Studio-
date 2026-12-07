@@ -1,0 +1,65 @@
+<template>
+  <style>
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-600.woff2") format("woff2"); font-weight: 600; }
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-800.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-400.woff2") format("woff2"); font-weight: 400; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-700.woff2") format("woff2"); font-weight: 700; }
+      :root {
+        --ink: #06121a;
+        --paper: #ffffff;
+        --gold: #ffd23f;
+        --gold-deep: #e0a800;
+        --gold-hi: #ffe680;
+        --btn-ink: #1d1400;
+        --ember: #ff4d2e;
+        --serif: "Poppins", Arial, sans-serif;
+        --sans: "Inter", Arial, sans-serif;
+        --em-style: normal;
+        --cap-right: 250px;
+        --cta-size: 120px;
+        --title-size: 128px;
+        --slam-size: 118px;
+        --hook-scrim: .40;
+        --panel: 460px;
+        --btn-hi: #ffe45c;
+        --btn-deep: #ffb400;
+        --yellow: #ffd23f;
+      }
+    #root { position: absolute; inset: 0; overflow: visible; pointer-events: none; }
+
+    .leak { position: absolute; left: -300px; top: -300px; width: 1680px; height: 2520px; opacity: 0; mix-blend-mode: screen;
+            background: linear-gradient(100deg, rgba(255,60,0,0) 8%, rgba(255,70,20,.95) 30%, rgba(255,150,40,1) 48%,
+                        rgba(255,236,170,1) 56%, rgba(255,110,30,.95) 68%, rgba(255,40,0,0) 92%); }
+
+  </style>
+  <div id="root" data-composition-id="flashes" data-start="0" data-duration="58.2" data-width="1080" data-height="1920">
+    <div id="fl0" class="leak"></div>
+    <div id="fl1" class="leak"></div>
+    <div id="fl2" class="leak"></div>
+    <div id="fl3" class="leak"></div>
+    <div id="fl4" class="leak"></div>
+    <div id="fl5" class="leak"></div>
+    <div id="fl6" class="leak"></div>
+    <div id="fl7" class="leak"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#fl0", {opacity: 0, x: -700, rotation: -18}, {opacity: 0.95, x: 0, rotation: -8, duration: 0.2, ease: "power2.in"}, 0.0667);
+    tl.to("#fl0", {opacity: 0, x: 700, rotation: 0, duration: 0.3, ease: "power2.out"}, 0.2667);
+    tl.fromTo("#fl1", {opacity: 0, x: -700, rotation: -18}, {opacity: 0.95, x: 0, rotation: -8, duration: 0.2, ease: "power2.in"}, 3.8);
+    tl.to("#fl1", {opacity: 0, x: 700, rotation: 0, duration: 0.3, ease: "power2.out"}, 4.0);
+    tl.fromTo("#fl2", {opacity: 0, x: -700, rotation: -18}, {opacity: 0.95, x: 0, rotation: -8, duration: 0.2, ease: "power2.in"}, 11.8333);
+    tl.to("#fl2", {opacity: 0, x: 700, rotation: 0, duration: 0.3, ease: "power2.out"}, 12.0333);
+    tl.fromTo("#fl3", {opacity: 0, x: -700, rotation: -18}, {opacity: 0.95, x: 0, rotation: -8, duration: 0.2, ease: "power2.in"}, 18.3);
+    tl.to("#fl3", {opacity: 0, x: 700, rotation: 0, duration: 0.3, ease: "power2.out"}, 18.5);
+    tl.fromTo("#fl4", {opacity: 0, x: -700, rotation: -18}, {opacity: 0.95, x: 0, rotation: -8, duration: 0.2, ease: "power2.in"}, 23.6667);
+    tl.to("#fl4", {opacity: 0, x: 700, rotation: 0, duration: 0.3, ease: "power2.out"}, 23.8667);
+    tl.fromTo("#fl5", {opacity: 0, x: -700, rotation: -18}, {opacity: 0.95, x: 0, rotation: -8, duration: 0.2, ease: "power2.in"}, 34.2333);
+    tl.to("#fl5", {opacity: 0, x: 700, rotation: 0, duration: 0.3, ease: "power2.out"}, 34.4333);
+    tl.fromTo("#fl6", {opacity: 0, x: -700, rotation: -18}, {opacity: 0.95, x: 0, rotation: -8, duration: 0.2, ease: "power2.in"}, 42.9);
+    tl.to("#fl6", {opacity: 0, x: 700, rotation: 0, duration: 0.3, ease: "power2.out"}, 43.1);
+    tl.fromTo("#fl7", {opacity: 0, x: -700, rotation: -18}, {opacity: 0.95, x: 0, rotation: -8, duration: 0.2, ease: "power2.in"}, 57.6667);
+    tl.to("#fl7", {opacity: 0, x: 700, rotation: 0, duration: 0.3, ease: "power2.out"}, 57.8667);
+    window.__timelines["flashes"] = tl;
+  </script>
+</template>

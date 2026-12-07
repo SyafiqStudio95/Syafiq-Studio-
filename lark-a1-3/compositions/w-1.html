@@ -1,0 +1,63 @@
+<template>
+  <style>
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-600.woff2") format("woff2"); font-weight: 600; }
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-800.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-400.woff2") format("woff2"); font-weight: 400; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-700.woff2") format("woff2"); font-weight: 700; }
+      :root {
+        --ink: #06121a;
+        --paper: #ffffff;
+        --gold: #ffd23f;
+        --gold-deep: #e0a800;
+        --gold-hi: #ffe680;
+        --btn-ink: #1d1400;
+        --ember: #ff4d2e;
+        --serif: "Poppins", Arial, sans-serif;
+        --sans: "Inter", Arial, sans-serif;
+        --em-style: normal;
+        --cap-right: 250px;
+        --cta-size: 120px;
+        --title-size: 128px;
+        --slam-size: 118px;
+        --hook-scrim: .40;
+        --panel: 460px;
+        --btn-hi: #ffe45c;
+        --btn-deep: #ffb400;
+        --yellow: #ffd23f;
+      }
+    #root { position: absolute; inset: 0; overflow: visible; pointer-events: none; }
+
+    .bglow { position: absolute; left: 0; right: 0; top: 0px; height: 720px;
+              background: radial-gradient(50% 50% at 50% 50%, rgba(0,0,0,.55), rgba(0,0,0,0)); }
+    .rings { position: absolute; left: 504px; top: 420px; width: 0; height: 0; }
+    .ring { position: absolute; left: -200px; top: -200px; width: 400px; height: 400px; border-radius: 50%;
+             border: 10px solid #3dff8a; box-shadow: 0 0 40px #3dff8a, inset 0 0 30px #3dff8a; opacity: 0; }
+    .bw { position: absolute; left: 90px; right: 90px; top: 360px; text-align: center; }
+    .bword { font: 800 220px/0.95 var(--serif); color: #fff; letter-spacing: -.02em; white-space: nowrap;
+              text-shadow: 0 0 30px rgba(255,255,255,.45), 0 12px 50px rgba(0,0,0,.7); }
+    .bword .ch { display: inline-block; }
+    .bsub { margin-top: 18px; display: inline-block; padding: 12px 28px; border-radius: 999px; background: var(--gold);
+             color: var(--btn-ink); font: 800 44px/1 var(--serif); box-shadow: 0 10px 28px rgba(0,0,0,.35); }
+
+  </style>
+  <div id="root" data-composition-id="w-1" data-start="0" data-duration="1.5667" data-width="1080" data-height="1920">
+    <div id="w-1-glow" class="bglow"></div>
+    <div id="w-1-rings" class="rings"><div class="ring r0"></div><div class="ring r1"></div><div class="ring r2"></div><div class="ring r3"></div></div>
+    <div id="w-1-wrap" class="bw">
+      <div id="w-1-word" class="bword"><span class="ch">#</span><span class="ch">1</span></div>
+      <div id="w-1-sub" class="bsub">kecil gila</div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#w-1-glow", {opacity: 0}, {opacity: 1, duration: 0.3}, 0);
+    tl.fromTo("#w-1-word .ch", {opacity: 0, scale: 1.8, filter: "blur(16px)"}, {opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.38, ease: "expo.out", stagger: 0.04}, 0.02);
+    tl.fromTo("#w-1-word", {scale: 1}, {scale: 1.06, duration: 1.5667, ease: "none"}, 0);
+    tl.fromTo("#w-1-sub", {opacity: 0, y: 26, scale: .8}, {opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "back.out(1.8)"}, 0.4);
+    tl.fromTo("#w-1-rings .r0", {opacity: 0.9, scale: 0.35}, {opacity: 0, scale: 2.2, duration: 1.1, ease: "power2.out", immediateRender: false}, 0.1);
+    tl.fromTo("#w-1-rings .r1", {opacity: 0.9, scale: 0.35}, {opacity: 0, scale: 2.2, duration: 1.1, ease: "power2.out", immediateRender: false}, 0.5333);
+    tl.fromTo("#w-1-rings .r2", {opacity: 0.9, scale: 0.35}, {opacity: 0, scale: 2.2, duration: 1.1, ease: "power2.out", immediateRender: false}, 0.9333);
+    tl.to(["#w-1-wrap", "#w-1-glow", "#w-1-rings"], {opacity: 0, filter: "blur(10px)", duration: 0.2, ease: "power2.in"}, 1.3333);
+    window.__timelines["w-1"] = tl;
+  </script>
+</template>

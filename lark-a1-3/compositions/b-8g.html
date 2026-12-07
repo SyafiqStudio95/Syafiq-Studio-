@@ -1,0 +1,61 @@
+<template>
+  <style>
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-600.woff2") format("woff2"); font-weight: 600; }
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-800.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-400.woff2") format("woff2"); font-weight: 400; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-700.woff2") format("woff2"); font-weight: 700; }
+      :root {
+        --ink: #06121a;
+        --paper: #ffffff;
+        --gold: #ffd23f;
+        --gold-deep: #e0a800;
+        --gold-hi: #ffe680;
+        --btn-ink: #1d1400;
+        --ember: #ff4d2e;
+        --serif: "Poppins", Arial, sans-serif;
+        --sans: "Inter", Arial, sans-serif;
+        --em-style: normal;
+        --cap-right: 250px;
+        --cta-size: 120px;
+        --title-size: 128px;
+        --slam-size: 118px;
+        --hook-scrim: .40;
+        --panel: 460px;
+        --btn-hi: #ffe45c;
+        --btn-deep: #ffb400;
+        --yellow: #ffd23f;
+      }
+    #root { position: absolute; inset: 0; overflow: visible; pointer-events: none; }
+
+    .bdg { position: absolute; display: flex; flex-direction: column; align-items: center; }
+    .bicon { position: relative; }
+    .btile { width: 100%; height: 100%; border-radius: 26%; display: flex; align-items: center; justify-content: center;
+              background: linear-gradient(160deg, #2a2f36, #0d1014); color: #fff;
+              box-shadow: 0 0 0 4px rgba(255,255,255,.18), 0 0 60px rgba(61,160,255,.6), 0 20px 50px rgba(0,0,0,.5); }
+    .bcirc { position: absolute; inset: 7%; border-radius: 50%; overflow: hidden; background: #111;
+              box-shadow: 0 20px 60px rgba(0,0,0,.5), 0 0 0 5px #fff; }
+    .bcirc img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .dash { position: absolute; inset: -4%; width: 108%; height: 108%; }
+    .bval { margin-top: 16px; font: 800 92px/1 var(--serif); color: #fff; white-space: nowrap;
+             text-shadow: 0 0 24px rgba(255,255,255,.35), 0 8px 30px rgba(0,0,0,.6); }
+    .bpill { margin-top: 16px; white-space: nowrap; padding: 12px 26px; border-radius: 14px; background: #fff; color: #0b0f14;
+              font: 800 38px/1 var(--serif); text-transform: uppercase; box-shadow: 0 10px 28px rgba(0,0,0,.35); }
+
+  </style>
+  <div id="root" data-composition-id="b-8g" data-start="0" data-duration="1.8333" data-width="1080" data-height="1920">
+    <div id="b-8g-wrap" class="bdg" style="left:394px; top:300px; width:220px">
+      <div id="b-8g-icon" class="bicon" style="width:220px; height:220px"><div class="btile"><svg viewBox="0 0 24 24" width="62%" height="62%"><path d="M5 3h4v8a3 3 0 0 0 6 0V3h4v8a7 7 0 0 1-14 0V3z" stroke="currentColor" stroke-width="2" fill="none" stroke-linejoin="round"/><path d="M5 7h4M15 7h4" stroke="currentColor" stroke-width="2"/></svg></div></div>
+      <div id="b-8g-val" class="bval">8 gram</div>
+      <div id="b-8g-pill" class="bpill">ada magnet</div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#b-8g-icon", {opacity: 0, scale: 0.3, rotation: -12}, {opacity: 1, scale: 1, rotation: 0, duration: 0.5, ease: "back.out(2)"}, 0);
+    tl.fromTo("#b-8g-pill", {opacity: 0, y: 24, scale: .7}, {opacity: 1, y: 0, scale: 1, duration: 0.35, ease: "back.out(2)"}, 0.25);
+    tl.fromTo("#b-8g-val", {opacity: 0, scale: 1.5, filter: "blur(10px)"}, {opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.35, ease: "expo.out"}, 0.15);
+    tl.to("#b-8g-icon", {scale: 1.06, duration: 0.5, ease: "sine.inOut", yoyo: true, repeat: 1}, 0.55);
+    tl.to("#b-8g-wrap", {opacity: 0, scale: .85, duration: 0.2, ease: "power2.in"}, 1.6);
+    window.__timelines["b-8g"] = tl;
+  </script>
+</template>

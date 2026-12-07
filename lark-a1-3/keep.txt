@@ -1,0 +1,24 @@
+# src start end [. = sentence end] | caption groups (*word* = emphasis)
+c1 0.24 3.18 . | Kenapa ramai|*content* *creator*|pilih mic ni?
+c1 3.76 4.76 | Ini *5* *sebab*,
+c1 5.02 6.04 . | kenapa ia *berbaloi*?
+c1 6.16 8.08
+c1 8.36 9.82 . | mic *wireless*|untuk phone.
+c1 10.04 11.44 . | Sebab *pertama*,|sebab *kecil*.
+c1 11.92 15.34 | Transmitter sebesar|syiling *20* *sen*,|berat *8* *gram*,
+c1 15.82 16.52 . | ada *magnet*.
+c1 16.90 18.66 . | Klip dekat baju|pun *tak* *nampak*.
+c1 19.42 21.44 . | Sebab yang *kedua*,|*plug* *and* *play*.
+c1 21.76 25.76 . | Cucuk receiver|*Type-C* ke phone.|Terus *rakam*,|tak payah setting|rumit-rumit.
+c1 26.60 30.14 | Sebab yang *ketiga*,|*noise* *cancellation*|*3* *tahap*.|Dengar ni,
+c1 30.74 32.22 . | bawah *kipas* *laju*.
+b3 15.05 25.40 . | Lepas kita buka *ANC*,|cuba dengar,|ada *perbezaan* tak|bila lepas buka ANC?|Ada *perbezaan* tak|bila buka *ANC*?
+c1 36.40 37.76 | Sebab yang *keempat*,
+c1 38.24 45.20 . | boleh download|app *HollyAudio*.|Laras *gain* *6* *tahap*,|pilih *EQ* dan *reverb*|ikut gaya suara anda.
+c1 45.58 49.60 . | Dan sebab yang *kelima*,|*tahan* *lama*|dan *jarak* *jauh*.
+c1 49.94 52.60 | Bateri sampai|*54* *jam* dengan case,
+c1 52.86 54.88 . | jarak sampai|*200* *meter*.
+c1 55.44 58.00 | Case pula muat|dalam *genggaman* tangan je,
+c1 58.34 59.72 . | bawa ke *mana-mana*|pun mudah.
+c1 60.46 61.54 . | Cukup beli *sekali* je.
+c1 61.76 64.18 . | Tekan *beg* *kuning* sekarang,|letak dulu dalam *troli*!

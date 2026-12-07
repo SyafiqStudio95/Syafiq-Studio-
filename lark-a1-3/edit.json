@@ -1,0 +1,1549 @@
+{
+ "edl": [
+  {
+   "src": "c1",
+   "in": 0.19,
+   "out": 3.34,
+   "a": 0.24,
+   "b": 3.18,
+   "z": 1.0,
+   "note": "Kenapa ramai content creator pilih mic ni?",
+   "cap": "Kenapa ramai|*content* *creator*|pilih mic ni?"
+  },
+  {
+   "src": "c1",
+   "in": 3.71,
+   "out": 4.84,
+   "a": 3.76,
+   "b": 4.76,
+   "z": 1.08,
+   "note": "Ini 5 sebab,",
+   "cap": "Ini *5* *sebab*,"
+  },
+  {
+   "src": "c1",
+   "in": 4.97,
+   "out": 6.11,
+   "a": 5.02,
+   "b": 6.04,
+   "z": 1.0,
+   "note": "kenapa ia berbaloi?",
+   "cap": "kenapa ia *berbaloi*?"
+  },
+  {
+   "src": "c1",
+   "in": 6.11,
+   "out": 8.16,
+   "a": 6.16,
+   "b": 8.08,
+   "z": 1.14,
+   "note": "",
+   "cap": ""
+  },
+  {
+   "src": "c1",
+   "in": 8.31,
+   "out": 9.98,
+   "a": 8.36,
+   "b": 9.82,
+   "z": 1.0,
+   "note": "mic wireless untuk phone.",
+   "cap": "mic *wireless*|untuk phone."
+  },
+  {
+   "src": "c1",
+   "in": 9.99,
+   "out": 11.6,
+   "a": 10.04,
+   "b": 11.44,
+   "z": 1.08,
+   "note": "Sebab pertama, sebab kecil.",
+   "cap": "Sebab *pertama*,|sebab *kecil*."
+  },
+  {
+   "src": "c1",
+   "in": 11.87,
+   "out": 15.42,
+   "a": 11.92,
+   "b": 15.34,
+   "z": 1.0,
+   "note": "Transmitter sebesar syiling 20 sen, berat 8 gram,",
+   "cap": "Transmitter sebesar|syiling *20* *sen*,|berat *8* *gram*,"
+  },
+  {
+   "src": "c1",
+   "in": 15.77,
+   "out": 16.68,
+   "a": 15.82,
+   "b": 16.52,
+   "z": 1.14,
+   "note": "ada magnet.",
+   "cap": "ada *magnet*."
+  },
+  {
+   "src": "c1",
+   "in": 16.85,
+   "out": 18.82,
+   "a": 16.9,
+   "b": 18.66,
+   "z": 1.0,
+   "note": "Klip dekat baju pun tak nampak.",
+   "cap": "Klip dekat baju|pun *tak* *nampak*."
+  },
+  {
+   "src": "c1",
+   "in": 19.37,
+   "out": 21.6,
+   "a": 19.42,
+   "b": 21.44,
+   "z": 1.08,
+   "note": "Sebab yang kedua, plug and play.",
+   "cap": "Sebab yang *kedua*,|*plug* *and* *play*."
+  },
+  {
+   "src": "c1",
+   "in": 21.71,
+   "out": 25.92,
+   "a": 21.76,
+   "b": 25.76,
+   "z": 1.0,
+   "note": "Cucuk receiver Type-C ke phone. Terus rakam, tak payah setting rumit-rumit.",
+   "cap": "Cucuk receiver|*Type-C* ke phone.|Terus *rakam*,|tak payah setting|rumit-rumit."
+  },
+  {
+   "src": "c1",
+   "in": 26.55,
+   "out": 30.22,
+   "a": 26.6,
+   "b": 30.14,
+   "z": 1.14,
+   "note": "Sebab yang ketiga, noise cancellation 3 tahap. Dengar ni,",
+   "cap": "Sebab yang *ketiga*,|*noise* *cancellation*|*3* *tahap*.|Dengar ni,"
+  },
+  {
+   "src": "c1",
+   "in": 30.69,
+   "out": 32.38,
+   "a": 30.74,
+   "b": 32.22,
+   "z": 1.0,
+   "note": "bawah kipas laju.",
+   "cap": "bawah *kipas* *laju*."
+  },
+  {
+   "src": "b3",
+   "in": 15.0,
+   "out": 25.56,
+   "a": 15.05,
+   "b": 25.4,
+   "z": 1.0,
+   "note": "Lepas kita buka ANC, cuba dengar, ada perbezaan tak bila lepas buka ANC? Ada perbezaan tak bila buka ANC?",
+   "cap": "Lepas kita buka *ANC*,|cuba dengar,|ada *perbezaan* tak|bila lepas buka ANC?|Ada *perbezaan* tak|bila buka *ANC*?"
+  },
+  {
+   "src": "c1",
+   "in": 36.35,
+   "out": 37.84,
+   "a": 36.4,
+   "b": 37.76,
+   "z": 1.0,
+   "note": "Sebab yang keempat,",
+   "cap": "Sebab yang *keempat*,"
+  },
+  {
+   "src": "c1",
+   "in": 38.19,
+   "out": 45.36,
+   "a": 38.24,
+   "b": 45.2,
+   "z": 1.08,
+   "note": "boleh download app HollyAudio. Laras gain 6 tahap, pilih EQ dan reverb ikut gaya suara anda.",
+   "cap": "boleh download|app *HollyAudio*.|Laras *gain* *6* *tahap*,|pilih *EQ* dan *reverb*|ikut gaya suara anda."
+  },
+  {
+   "src": "c1",
+   "in": 45.53,
+   "out": 49.76,
+   "a": 45.58,
+   "b": 49.6,
+   "z": 1.0,
+   "note": "Dan sebab yang kelima, tahan lama dan jarak jauh.",
+   "cap": "Dan sebab yang *kelima*,|*tahan* *lama*|dan *jarak* *jauh*."
+  },
+  {
+   "src": "c1",
+   "in": 49.89,
+   "out": 52.68,
+   "a": 49.94,
+   "b": 52.6,
+   "z": 1.14,
+   "note": "Bateri sampai 54 jam dengan case,",
+   "cap": "Bateri sampai|*54* *jam* dengan case,"
+  },
+  {
+   "src": "c1",
+   "in": 52.81,
+   "out": 55.04,
+   "a": 52.86,
+   "b": 54.88,
+   "z": 1.0,
+   "note": "jarak sampai 200 meter.",
+   "cap": "jarak sampai|*200* *meter*."
+  },
+  {
+   "src": "c1",
+   "in": 55.39,
+   "out": 58.08,
+   "a": 55.44,
+   "b": 58.0,
+   "z": 1.08,
+   "note": "Case pula muat dalam genggaman tangan je,",
+   "cap": "Case pula muat|dalam *genggaman* tangan je,"
+  },
+  {
+   "src": "c1",
+   "in": 58.29,
+   "out": 59.88,
+   "a": 58.34,
+   "b": 59.72,
+   "z": 1.0,
+   "note": "bawa ke mana-mana pun mudah.",
+   "cap": "bawa ke *mana-mana*|pun mudah."
+  },
+  {
+   "src": "c1",
+   "in": 60.41,
+   "out": 61.7,
+   "a": 60.46,
+   "b": 61.54,
+   "z": 1.14,
+   "note": "Cukup beli sekali je.",
+   "cap": "Cukup beli *sekali* je."
+  },
+  {
+   "src": "c1",
+   "in": 61.71,
+   "out": 64.34,
+   "a": 61.76,
+   "b": 64.18,
+   "z": 1.0,
+   "note": "Tekan beg kuning sekarang, letak dulu dalam troli!",
+   "cap": "Tekan *beg* *kuning* sekarang,|letak dulu dalam *troli*!"
+  }
+ ],
+ "sources": {
+  "c1": "assets/video/c1.mp4",
+  "a1": "assets/video/a1.mp4",
+  "a2": "assets/video/a2.mp4",
+  "a3": "assets/video/a3.mp4",
+  "a4": "assets/video/a4.mp4",
+  "a5": "assets/video/a5.mp4",
+  "a6": "assets/video/a6.mp4",
+  "a7": "assets/video/a7.mp4",
+  "a8": "assets/video/a8.mp4",
+  "a9": "assets/video/a9.mp4",
+  "a10": "assets/video/a10.mp4",
+  "a11": "assets/video/a11.mp4",
+  "a12": "assets/video/a12.mp4",
+  "a13": "assets/video/a13.mp4",
+  "a14": "assets/video/a14.mp4",
+  "a15": "assets/video/a15.mp4",
+  "b1": "assets/video/b1.mp4",
+  "b2": "assets/video/b2.mp4",
+  "b3": "assets/video/b3.mp4"
+ },
+ "theme": {
+  "fonts": [
+   [
+    "Poppins",
+    "assets/fonts/Poppins-600.woff2",
+    600
+   ],
+   [
+    "Poppins",
+    "assets/fonts/Poppins-800.woff2",
+    800
+   ],
+   [
+    "Inter",
+    "assets/fonts/Inter-400.woff2",
+    400
+   ],
+   [
+    "Inter",
+    "assets/fonts/Inter-700.woff2",
+    700
+   ]
+  ],
+  "tokens": {
+   "--ink": "#06121a",
+   "--paper": "#ffffff",
+   "--gold": "#ffd23f",
+   "--gold-deep": "#e0a800",
+   "--gold-hi": "#ffe680",
+   "--btn-ink": "#1d1400",
+   "--ember": "#ff4d2e",
+   "--serif": "\"Poppins\", Arial, sans-serif",
+   "--sans": "\"Inter\", Arial, sans-serif",
+   "--em-style": "normal",
+   "--cap-right": "250px",
+   "--cta-size": "120px",
+   "--title-size": "128px",
+   "--slam-size": "118px",
+   "--hook-scrim": ".40",
+   "--panel": "460px",
+   "--btn-hi": "#ffe45c",
+   "--btn-deep": "#ffb400",
+   "--yellow": "#ffd23f"
+  }
+ },
+ "grade": {
+  "note": "Black mic on a cyan desk: teal-amber LUT calms the cyan; car and indoor clips lifted a little.",
+  "base": {
+   "intensity": 1,
+   "adjust": {
+    "contrast": 0.1,
+    "highlights": -0.12,
+    "shadows": 0.08,
+    "whites": 0.02,
+    "blacks": -0.03,
+    "temperature": 0.02,
+    "vibrance": 0.12,
+    "saturation": 0.03
+   },
+   "wheels": {
+    "highlights": {
+     "hue": 45,
+     "amount": 0.04,
+     "level": 0
+    }
+   },
+   "details": {
+    "vignette": 0.08,
+    "vignetteFeather": 0.75
+   }
+  },
+  "exposure": {
+   "a1": 0.05,
+   "a2": 0.0,
+   "a3": 0.0,
+   "a4": 0.0,
+   "a5": 0.0,
+   "a6": 0.0,
+   "a7": 0.0,
+   "a8": 0.0,
+   "a9": 0.06,
+   "a10": 0.18,
+   "a11": 0.0,
+   "a12": 0.0,
+   "a13": 0.0,
+   "a14": 0.0,
+   "a15": 0.0,
+   "c1": 0.0,
+   "b1": 0.0,
+   "b2": 0.0,
+   "b3": 0.0
+  },
+  "bakedLut": "grading/teal-amber.cube"
+ },
+ "hook": {
+  "overVoice": true,
+  "clips": [
+   {
+    "src": "a15",
+    "in": 3.0,
+    "out": 3.9
+   },
+   {
+    "src": "a12",
+    "in": 0.3,
+    "out": 1.2
+   },
+   {
+    "src": "a8",
+    "in": 1.0,
+    "out": 1.9
+   },
+   {
+    "src": "a14",
+    "in": 1.6,
+    "out": 2.5
+   },
+   {
+    "src": "a7",
+    "in": 8.0,
+    "out": 8.9
+   },
+   {
+    "src": "a6",
+    "in": 2.6,
+    "out": 3.52
+   }
+  ],
+  "lines": [
+   {
+    "text": "KENAPA RAMAI",
+    "style": "kicker",
+    "y": 560,
+    "in": 0.05,
+    "out": 3.1
+   },
+   {
+    "text": "content creator pilih mic ni?",
+    "style": "question",
+    "y": 640,
+    "in": 0.6,
+    "out": 3.1
+   },
+   {
+    "text": "5 SEBAB!",
+    "style": "slam",
+    "y": 560,
+    "in": 3.15,
+    "out": 5.4
+   },
+   {
+    "text": "kenapa ia berbaloi",
+    "style": "kicker",
+    "y": 860,
+    "in": 4.3,
+    "out": 5.4
+   }
+  ]
+ },
+ "overlays": [
+  {
+   "mode": "full",
+   "src": "b1",
+   "in": 2.0,
+   "dur": 2.0667,
+   "at": [
+    "c1",
+    6.11
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "a9",
+   "in": 0.0,
+   "dur": 1.6667,
+   "at": [
+    "c1",
+    8.31
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "a6",
+   "in": 2.6,
+   "dur": 1.6,
+   "at": [
+    "c1",
+    9.99
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "a8",
+   "in": 0.0,
+   "dur": 3.5667,
+   "at": [
+    "c1",
+    11.87
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "b2",
+   "in": 44.0,
+   "dur": 0.9,
+   "at": [
+    "c1",
+    15.77
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "a15",
+   "in": 1.5,
+   "dur": 1.9667,
+   "at": [
+    "c1",
+    16.85
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "a7",
+   "in": 7.9,
+   "dur": 2.2333,
+   "at": [
+    "c1",
+    19.37
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "a9",
+   "in": 2.5,
+   "dur": 4.2333,
+   "at": [
+    "c1",
+    21.71
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "a15",
+   "in": 6.0,
+   "dur": 3.7,
+   "at": [
+    "c1",
+    26.55
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "b3",
+   "in": 6.8,
+   "dur": 1.6667,
+   "at": [
+    "c1",
+    30.69
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "a6",
+   "in": 24.0,
+   "dur": 1.5,
+   "at": [
+    "c1",
+    36.35
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "a9",
+   "in": 0.5,
+   "dur": 2.8,
+   "at": [
+    "c1",
+    38.19
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "a6",
+   "in": 13.5,
+   "dur": 1.4,
+   "at": [
+    "c1",
+    41.0
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "a6",
+   "in": 20.0,
+   "dur": 2.9667,
+   "at": [
+    "c1",
+    42.4
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "b1",
+   "in": 42.0,
+   "dur": 2.1333,
+   "at": [
+    "c1",
+    45.53
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "a11",
+   "in": 0.0,
+   "dur": 2.1,
+   "at": [
+    "c1",
+    47.66
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "a7",
+   "in": 2.0,
+   "dur": 2.7667,
+   "at": [
+    "c1",
+    49.89
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "a11",
+   "in": 2.3,
+   "dur": 2.2333,
+   "at": [
+    "c1",
+    52.81
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "a13",
+   "in": 1.5,
+   "dur": 2.6667,
+   "at": [
+    "c1",
+    55.39
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "a10",
+   "in": 0.0,
+   "dur": 1.5667,
+   "at": [
+    "c1",
+    58.29
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "a14",
+   "in": 1.5,
+   "dur": 1.3,
+   "at": [
+    "c1",
+    60.41
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "a14",
+   "in": 5.0,
+   "dur": 2.6333,
+   "at": [
+    "c1",
+    61.71
+   ]
+  }
+ ],
+ "tail": {
+  "src": "a13",
+  "in": 8.0,
+  "dur": 2.2
+ },
+ "cards": [
+  {
+   "id": "t-lark",
+   "kind": "title",
+   "in": [
+    "c1",
+    6.11
+   ],
+   "out": [
+    "c1",
+    9.9
+   ],
+   "kicker": "5 sebab berbaloi",
+   "title": "Lark A1",
+   "sub": "Hollyland · mic wireless untuk phone",
+   "y": 330
+  },
+  {
+   "id": "w-1",
+   "kind": "bigword",
+   "in": [
+    "c1",
+    10.0
+   ],
+   "out": [
+    "c1",
+    11.55
+   ],
+   "word": "#1",
+   "sub": "kecil gila",
+   "y": 360,
+   "size": 220
+  },
+  {
+   "id": "w-20sen",
+   "kind": "bigword",
+   "in": [
+    "c1",
+    12.4
+   ],
+   "out": [
+    "c1",
+    14.4
+   ],
+   "word": "20 SEN",
+   "sub": "sebesar syiling",
+   "y": 360,
+   "ring": "#ffd23f"
+  },
+  {
+   "id": "b-8g",
+   "kind": "badge",
+   "in": [
+    "c1",
+    14.45
+   ],
+   "out": [
+    "c1",
+    16.6
+   ],
+   "icon": "magnet",
+   "value": "8 gram",
+   "label": "ada magnet",
+   "x": 394,
+   "y": 300
+  },
+  {
+   "id": "w-2",
+   "kind": "bigword",
+   "in": [
+    "c1",
+    19.4
+   ],
+   "out": [
+    "c1",
+    21.55
+   ],
+   "word": "#2",
+   "sub": "plug & play",
+   "y": 360,
+   "size": 220
+  },
+  {
+   "id": "b-plug",
+   "kind": "badge",
+   "in": [
+    "c1",
+    21.76
+   ],
+   "out": [
+    "c1",
+    25.8
+   ],
+   "icon": "plug",
+   "label": "Type-C · terus rakam",
+   "x": 394,
+   "y": 340,
+   "glow": "rgba(255,210,63,.6)"
+  },
+  {
+   "id": "w-3",
+   "kind": "bigword",
+   "in": [
+    "c1",
+    26.6
+   ],
+   "out": [
+    "c1",
+    28.0
+   ],
+   "word": "#3",
+   "sub": "ANC",
+   "y": 360,
+   "size": 220
+  },
+  {
+   "id": "f-nc",
+   "kind": "feature",
+   "in": [
+    "c1",
+    28.05
+   ],
+   "out": [
+    "c1",
+    30.2
+   ],
+   "image": "assets/images/p-nc.jpg",
+   "pos": "50% 55%",
+   "stat": "3 Tahap",
+   "label": "lemah · sederhana · kuat"
+  },
+  {
+   "id": "b-off",
+   "kind": "badge",
+   "in": [
+    "b3",
+    15.1
+   ],
+   "out": [
+    "b3",
+    20.6
+   ],
+   "icon": "mute",
+   "label": "ANC OFF",
+   "x": 150,
+   "y": 300,
+   "size": 150,
+   "color": "#ff5a5f",
+   "glow": "rgba(255,90,95,.6)"
+  },
+  {
+   "id": "b-on",
+   "kind": "badge",
+   "in": [
+    "b3",
+    20.9
+   ],
+   "out": [
+    "b3",
+    23.3
+   ],
+   "icon": "wave",
+   "label": "ANC ON",
+   "x": 150,
+   "y": 300,
+   "size": 150,
+   "color": "#3dff8a",
+   "glow": "rgba(61,255,138,.6)"
+  },
+  {
+   "id": "w-clear",
+   "kind": "bigword",
+   "in": [
+    "b3",
+    23.4
+   ],
+   "out": [
+    "b3",
+    25.5
+   ],
+   "word": "CLEAR!",
+   "y": 300,
+   "size": 150
+  },
+  {
+   "id": "w-4",
+   "kind": "bigword",
+   "in": [
+    "c1",
+    36.4
+   ],
+   "out": [
+    "c1",
+    37.8
+   ],
+   "word": "#4",
+   "sub": "app",
+   "y": 360,
+   "size": 220
+  },
+  {
+   "id": "b-app",
+   "kind": "badge",
+   "in": [
+    "c1",
+    38.6
+   ],
+   "out": [
+    "c1",
+    40.95
+   ],
+   "image": "assets/images/app-store.jpg",
+   "pos": "28% 40%",
+   "label": "App HollyAudio",
+   "x": 334,
+   "y": 300,
+   "size": 420
+  },
+  {
+   "id": "f-gain",
+   "kind": "feature",
+   "in": [
+    "c1",
+    41.0
+   ],
+   "out": [
+    "c1",
+    42.4
+   ],
+   "image": "assets/images/p-gain.jpg",
+   "pos": "20% 50%",
+   "stat": "Gain 6 Tahap",
+   "label": "ikut suara",
+   "statSize": 92
+  },
+  {
+   "id": "f-eq",
+   "kind": "feature",
+   "in": [
+    "c1",
+    42.44
+   ],
+   "out": [
+    "c1",
+    45.25
+   ],
+   "image": "assets/images/app-eq.jpg",
+   "pos": "50% 38%",
+   "stat": "EQ + Reverb",
+   "label": "ikut gaya suara anda",
+   "statSize": 92
+  },
+  {
+   "id": "w-5",
+   "kind": "bigword",
+   "in": [
+    "c1",
+    45.6
+   ],
+   "out": [
+    "c1",
+    49.6
+   ],
+   "word": "#5",
+   "sub": "tahan lama & jarak jauh",
+   "y": 360,
+   "size": 220
+  },
+  {
+   "id": "w-54",
+   "kind": "bigword",
+   "in": [
+    "c1",
+    49.94
+   ],
+   "out": [
+    "c1",
+    52.65
+   ],
+   "word": "54 JAM",
+   "sub": "dengan charging case",
+   "y": 360,
+   "ring": "#ffd23f"
+  },
+  {
+   "id": "w-200",
+   "kind": "bigword",
+   "in": [
+    "c1",
+    52.86
+   ],
+   "out": [
+    "c1",
+    55.0
+   ],
+   "word": "200 M",
+   "sub": "jarak tanpa putus",
+   "y": 360,
+   "ring": "#3da0ff"
+  },
+  {
+   "id": "b-sekali",
+   "kind": "badge",
+   "in": [
+    "c1",
+    60.46
+   ],
+   "out": [
+    "c1",
+    61.68
+   ],
+   "icon": "check",
+   "label": "Sekali beli!",
+   "x": 394,
+   "y": 340,
+   "color": "#3dff8a",
+   "glow": "rgba(61,255,138,.6)"
+  },
+  {
+   "id": "cta",
+   "kind": "cta",
+   "in": [
+    "c1",
+    61.71
+   ],
+   "buttonAt": [
+    "c1",
+    62.0
+   ],
+   "pulseAt": [
+    "c1",
+    62.7
+   ],
+   "kicker": "5 sebab berbaloi",
+   "title": "LARK A1",
+   "by": "Hollyland Wireless Mic",
+   "button": "Tekan beg kuning"
+  }
+ ],
+ "flashes": [
+  [
+   "c1",
+   6.11
+  ],
+  [
+   "c1",
+   9.99
+  ],
+  [
+   "c1",
+   19.37
+  ],
+  [
+   "c1",
+   26.55
+  ],
+  [
+   "b3",
+   15.0
+  ],
+  [
+   "c1",
+   36.35
+  ],
+  [
+   "c1",
+   45.53
+  ],
+  [
+   "c1",
+   61.71
+  ]
+ ],
+ "sfx": [
+  {
+   "file": "whoosh.mp3",
+   "at": 0.0,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": 3.15,
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.3
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    6.11
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    8.31
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    9.99
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    11.87
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    15.77
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    16.85
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    19.37
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    21.71
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    26.55
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    30.69
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    36.35
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    38.19
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    41.0
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    42.4
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    45.53
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    47.66
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    49.89
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    52.81
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    55.39
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    58.29
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    60.41
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    61.71
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "b3",
+    15.0
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "impact-bass-2.mp3",
+   "at": [
+    "c1",
+    10.0
+   ],
+   "lead": 0.04,
+   "dur": 1.5,
+   "vol": 0.22
+  },
+  {
+   "file": "sparkle.mp3",
+   "at": [
+    "c1",
+    10.0
+   ],
+   "dur": 1.8,
+   "vol": 0.18
+  },
+  {
+   "file": "impact-bass-2.mp3",
+   "at": [
+    "c1",
+    12.4
+   ],
+   "lead": 0.04,
+   "dur": 1.5,
+   "vol": 0.22
+  },
+  {
+   "file": "sparkle.mp3",
+   "at": [
+    "c1",
+    12.4
+   ],
+   "dur": 1.8,
+   "vol": 0.18
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    14.45
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "impact-bass-2.mp3",
+   "at": [
+    "c1",
+    19.4
+   ],
+   "lead": 0.04,
+   "dur": 1.5,
+   "vol": 0.22
+  },
+  {
+   "file": "sparkle.mp3",
+   "at": [
+    "c1",
+    19.4
+   ],
+   "dur": 1.8,
+   "vol": 0.18
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    21.76
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "impact-bass-2.mp3",
+   "at": [
+    "c1",
+    26.6
+   ],
+   "lead": 0.04,
+   "dur": 1.5,
+   "vol": 0.22
+  },
+  {
+   "file": "sparkle.mp3",
+   "at": [
+    "c1",
+    26.6
+   ],
+   "dur": 1.8,
+   "vol": 0.18
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    28.05
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "b3",
+    15.1
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "b3",
+    20.9
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "impact-bass-2.mp3",
+   "at": [
+    "b3",
+    23.4
+   ],
+   "lead": 0.04,
+   "dur": 1.5,
+   "vol": 0.22
+  },
+  {
+   "file": "sparkle.mp3",
+   "at": [
+    "b3",
+    23.4
+   ],
+   "dur": 1.8,
+   "vol": 0.18
+  },
+  {
+   "file": "impact-bass-2.mp3",
+   "at": [
+    "c1",
+    36.4
+   ],
+   "lead": 0.04,
+   "dur": 1.5,
+   "vol": 0.22
+  },
+  {
+   "file": "sparkle.mp3",
+   "at": [
+    "c1",
+    36.4
+   ],
+   "dur": 1.8,
+   "vol": 0.18
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    38.6
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    41.0
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    42.44
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "impact-bass-2.mp3",
+   "at": [
+    "c1",
+    45.6
+   ],
+   "lead": 0.04,
+   "dur": 1.5,
+   "vol": 0.22
+  },
+  {
+   "file": "sparkle.mp3",
+   "at": [
+    "c1",
+    45.6
+   ],
+   "dur": 1.8,
+   "vol": 0.18
+  },
+  {
+   "file": "impact-bass-2.mp3",
+   "at": [
+    "c1",
+    49.94
+   ],
+   "lead": 0.04,
+   "dur": 1.5,
+   "vol": 0.22
+  },
+  {
+   "file": "sparkle.mp3",
+   "at": [
+    "c1",
+    49.94
+   ],
+   "dur": 1.8,
+   "vol": 0.18
+  },
+  {
+   "file": "impact-bass-2.mp3",
+   "at": [
+    "c1",
+    52.86
+   ],
+   "lead": 0.04,
+   "dur": 1.5,
+   "vol": 0.22
+  },
+  {
+   "file": "sparkle.mp3",
+   "at": [
+    "c1",
+    52.86
+   ],
+   "dur": 1.8,
+   "vol": 0.18
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    60.46
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "sparkle.mp3",
+   "at": [
+    "c1",
+    6.2
+   ],
+   "dur": 1.8,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    62.0
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.35
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": [
+    "c1",
+    62.7
+   ],
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.35
+  }
+ ]
+}
