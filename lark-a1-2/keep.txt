@@ -6,23 +6,21 @@ c1 8.26 9.62 | *Hollyland* *Lark* *A1*,
 c1 10.04 11.06 . | terus *puas* *hati*!
 c1 12.96 17.44 . | *Mic* *wireless* yang pasang|terus ke phone.|*Plug* *and* *play*,|tak payah setting rumit.
 c1 17.68 23.78 . | Tengok saiz dia.|Transmitter ni sebesar|syiling *20* *sen* sahaja.|Beratnya cuma *8* *gram*|dan ada *magnet*.
-c1 24.00 28.15 . | So bila klip dekat baju|pun *tak* *nampak* dia,|*tak* *menggelebeh*.
+c1 24.00 26.54 | So bila klip dekat baju|pun *tak* *nampak* dia,
+c1 27.15 28.15 . | *tak* *menggelebeh*.
 c1 29.28 32.78 . | Case dia pula muat|dalam *genggaman* tangan.|Senang nak bawa|ke *mana-mana*.
 c1 33.94 40.96 . | Kualiti audio|setaraf *studio*.|Setiap butiran suara anda|ditangkap dengan *jelas*,|dari *bisikan*|sampai *jeritan*.
 c1 41.28 46.58 . | Kat luar pun *tak* *risau*.|*Noise* *cancellation*|ada *3* *tahap*:|lemah, sederhana|dan kuat.
 c1 46.90 54.38 . | Untuk tapis bunyi *angin*,|*trafik* dan *gema* bilik.|Dan ini *ujian* dalam kereta.|Saya rakam dengan|noise cancellation *dimatikan*,
 c1 54.76 57.26 . | kemudian *dihidupkan*.|Anda dengar sendiri *bezanya*.
-a1 0.00 4.52 | Okay, ni situasi|*tanpa* *ANC*.|Bila saya *on* *ANC*,
-a1 5.04 6.00 . | tekan kat sini sahaja.
-a1 6.25 8.30 | Warna *biru* ni,|dia akan bertukar|jadi warna
-a1 9.35 10.40 . | *hijau*. Nampak tak?
-a1 12.92 15.62 . | Bila jadi warna hijau,|suara dia lebih *clear*.
+a1 0.00 15.66 . | Okay, ni situasi|*tanpa* *ANC*.|Bila saya *on* *ANC*,|tekan kat sini sahaja.|Warna *biru* ni,|dia akan bertukar|jadi warna *hijau*.|Nampak tak?|Okay, bila jadi warna hijau,|suara dia lebih *clear*.
 c1 58.00 60.28 . | Nak lebih pelbagai|*gaya* *suara*?
 c1 60.60 65.40 . | Boleh download aplikasi|*HollyAudio*.|Anda boleh laras|*gain* *6* *tahap*,
-c1 65.64 67.70 . | pilih *EQ* dan *reverb* sendiri.
+c1 65.62 65.92 | pilih
+c1 66.27 67.70 . | *EQ* dan *reverb* sendiri.
 c1 73.88 76.42 | Bateri tahan sampai|*54* *jam*
 c1 76.82 77.54 . | dengan charging case.
 c1 79.80 82.52 . | Jarak boleh sampai|*200* *meter*|tanpa *putus-putus*.
-c1 82.88 86.74 . | Sekarang masa paling *best*|nak beli, sempena|jualan *12.12*!
+c1 82.88 86.74 .
 c1 87.70 89.34 . | Beli, pasti|*tak* *menyesal*!
 c1 89.78 94.94 . | Beli waktu *promosi* dan sale,|memang *berbaloi*!|Tekan *beg* *kuning* sekarang,|letak dulu dalam *troli*!

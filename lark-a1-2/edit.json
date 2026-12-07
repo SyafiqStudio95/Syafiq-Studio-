@@ -73,12 +73,22 @@
   {
    "src": "c1",
    "in": 23.95,
-   "out": 28.31,
+   "out": 26.62,
    "a": 24.0,
-   "b": 28.15,
+   "b": 26.54,
    "z": 1.14,
-   "note": "So bila klip dekat baju pun tak nampak dia, tak menggelebeh.",
-   "cap": "So bila klip dekat baju|pun *tak* *nampak* dia,|*tak* *menggelebeh*."
+   "note": "So bila klip dekat baju pun tak nampak dia,",
+   "cap": "So bila klip dekat baju|pun *tak* *nampak* dia,"
+  },
+  {
+   "src": "c1",
+   "in": 27.1,
+   "out": 28.31,
+   "a": 27.15,
+   "b": 28.15,
+   "z": 1.0,
+   "note": "tak menggelebeh.",
+   "cap": "*tak* *menggelebeh*."
   },
   {
    "src": "c1",
@@ -86,7 +96,7 @@
    "out": 32.94,
    "a": 29.28,
    "b": 32.78,
-   "z": 1.0,
+   "z": 1.08,
    "note": "Case dia pula muat dalam genggaman tangan. Senang nak bawa ke mana-mana.",
    "cap": "Case dia pula muat|dalam *genggaman* tangan.|Senang nak bawa|ke *mana-mana*."
   },
@@ -96,7 +106,7 @@
    "out": 41.12,
    "a": 33.94,
    "b": 40.96,
-   "z": 1.08,
+   "z": 1.0,
    "note": "Kualiti audio setaraf studio. Setiap butiran suara anda ditangkap dengan jelas, dari bisikan sampai jeritan.",
    "cap": "Kualiti audio|setaraf *studio*.|Setiap butiran suara anda|ditangkap dengan *jelas*,|dari *bisikan*|sampai *jeritan*."
   },
@@ -106,7 +116,7 @@
    "out": 46.74,
    "a": 41.28,
    "b": 46.58,
-   "z": 1.0,
+   "z": 1.14,
    "note": "Kat luar pun tak risau. Noise cancellation ada 3 tahap: lemah, sederhana dan kuat.",
    "cap": "Kat luar pun *tak* *risau*.|*Noise* *cancellation*|ada *3* *tahap*:|lemah, sederhana|dan kuat."
   },
@@ -116,7 +126,7 @@
    "out": 54.54,
    "a": 46.9,
    "b": 54.38,
-   "z": 1.14,
+   "z": 1.0,
    "note": "Untuk tapis bunyi angin, trafik dan gema bilik. Dan ini ujian dalam kereta. Saya rakam dengan noise cancellation dimatikan,",
    "cap": "Untuk tapis bunyi *angin*,|*trafik* dan *gema* bilik.|Dan ini *ujian* dalam kereta.|Saya rakam dengan|noise cancellation *dimatikan*,"
   },
@@ -126,59 +136,19 @@
    "out": 57.42,
    "a": 54.76,
    "b": 57.26,
-   "z": 1.0,
+   "z": 1.08,
    "note": "kemudian dihidupkan. Anda dengar sendiri bezanya.",
    "cap": "kemudian *dihidupkan*.|Anda dengar sendiri *bezanya*."
   },
   {
    "src": "a1",
    "in": 0.0,
-   "out": 4.6,
+   "out": 15.82,
    "a": 0.0,
-   "b": 4.52,
+   "b": 15.66,
    "z": 1.0,
-   "note": "Okay, ni situasi tanpa ANC. Bila saya on ANC,",
-   "cap": "Okay, ni situasi|*tanpa* *ANC*.|Bila saya *on* *ANC*,"
-  },
-  {
-   "src": "a1",
-   "in": 4.99,
-   "out": 6.16,
-   "a": 5.04,
-   "b": 6.0,
-   "z": 1.08,
-   "note": "tekan kat sini sahaja.",
-   "cap": "tekan kat sini sahaja."
-  },
-  {
-   "src": "a1",
-   "in": 6.2,
-   "out": 8.38,
-   "a": 6.25,
-   "b": 8.3,
-   "z": 1.0,
-   "note": "Warna biru ni, dia akan bertukar jadi warna",
-   "cap": "Warna *biru* ni,|dia akan bertukar|jadi warna"
-  },
-  {
-   "src": "a1",
-   "in": 9.3,
-   "out": 10.56,
-   "a": 9.35,
-   "b": 10.4,
-   "z": 1.14,
-   "note": "hijau. Nampak tak?",
-   "cap": "*hijau*. Nampak tak?"
-  },
-  {
-   "src": "a1",
-   "in": 12.87,
-   "out": 15.78,
-   "a": 12.92,
-   "b": 15.62,
-   "z": 1.0,
-   "note": "Bila jadi warna hijau, suara dia lebih clear.",
-   "cap": "Bila jadi warna hijau,|suara dia lebih *clear*."
+   "note": "Okay, ni situasi tanpa ANC. Bila saya on ANC, tekan kat sini sahaja. Warna biru ni, dia akan bertukar jadi warna hijau. Nampak tak? Okay, bila jadi warna hijau, suara dia lebih clear.",
+   "cap": "Okay, ni situasi|*tanpa* *ANC*.|Bila saya *on* *ANC*,|tekan kat sini sahaja.|Warna *biru* ni,|dia akan bertukar|jadi warna *hijau*.|Nampak tak?|Okay, bila jadi warna hijau,|suara dia lebih *clear*."
   },
   {
    "src": "c1",
@@ -202,13 +172,23 @@
   },
   {
    "src": "c1",
-   "in": 65.59,
-   "out": 67.86,
-   "a": 65.64,
-   "b": 67.7,
+   "in": 65.57,
+   "out": 65.93,
+   "a": 65.62,
+   "b": 65.92,
    "z": 1.0,
-   "note": "pilih EQ dan reverb sendiri.",
-   "cap": "pilih *EQ* dan *reverb* sendiri."
+   "note": "pilih",
+   "cap": "pilih"
+  },
+  {
+   "src": "c1",
+   "in": 66.22,
+   "out": 67.86,
+   "a": 66.27,
+   "b": 67.7,
+   "z": 1.14,
+   "note": "EQ dan reverb sendiri.",
+   "cap": "*EQ* dan *reverb* sendiri."
   },
   {
    "src": "c1",
@@ -216,7 +196,7 @@
    "out": 76.5,
    "a": 73.88,
    "b": 76.42,
-   "z": 1.14,
+   "z": 1.0,
    "note": "Bateri tahan sampai 54 jam",
    "cap": "Bateri tahan sampai|*54* *jam*"
   },
@@ -226,7 +206,7 @@
    "out": 77.7,
    "a": 76.82,
    "b": 77.54,
-   "z": 1.0,
+   "z": 1.08,
    "note": "dengan charging case.",
    "cap": "dengan charging case."
   },
@@ -236,7 +216,7 @@
    "out": 82.68,
    "a": 79.8,
    "b": 82.52,
-   "z": 1.08,
+   "z": 1.0,
    "note": "Jarak boleh sampai 200 meter tanpa putus-putus.",
    "cap": "Jarak boleh sampai|*200* *meter*|tanpa *putus-putus*."
   },
@@ -246,9 +226,9 @@
    "out": 86.9,
    "a": 82.88,
    "b": 86.74,
-   "z": 1.0,
-   "note": "Sekarang masa paling best nak beli, sempena jualan 12.12!",
-   "cap": "Sekarang masa paling *best*|nak beli, sempena|jualan *12.12*!"
+   "z": 1.14,
+   "note": "",
+   "cap": ""
   },
   {
    "src": "c1",
@@ -256,7 +236,7 @@
    "out": 89.5,
    "a": 87.7,
    "b": 89.34,
-   "z": 1.14,
+   "z": 1.0,
    "note": "Beli, pasti tak menyesal!",
    "cap": "Beli, pasti|*tak* *menyesal*!"
   },
@@ -266,7 +246,7 @@
    "out": 95.1,
    "a": 89.78,
    "b": 94.94,
-   "z": 1.0,
+   "z": 1.08,
    "note": "Beli waktu promosi dan sale, memang berbaloi! Tekan beg kuning sekarang, letak dulu dalam troli!",
    "cap": "Beli waktu *promosi* dan sale,|memang *berbaloi*!|Tekan *beg* *kuning* sekarang,|letak dulu dalam *troli*!"
   }
@@ -324,7 +304,7 @@
    "--serif": "\"Poppins\", Arial, sans-serif",
    "--sans": "\"Inter\", Arial, sans-serif",
    "--em-style": "normal",
-   "--cap-right": "230px",
+   "--cap-right": "250px",
    "--cta-size": "120px",
    "--title-size": "128px",
    "--slam-size": "118px",
@@ -522,7 +502,7 @@
    "mode": "full",
    "src": "a15",
    "in": 1.5,
-   "dur": 4.3333,
+   "dur": 3.9,
    "at": [
     "c1",
     24.0
@@ -532,7 +512,7 @@
    "mode": "full",
    "src": "a13",
    "in": 1.5,
-   "dur": 2.0333,
+   "dur": 2.0,
    "at": [
     "c1",
     29.28
@@ -542,7 +522,7 @@
    "mode": "full",
    "src": "a10",
    "in": 0.0,
-   "dur": 1.6667,
+   "dur": 1.7,
    "at": [
     "c1",
     31.3
@@ -552,7 +532,7 @@
    "mode": "full",
    "src": "a7",
    "in": 0.0,
-   "dur": 2.4667,
+   "dur": 2.4333,
    "at": [
     "c1",
     33.94
@@ -562,7 +542,7 @@
    "mode": "full",
    "src": "a15",
    "in": 6.0,
-   "dur": 4.8,
+   "dur": 4.7667,
    "at": [
     "c1",
     36.4
@@ -582,7 +562,7 @@
    "mode": "full",
    "src": "a12",
    "in": 9.4,
-   "dur": 3.5333,
+   "dur": 3.5667,
    "at": [
     "c1",
     46.9
@@ -622,7 +602,7 @@
    "mode": "full",
    "src": "a9",
    "in": 2.5,
-   "dur": 5.0,
+   "dur": 5.0667,
    "at": [
     "c1",
     60.6
@@ -632,7 +612,7 @@
    "mode": "full",
    "src": "a6",
    "in": 20.0,
-   "dur": 2.3,
+   "dur": 2.0,
    "at": [
     "c1",
     65.64
@@ -951,7 +931,7 @@
   },
   {
    "id": "p-1212",
-   "kind": "photo",
+   "kind": "promo",
    "in": [
     "c1",
     82.88
@@ -960,9 +940,12 @@
     "c1",
     86.85
    ],
-   "image": "assets/images/tts-1212.jpg",
-   "pos": "50% 28%",
-   "tag": "Jualan 12.12!"
+   "image": "assets/images/promo-product.jpg",
+   "kicker": "JUALAN",
+   "big": "12.12",
+   "sub": "Akhir Tahun · Disember 2026",
+   "name": "Hollyland Lark A1",
+   "shop": "Di TikTok Shop"
   },
   {
    "id": "b-puas",
@@ -1497,14 +1480,23 @@
    "vol": 0.18
   },
   {
-   "file": "pop.mp3",
+   "file": "impact-bass-2.mp3",
    "at": [
     "c1",
     82.88
    ],
-   "lead": 0.1,
-   "dur": 0.72,
-   "vol": 0.3
+   "lead": 0.04,
+   "dur": 1.5,
+   "vol": 0.22
+  },
+  {
+   "file": "sparkle.mp3",
+   "at": [
+    "c1",
+    82.88
+   ],
+   "dur": 1.8,
+   "vol": 0.18
   },
   {
    "file": "pop.mp3",

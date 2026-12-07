@@ -18,7 +18,7 @@ E["theme"] = {
            ["Inter", "assets/fonts/Inter-400.woff2", 400], ["Inter", "assets/fonts/Inter-700.woff2", 700]],
  "tokens": {"--ink": "#06121a", "--paper": "#ffffff", "--gold": "#ffd23f", "--gold-deep": "#e0a800", "--gold-hi": "#ffe680",
             "--btn-ink": "#1d1400", "--ember": "#ff4d2e", "--serif": "\"Poppins\", Arial, sans-serif",
-            "--sans": "\"Inter\", Arial, sans-serif", "--em-style": "normal", "--cap-right": "230px", "--cta-size": "120px",
+            "--sans": "\"Inter\", Arial, sans-serif", "--em-style": "normal", "--cap-right": "250px", "--cta-size": "120px",
             "--title-size": "128px", "--slam-size": "118px", "--hook-scrim": ".40", "--panel": "460px",
             "--btn-hi": "#ffe45c", "--btn-deep": "#ffb400", "--yellow": "#ffd23f"}}
 E["grade"] = {
@@ -114,7 +114,7 @@ E["cards"] = [
  {"id": "f-eq", "kind": "feature", "in": c(65.64), "out": c(67.8), "image": "assets/images/app-eq.jpg", "pos": "50% 38%", "stat": "EQ + Reverb", "label": "pilih gaya suara sendiri", "statSize": 92},
  {"id": "w-54", "kind": "bigword", "in": c(73.88), "out": c(77.6), "word": "54 JAM", "sub": "dengan charging case", "y": 360, "ring": "#ffd23f"},
  {"id": "w-200", "kind": "bigword", "in": c(79.8), "out": c(82.6), "word": "200 M", "sub": "tanpa putus-putus", "y": 360, "ring": "#3da0ff"},
- {"id": "p-1212", "kind": "photo", "in": c(82.88), "out": c(86.85), "image": "assets/images/tts-1212.jpg", "pos": "50% 28%", "tag": "Jualan 12.12!"},
+ {"id": "p-1212", "kind": "promo", "in": c(82.88), "out": c(86.85), "image": "assets/images/promo-product.jpg", "kicker": "JUALAN", "big": "12.12", "sub": "Akhir Tahun · Disember 2026", "name": "Hollyland Lark A1", "shop": "Di TikTok Shop"},
  {"id": "b-puas", "kind": "badge", "in": c(87.7), "out": c(89.45), "icon": "check", "label": "Tak menyesal!", "x": 394, "y": 340, "color": "#3dff8a", "glow": "rgba(61,255,138,.6)"},
  {"id": "cta", "kind": "cta", "in": c(89.78), "buttonAt": c(92.3), "pulseAt": c(92.9), "kicker": "Promosi 12.12", "title": "LARK A1", "by": "Hollyland Wireless Mic", "button": "Tekan beg kuning"},
 ]
@@ -129,7 +129,7 @@ S.append({"file": "whoosh.mp3", "at": a1(0.0), "lead": 0.13, "dur": 0.57, "vol":
 for cd in E["cards"]:
     if cd["kind"] in ("feature", "photo", "badge"):
         S.append({"file": "pop.mp3", "at": cd["in"], "lead": 0.1, "dur": 0.72, "vol": 0.3})
-    if cd["kind"] == "bigword":
+    if cd["kind"] in ("bigword", "promo"):
         S.append({"file": "impact-bass-2.mp3", "at": cd["in"], "lead": 0.04, "dur": 1.5, "vol": 0.22})
         S.append({"file": "sparkle.mp3", "at": cd["in"], "dur": 1.8, "vol": 0.18})
 S += [{"file": "sparkle.mp3", "at": c(8.3), "dur": 1.8, "vol": 0.22},

@@ -470,9 +470,60 @@ def badge_scene(cid, c):
     scenes[cid] = (a, d, scene(cid, css, body, "\n".join(js), d))
 
 
+
+def promo_scene(cid, c):
+    """A sale poster made for this video: big 12.12, year line, product photo, shop line."""
+    a, b = T(c["in"]), T(c["out"])
+    d = fr(b - a)
+    dots = []
+    for k in range(26):  # deterministic confetti
+        x = (k * 397) % 1000 + 40
+        y0 = (k * 173) % 700 - 200
+        col = ["#ffd23f", "#ffffff", "#3dff8a", "#ff9ad5"][k % 4]
+        sz = 12 + (k * 7) % 14
+        dots.append((x, y0, col, sz, (k * 37) % 90))
+    conf = "".join(f'<div class="cf" style="left:{x}px; top:{y}px; width:{sz}px; height:{sz * 0.45:.0f}px; background:{col}; transform: rotate({r}deg)"></div>' for x, y, col, sz, r in dots)
+    body = f"""    <div id="{cid}-bg" class="pbg"></div>
+    <div id="{cid}-conf" class="pconf">{conf}</div>
+    <div id="{cid}-wrap" class="pwrap">
+      <div id="{cid}-pill" class="ppill">{esc(c["kicker"])}</div>
+      <div id="{cid}-big" class="pbig">{"".join(f'<span class="ch">{esc(ch)}</span>' for ch in c["big"])}</div>
+      <div id="{cid}-sub" class="psub">{esc(c["sub"])}</div>
+      <div id="{cid}-card" class="pcardp"><img src="{c["image"]}" alt=""><div class="pname">{esc(c["name"])}</div></div>
+      <div id="{cid}-shop" class="pshop">{esc(c["shop"])}</div>
+    </div>"""
+    css = """
+    .pbg { position: absolute; inset: 0; background: radial-gradient(80% 55% at 50% 30%, #ff3d6e 0%, #e0114f 45%, #7a0630 100%); }
+    .pconf { position: absolute; inset: 0; overflow: hidden; }
+    .cf { position: absolute; border-radius: 3px; opacity: .9; }
+    .pwrap { position: absolute; left: 120px; right: 120px; top: 290px; display: flex; flex-direction: column; align-items: center; }
+    .ppill { padding: 14px 36px; border-radius: 999px; background: #fff; color: #c3003f; font: 800 42px/1 var(--serif); letter-spacing: .04em; }
+    .pbig { margin-top: 6px; font: 800 290px/0.95 var(--serif); color: var(--gold); letter-spacing: -.03em; white-space: nowrap;
+            text-shadow: 0 10px 0 #9a0634, 0 24px 60px rgba(0,0,0,.45); }
+    .pbig .ch { display: inline-block; }
+    .psub { margin-top: 18px; font: 800 48px/1.1 var(--serif); color: #fff; text-transform: uppercase; text-align: center; }
+    .pcardp { position: relative; margin-top: 40px; width: 420px; height: 420px; border-radius: 36px; overflow: hidden;
+              border: 7px solid var(--gold); box-shadow: 0 30px 70px rgba(0,0,0,.45); background: #111; transform: rotate(-3deg); }
+    .pcardp img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .pname { position: absolute; left: 0; right: 0; bottom: 0; padding: 14px 0 16px; text-align: center; color: #fff;
+             font: 800 36px/1 var(--serif); background: linear-gradient(180deg, rgba(0,0,0,0), rgba(0,0,0,.8)); }
+    .pshop { margin-top: 30px; padding: 14px 32px; border-radius: 14px; background: #111; color: #fff; font: 800 44px/1 var(--serif); }
+"""
+    js = [f'    tl.fromTo("#{cid}-bg", {{opacity: 0, scale: 1.15}}, {{opacity: 1, scale: 1, duration: 0.35, ease: "power3.out"}}, 0);',
+          f'    tl.fromTo("#{cid}-pill", {{opacity: 0, y: -30}}, {{opacity: 1, y: 0, duration: 0.35, ease: "back.out(2)"}}, 0.15);',
+          f'    tl.fromTo("#{cid}-big .ch", {{opacity: 0, scale: 2, filter: "blur(14px)"}}, {{opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.4, ease: "expo.out", stagger: 0.05}}, 0.2);',
+          f'    tl.fromTo("#{cid}-sub", {{opacity: 0, y: 20}}, {{opacity: 1, y: 0, duration: 0.35, ease: "power3.out"}}, 0.55);',
+          f'    tl.fromTo("#{cid}-card", {{opacity: 0, scale: .5, rotation: -14}}, {{opacity: 1, scale: 1, rotation: -3, duration: 0.55, ease: "back.out(1.7)"}}, 0.7);',
+          f'    tl.fromTo("#{cid}-shop", {{opacity: 0, y: 24}}, {{opacity: 1, y: 0, duration: 0.35, ease: "back.out(2)"}}, 1.0);',
+          f'    tl.fromTo("#{cid}-conf", {{y: -120}}, {{y: 900, duration: {d}, ease: "none"}}, 0);',
+          f'    tl.to("#{cid}-big", {{scale: 1.06, duration: 0.5, ease: "sine.inOut", yoyo: true, repeat: {max(0, int((d - 1.6) / 0.5))}}}, 1.0);',
+          f'    tl.to(["#{cid}-wrap", "#{cid}-bg", "#{cid}-conf"], {{opacity: 0, duration: 0.22, ease: "power2.in"}}, {fr(d - 0.24)});']
+    scenes[cid] = (a, d, scene(cid, css, body, "\n".join(js), d))
+
+
 for c in E["cards"]:
     {"title": title_scene, "chapter": chapter_scene, "trilogy": trilogy_scene, "cta": cta_scene,
-     "feature": feature_scene, "photo": photo_scene, "bigword": bigword_scene, "badge": badge_scene}[c["kind"]](c["id"], c)
+     "feature": feature_scene, "photo": photo_scene, "bigword": bigword_scene, "badge": badge_scene, "promo": promo_scene}[c["kind"]](c["id"], c)
 
 # ---------------------------------------------------------------- light-leak flashes (style ref transitions)
 FL = [fr(T(x)) for x in E.get("flashes", [])]
