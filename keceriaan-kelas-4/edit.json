@@ -95,176 +95,166 @@
   "overVoice": true,
   "clips": [
    {
-    "src": "a6",
-    "in": 3.0,
-    "out": 3.95
-   },
-   {
-    "src": "a4",
+    "src": "a8",
     "in": 0.3,
     "out": 1.25
    },
    {
-    "src": "a5",
-    "in": 4.4,
-    "out": 5.35
+    "src": "a7",
+    "in": 0.5,
+    "out": 1.45
+   },
+   {
+    "src": "a2",
+    "in": 0.4,
+    "out": 1.35
    }
   ],
   "lines": [
    {
-    "text": "CIKGU!",
+    "text": "CIKGU-CIKGU,",
     "style": "kicker",
     "y": 560,
     "in": 0.05,
-    "out": 2.85
+    "out": 2.94
    },
    {
-    "text": "STOP SCROLL!",
+    "text": "MURID PEMALU?",
     "style": "slam",
     "y": 650,
-    "in": 1.85,
-    "out": 2.85
+    "in": 1.0,
+    "out": 2.94
    }
   ]
  },
  "edl": [
   {
    "src": "c1",
-   "in": 0.0,
-   "out": 1.78,
-   "a": 0.0,
-   "b": 1.62,
+   "in": 0.67,
+   "out": 3.56,
+   "a": 0.72,
+   "b": 3.4,
    "z": 1.0,
-   "note": "Cikgu!",
-   "cap": "*Cikgu!*"
+   "note": "Cikgu-cikgu, ada tak pelajar jenis pemalu?",
+   "cap": "Cikgu-cikgu, ada tak|pelajar jenis *pemalu?*"
   },
   {
    "src": "c1",
-   "in": 1.93,
-   "out": 3.0,
-   "a": 1.98,
-   "b": 2.84,
+   "in": 3.91,
+   "out": 8.46,
+   "a": 3.96,
+   "b": 8.3,
    "z": 1.08,
-   "note": "Stop scroll!",
-   "cap": "Stop *scroll!*"
+   "note": "Ada soalan tapi tak sempat nak tanya. Ada idea tapi malu nak cakap.",
+   "cap": "Ada *soalan*|tapi tak sempat nak tanya.|Ada *idea*|tapi *malu* nak cakap."
   },
   {
    "src": "c1",
-   "in": 3.33,
-   "out": 5.62,
-   "a": 3.38,
-   "b": 5.46,
+   "in": 8.77,
+   "out": 9.4,
+   "a": 8.82,
+   "b": 9.24,
    "z": 1.0,
-   "note": "Nak kelas cantik tanpa serabut kepala?",
-   "cap": "Nak kelas *cantik*|tanpa *serabut* kepala?"
+   "note": "Jadi?",
+   "cap": "*Jadi?*"
   },
   {
    "src": "c1",
-   "in": 5.89,
-   "out": 8.56,
-   "a": 5.94,
-   "b": 8.4,
+   "in": 9.83,
+   "out": 12.82,
+   "a": 9.88,
+   "b": 12.66,
    "z": 1.14,
-   "note": "Set Keceriaan Kelas 2027!",
-   "cap": "*Set* *Keceriaan* *Kelas*|*2027!*"
+   "note": "Baik cikgu sediakan Parking Lot di dinding kelas!",
+   "cap": "Baik cikgu sediakan|*Parking* *Lot*|di dinding kelas!"
   },
   {
    "src": "c1",
-   "in": 8.69,
-   "out": 10.78,
-   "a": 8.74,
-   "b": 10.62,
+   "in": 13.05,
+   "out": 16.02,
+   "a": 13.1,
+   "b": 15.86,
    "z": 1.0,
-   "note": "43 design untuk dipilih!",
-   "cap": "*43* *design*|untuk dipilih!"
+   "note": "Murid boleh tampal soalan dan idea mereka dekat situ.",
+   "cap": "Murid boleh *tampal*|soalan dan idea|mereka dekat situ."
   },
   {
    "src": "c1",
-   "in": 10.87,
-   "out": 12.52,
-   "a": 10.92,
-   "b": 12.36,
+   "in": 20.43,
+   "out": 24.04,
+   "a": 20.48,
+   "b": 23.88,
    "z": 1.08,
-   "note": "Siap ada 8 item:",
-   "cap": "Siap ada *8* *item:*"
+   "note": "Parking Lot ada dalam Set Keceriaan Kelas 2027!",
+   "cap": "Parking Lot ada dalam|*Set* *Keceriaan* *Kelas*|*2027!*"
   },
   {
    "src": "c1",
-   "in": 12.67,
-   "out": 20.72,
-   "a": 12.72,
-   "b": 20.56,
+   "in": 24.13,
+   "out": 29.48,
+   "a": 24.18,
+   "b": 29.32,
    "z": 1.0,
-   "note": "Selamat Datang! Peraturan Kelas! Jadual Waktu! Jadual Tugasan! Carta Organisasi! Carta Hari Lahir! Parking Lot! Carta Ganjaran!",
-   "cap": "Selamat *Datang!*|Peraturan *Kelas!*|Jadual *Waktu!*|Jadual *Tugasan!*|Carta *Organisasi!*|Carta *Hari* *Lahir!*|Parking *Lot!*|Carta *Ganjaran!*"
+   "note": "Bersama dengan Selamat Datang, Peraturan Kelas, Jadual Waktu, Jadual Tugasan,",
+   "cap": "Bersama dengan|Selamat *Datang,*|Peraturan *Kelas,*|Jadual *Waktu,*|Jadual *Tugasan,*"
   },
   {
    "src": "c1",
-   "in": 20.81,
-   "out": 23.26,
-   "a": 20.86,
-   "b": 23.1,
+   "in": 29.55,
+   "out": 33.32,
+   "a": 29.6,
+   "b": 33.16,
    "z": 1.14,
-   "note": "Bahan tebal, tahan lasak, kalis air!",
-   "cap": "Bahan *tebal,*|tahan *lasak,*|*kalis* *air!*"
+   "note": "Carta Organisasi, Carta Hari Lahir dan Carta Ganjaran.",
+   "cap": "Carta *Organisasi,*|Carta *Hari* *Lahir*|dan Carta *Ganjaran.*"
   },
   {
    "src": "c1",
-   "in": 23.59,
-   "out": 26.34,
-   "a": 23.64,
-   "b": 26.18,
+   "in": 33.73,
+   "out": 38.3,
+   "a": 33.78,
+   "b": 38.14,
    "z": 1.0,
-   "note": "Tulis guna marker pen atau tampal sticker!",
-   "cap": "Tulis guna *marker* *pen*|atau tampal *sticker!*"
+   "note": "Pilih daripada 43 design! Bahan tebal, tahan lasak dan kalis air!",
+   "cap": "Pilih daripada|*43* *design!*|Bahan *tebal,*|tahan *lasak*|dan *kalis* *air!*"
   },
   {
    "src": "c1",
-   "in": 26.73,
-   "out": 30.58,
-   "a": 26.78,
-   "b": 30.42,
+   "in": 38.37,
+   "out": 43.62,
+   "a": 38.42,
+   "b": 43.46,
    "z": 1.08,
-   "note": "Beli guna duit sendiri boleh, kutip yuran 2-3 ringgit pun boleh!",
-   "cap": "Beli guna duit sendiri *boleh,*|kutip yuran *2-3* *ringgit*|pun *boleh!*"
+   "note": "Cikgu boleh kutip 2 atau 3 ringgit seorang pun dah cukup. Atau nak guna duit sendiri pun boleh.",
+   "cap": "Cikgu boleh kutip|*2* *atau* *3* *ringgit*|seorang pun dah cukup.|Atau nak guna|duit *sendiri* pun boleh."
   },
   {
    "src": "c1",
-   "in": 30.63,
-   "out": 32.22,
-   "a": 30.68,
-   "b": 32.06,
+   "in": 43.85,
+   "out": 46.14,
+   "a": 43.9,
+   "b": 45.98,
    "z": 1.0,
-   "note": "Murid jadi lebih bertanggungjawab!",
-   "cap": "Murid jadi lebih|*bertanggungjawab!*"
+   "note": "Jadi murid akan rasa lebih bertanggungjawab!",
+   "cap": "Jadi murid akan rasa|lebih *bertanggungjawab!*"
   },
   {
    "src": "c1",
-   "in": 32.27,
-   "out": 33.54,
-   "a": 32.32,
-   "b": 33.38,
+   "in": 46.81,
+   "out": 49.76,
+   "a": 46.86,
+   "b": 49.6,
    "z": 1.14,
-   "note": "Klik beg kuning sekarang!",
-   "cap": "Klik *beg* *kuning* sekarang!"
+   "note": "Klik beg kuning sekarang atau letak dalam troli dulu!",
+   "cap": "Klik *beg* *kuning* sekarang|atau letak dalam *troli* dulu!"
   },
   {
    "src": "c1",
-   "in": 33.67,
-   "out": 35.54,
-   "a": 33.72,
-   "b": 35.38,
+   "in": 50.23,
+   "out": 53.5,
+   "a": 50.28,
+   "b": 53.34,
    "z": 1.0,
-   "note": "Belum pasti? Letak dalam troli dulu!",
-   "cap": "Belum pasti?|Letak dalam *troli* dulu!"
-  },
-  {
-   "src": "c1",
-   "in": 35.69,
-   "out": 38.58,
-   "a": 35.74,
-   "b": 38.42,
-   "z": 1.08,
    "note": "Kelas Ceria, Anak Murid Teruja, Cikgu Meroket!",
    "cap": "Kelas *Ceria,*|Anak Murid *Teruja,*|Cikgu *Meroket!*"
   }
@@ -277,195 +267,234 @@
  "overlays": [
   {
    "mode": "full",
-   "src": "a8",
-   "in": 0.2,
-   "dur": 1.07,
-   "at": 2.85
+   "src": "a7",
+   "in": 0.3,
+   "dur": 2.12,
+   "at": 2.94
   },
   {
    "mode": "full",
-   "src": "a7",
-   "in": 0.3,
-   "dur": 1.27,
-   "at": 3.92
+   "src": "a8",
+   "in": 0.2,
+   "dur": 2.43,
+   "at": 5.06
   },
   {
    "mode": "full",
    "src": "a6",
    "in": 0.0,
-   "dur": 2.67,
-   "at": 5.19
+   "dur": 0.63,
+   "at": 7.49
   },
   {
    "mode": "full",
-   "src": "a4",
-   "in": 6.6,
-   "dur": 2.09,
-   "at": 7.86
+   "src": "a7",
+   "in": 3.0,
+   "dur": 2.99,
+   "at": 8.12
   },
   {
    "mode": "full",
    "src": "a3",
    "in": 0.2,
-   "dur": 1.65,
-   "at": 9.95
+   "dur": 2.97,
+   "at": 11.11
+  },
+  {
+   "mode": "full",
+   "src": "a6",
+   "in": 0.0,
+   "dur": 3.61,
+   "at": 14.08
   },
   {
    "mode": "full",
    "src": "a1",
    "in": 0.6,
-   "dur": 0.98,
-   "at": 11.6
+   "dur": 2.02,
+   "at": 17.69
   },
   {
    "mode": "full",
    "src": "a2",
    "in": 0.3,
-   "dur": 0.92,
-   "at": 12.58
+   "dur": 1.1,
+   "at": 19.71
   },
   {
    "mode": "full",
    "src": "a4",
    "in": 4.3,
-   "dur": 0.78,
-   "at": 13.5
+   "dur": 1.0,
+   "at": 20.81
   },
   {
    "mode": "full",
    "src": "a4",
    "in": 0.0,
-   "dur": 1.18,
-   "at": 14.28
+   "dur": 1.23,
+   "at": 21.81
   },
   {
    "mode": "full",
    "src": "a3",
    "in": 1.6,
-   "dur": 1.32,
-   "at": 15.46
+   "dur": 1.5,
+   "at": 23.04
   },
   {
    "mode": "full",
    "src": "a5",
    "in": 1.0,
-   "dur": 1.02,
-   "at": 16.78
-  },
-  {
-   "mode": "full",
-   "src": "a6",
-   "in": 0.0,
-   "dur": 0.78,
-   "at": 17.8
+   "dur": 1.1,
+   "at": 24.54
   },
   {
    "mode": "full",
    "src": "a1",
    "in": 4.6,
-   "dur": 1.07,
-   "at": 18.58
+   "dur": 1.17,
+   "at": 25.64
+  },
+  {
+   "mode": "full",
+   "src": "a4",
+   "in": 6.6,
+   "dur": 1.82,
+   "at": 26.81
   },
   {
    "mode": "full",
    "src": "a2",
    "in": 1.6,
-   "dur": 2.45,
-   "at": 19.65
-  },
-  {
-   "mode": "full",
-   "src": "a3",
-   "in": 4.6,
-   "dur": 1.31,
-   "at": 22.1
-  },
-  {
-   "mode": "full",
-   "src": "a4",
-   "in": 3.6,
-   "dur": 1.44,
-   "at": 23.41
+   "dur": 2.75,
+   "at": 28.63
   },
   {
    "mode": "full",
    "src": "a5",
    "in": 5.2,
-   "dur": 3.85,
-   "at": 24.85
+   "dur": 5.25,
+   "at": 31.38
   },
   {
    "mode": "full",
    "src": "a4",
    "in": 9.0,
-   "dur": 1.59,
-   "at": 28.7
+   "dur": 2.29,
+   "at": 36.63
   },
   {
    "mode": "full",
    "src": "a1",
    "in": 0.0,
-   "dur": 1.27,
-   "at": 30.29
+   "dur": 1.04,
+   "at": 38.92
   },
   {
    "mode": "full",
    "src": "a6",
    "in": 1.2,
-   "dur": 1.87,
-   "at": 31.56
+   "dur": 1.91,
+   "at": 39.96
   },
   {
    "mode": "full",
    "src": "a5",
    "in": 0.0,
-   "dur": 2.84,
-   "at": 33.43
+   "dur": 3.22,
+   "at": 41.87
   }
  ],
  "cards": [
   {
-   "id": "t-serabut",
+   "id": "t-pemalu",
    "kind": "title",
    "in": [
     "c1",
-    3.4
+    3.96
    ],
    "out": [
     "c1",
-    5.5
+    8.3
    ],
-   "kicker": "Nak kelas cantik",
-   "title": "Tak Serabut?",
-   "sub": "tanpa pening kepala…",
+   "kicker": "Ada soalan, ada idea…",
+   "title": "Tapi Malu?",
+   "sub": "tak sempat nak tanya",
    "y": 420
+  },
+  {
+   "id": "p-parking",
+   "kind": "photo",
+   "in": [
+    "c1",
+    9.88
+   ],
+   "out": [
+    "c1",
+    12.66
+   ],
+   "image": "assets/images/c-parking.jpg",
+   "pos": "50% 50%",
+   "tag": "Parking Lot"
+  },
+  {
+   "id": "t-tampal",
+   "kind": "title",
+   "in": [
+    "c1",
+    13.1
+   ],
+   "out": [
+    "c1",
+    15.86
+   ],
+   "kicker": "Murid tampal sendiri",
+   "title": "Soalan & Idea",
+   "sub": "di Parking Lot",
+   "y": 330
   },
   {
    "id": "title-main",
    "kind": "title",
    "in": [
     "c1",
-    5.94
+    20.48
    ],
    "out": [
     "c1",
-    8.45
+    23.88
    ],
-   "kicker": "Kenalkan",
+   "kicker": "Ada dalam",
    "title": "Set Keceriaan Kelas",
    "sub": "edisi 2027",
    "y": 330
+  },
+  {
+   "id": "p-ganjaran",
+   "kind": "photo",
+   "in": [
+    "c1",
+    32.2
+   ],
+   "out": [
+    "c1",
+    33.16
+   ],
+   "image": "assets/images/c-ganjaran.jpg",
+   "pos": "50% 50%",
+   "tag": "Carta Ganjaran"
   },
   {
    "id": "f-43",
    "kind": "feature",
    "in": [
     "c1",
-    8.74
+    33.78
    ],
    "out": [
     "c1",
-    10.66
+    35.55
    ],
    "image": "assets/images/p-43design.jpg",
    "pos": "50% 30%",
@@ -473,81 +502,19 @@
    "label": "tema & warna untuk dipilih"
   },
   {
-   "id": "f-8item",
-   "kind": "feature",
-   "in": [
-    "c1",
-    10.92
-   ],
-   "out": [
-    "c1",
-    12.45
-   ],
-   "image": "assets/images/p-set.jpg",
-   "pos": "50% 50%",
-   "stat": "8 item",
-   "label": "satu set lengkap"
-  },
-  {
-   "id": "p-parking",
-   "kind": "photo",
-   "in": [
-    "c1",
-    18.92
-   ],
-   "out": [
-    "c1",
-    19.66
-   ],
-   "image": "assets/images/p-space.jpg",
-   "pos": "85% 75%",
-   "tag": "Parking Lot"
-  },
-  {
-   "id": "p-ganjaran",
-   "kind": "photo",
-   "in": [
-    "c1",
-    19.7
-   ],
-   "out": [
-    "c1",
-    20.58
-   ],
-   "image": "assets/images/p-ocean.jpg",
-   "pos": "90% 80%",
-   "tag": "Carta Ganjaran"
-  },
-  {
    "id": "t-lasak",
    "kind": "title",
    "in": [
     "c1",
-    20.86
+    35.6
    ],
    "out": [
     "c1",
-    23.15
+    38.14
    ],
-   "kicker": "PVC tarpaulin tebal",
+   "kicker": "Bahan tebal",
    "title": "Tahan Lasak",
    "sub": "kalis air · tak mudah koyak",
-   "y": 330
-  },
-  {
-   "id": "t-marker",
-   "kind": "title",
-   "in": [
-    "c1",
-    23.64
-   ],
-   "out": [
-    "c1",
-    26.2
-   ],
-   "kicker": "Isi nama murid",
-   "title": "Marker Pen",
-   "sub": "atau tampal sticker",
    "y": 330
   },
   {
@@ -555,27 +522,27 @@
    "kind": "feature",
    "in": [
     "c1",
-    26.78
+    38.42
    ],
    "out": [
     "c1",
-    30.45
+    43.46
    ],
    "image": "assets/images/kelas-ceria.jpg",
    "pos": "50% 50%",
    "stat": "RM2–3",
-   "label": "kutip yuran seorang pun boleh"
+   "label": "seorang pun dah cukup"
   },
   {
    "id": "p-tugas",
    "kind": "photo",
    "in": [
     "c1",
-    30.68
+    43.9
    ],
    "out": [
     "c1",
-    32.1
+    45.98
    ],
    "image": "assets/images/murid-tugas.jpg",
    "pos": "50% 35%",
@@ -586,11 +553,11 @@
    "kind": "title",
    "in": [
     "c1",
-    33.72
+    47.9
    ],
    "out": [
     "c1",
-    35.42
+    49.6
    ],
    "kicker": "Belum pasti?",
    "title": "Masuk Troli",
@@ -602,15 +569,15 @@
    "kind": "cta",
    "in": [
     "c1",
-    35.74
+    50.28
    ],
    "buttonAt": [
     "c1",
-    36.6
+    51.0
    ],
    "pulseAt": [
     "c1",
-    38.0
+    52.4
    ],
    "kicker": "Murid teruja",
    "title": "Cikgu Meroket!",
@@ -627,7 +594,7 @@
   },
   {
    "file": "impact-bass-1.mp3",
-   "at": 1.85,
+   "at": 1.0,
    "lead": 0.04,
    "dur": 2.1,
    "vol": 0.3
@@ -636,7 +603,7 @@
    "file": "sparkle.mp3",
    "at": [
     "c1",
-    6.0
+    20.6
    ],
    "dur": 1.8,
    "vol": 0.25
@@ -645,7 +612,7 @@
    "file": "impact-bass-1.mp3",
    "at": [
     "c1",
-    35.74
+    50.28
    ],
    "lead": 0.04,
    "dur": 2.1,
@@ -655,7 +622,7 @@
    "file": "whoosh.mp3",
    "at": [
     "c1",
-    4.4
+    6.08
    ],
    "lead": 0.13,
    "dur": 0.57,
@@ -665,7 +632,7 @@
    "file": "whoosh.mp3",
    "at": [
     "c1",
-    5.94
+    8.82
    ],
    "lead": 0.13,
    "dur": 0.57,
@@ -675,7 +642,7 @@
    "file": "whoosh.mp3",
    "at": [
     "c1",
-    12.72
+    13.1
    ],
    "lead": 0.13,
    "dur": 0.57,
@@ -685,7 +652,7 @@
    "file": "whoosh.mp3",
    "at": [
     "c1",
-    13.7
+    24.18
    ],
    "lead": 0.13,
    "dur": 0.57,
@@ -695,7 +662,7 @@
    "file": "whoosh.mp3",
    "at": [
     "c1",
-    14.62
+    26.2
    ],
    "lead": 0.13,
    "dur": 0.57,
@@ -705,7 +672,7 @@
    "file": "whoosh.mp3",
    "at": [
     "c1",
-    15.4
+    27.3
    ],
    "lead": 0.13,
    "dur": 0.57,
@@ -715,7 +682,7 @@
    "file": "whoosh.mp3",
    "at": [
     "c1",
-    16.58
+    28.3
    ],
    "lead": 0.13,
    "dur": 0.57,
@@ -725,7 +692,7 @@
    "file": "whoosh.mp3",
    "at": [
     "c1",
-    17.9
+    29.6
    ],
    "lead": 0.13,
    "dur": 0.57,
@@ -735,7 +702,7 @@
    "file": "whoosh.mp3",
    "at": [
     "c1",
-    20.86
+    31.1
    ],
    "lead": 0.13,
    "dur": 0.57,
@@ -745,7 +712,7 @@
    "file": "whoosh.mp3",
    "at": [
     "c1",
-    23.64
+    35.6
    ],
    "lead": 0.13,
    "dur": 0.57,
@@ -755,27 +722,7 @@
    "file": "whoosh.mp3",
    "at": [
     "c1",
-    24.95
-   ],
-   "lead": 0.13,
-   "dur": 0.57,
-   "vol": 0.22
-  },
-  {
-   "file": "whoosh.mp3",
-   "at": [
-    "c1",
-    32.32
-   ],
-   "lead": 0.13,
-   "dur": 0.57,
-   "vol": 0.22
-  },
-  {
-   "file": "whoosh.mp3",
-   "at": [
-    "c1",
-    35.74
+    46.86
    ],
    "lead": 0.13,
    "dur": 0.57,
@@ -785,7 +732,7 @@
    "file": "pop.mp3",
    "at": [
     "c1",
-    8.74
+    9.88
    ],
    "lead": 0.1,
    "dur": 0.72,
@@ -795,7 +742,7 @@
    "file": "pop.mp3",
    "at": [
     "c1",
-    10.92
+    32.2
    ],
    "lead": 0.1,
    "dur": 0.72,
@@ -805,7 +752,7 @@
    "file": "pop.mp3",
    "at": [
     "c1",
-    18.92
+    33.78
    ],
    "lead": 0.1,
    "dur": 0.72,
@@ -815,7 +762,7 @@
    "file": "pop.mp3",
    "at": [
     "c1",
-    19.7
+    38.42
    ],
    "lead": 0.1,
    "dur": 0.72,
@@ -825,7 +772,7 @@
    "file": "pop.mp3",
    "at": [
     "c1",
-    26.78
+    43.9
    ],
    "lead": 0.1,
    "dur": 0.72,
@@ -835,7 +782,7 @@
    "file": "pop.mp3",
    "at": [
     "c1",
-    30.68
+    47.9
    ],
    "lead": 0.1,
    "dur": 0.72,
@@ -845,17 +792,7 @@
    "file": "pop.mp3",
    "at": [
     "c1",
-    33.72
-   ],
-   "lead": 0.1,
-   "dur": 0.72,
-   "vol": 0.28
-  },
-  {
-   "file": "pop.mp3",
-   "at": [
-    "c1",
-    36.6
+    51.0
    ],
    "lead": 0.1,
    "dur": 0.72,

@@ -36,20 +36,20 @@
       background: radial-gradient(120% 70% at 50% 40%, rgba(5,10,12,var(--hook-scrim, .15)), rgba(5,10,12,.78)); }
 
   </style>
-  <div id="root" data-composition-id="hook" data-start="0" data-duration="2.8333" data-width="1080" data-height="1920">
+  <div id="root" data-composition-id="hook" data-start="0" data-duration="2.8667" data-width="1080" data-height="1920">
     <div id="hook-scrim"></div>
-    <div id="hook-l0" class="hk kicker" style="top:560px"><span class="w">CIKGU!</span></div>
-    <div id="hook-l1" class="hk slam" style="top:650px"><span class="w">STOP</span> <span class="w">SCROLL!</span></div>
+    <div id="hook-l0" class="hk kicker" style="top:560px"><span class="w">CIKGU-CIKGU,</span></div>
+    <div id="hook-l1" class="hk slam" style="top:650px"><span class="w">MURID</span> <span class="w">PEMALU?</span></div>
   </div>
   <script>
     const tl = gsap.timeline({ paused: true });
     tl.fromTo("#hook-l0 .w", {opacity: 0, filter: "blur(8px)"}, {opacity: 1, filter: "blur(0px)", duration: 0.16, ease: "power4.out", stagger: 0.07}, 0.0667);
-    tl.to("#hook-l0", {opacity: 0, filter: "blur(10px)", duration: 0.16, ease: "power2.in"}, 2.7);
-    tl.set("#hook-l0", {opacity: 0}, 2.8667);
-    tl.fromTo("#hook-l1", {opacity: 0, scale: 1.35, filter: "blur(14px)"}, {opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.32, ease: "expo.out"}, 1.8667);
-    tl.to("#hook-l1", {opacity: 0, filter: "blur(10px)", duration: 0.16, ease: "power2.in"}, 2.7);
-    tl.set("#hook-l1", {opacity: 0}, 2.8667);
-    tl.to("#hook-scrim", {opacity: 0, duration: 0.25, ease: "power2.in"}, 2.5667);
+    tl.to("#hook-l0", {opacity: 0, filter: "blur(10px)", duration: 0.16, ease: "power2.in"}, 2.7667);
+    tl.set("#hook-l0", {opacity: 0}, 2.9333);
+    tl.fromTo("#hook-l1", {opacity: 0, scale: 1.35, filter: "blur(14px)"}, {opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.32, ease: "expo.out"}, 1.0);
+    tl.to("#hook-l1", {opacity: 0, filter: "blur(10px)", duration: 0.16, ease: "power2.in"}, 2.7667);
+    tl.set("#hook-l1", {opacity: 0}, 2.9333);
+    tl.to("#hook-scrim", {opacity: 0, duration: 0.25, ease: "power2.in"}, 2.6333);
     window.__timelines["hook"] = tl;
   </script>
 </template>

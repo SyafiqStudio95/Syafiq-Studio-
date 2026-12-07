@@ -1,0 +1,14 @@
+# src start end [. = sentence end] | caption groups (*word* = emphasis)
+c1 0.72 3.40 . | Cikgu-cikgu, ada tak|pelajar jenis *pemalu?*
+c1 3.96 8.30 . | Ada *soalan*|tapi tak sempat nak tanya.|Ada *idea*|tapi *malu* nak cakap.
+c1 8.82 9.24 . | *Jadi?*
+c1 9.88 12.66 . | Baik cikgu sediakan|*Parking* *Lot*|di dinding kelas!
+c1 13.10 15.86 . | Murid boleh *tampal*|soalan dan idea|mereka dekat situ.
+c1 20.48 23.88 . | Parking Lot ada dalam|*Set* *Keceriaan* *Kelas*|*2027!*
+c1 24.18 29.32 . | Bersama dengan|Selamat *Datang,*|Peraturan *Kelas,*|Jadual *Waktu,*|Jadual *Tugasan,*
+c1 29.60 33.16 . | Carta *Organisasi,*|Carta *Hari* *Lahir*|dan Carta *Ganjaran.*
+c1 33.78 38.14 . | Pilih daripada|*43* *design!*|Bahan *tebal,*|tahan *lasak*|dan *kalis* *air!*
+c1 38.42 43.46 . | Cikgu boleh kutip|*2* *atau* *3* *ringgit*|seorang pun dah cukup.|Atau nak guna|duit *sendiri* pun boleh.
+c1 43.90 45.98 . | Jadi murid akan rasa|lebih *bertanggungjawab!*
+c1 46.86 49.60 . | Klik *beg* *kuning* sekarang|atau letak dalam *troli* dulu!
+c1 50.28 53.34 . | Kelas *Ceria,*|Anak Murid *Teruja,*|Cikgu *Meroket!*
