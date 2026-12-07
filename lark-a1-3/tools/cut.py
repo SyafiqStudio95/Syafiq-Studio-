@@ -52,17 +52,20 @@ for r, (src, segs) in enumerate(runs):
 
 
 # muted b-roll: hook shots and the tail shot, LUT baked the same way
-broll = [(f"hook_{i}", h["src"], h["in"], h["out"]) for i, h in enumerate(E["hook"]["clips"])]
-broll += [(f"ov_{i}", o["src"], o["in"], o["in"] + o["dur"]) for i, o in enumerate(E.get("overlays", []))
+# optional "crop": {"z": zoom, "y": top edge as a fraction of the height} (e.g. to keep a face out of frame)
+broll = [(f"hook_{i}", h["src"], h["in"], h["out"], h.get("crop")) for i, h in enumerate(E["hook"]["clips"])]
+broll += [(f"ov_{i}", o["src"], o["in"], o["in"] + o["dur"], o.get("crop")) for i, o in enumerate(E.get("overlays", []))
           if o.get("mode") != "image"]
 t = E["tail"]
-broll.append(("tail", t["src"], t["in"], t["in"] + t["dur"]))
-for name, src, a, b in broll:
+broll.append(("tail", t["src"], t["in"], t["in"] + t["dur"], t.get("crop")))
+for name, src, a, b, crop in broll:
     if only and name not in only:
         continue
     out = os.path.join(ROOT, "assets", "video", f"{name}.mp4")
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(fr(a)), "-i", os.path.join(ROOT, E["sources"][src]),
-                    "-t", str(fr(b) - fr(a)), "-vf", VF_LUT, "-an", "-c:v", "libx264", "-preset", "medium", "-crf", "17",
+                    "-t", str(fr(b) - fr(a)), "-an",
+                    "-vf", (f"crop=iw/{crop['z']}:ih/{crop['z']}:(iw-iw/{crop['z']})/2:ih*{crop['y']},scale=1080:1920:flags=lanczos,"
+                            if crop else "") + VF_LUT, "-c:v", "libx264", "-preset", "medium", "-crf", "17",
                     "-g", "15", "-pix_fmt", "yuv420p", "-color_primaries", "bt709", "-color_trc", "bt709",
                     "-colorspace", "bt709", "-movflags", "+faststart", out], check=True)
     print(f"broll {name}: {src} {a}-{b} -> {os.path.relpath(out, ROOT)}")

@@ -31,7 +31,7 @@ E["grade"] = {
  "exposure": {**{f"a{i}": 0.0 for i in range(1, N + 1)}, "c1": 0.0, "a10": 0.18, "a9": 0.06, "a1": 0.05, "b1": 0.0, "b2": 0.0, "b3": 0.0},
  "bakedLut": "grading/teal-amber.cube"}
 E["hook"] = {"overVoice": True,
- "clips": [{"src": "a15", "in": 3.0, "out": 3.9}, {"src": "a12", "in": 0.3, "out": 1.2}, {"src": "a8", "in": 1.0, "out": 1.9},
+ "clips": [{"src": "a15", "in": 3.0, "out": 3.9, "crop": {"z": 1.6, "y": 0.34}}, {"src": "a12", "in": 0.3, "out": 1.2}, {"src": "a8", "in": 1.0, "out": 1.9},
            {"src": "a14", "in": 1.6, "out": 2.5}, {"src": "a7", "in": 8.0, "out": 8.9}, {"src": "a6", "in": 2.6, "out": 3.52}],
  "lines": [{"text": "KENAPA RAMAI", "style": "kicker", "y": 560, "in": 0.05, "out": 3.1},
            {"text": "content creator pilih mic ni?", "style": "question", "y": 640, "in": 0.6, "out": 3.1},
@@ -84,13 +84,14 @@ def run_end(f0):  # end of the c1 run that holds film time f0
     return e
 
 
+NOFACE = {"z": 1.6, "y": 0.34}  # a15 (collar clip): zoom in below the chin
 ov = []
 for k, (st, src, i) in enumerate(B):
     f0 = film("c1", st)
     f1 = min(film("c1", B[k + 1][0]) if k + 1 < len(B) else END, run_end(f0))
     d = fr(f1 - f0)
     assert i + d <= LEN[src] + 0.01, f"overlay {k} ({src} {i}+{d}) runs past the clip ({LEN[src]:.2f})"
-    ov.append({"mode": "full", "src": src, "in": i, "dur": d, "at": ["c1", st]})
+    ov.append({"mode": "full", "src": src, "in": i, "dur": d, "at": ["c1", st], **({"crop": NOFACE} if src == "a15" else {})})
 E["overlays"] = ov
 E["tail"] = {"src": "a13", "in": 8.0, "dur": 2.2}
 
