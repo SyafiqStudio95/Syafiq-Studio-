@@ -1,0 +1,35 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+  @font-face { font-family: P; src: url(Poppins-800.woff2); font-weight: 800; }
+  @font-face { font-family: P; src: url(Poppins-600.woff2); font-weight: 600; }
+  html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #0b1418; }
+  .bg { position: absolute; inset: 0; background: url(bg.jpg) center/cover; filter: saturate(1.1) brightness(.9); }
+  .shade { position: absolute; inset: 0;
+    background: linear-gradient(180deg, rgba(6,12,16,.9) 0%, rgba(6,12,16,.72) 30%, rgba(6,12,16,.45) 52%, rgba(6,12,16,.55) 72%, rgba(6,12,16,.92) 100%); }
+  .top { position: absolute; left: 90px; right: 90px; top: 250px; text-align: center; font-family: P; }
+  .tag { display: inline-block; background: #ff5a5f; color: #fff; font: 800 46px/1 P; padding: 16px 34px; border-radius: 999px;
+         transform: rotate(-3deg); box-shadow: 0 12px 30px rgba(0,0,0,.4); }
+  h1 { margin: 34px 0 0; font: 800 120px/.98 P; color: #fff; text-shadow: 0 10px 40px rgba(0,0,0,.7); letter-spacing: -.01em; }
+  h1 em { font-style: normal; color: #ffd23f; display: block; font-size: 150px; }
+  .card { position: absolute; left: 220px; right: 220px; top: 980px; border-radius: 34px; overflow: hidden; border: 8px solid #fff;
+          box-shadow: 0 30px 80px rgba(0,0,0,.6); transform: rotate(2deg); }
+  .card img { width: 100%; display: block; }
+  .badge { position: absolute; right: 130px; top: 900px; width: 230px; height: 230px; border-radius: 50%; background: #ffd23f;
+           color: #1d1400; font: 800 84px/1 P; display: flex; flex-direction: column; align-items: center; justify-content: center;
+           transform: rotate(10deg); box-shadow: 0 16px 40px rgba(0,0,0,.45); }
+  .badge small { font: 800 34px/1 P; margin-top: 6px; }
+  .bottom { position: absolute; left: 90px; right: 90px; top: 1560px; text-align: center; font: 600 58px/1.2 P; color: #fff;
+            text-shadow: 0 6px 24px rgba(0,0,0,.7); }
+  .bottom b { color: #ffd23f; font-weight: 800; }
+</style></head>
+<body>
+  <div class="bg"></div><div class="shade"></div>
+  <div class="top">
+    <div class="tag">CIKGU, MURID PEMALU?</div>
+    <h1>Sediakan <em>Parking Lot!</em></h1>
+  </div>
+  <div class="card"><img src="c-parking.jpg" alt=""></div>
+  <div class="badge">43<small>DESIGN</small></div>
+  <div class="bottom">Set Keceriaan Kelas <b>2027</b></div>
+</body></html>
