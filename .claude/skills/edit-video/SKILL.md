@@ -45,6 +45,26 @@ That project is the reference: copy its decisions, read its `edit.json`, `EDIT.m
    Never open on silent footage. Then
    `cards` (title / chapter with era-line nodes / trilogy / cta), `sfx` (whoosh on source changes, pop on nodes,
    impact on hook + payoff; lead = file peak: whoosh 0.13, impact-bass-1 0.04, pop 0.1), `tail`, `grade`.
+
+   **Product ad house style (user-approved, Dec 2026): `lark-a1-2/`.** Use it for every product promo,
+   above all voice-over ads. Copy its `tools/gen_edit.py` (also `toolkit/project-tools/gen_edit_example.py`):
+   - Voice-over (a WAV) becomes `c1`, a black track with the audio; every second of it is covered by full-frame
+     b-roll (`overlays`, one shot per phrase, anchored to source time). Muted hook: 6 shots of ~0.95 s.
+   - Mouse Goojodoq base: Poppins/Inter, yellow `--gold`, title / feature / photo cards, captions with
+     yellow keywords, teal-amber grade, whoosh on every b-roll change, pop on cards, CTA "Tekan beg kuning".
+   - On top, from the user's "Style Editing" reference: orange light-leak `flashes` on each new section;
+     `bigword` cards (huge word + pulsing sound rings: "20 SEN", "STUDIO", "54 JAM", "200 M") with impact + sparkle;
+     `badge` cards (icon tile: plug, magnet, mute, wave, check, battery, signal, sliders, cart, bluetooth; or an
+     app screenshot in a rotating dashed circle) with a white label pill; karaoke captions (each word pops).
+   - A real demo clip (e.g. ANC test in the car) plays **uncut with its own sound** inside the edl; overlays stop
+     at it. Do not trim the waiting part of a demo: the user wants it to look real.
+   - Sale poster: make a new `promo` card (big "12.12", month + year, product photo from the footage, "Di TikTok
+     Shop"); never reuse a supplied campaign poster without checking its year. Hide captions under it (keep line
+     with no `|`).
+   - Only use footage the user wants: ask/assume no talking-head car footage unless it is the demo itself.
+   - Stutters hide from Whisper: scan each kept phrase's energy (20-40 ms windows) for a short burst followed by
+     a gap ("ja-… jarak", "meng-… menggelebeh", "pilih e-… EQ") and murmurs before a line; cut them, then trim
+     the make_edl padding by hand if it pulls the fragment back in.
 7. Grade: `python3 tools/make_lut.py` (smooth saturation-weighted teal-amber LUT, edit its numbers per footage),
    per-source `exposure` from the luma readout (darker clip → +0.1…0.2). Compare candidates with
    `hyperframes grade-compare` on real frames (cut a 600 px crop of dark detail too).

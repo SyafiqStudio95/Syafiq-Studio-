@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Build the Alfu Sanatin HyperFrames project from edit.json.
+"""Build a promo HyperFrames project from edit.json (house style: lark-a1-2, Dec 2026).
+
+Card kinds: title, chapter, trilogy, cta, feature, photo, bigword (huge word + sound rings),
+badge (icon tile or picture in a rotating dashed circle + label pill), promo (sale poster).
+edit.json "flashes": [cue, ...] adds orange light-leak transitions; captions pop word by word.
 
 edit.json holds the edit decision list (source in/out points), captions,
 motion-graphic cues and sound effects, all anchored to SOURCE time.
@@ -370,9 +374,178 @@ def photo_scene(cid, c):
     scenes[cid] = (a, d, scene(cid, css, body, js, d))
 
 
+ICONS = {
+ "bluetooth": '<path d="M7 7l10 10-5 5V2l5 5L7 17" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>',
+ "battery": '<rect x="2" y="7" width="17" height="10" rx="2.5" stroke="currentColor" stroke-width="2" fill="none"/><path d="M21 10.5v3" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><rect x="4.5" y="9.5" width="12" height="5" rx="1" fill="currentColor"/>',
+ "signal": '<path d="M12 20v-6M8.5 9.5a5 5 0 0 1 7 0M5.5 6.5a9 9 0 0 1 13 0" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round"/><circle cx="12" cy="12.6" r="1.8" fill="currentColor"/>',
+ "plug": '<path d="M9 2v5M15 2v5M6 7h12v4a6 6 0 0 1-12 0V7zM12 17v5" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>',
+ "magnet": '<path d="M5 3h4v8a3 3 0 0 0 6 0V3h4v8a7 7 0 0 1-14 0V3z" stroke="currentColor" stroke-width="2" fill="none" stroke-linejoin="round"/><path d="M5 7h4M15 7h4" stroke="currentColor" stroke-width="2"/>',
+ "wave": '<path d="M3 12h2M7 8v8M11 4v16M15 7v10M19 10v4M21 12h0" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>',
+ "mute": '<path d="M4 9h4l5-4v14l-5-4H4z" stroke="currentColor" stroke-width="2" fill="none" stroke-linejoin="round"/><path d="M16 9l5 6M21 9l-5 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>',
+ "sliders": '<path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><circle cx="16" cy="6" r="2" fill="currentColor"/><circle cx="10" cy="12" r="2" fill="currentColor"/><circle cx="18" cy="18" r="2" fill="currentColor"/>',
+ "cart": '<path d="M3 4h2.5l2.2 11h10.6L20.5 8H7" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9.5" cy="19.5" r="1.6" fill="currentColor"/><circle cx="17" cy="19.5" r="1.6" fill="currentColor"/>',
+ "check": '<path d="M5 12.5l4.5 4.5L19 7.5" stroke="currentColor" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>',
+}
+
+
+def bigword_scene(cid, c):
+    """Style ref: a huge glowing word over the product with sound rings pulsing out (no full scrim)."""
+    a, b = T(c["in"]), T(c["out"])
+    d = fr(b - a)
+    y = c.get("y", 560)
+    rc = c.get("ring", "#3dff8a")
+    word = "".join(f'<span class="ch">{esc(ch) if ch != " " else "&nbsp;"}</span>' for ch in c["word"])
+    rings = "".join(f'<div class="ring r{k}"></div>' for k in range(4)) if c.get("rings", True) else ""
+    sub = f'<div id="{cid}-sub" class="bsub">{esc(c["sub"])}</div>' if c.get("sub") else ""
+    body = f"""    <div id="{cid}-glow" class="bglow"></div>
+    <div id="{cid}-rings" class="rings">{rings}</div>
+    <div id="{cid}-wrap" class="bw">
+      <div id="{cid}-word" class="bword">{word}</div>
+      {sub}
+    </div>"""
+    css = f"""
+    .bglow {{ position: absolute; left: 0; right: 0; top: {y - 360}px; height: 720px;
+              background: radial-gradient(50% 50% at 50% 50%, rgba(0,0,0,.55), rgba(0,0,0,0)); }}
+    .rings {{ position: absolute; left: 504px; top: {y + 60}px; width: 0; height: 0; }}
+    .ring {{ position: absolute; left: -200px; top: -200px; width: 400px; height: 400px; border-radius: 50%;
+             border: 10px solid {rc}; box-shadow: 0 0 40px {rc}, inset 0 0 30px {rc}; opacity: 0; }}
+    .bw {{ position: absolute; left: 90px; right: 90px; top: {y}px; text-align: center; }}
+    .bword {{ font: 800 {c.get("size", 170)}px/0.95 var(--serif); color: #fff; letter-spacing: -.02em; white-space: nowrap;
+              text-shadow: 0 0 30px rgba(255,255,255,.45), 0 12px 50px rgba(0,0,0,.7); }}
+    .bword .ch {{ display: inline-block; }}
+    .bsub {{ margin-top: 18px; display: inline-block; padding: 12px 28px; border-radius: 999px; background: var(--gold);
+             color: var(--btn-ink); font: 800 44px/1 var(--serif); box-shadow: 0 10px 28px rgba(0,0,0,.35); }}
+"""
+    js = [f'    tl.fromTo("#{cid}-glow", {{opacity: 0}}, {{opacity: 1, duration: 0.3}}, 0);',
+          f'    tl.fromTo("#{cid}-word .ch", {{opacity: 0, scale: 1.8, filter: "blur(16px)"}}, {{opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.38, ease: "expo.out", stagger: 0.04}}, 0.02);',
+          f'    tl.fromTo("#{cid}-word", {{scale: 1}}, {{scale: 1.06, duration: {d}, ease: "none"}}, 0);']
+    if c.get("sub"):
+        js.append(f'    tl.fromTo("#{cid}-sub", {{opacity: 0, y: 26, scale: .8}}, {{opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "back.out(1.8)"}}, 0.4);')
+    if c.get("rings", True):
+        k, t0 = 0, 0.1
+        while t0 < d - 0.6:
+            js.append(f'    tl.fromTo("#{cid}-rings .r{k % 4}", {{opacity: 0.9, scale: 0.35}}, {{opacity: 0, scale: 2.2, duration: 1.1, ease: "power2.out", immediateRender: false}}, {fr(t0)});')
+            k += 1; t0 += 0.42
+    js.append(f'    tl.to(["#{cid}-wrap", "#{cid}-glow", "#{cid}-rings"], {{opacity: 0, filter: "blur(10px)", duration: 0.2, ease: "power2.in"}}, {fr(d - 0.22)});')
+    scenes[cid] = (a, d, scene(cid, css, body, "\n".join(js), d))
+
+
+def badge_scene(cid, c):
+    """Style ref: an icon tile (or a picture in a rotating dashed circle) that pops in with a label pill."""
+    a, b = T(c["in"]), T(c["out"])
+    d = fr(b - a)
+    x, y = c.get("x", 300), c.get("y", 380)
+    if c.get("image"):
+        inner = f'<div class="bcirc"><img id="{cid}-img" src="{c["image"]}" alt="" style="object-position:{c.get("pos", "50% 50%")}"></div><svg class="dash" viewBox="0 0 100 100"><circle cx="50" cy="50" r="48" fill="none" stroke="#fff" stroke-width="1.2" stroke-dasharray="3 3"/></svg>'
+        size = c.get("size", 420)
+    else:
+        inner = f'<div class="btile"><svg viewBox="0 0 24 24" width="62%" height="62%">{ICONS[c["icon"]]}</svg></div>'
+        size = c.get("size", 220)
+    val = f'<div id="{cid}-val" class="bval">{esc(c["value"])}</div>' if c.get("value") else ""
+    body = f"""    <div id="{cid}-wrap" class="bdg" style="left:{x}px; top:{y}px; width:{size}px">
+      <div id="{cid}-icon" class="bicon" style="width:{size}px; height:{size}px">{inner}</div>
+      {val}
+      <div id="{cid}-pill" class="bpill">{esc(c["label"])}</div>
+    </div>"""
+    css = f"""
+    .bdg {{ position: absolute; display: flex; flex-direction: column; align-items: center; }}
+    .bicon {{ position: relative; }}
+    .btile {{ width: 100%; height: 100%; border-radius: 26%; display: flex; align-items: center; justify-content: center;
+              background: linear-gradient(160deg, #2a2f36, #0d1014); color: {c.get("color", "#fff")};
+              box-shadow: 0 0 0 4px rgba(255,255,255,.18), 0 0 60px {c.get("glow", "rgba(61,160,255,.6)")}, 0 20px 50px rgba(0,0,0,.5); }}
+    .bcirc {{ position: absolute; inset: 7%; border-radius: 50%; overflow: hidden; background: #111;
+              box-shadow: 0 20px 60px rgba(0,0,0,.5), 0 0 0 5px #fff; }}
+    .bcirc img {{ width: 100%; height: 100%; object-fit: cover; display: block; }}
+    .dash {{ position: absolute; inset: -4%; width: 108%; height: 108%; }}
+    .bval {{ margin-top: 16px; font: 800 {c.get("valSize", 92)}px/1 var(--serif); color: #fff; white-space: nowrap;
+             text-shadow: 0 0 24px rgba(255,255,255,.35), 0 8px 30px rgba(0,0,0,.6); }}
+    .bpill {{ margin-top: 16px; white-space: nowrap; padding: 12px 26px; border-radius: 14px; background: #fff; color: #0b0f14;
+              font: 800 38px/1 var(--serif); text-transform: uppercase; box-shadow: 0 10px 28px rgba(0,0,0,.35); }}
+"""
+    js = [f'    tl.fromTo("#{cid}-icon", {{opacity: 0, scale: 0.3, rotation: -12}}, {{opacity: 1, scale: 1, rotation: 0, duration: 0.5, ease: "back.out(2)"}}, 0);',
+          f'    tl.fromTo("#{cid}-pill", {{opacity: 0, y: 24, scale: .7}}, {{opacity: 1, y: 0, scale: 1, duration: 0.35, ease: "back.out(2)"}}, 0.25);']
+    if c.get("image"):
+        js.append(f'    tl.fromTo("#{cid}-wrap .dash", {{rotation: 0}}, {{rotation: 120, duration: {d}, ease: "none"}}, 0);')
+        js.append(f'    tl.fromTo("#{cid}-img", {{scale: 1.15}}, {{scale: 1, duration: {d}, ease: "power1.out"}}, 0);')
+    if c.get("value"):
+        js.append(f'    tl.fromTo("#{cid}-val", {{opacity: 0, scale: 1.5, filter: "blur(10px)"}}, {{opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.35, ease: "expo.out"}}, 0.15);')
+    js.append(f'    tl.to("#{cid}-icon", {{scale: 1.06, duration: 0.5, ease: "sine.inOut", yoyo: true, repeat: {max(0, int((d - 1.2) / 0.5))}}}, 0.55);')
+    js.append(f'    tl.to("#{cid}-wrap", {{opacity: 0, scale: .85, duration: 0.2, ease: "power2.in"}}, {fr(d - 0.22)});')
+    scenes[cid] = (a, d, scene(cid, css, body, "\n".join(js), d))
+
+
+
+def promo_scene(cid, c):
+    """A sale poster made for this video: big 12.12, year line, product photo, shop line."""
+    a, b = T(c["in"]), T(c["out"])
+    d = fr(b - a)
+    dots = []
+    for k in range(26):  # deterministic confetti
+        x = (k * 397) % 1000 + 40
+        y0 = (k * 173) % 700 - 200
+        col = ["#ffd23f", "#ffffff", "#3dff8a", "#ff9ad5"][k % 4]
+        sz = 12 + (k * 7) % 14
+        dots.append((x, y0, col, sz, (k * 37) % 90))
+    conf = "".join(f'<div class="cf" style="left:{x}px; top:{y}px; width:{sz}px; height:{sz * 0.45:.0f}px; background:{col}; transform: rotate({r}deg)"></div>' for x, y, col, sz, r in dots)
+    body = f"""    <div id="{cid}-bg" class="pbg"></div>
+    <div id="{cid}-conf" class="pconf">{conf}</div>
+    <div id="{cid}-wrap" class="pwrap">
+      <div id="{cid}-pill" class="ppill">{esc(c["kicker"])}</div>
+      <div id="{cid}-big" class="pbig">{"".join(f'<span class="ch">{esc(ch)}</span>' for ch in c["big"])}</div>
+      <div id="{cid}-sub" class="psub">{esc(c["sub"])}</div>
+      <div id="{cid}-card" class="pcardp"><img src="{c["image"]}" alt=""><div class="pname">{esc(c["name"])}</div></div>
+      <div id="{cid}-shop" class="pshop">{esc(c["shop"])}</div>
+    </div>"""
+    css = """
+    .pbg { position: absolute; inset: 0; background: radial-gradient(80% 55% at 50% 30%, #ff3d6e 0%, #e0114f 45%, #7a0630 100%); }
+    .pconf { position: absolute; inset: 0; overflow: hidden; }
+    .cf { position: absolute; border-radius: 3px; opacity: .9; }
+    .pwrap { position: absolute; left: 120px; right: 120px; top: 290px; display: flex; flex-direction: column; align-items: center; }
+    .ppill { padding: 14px 36px; border-radius: 999px; background: #fff; color: #c3003f; font: 800 42px/1 var(--serif); letter-spacing: .04em; }
+    .pbig { margin-top: 6px; font: 800 290px/0.95 var(--serif); color: var(--gold); letter-spacing: -.03em; white-space: nowrap;
+            text-shadow: 0 10px 0 #9a0634, 0 24px 60px rgba(0,0,0,.45); }
+    .pbig .ch { display: inline-block; }
+    .psub { margin-top: 18px; font: 800 48px/1.1 var(--serif); color: #fff; text-transform: uppercase; text-align: center; }
+    .pcardp { position: relative; margin-top: 40px; width: 420px; height: 420px; border-radius: 36px; overflow: hidden;
+              border: 7px solid var(--gold); box-shadow: 0 30px 70px rgba(0,0,0,.45); background: #111; transform: rotate(-3deg); }
+    .pcardp img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .pname { position: absolute; left: 0; right: 0; bottom: 0; padding: 14px 0 16px; text-align: center; color: #fff;
+             font: 800 36px/1 var(--serif); background: linear-gradient(180deg, rgba(0,0,0,0), rgba(0,0,0,.8)); }
+    .pshop { margin-top: 30px; padding: 14px 32px; border-radius: 14px; background: #111; color: #fff; font: 800 44px/1 var(--serif); }
+"""
+    js = [f'    tl.fromTo("#{cid}-bg", {{opacity: 0, scale: 1.15}}, {{opacity: 1, scale: 1, duration: 0.35, ease: "power3.out"}}, 0);',
+          f'    tl.fromTo("#{cid}-pill", {{opacity: 0, y: -30}}, {{opacity: 1, y: 0, duration: 0.35, ease: "back.out(2)"}}, 0.15);',
+          f'    tl.fromTo("#{cid}-big .ch", {{opacity: 0, scale: 2, filter: "blur(14px)"}}, {{opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.4, ease: "expo.out", stagger: 0.05}}, 0.2);',
+          f'    tl.fromTo("#{cid}-sub", {{opacity: 0, y: 20}}, {{opacity: 1, y: 0, duration: 0.35, ease: "power3.out"}}, 0.55);',
+          f'    tl.fromTo("#{cid}-card", {{opacity: 0, scale: .5, rotation: -14}}, {{opacity: 1, scale: 1, rotation: -3, duration: 0.55, ease: "back.out(1.7)"}}, 0.7);',
+          f'    tl.fromTo("#{cid}-shop", {{opacity: 0, y: 24}}, {{opacity: 1, y: 0, duration: 0.35, ease: "back.out(2)"}}, 1.0);',
+          f'    tl.fromTo("#{cid}-conf", {{y: -120}}, {{y: 900, duration: {d}, ease: "none"}}, 0);',
+          f'    tl.to("#{cid}-big", {{scale: 1.06, duration: 0.5, ease: "sine.inOut", yoyo: true, repeat: {max(0, int((d - 1.6) / 0.5))}}}, 1.0);',
+          f'    tl.to(["#{cid}-wrap", "#{cid}-bg", "#{cid}-conf"], {{opacity: 0, duration: 0.22, ease: "power2.in"}}, {fr(d - 0.24)});']
+    scenes[cid] = (a, d, scene(cid, css, body, "\n".join(js), d))
+
+
 for c in E["cards"]:
     {"title": title_scene, "chapter": chapter_scene, "trilogy": trilogy_scene, "cta": cta_scene,
-     "feature": feature_scene, "photo": photo_scene}[c["kind"]](c["id"], c)
+     "feature": feature_scene, "photo": photo_scene, "bigword": bigword_scene, "badge": badge_scene, "promo": promo_scene}[c["kind"]](c["id"], c)
+
+# ---------------------------------------------------------------- light-leak flashes (style ref transitions)
+FL = [fr(T(x)) for x in E.get("flashes", [])]
+if FL:
+    fbody, fjs = [], []
+    f0 = fr(max(0, FL[0] - 0.25))
+    f1 = fr(FL[-1] + 0.35)
+    for k, t in enumerate(FL):
+        fbody.append(f'    <div id="fl{k}" class="leak"></div>')
+        r = fr(t - 0.2 - f0)
+        fjs.append(f'    tl.fromTo("#fl{k}", {{opacity: 0, x: -700, rotation: -18}}, {{opacity: 0.95, x: 0, rotation: -8, duration: 0.2, ease: "power2.in"}}, {r});')
+        fjs.append(f'    tl.to("#fl{k}", {{opacity: 0, x: 700, rotation: 0, duration: 0.3, ease: "power2.out"}}, {fr(r + 0.2)});')
+    fcss = """
+    .leak { position: absolute; left: -300px; top: -300px; width: 1680px; height: 2520px; opacity: 0; mix-blend-mode: screen;
+            background: linear-gradient(100deg, rgba(255,60,0,0) 8%, rgba(255,70,20,.95) 30%, rgba(255,150,40,1) 48%,
+                        rgba(255,236,170,1) 56%, rgba(255,110,30,.95) 68%, rgba(255,40,0,0) 92%); }
+"""
+    scenes["flashes"] = (f0, fr(f1 - f0), scene("flashes", fcss, "\n".join(fbody), "\n".join(fjs), fr(f1 - f0)))
 
 # ---------------------------------------------------------------- captions
 cap_start = hook_dur
@@ -414,11 +587,18 @@ for gi, (ga, gb, text) in enumerate(cap_groups):
     groups.append(f'    <div id="{gid}" class="grp"><div class="line">{" ".join(spans)}</div></div>')
     cjs.append(f'    tl.fromTo("#{gid}", {{opacity: 0}}, {{opacity: 1, duration: 0.01}}, {a});')
     cjs.append(f'    tl.fromTo("#{gid} .w", {{opacity: 0, y: 18, filter: "blur(6px)"}}, {{opacity: 1, y: 0, filter: "blur(0px)", duration: 0.18, ease: "power4.out", stagger: 0.06}}, {a});')
+    # karaoke: the spoken word lights up and pops, spread by character count across the group
+    ws = text.replace("*", "").split(" ")
+    tot = sum(len(w) + 1 for w in ws); acc = 0
+    for wi, w in enumerate(ws):
+        wa = fr(a + (b - a - 0.15) * acc / tot); acc += len(w) + 1
+        cjs.append(f'    tl.to("#{gid} .w:nth-child({wi + 1})", {{scale: 1.07, duration: 0.06, ease: "power2.out"}}, {wa});')
+        cjs.append(f'    tl.to("#{gid} .w:nth-child({wi + 1})", {{scale: 1, duration: 0.12, ease: "power2.inOut"}}, {fr(wa + 0.07)});')
     cjs.append(f'    tl.to("#{gid}", {{opacity: 0, duration: 0.1, ease: "power2.in"}}, {fr(b - 0.1)});')
     cjs.append(f'    tl.set("#{gid}", {{opacity: 0, visibility: "hidden"}}, {b});')
 css = """
     .grp { position: absolute; left: 120px; right: var(--cap-right, 200px); bottom: 690px; text-align: center; opacity: 0; }
-    .line { display: inline-flex; flex-wrap: wrap; justify-content: center; align-items: baseline; column-gap: 17px;
+    .line { display: inline-flex; flex-wrap: wrap; justify-content: center; align-items: baseline; column-gap: 24px;
             padding: 14px 26px 18px; border-radius: 18px; background: rgba(6,12,14,.38); }
     .w { display: inline-block; font: 700 58px/1.18 var(--sans); color: #fffaf0; letter-spacing: -.01em;
          text-shadow: 0 3px 18px rgba(0,0,0,.55); }
@@ -518,7 +698,7 @@ for k, x in enumerate(sorted(E["sfx"], key=lambda x: T(x["at"]) - x.get("lead", 
 hosts = []
 for cid, (st, d, _) in scenes.items():
     kind = "captions" if cid == "captions" else "graphics"
-    lane = 11 if cid == "captions" else 10
+    lane = 11 if cid == "captions" else (12 if cid == "flashes" else 10)
     hosts.append(f'      <div id="{cid}" class="layer" data-composition-id="{cid}" data-composition-src="compositions/{cid}.html" '
                  f'data-start="{st}" data-duration="{d}" data-track-index="{lane}" data-track-kind="{kind}" data-width="{W}" data-height="{H}"></div>')
 
@@ -552,6 +732,7 @@ index = f"""<!doctype html>
                 background: var(--pip-tag-bg, #ffd23f); color: var(--pip-tag-ink, #1d1400); font: 800 32px/1 "Poppins", Arial, sans-serif;
                 box-shadow: 0 10px 24px rgba(0,0,0,.3); }}
       #captions {{ z-index: 20; }}
+      #flashes {{ z-index: 30; }}
     </style>
   </head>
   <body>
@@ -575,7 +756,7 @@ open(os.path.join(ROOT, "index.html"), "w", encoding="utf8").write(index)
 
 # a readable cut sheet
 with open(os.path.join(ROOT, "EDIT.md"), "w", encoding="utf8") as f:
-    f.write(f"# Alfu Sanatin — edit sheet\n\nFilm length: {TOTAL:.2f}s ({len(segs)} cuts)\n\n")
+    f.write(f"# {E.get('title', os.path.basename(ROOT))} — edit sheet\n\nFilm length: {TOTAL:.2f}s ({len(segs)} cuts)\n\n")
     f.write("| # | film in | dur | source | src in | src out | note |\n|---|---|---|---|---|---|---|\n")
     for s in segs:
         f.write(f"| {s['i']} | {s['start']:.2f} | {s['dur']:.2f} | {s['src']} | {s['in']:.2f} | {s['out']:.2f} | {s.get('note','')} |\n")

@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Build the Alfu Sanatin HyperFrames project from edit.json.
+"""Build a promo HyperFrames project from edit.json (house style: lark-a1-2, Dec 2026).
+
+Card kinds: title, chapter, trilogy, cta, feature, photo, bigword (huge word + sound rings),
+badge (icon tile or picture in a rotating dashed circle + label pill), promo (sale poster).
+edit.json "flashes": [cue, ...] adds orange light-leak transitions; captions pop word by word.
 
 edit.json holds the edit decision list (source in/out points), captions,
 motion-graphic cues and sound effects, all anchored to SOURCE time.
@@ -752,7 +756,7 @@ open(os.path.join(ROOT, "index.html"), "w", encoding="utf8").write(index)
 
 # a readable cut sheet
 with open(os.path.join(ROOT, "EDIT.md"), "w", encoding="utf8") as f:
-    f.write(f"# Hollyland Lark A1 (Video 2) — edit sheet\n\nFilm length: {TOTAL:.2f}s ({len(segs)} cuts)\n\n")
+    f.write(f"# {E.get('title', os.path.basename(ROOT))} — edit sheet\n\nFilm length: {TOTAL:.2f}s ({len(segs)} cuts)\n\n")
     f.write("| # | film in | dur | source | src in | src out | note |\n|---|---|---|---|---|---|---|\n")
     for s in segs:
         f.write(f"| {s['i']} | {s['start']:.2f} | {s['dur']:.2f} | {s['src']} | {s['in']:.2f} | {s['out']:.2f} | {s.get('note','')} |\n")

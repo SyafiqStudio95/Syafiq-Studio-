@@ -1,4 +1,4 @@
-# Hollyland Lark A1 (Video 2) — edit sheet
+# lark-a1-2 — edit sheet
 
 Film length: 96.57s (25 cuts)
 

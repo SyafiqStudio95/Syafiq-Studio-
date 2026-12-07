@@ -1,0 +1,32 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Poppins;src:url(../assets/fonts/Poppins-800.woff2);font-weight:800}
+@font-face{font-family:Poppins;src:url(../assets/fonts/Poppins-600.woff2);font-weight:600}
+@font-face{font-family:Inter;src:url(../assets/fonts/Inter-700.woff2);font-weight:700}
+:root{--y:#ffd23f}
+*{margin:0;box-sizing:border-box}
+body{width:1080px;height:1920px;overflow:hidden;background:#06121a;position:relative;font-family:Poppins,Arial,sans-serif}
+.bg{position:absolute;inset:0;background:url(bg.jpg) center 60%/cover;transform:translateY(160px) scale(1.05)}
+.shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,18,26,.95) 0%,rgba(6,18,26,.85) 28%,rgba(6,18,26,.2) 50%,rgba(6,18,26,0) 60%,rgba(6,18,26,.5) 82%,rgba(6,18,26,.92) 100%)}
+.leak{position:absolute;left:-200px;top:520px;width:1500px;height:260px;transform:rotate(-8deg);mix-blend-mode:screen;opacity:.55;
+ background:linear-gradient(100deg,rgba(255,60,0,0) 5%,rgba(255,110,30,.9) 35%,rgba(255,220,150,.9) 50%,rgba(255,90,20,.8) 65%,rgba(255,40,0,0) 95%);filter:blur(30px)}
+.top{position:absolute;left:90px;right:90px;top:240px;text-align:center}
+.stop{display:inline-block;padding:14px 34px;border-radius:14px;background:#ff3b3b;color:#fff;font:800 54px/1 Poppins;transform:rotate(-3deg);box-shadow:0 12px 30px rgba(0,0,0,.45)}
+.q{margin-top:30px;font:800 72px/1.08 Poppins;color:#fff;text-shadow:0 6px 30px rgba(0,0,0,.6)}
+.big{margin-top:14px;font:800 200px/.9 Poppins;color:var(--y);letter-spacing:-.03em;text-shadow:0 0 40px rgba(255,210,63,.35),0 14px 50px rgba(0,0,0,.6)}
+.brand{margin-top:6px;font:700 40px/1 Inter;letter-spacing:.4em;color:#fff;padding-left:.4em}
+.chips{position:absolute;left:0;right:0;top:1560px;display:flex;justify-content:center;gap:18px}
+.chip{padding:18px 26px;border-radius:18px;background:rgba(6,18,26,.82);border:3px solid rgba(255,255,255,.3);color:#fff;font:800 44px/1 Poppins;white-space:nowrap}
+.chip b{color:var(--y)}
+.btn{position:absolute;left:50%;top:1680px;transform:translateX(-50%);padding:30px 54px;border-radius:999px;background:linear-gradient(180deg,#ffe45c,#ffb400);color:#1d1400;font:800 54px/1 Poppins;white-space:nowrap;box-shadow:0 18px 50px rgba(0,0,0,.5)}
+</style></head><body>
+<div class="bg"></div><div class="leak"></div><div class="shade"></div>
+<div class="top">
+  <div class="stop">BERHENTI MEMBAZIR!</div>
+  <div class="q">Cukup beli <span style="color:var(--y)">sekali</span> je</div>
+  <div class="big">LARK A1</div>
+  <div class="brand">HOLLYLAND</div>
+</div>
+<div class="chips"><div class="chip"><b>54</b> jam</div><div class="chip"><b>200</b> m</div><div class="chip"><b>8</b> gram</div></div>
+<div class="btn">PROMO 12.12 · TEKAN BEG KUNING</div>
+</body></html>

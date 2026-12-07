@@ -17,6 +17,8 @@ Dalam Claude Code, taip **`/edit-video`** dan kongsi link folder Google Drive â€
 
 Rujukan lengkap: `alfu-sanatin/edit.json` (hook, kad, caption, SFX, grade) dan `alfu-sanatin/EDIT.md`.
 
+**Gaya iklan produk (diluluskan Dis 2026): `lark-a1-2/`.** Voice over + b-roll penuh skrin, gaya Mouse Goojodoq ditambah transisi flash oren, perkataan besar dengan gelang bunyi, ikon/badge, caption karaoke, demo sebenar tanpa potong, dan poster jualan baharu. Templat: `toolkit/project-tools/gen_edit_example.py`.
+
 **Gaya hook:** suara bermula dari saat pertama; footage hook (2â€“3 shot, ~2 saat) dimainkan di atas ayat pembuka dan teks hook ikut ayat tu (`"overVoice": true`, lalai).
 
 Untuk affiliate TikTok: hantar versi tanpa muzik, kemudian tambah lagu dari Commercial Music Library dalam app TikTok.
