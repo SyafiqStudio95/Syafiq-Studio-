@@ -420,7 +420,7 @@ def bigword_scene(cid, c):
     if c.get("rings", True):
         k, t0 = 0, 0.1
         while t0 < d - 0.6:
-            js.append(f'    tl.fromTo("#{cid}-rings .r{k % 4}", {{opacity: 0.9, scale: 0.35}}, {{opacity: 0, scale: 2.2, duration: 1.1, ease: "power2.out"}}, {fr(t0)});')
+            js.append(f'    tl.fromTo("#{cid}-rings .r{k % 4}", {{opacity: 0.9, scale: 0.35}}, {{opacity: 0, scale: 2.2, duration: 1.1, ease: "power2.out", immediateRender: false}}, {fr(t0)});')
             k += 1; t0 += 0.42
     js.append(f'    tl.to(["#{cid}-wrap", "#{cid}-glow", "#{cid}-rings"], {{opacity: 0, filter: "blur(10px)", duration: 0.2, ease: "power2.in"}}, {fr(d - 0.22)});')
     scenes[cid] = (a, d, scene(cid, css, body, "\n".join(js), d))
@@ -537,13 +537,13 @@ for gi, (ga, gb, text) in enumerate(cap_groups):
     tot = sum(len(w) + 1 for w in ws); acc = 0
     for wi, w in enumerate(ws):
         wa = fr(a + (b - a - 0.15) * acc / tot); acc += len(w) + 1
-        cjs.append(f'    tl.to("#{gid} .w:nth-child({wi + 1})", {{scale: 1.12, duration: 0.08, ease: "power2.out"}}, {wa});')
-        cjs.append(f'    tl.to("#{gid} .w:nth-child({wi + 1})", {{scale: 1, duration: 0.18, ease: "power2.inOut"}}, {fr(wa + 0.08)});')
+        cjs.append(f'    tl.to("#{gid} .w:nth-child({wi + 1})", {{scale: 1.07, duration: 0.06, ease: "power2.out"}}, {wa});')
+        cjs.append(f'    tl.to("#{gid} .w:nth-child({wi + 1})", {{scale: 1, duration: 0.12, ease: "power2.inOut"}}, {fr(wa + 0.07)});')
     cjs.append(f'    tl.to("#{gid}", {{opacity: 0, duration: 0.1, ease: "power2.in"}}, {fr(b - 0.1)});')
     cjs.append(f'    tl.set("#{gid}", {{opacity: 0, visibility: "hidden"}}, {b});')
 css = """
     .grp { position: absolute; left: 120px; right: var(--cap-right, 200px); bottom: 690px; text-align: center; opacity: 0; }
-    .line { display: inline-flex; flex-wrap: wrap; justify-content: center; align-items: baseline; column-gap: 17px;
+    .line { display: inline-flex; flex-wrap: wrap; justify-content: center; align-items: baseline; column-gap: 24px;
             padding: 14px 26px 18px; border-radius: 18px; background: rgba(6,12,14,.38); }
     .w { display: inline-block; font: 700 58px/1.18 var(--sans); color: #fffaf0; letter-spacing: -.01em;
          text-shadow: 0 3px 18px rgba(0,0,0,.55); }

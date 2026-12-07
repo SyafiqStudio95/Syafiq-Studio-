@@ -15,7 +15,7 @@
         --serif: "Poppins", Arial, sans-serif;
         --sans: "Inter", Arial, sans-serif;
         --em-style: normal;
-        --cap-right: 200px;
+        --cap-right: 230px;
         --cta-size: 120px;
         --title-size: 128px;
         --slam-size: 118px;
@@ -54,10 +54,10 @@
     tl.fromTo("#w-20sen-word .ch", {opacity: 0, scale: 1.8, filter: "blur(16px)"}, {opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.38, ease: "expo.out", stagger: 0.04}, 0.02);
     tl.fromTo("#w-20sen-word", {scale: 1}, {scale: 1.06, duration: 2.1333, ease: "none"}, 0);
     tl.fromTo("#w-20sen-sub", {opacity: 0, y: 26, scale: .8}, {opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "back.out(1.8)"}, 0.4);
-    tl.fromTo("#w-20sen-rings .r0", {opacity: 0.9, scale: 0.35}, {opacity: 0, scale: 2.2, duration: 1.1, ease: "power2.out"}, 0.1);
-    tl.fromTo("#w-20sen-rings .r1", {opacity: 0.9, scale: 0.35}, {opacity: 0, scale: 2.2, duration: 1.1, ease: "power2.out"}, 0.5333);
-    tl.fromTo("#w-20sen-rings .r2", {opacity: 0.9, scale: 0.35}, {opacity: 0, scale: 2.2, duration: 1.1, ease: "power2.out"}, 0.9333);
-    tl.fromTo("#w-20sen-rings .r3", {opacity: 0.9, scale: 0.35}, {opacity: 0, scale: 2.2, duration: 1.1, ease: "power2.out"}, 1.3667);
+    tl.fromTo("#w-20sen-rings .r0", {opacity: 0.9, scale: 0.35}, {opacity: 0, scale: 2.2, duration: 1.1, ease: "power2.out", immediateRender: false}, 0.1);
+    tl.fromTo("#w-20sen-rings .r1", {opacity: 0.9, scale: 0.35}, {opacity: 0, scale: 2.2, duration: 1.1, ease: "power2.out", immediateRender: false}, 0.5333);
+    tl.fromTo("#w-20sen-rings .r2", {opacity: 0.9, scale: 0.35}, {opacity: 0, scale: 2.2, duration: 1.1, ease: "power2.out", immediateRender: false}, 0.9333);
+    tl.fromTo("#w-20sen-rings .r3", {opacity: 0.9, scale: 0.35}, {opacity: 0, scale: 2.2, duration: 1.1, ease: "power2.out", immediateRender: false}, 1.3667);
     tl.to(["#w-20sen-wrap", "#w-20sen-glow", "#w-20sen-rings"], {opacity: 0, filter: "blur(10px)", duration: 0.2, ease: "power2.in"}, 1.9);
     window.__timelines["w-20sen"] = tl;
   </script>

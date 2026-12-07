@@ -15,7 +15,7 @@
         --serif: "Poppins", Arial, sans-serif;
         --sans: "Inter", Arial, sans-serif;
         --em-style: normal;
-        --cap-right: 200px;
+        --cap-right: 230px;
         --cta-size: 120px;
         --title-size: 128px;
         --slam-size: 118px;
@@ -40,7 +40,7 @@
              color: var(--btn-ink); font: 800 44px/1 var(--serif); box-shadow: 0 10px 28px rgba(0,0,0,.35); }
 
   </style>
-  <div id="root" data-composition-id="w-54" data-start="0" data-duration="3.7" data-width="1080" data-height="1920">
+  <div id="root" data-composition-id="w-54" data-start="0" data-duration="3.4333" data-width="1080" data-height="1920">
     <div id="w-54-glow" class="bglow"></div>
     <div id="w-54-rings" class="rings"><div class="ring r0"></div><div class="ring r1"></div><div class="ring r2"></div><div class="ring r3"></div></div>
     <div id="w-54-wrap" class="bw">
@@ -52,17 +52,16 @@
     const tl = gsap.timeline({ paused: true });
     tl.fromTo("#w-54-glow", {opacity: 0}, {opacity: 1, duration: 0.3}, 0);
     tl.fromTo("#w-54-word .ch", {opacity: 0, scale: 1.8, filter: "blur(16px)"}, {opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.38, ease: "expo.out", stagger: 0.04}, 0.02);
-    tl.fromTo("#w-54-word", {scale: 1}, {scale: 1.06, duration: 3.7, ease: "none"}, 0);
+    tl.fromTo("#w-54-word", {scale: 1}, {scale: 1.06, duration: 3.4333, ease: "none"}, 0);
     tl.fromTo("#w-54-sub", {opacity: 0, y: 26, scale: .8}, {opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "back.out(1.8)"}, 0.4);
-    tl.fromTo("#w-54-rings .r0", {opacity: 0.9, scale: 0.35}, {opacity: 0, scale: 2.2, duration: 1.1, ease: "power2.out"}, 0.1);
-    tl.fromTo("#w-54-rings .r1", {opacity: 0.9, scale: 0.35}, {opacity: 0, scale: 2.2, duration: 1.1, ease: "power2.out"}, 0.5333);
-    tl.fromTo("#w-54-rings .r2", {opacity: 0.9, scale: 0.35}, {opacity: 0, scale: 2.2, duration: 1.1, ease: "power2.out"}, 0.9333);
-    tl.fromTo("#w-54-rings .r3", {opacity: 0.9, scale: 0.35}, {opacity: 0, scale: 2.2, duration: 1.1, ease: "power2.out"}, 1.3667);
-    tl.fromTo("#w-54-rings .r0", {opacity: 0.9, scale: 0.35}, {opacity: 0, scale: 2.2, duration: 1.1, ease: "power2.out"}, 1.7667);
-    tl.fromTo("#w-54-rings .r1", {opacity: 0.9, scale: 0.35}, {opacity: 0, scale: 2.2, duration: 1.1, ease: "power2.out"}, 2.2);
-    tl.fromTo("#w-54-rings .r2", {opacity: 0.9, scale: 0.35}, {opacity: 0, scale: 2.2, duration: 1.1, ease: "power2.out"}, 2.6333);
-    tl.fromTo("#w-54-rings .r3", {opacity: 0.9, scale: 0.35}, {opacity: 0, scale: 2.2, duration: 1.1, ease: "power2.out"}, 3.0333);
-    tl.to(["#w-54-wrap", "#w-54-glow", "#w-54-rings"], {opacity: 0, filter: "blur(10px)", duration: 0.2, ease: "power2.in"}, 3.4667);
+    tl.fromTo("#w-54-rings .r0", {opacity: 0.9, scale: 0.35}, {opacity: 0, scale: 2.2, duration: 1.1, ease: "power2.out", immediateRender: false}, 0.1);
+    tl.fromTo("#w-54-rings .r1", {opacity: 0.9, scale: 0.35}, {opacity: 0, scale: 2.2, duration: 1.1, ease: "power2.out", immediateRender: false}, 0.5333);
+    tl.fromTo("#w-54-rings .r2", {opacity: 0.9, scale: 0.35}, {opacity: 0, scale: 2.2, duration: 1.1, ease: "power2.out", immediateRender: false}, 0.9333);
+    tl.fromTo("#w-54-rings .r3", {opacity: 0.9, scale: 0.35}, {opacity: 0, scale: 2.2, duration: 1.1, ease: "power2.out", immediateRender: false}, 1.3667);
+    tl.fromTo("#w-54-rings .r0", {opacity: 0.9, scale: 0.35}, {opacity: 0, scale: 2.2, duration: 1.1, ease: "power2.out", immediateRender: false}, 1.7667);
+    tl.fromTo("#w-54-rings .r1", {opacity: 0.9, scale: 0.35}, {opacity: 0, scale: 2.2, duration: 1.1, ease: "power2.out", immediateRender: false}, 2.2);
+    tl.fromTo("#w-54-rings .r2", {opacity: 0.9, scale: 0.35}, {opacity: 0, scale: 2.2, duration: 1.1, ease: "power2.out", immediateRender: false}, 2.6333);
+    tl.to(["#w-54-wrap", "#w-54-glow", "#w-54-rings"], {opacity: 0, filter: "blur(10px)", duration: 0.2, ease: "power2.in"}, 3.2);
     window.__timelines["w-54"] = tl;
   </script>
 </template>

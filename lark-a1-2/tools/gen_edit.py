@@ -18,7 +18,7 @@ E["theme"] = {
            ["Inter", "assets/fonts/Inter-400.woff2", 400], ["Inter", "assets/fonts/Inter-700.woff2", 700]],
  "tokens": {"--ink": "#06121a", "--paper": "#ffffff", "--gold": "#ffd23f", "--gold-deep": "#e0a800", "--gold-hi": "#ffe680",
             "--btn-ink": "#1d1400", "--ember": "#ff4d2e", "--serif": "\"Poppins\", Arial, sans-serif",
-            "--sans": "\"Inter\", Arial, sans-serif", "--em-style": "normal", "--cap-right": "200px", "--cta-size": "120px",
+            "--sans": "\"Inter\", Arial, sans-serif", "--em-style": "normal", "--cap-right": "230px", "--cta-size": "120px",
             "--title-size": "128px", "--slam-size": "118px", "--hook-scrim": ".40", "--panel": "460px",
             "--btn-hi": "#ffe45c", "--btn-deep": "#ffb400", "--yellow": "#ffd23f"}}
 E["grade"] = {
@@ -30,7 +30,7 @@ E["grade"] = {
  "exposure": {**{f"a{i}": 0.0 for i in range(1, N + 1)}, "c1": 0.0, "a10": 0.18, "a9": 0.06, "a1": 0.05},
  "bakedLut": "grading/teal-amber.cube"}
 E["hook"] = {"overVoice": True,
- "clips": [{"src": "a15", "in": 3.0, "out": 3.95}, {"src": "a16", "in": 13.0, "out": 13.9}, {"src": "a6", "in": 2.6, "out": 3.5},
+ "clips": [{"src": "a15", "in": 3.0, "out": 3.95}, {"src": "a14", "in": 1.6, "out": 2.5}, {"src": "a6", "in": 2.6, "out": 3.5},
            {"src": "a8", "in": 1.0, "out": 1.9}, {"src": "a7", "in": 8.0, "out": 8.9}, {"src": "a12", "in": 0.3, "out": 1.27}],
  "lines": [{"text": "CONTENT CREATOR,", "style": "kicker", "y": 560, "in": 0.05, "out": 2.4},
            {"text": "vlogger & streamer!", "style": "question", "y": 640, "in": 1.1, "out": 2.4},
@@ -46,22 +46,21 @@ B = [
  (15.1, "a7", 7.9),    # plug and play (USB-C receiver)
  (17.68, "a8", 0.0),   # saiz: syiling 20 sen
  (21.36, "a6", 13.5),  # 8 gram, magnet
- (24.0, "a15", 2.4),   # klip di baju, tak nampak
+ (24.0, "a15", 1.5),   # klip di baju, tak nampak
  (29.28, "a13", 1.5),  # case dalam genggaman
  (31.3, "a10", 0.0),   # senang bawa (poket)
  (33.94, "a7", 0.0),   # kualiti studio (case + lampu)
- (36.4, "a16", 12.0),  # setiap butiran suara
+ (36.4, "a15", 6.0),  # setiap butiran suara
  (41.28, "a12", 3.5),  # kat luar: angin (pengering rambut)
  (46.9, "a12", 9.4),   # tapis angin
- (48.7, "a2", 1.5),    # trafik, gema bilik
  (50.46, "a1", 10.6),  # ujian dalam kereta
- (54.71, "a2", 8.5),   # kemudian dihidupkan
- (58.0, "a16", 60.0),  # gaya suara
+ (54.71, "a7", 11.0),   # kemudian dihidupkan
+ (58.0, "a6", 24.0),  # gaya suara
  (60.6, "a9", 2.5),    # app HollyAudio
  (65.64, "a6", 20.0),  # EQ, reverb
- (73.62, "a7", 2.0),   # bateri 54 jam
+ (73.88, "a7", 2.0),   # bateri 54 jam
  (76.8, "a13", 5.0),   # charging case
- (79.47, "a11", 0.0),  # jarak 200 m
+ (79.8, "a11", 0.0),  # jarak 200 m
  (82.88, "a14", 3.0),  # jualan 12.12
  (87.7, "a6", 2.7),    # tak menyesal
  (89.78, "a3", 1.5),   # promosi
@@ -108,19 +107,19 @@ E["cards"] = [
  {"id": "w-studio", "kind": "bigword", "in": c(33.94), "out": c(36.35), "word": "STUDIO", "sub": "48kHz / 24-bit", "y": 380},
  {"id": "f-nc", "kind": "feature", "in": c(42.7), "out": c(46.7), "image": "assets/images/p-nc.jpg", "pos": "50% 55%", "stat": "3 Tahap", "label": "lemah · sederhana · kuat"},
  {"id": "b-off", "kind": "badge", "in": a1(0.1), "out": a1(3.25), "icon": "mute", "label": "ANC OFF", "x": 150, "y": 300, "size": 150, "color": "#ff5a5f", "glow": "rgba(255,90,95,.6)"},
- {"id": "b-on", "kind": "badge", "in": a1(3.35), "out": a1(6.1), "icon": "wave", "label": "ANC ON", "x": 150, "y": 300, "size": 150, "color": "#3dff8a", "glow": "rgba(61,255,138,.6)"},
+ {"id": "b-on", "kind": "badge", "in": a1(3.35), "out": a1(5.98), "icon": "wave", "label": "ANC ON", "x": 150, "y": 300, "size": 150, "color": "#3dff8a", "glow": "rgba(61,255,138,.6)"},
  {"id": "w-clear", "kind": "bigword", "in": a1(13.6), "out": a1(15.7), "word": "CLEAR!", "y": 300, "size": 150},
  {"id": "b-app", "kind": "badge", "in": c(60.6), "out": c(63.4), "image": "assets/images/app-store.jpg", "pos": "28% 40%", "label": "App HollyAudio", "x": 334, "y": 300, "size": 420},
  {"id": "f-gain", "kind": "feature", "in": c(63.4), "out": c(65.56), "image": "assets/images/p-gain.jpg", "pos": "20% 50%", "stat": "Gain 6 Tahap", "label": "laras ikut suara anda", "statSize": 92},
  {"id": "f-eq", "kind": "feature", "in": c(65.64), "out": c(67.8), "image": "assets/images/app-eq.jpg", "pos": "50% 38%", "stat": "EQ + Reverb", "label": "pilih gaya suara sendiri", "statSize": 92},
- {"id": "w-54", "kind": "bigword", "in": c(73.62), "out": c(77.6), "word": "54 JAM", "sub": "dengan charging case", "y": 360, "ring": "#ffd23f"},
- {"id": "w-200", "kind": "bigword", "in": c(79.47), "out": c(82.6), "word": "200 M", "sub": "tanpa putus-putus", "y": 360, "ring": "#3da0ff"},
+ {"id": "w-54", "kind": "bigword", "in": c(73.88), "out": c(77.6), "word": "54 JAM", "sub": "dengan charging case", "y": 360, "ring": "#ffd23f"},
+ {"id": "w-200", "kind": "bigword", "in": c(79.8), "out": c(82.6), "word": "200 M", "sub": "tanpa putus-putus", "y": 360, "ring": "#3da0ff"},
  {"id": "p-1212", "kind": "photo", "in": c(82.88), "out": c(86.85), "image": "assets/images/tts-1212.jpg", "pos": "50% 28%", "tag": "Jualan 12.12!"},
  {"id": "b-puas", "kind": "badge", "in": c(87.7), "out": c(89.45), "icon": "check", "label": "Tak menyesal!", "x": 394, "y": 340, "color": "#3dff8a", "glow": "rgba(61,255,138,.6)"},
  {"id": "cta", "kind": "cta", "in": c(89.78), "buttonAt": c(92.3), "pulseAt": c(92.9), "kicker": "Promosi 12.12", "title": "LARK A1", "by": "Hollyland Wireless Mic", "button": "Tekan beg kuning"},
 ]
 # light-leak flash transitions on the big section changes (style reference)
-E["flashes"] = [c(6.68), c(33.94), c(41.28), a1(0.0), c(58.0), c(73.62), c(82.88), c(89.78)]
+E["flashes"] = [c(6.68), c(33.94), c(41.28), a1(0.0), c(58.0), c(73.88), c(82.88), c(89.78)]
 
 S = [{"file": "whoosh.mp3", "at": 0.0, "dur": 0.57, "vol": 0.25},
      {"file": "impact-bass-1.mp3", "at": 2.45, "lead": 0.04, "dur": 2.1, "vol": 0.3}]

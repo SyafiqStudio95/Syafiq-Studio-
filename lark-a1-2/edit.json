@@ -73,12 +73,12 @@
   {
    "src": "c1",
    "in": 23.95,
-   "out": 26.7,
+   "out": 28.31,
    "a": 24.0,
-   "b": 26.54,
+   "b": 28.15,
    "z": 1.14,
-   "note": "So bila klip dekat baju pun tak nampak dia.",
-   "cap": "So bila klip dekat baju|pun *tak* *nampak* dia."
+   "note": "So bila klip dekat baju pun tak nampak dia, tak menggelebeh.",
+   "cap": "So bila klip dekat baju|pun *tak* *nampak* dia,|*tak* *menggelebeh*."
   },
   {
    "src": "c1",
@@ -133,12 +133,22 @@
   {
    "src": "a1",
    "in": 0.0,
-   "out": 6.16,
+   "out": 4.6,
    "a": 0.0,
-   "b": 6.0,
+   "b": 4.52,
    "z": 1.0,
-   "note": "Okay, ni situasi tanpa ANC. Bila saya on ANC, tekan kat sini sahaja.",
-   "cap": "Okay, ni situasi|*tanpa* *ANC*.|Bila saya *on* *ANC*,|tekan kat sini sahaja."
+   "note": "Okay, ni situasi tanpa ANC. Bila saya on ANC,",
+   "cap": "Okay, ni situasi|*tanpa* *ANC*.|Bila saya *on* *ANC*,"
+  },
+  {
+   "src": "a1",
+   "in": 4.99,
+   "out": 6.16,
+   "a": 5.04,
+   "b": 6.0,
+   "z": 1.08,
+   "note": "tekan kat sini sahaja.",
+   "cap": "tekan kat sini sahaja."
   },
   {
    "src": "a1",
@@ -146,7 +156,7 @@
    "out": 8.38,
    "a": 6.25,
    "b": 8.3,
-   "z": 1.08,
+   "z": 1.0,
    "note": "Warna biru ni, dia akan bertukar jadi warna",
    "cap": "Warna *biru* ni,|dia akan bertukar|jadi warna"
   },
@@ -156,7 +166,7 @@
    "out": 10.56,
    "a": 9.35,
    "b": 10.4,
-   "z": 1.0,
+   "z": 1.14,
    "note": "hijau. Nampak tak?",
    "cap": "*hijau*. Nampak tak?"
   },
@@ -166,7 +176,7 @@
    "out": 15.78,
    "a": 12.92,
    "b": 15.62,
-   "z": 1.14,
+   "z": 1.0,
    "note": "Bila jadi warna hijau, suara dia lebih clear.",
    "cap": "Bila jadi warna hijau,|suara dia lebih *clear*."
   },
@@ -202,9 +212,9 @@
   },
   {
    "src": "c1",
-   "in": 73.57,
+   "in": 73.83,
    "out": 76.5,
-   "a": 73.62,
+   "a": 73.88,
    "b": 76.42,
    "z": 1.14,
    "note": "Bateri tahan sampai 54 jam",
@@ -222,9 +232,9 @@
   },
   {
    "src": "c1",
-   "in": 79.42,
+   "in": 79.75,
    "out": 82.68,
-   "a": 79.47,
+   "a": 79.8,
    "b": 82.52,
    "z": 1.08,
    "note": "Jarak boleh sampai 200 meter tanpa putus-putus.",
@@ -314,7 +324,7 @@
    "--serif": "\"Poppins\", Arial, sans-serif",
    "--sans": "\"Inter\", Arial, sans-serif",
    "--em-style": "normal",
-   "--cap-right": "200px",
+   "--cap-right": "230px",
    "--cta-size": "120px",
    "--title-size": "128px",
    "--slam-size": "118px",
@@ -381,9 +391,9 @@
     "out": 3.95
    },
    {
-    "src": "a16",
-    "in": 13.0,
-    "out": 13.9
+    "src": "a14",
+    "in": 1.6,
+    "out": 2.5
    },
    {
     "src": "a6",
@@ -511,8 +521,8 @@
   {
    "mode": "full",
    "src": "a15",
-   "in": 2.4,
-   "dur": 2.7333,
+   "in": 1.5,
+   "dur": 4.3333,
    "at": [
     "c1",
     24.0
@@ -550,8 +560,8 @@
   },
   {
    "mode": "full",
-   "src": "a16",
-   "in": 12.0,
+   "src": "a15",
+   "in": 6.0,
    "dur": 4.8,
    "at": [
     "c1",
@@ -572,20 +582,10 @@
    "mode": "full",
    "src": "a12",
    "in": 9.4,
-   "dur": 1.8,
+   "dur": 3.5333,
    "at": [
     "c1",
     46.9
-   ]
-  },
-  {
-   "mode": "full",
-   "src": "a2",
-   "in": 1.5,
-   "dur": 1.7333,
-   "at": [
-    "c1",
-    48.7
    ]
   },
   {
@@ -600,8 +600,8 @@
   },
   {
    "mode": "full",
-   "src": "a2",
-   "in": 8.5,
+   "src": "a7",
+   "in": 11.0,
    "dur": 2.7333,
    "at": [
     "c1",
@@ -610,8 +610,8 @@
   },
   {
    "mode": "full",
-   "src": "a16",
-   "in": 60.0,
+   "src": "a6",
+   "in": 24.0,
    "dur": 2.5,
    "at": [
     "c1",
@@ -642,17 +642,17 @@
    "mode": "full",
    "src": "a7",
    "in": 2.0,
-   "dur": 2.9,
+   "dur": 2.6333,
    "at": [
     "c1",
-    73.62
+    73.88
    ]
   },
   {
    "mode": "full",
    "src": "a13",
    "in": 5.0,
-   "dur": 0.9333,
+   "dur": 0.9667,
    "at": [
     "c1",
     76.8
@@ -662,17 +662,17 @@
    "mode": "full",
    "src": "a11",
    "in": 0.0,
-   "dur": 3.2667,
+   "dur": 2.9,
    "at": [
     "c1",
-    79.47
+    79.8
    ]
   },
   {
    "mode": "full",
    "src": "a14",
    "in": 3.0,
-   "dur": 4.0333,
+   "dur": 4.1,
    "at": [
     "c1",
     82.88
@@ -682,7 +682,7 @@
    "mode": "full",
    "src": "a6",
    "in": 2.7,
-   "dur": 1.8667,
+   "dur": 1.8333,
    "at": [
     "c1",
     87.7
@@ -840,7 +840,7 @@
    ],
    "out": [
     "a1",
-    6.1
+    5.98
    ],
    "icon": "wave",
    "label": "ANC ON",
@@ -922,7 +922,7 @@
    "kind": "bigword",
    "in": [
     "c1",
-    73.62
+    73.88
    ],
    "out": [
     "c1",
@@ -938,7 +938,7 @@
    "kind": "bigword",
    "in": [
     "c1",
-    79.47
+    79.8
    ],
    "out": [
     "c1",
@@ -1026,7 +1026,7 @@
   ],
   [
    "c1",
-   73.62
+   73.88
   ],
   [
    "c1",
@@ -1195,16 +1195,6 @@
    "file": "whoosh.mp3",
    "at": [
     "c1",
-    48.7
-   ],
-   "lead": 0.13,
-   "dur": 0.57,
-   "vol": 0.22
-  },
-  {
-   "file": "whoosh.mp3",
-   "at": [
-    "c1",
     50.46
    ],
    "lead": 0.13,
@@ -1255,7 +1245,7 @@
    "file": "whoosh.mp3",
    "at": [
     "c1",
-    73.62
+    73.88
    ],
    "lead": 0.13,
    "dur": 0.57,
@@ -1275,7 +1265,7 @@
    "file": "whoosh.mp3",
    "at": [
     "c1",
-    79.47
+    79.8
    ],
    "lead": 0.13,
    "dur": 0.57,
@@ -1472,7 +1462,7 @@
    "file": "impact-bass-2.mp3",
    "at": [
     "c1",
-    73.62
+    73.88
    ],
    "lead": 0.04,
    "dur": 1.5,
@@ -1482,7 +1472,7 @@
    "file": "sparkle.mp3",
    "at": [
     "c1",
-    73.62
+    73.88
    ],
    "dur": 1.8,
    "vol": 0.18
@@ -1491,7 +1481,7 @@
    "file": "impact-bass-2.mp3",
    "at": [
     "c1",
-    79.47
+    79.8
    ],
    "lead": 0.04,
    "dur": 1.5,
@@ -1501,7 +1491,7 @@
    "file": "sparkle.mp3",
    "at": [
     "c1",
-    79.47
+    79.8
    ],
    "dur": 1.8,
    "vol": 0.18
