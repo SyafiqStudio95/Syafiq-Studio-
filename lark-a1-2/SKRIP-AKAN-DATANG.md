@@ -7,7 +7,7 @@ Masa di bawah ialah anggaran (VO ±2.3 perkataan sesaat, bacaan bertenaga).
 
 Fakta yang digunakan (dari deskripsi produk): 48kHz/24-bit, tahan bunyi 120dB tanpa pecah, noise cancellation 3 tahap
 (lemah/sederhana/kuat), EQ 3 pilihan (Balance/Low/Bright), reverb 3 pilihan (kecil/sederhana/besar), gain 6 tahap
-melalui app, auto-limit, bateri sampai 54 jam dengan case (transmitter bergilir), jarak 200 m, 8 g, tebal 9 mm, magnet.
+melalui app, auto-limit, bateri sampai 54 jam dengan case (transmitter bergilir), jarak 200 m, 8 g, magnet.
 Isi kotak diambil dari footage (case, 2 transmitter, receiver Type-C, kabel, pouch, windshield, manual): semak dulu.
 
 ## Footage
@@ -17,7 +17,7 @@ Isi kotak diambil dari footage (case, 2 transmitter, receiver Type-C, kabel, pou
 | b2 | VID_20260314_143431 | Packing list (0:12–0:26), keluar transmitter + lampu cas (0:32–0:44), **ujian magnet** (0:44–0:57), **ujian "satu dua tiga" ANC off → on** (0:57–1:34), flat lay (1:20–1:40) |
 | b3 | VID_20260314_143726 | **Ujian kipas siling, ANC off → on** (bunyi asal 8.7–25.5 s) |
 | a1 | VID_20261026_082132 | **Demo ANC dalam kereta** (0–15.7 s, bunyi asal) |
-| a3–a15 | Klip Disember | kotak (a3, a14), buka kotak (a4), pouch (a5), case dibuka (a6), case + lampu & receiver USB-C (a7), syiling 20 sen (a8), receiver pada pemegang phone (a9), poket beg (a10), berjalan (a11), pengering rambut (a12), case dalam genggaman (a13), klip kolar (a15) |
+| a3–a15 | Klip Disember | kotak (a3, a14), buka kotak (a4), pouch (a5), case dibuka (a6), case + lampu & receiver USB-C (a7), syiling 20 sen (a8), receiver pada pemegang phone (a9), poket beg (a10), berjalan (a11), kipas (a12), case dalam genggaman (a13), klip kolar (a15) |
 
 ---
 
@@ -30,7 +30,7 @@ Isi kotak diambil dari footage (case, 2 transmitter, receiver Type-C, kabel, pou
 | 12–20 | Saya pasang terus bawah kipas siling, kipas laju. Mula-mula ANC tutup, lepas tu buka. | b3 0–8 s | Badge kipas |
 | 20–37 | **[DEMO b3 8.7–25.5 s]** "Okey, dengar tak? Ini tanpa ANC… lepas buka ANC, cuba dengar…" | b3 | "ANC OFF" → "ANC ON", "CLEAR!" |
 | 37–47 | Beza dia jelas kan? Lark A1 ada noise cancellation tiga tahap: lemah, sederhana dan kuat. | a12 0–6 s | Kad ciri gambar NC: "3 Tahap" |
-| 47–55 | Dia tapis bunyi angin, trafik, sampai gema bilik. Saya cuba juga dengan pengering rambut. | a12 6–14 s | Perkataan besar "ANGIN" |
+| 47–55 | Dia tapis bunyi angin, trafik, sampai gema bilik. Depan kipas, angin kena terus pada mic pun suara tetap jelas. | a12 6–14 s | Perkataan besar "ANGIN" |
 | 55–63 | Audio pula 48kHz/24-bit, setaraf studio. Jerit kuat pun tak pecah. | a15 5–10 s | "STUDIO" |
 | 63–71 | Transmitter 8 gram je, ada magnet, klip kat baju pun tak nampak. Bateri sampai 54 jam dengan case. | a15 0–4 s, a7 | Badge magnet, "54 JAM" |
 | 71–80 | Rakam dalam rumah, bawah kipas, luar rumah, suara tetap jelas. Tekan beg kuning sekarang, letak dalam troli dulu! | a13, a14 | CTA "Tekan beg kuning" |
@@ -45,7 +45,7 @@ Isi kotak diambil dari footage (case, 2 transmitter, receiver Type-C, kabel, pou
 | 5–11 | Ni Hollyland Lark A1, mic wireless untuk phone. Saya ambil versi Type-C. | b1 4–8 s, a3 | Kad tajuk "Lark A1 · Type-C" |
 | 11–18 | Buka kotak, ada kad after-sale dan quick guide. Siap ada senarai isi untuk semak. | b1 10–20 s, b2 0:12–0:26 | Badge senarai |
 | 18–27 | Yang paling penting, charging case. Dalam ni ada dua transmitter dan satu receiver. | b1 0:24–0:40 | Badge "2 TX + 1 RX" |
-| 27–35 | Transmitter sebesar syiling 20 sen, berat 8 gram, tebal 9 milimeter. | a8 | "20 SEN" |
+| 27–35 | Transmitter sebesar syiling 20 sen, berat 8 gram je. | a8 | "20 SEN" |
 | 35–42 | Receiver Type-C, cucuk terus ke phone. Plug and play, tak payah setting. | a7 receiver, a9 | Badge plug |
 | 42–49 | Ada kabel charging, dan pouch untuk simpan semua ni. | b1 0:52–1:04, a5 | Badge pouch |
 | 49–57 | Ni yang ramai tak tahu: windshield, bulu penahan angin. Pasang bila rakam luar rumah. | b1 1:08–1:24 | "WINDSHIELD" |
@@ -61,7 +61,7 @@ Isi kotak diambil dari footage (case, 2 transmitter, receiver Type-C, kabel, pou
 |---|---|---|---|
 | 0–5 | Mic sekecil ni, magnet dia kuat ke? Jatuh tak nanti? | a8, b2 0:37 (hook) | "MAGNET KUAT KE?" |
 | 5–11 | Ni Hollyland Lark A1. Tengok saiz transmitter dia, sebesar syiling 20 sen je. | a8 0–6 s | "20 SEN" |
-| 11–17 | Berat 8 gram, tebal 9 milimeter. Tapi belakang dia ada magnet. Kita test. | a6 13–19 s, b2 0:37–0:44 | Badge "8 g · 9 mm" |
+| 11–17 | Berat cuma 8 gram. Tapi belakang dia ada magnet. Kita test. | a6 13–19 s, b2 0:37–0:44 | Badge "8 GRAM" |
 | 17–30 | **[DEMO b2 0:44–0:57]** "…cabut… kuat, memang kuat lah." | b2 | Badge magnet "KUAT!" |
 | 30–38 | Sebab magnet kuat, klip kat kolar baju pun kemas. Tak nampak, tak menggelebeh. | a15 0–6 s | "TAK NAMPAK" |
 | 38–46 | Walaupun kecil, audio dia 48kHz/24-bit, setaraf studio. Dari bisikan sampai jeritan. | a15 6–10 s | "STUDIO" |
@@ -89,21 +89,20 @@ Isi kotak diambil dari footage (case, 2 transmitter, receiver Type-C, kabel, pou
 
 ---
 
-## Skrip 5: "Dari kotak ke rakam" (plug & play + app, ±80 s)
+## Skrip 5: "5 sebab Lark A1 berbaloi" (senarai, ±80 s)
 
 | Masa | VO / bunyi | Visual | Grafik |
 |---|---|---|---|
-| 0–5 | Setting mic wireless susah? Yang ni, dari kotak terus boleh rakam. | b1 0:32, a15 (hook) | "SETTING SUSAH?" |
-| 5–10 | Ni Hollyland Lark A1. Jom saya tunjuk berapa cepat nak mula. | a3, a14 | Kad tajuk |
-| 10–16 | Satu, buka case. Ambil transmitter, lampu dia terus menyala. | b2 0:32–0:44 | Pemasa "0:03" |
-| 16–22 | Dua, cucuk receiver Type-C ke phone. | a7 receiver, a9 | Badge plug, "0:06" |
-| 22–29 | Tiga, klip transmitter kat baju. Ada magnet, kemas. | a15 0–6 s | "0:10", "SIAP!" |
-| 29–36 | Dah siap. Terus rakam, tak payah setting rumit. Suara terus clear. | a15 6–10 s | |
-| 36–45 | Nak lebih, download app HollyAudio. Laras gain enam tahap ikut suara anda. | gambar app store dalam bulatan, gambar gain | Badge app, "GAIN 6 TAHAP" |
-| 45–54 | Pilih EQ Balance, Low atau Bright, dan reverb kecil, sederhana atau besar. | gambar app EQ, a6 | "EQ + REVERB" |
-| 54–62 | Ada auto-limit, jadi bila tiba-tiba jerit, bunyi tak pecah. | a15 | Badge "Auto-limit" |
-| 62–71 | Bateri sampai 54 jam dengan case, jarak sampai 200 meter tanpa putus. | a7, a11 | "54 JAM", "200 M" |
-| 71–80 | Mudah, laju, jelas. Cukup beli sekali. Tekan beg kuning sekarang! | a13, a14 | CTA |
+| 0–5 | Kenapa ramai content creator pilih mic ni? Ni 5 sebab dia berbaloi. | a15, a6, a8 (hook 3 shot) | "5 SEBAB" |
+| 5–10 | Hollyland Lark A1, mic wireless untuk phone. | a14, a3 | Kad tajuk "Lark A1" |
+| 10–22 | Sebab pertama: kecil gila. Transmitter sebesar syiling 20 sen, berat 8 gram, ada magnet. Klip kat baju pun tak nampak. | a8, b2 0:44–0:50, a15 0–4 s | Nombor besar "1", "20 SEN" |
+| 22–33 | Sebab kedua: plug and play. Cucuk receiver Type-C ke phone, terus rakam. Tak payah setting rumit. | a7 receiver, a9 | "2", badge plug |
+| 33–47 | Sebab ketiga: noise cancellation tiga tahap. Dengar ni, bawah kipas laju. | b3 0–3 s | "3", Kad NC "3 Tahap" |
+| — | **[DEMO b3 ±13–23 s, ANC on]** (bunyi asal, ±8 s) | b3 | "CLEAR!" |
+| 47–58 | Sebab keempat: app HollyAudio. Laras gain enam tahap, pilih EQ dan reverb ikut gaya suara anda. | gambar app store dalam bulatan, gambar gain/EQ, a6 | "4", badge app |
+| 58–69 | Sebab kelima: tahan lama dan jauh. Bateri sampai 54 jam dengan case, jarak sampai 200 meter. | a7, a11, a10 | "5", "54 JAM", "200 M" |
+| 69–75 | Case pula muat dalam genggaman, bawa ke mana-mana. Cukup beli sekali je. | a13 | |
+| 75–80 | Tekan beg kuning sekarang, letak dulu dalam troli! | a14 | CTA "Tekan beg kuning" |
 
 ---
 

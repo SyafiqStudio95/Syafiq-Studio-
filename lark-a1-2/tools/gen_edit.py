@@ -51,7 +51,7 @@ B = [
  (31.3, "a10", 0.0),   # senang bawa (poket)
  (33.94, "a7", 0.0),   # kualiti studio (case + lampu)
  (36.4, "a15", 6.0),  # setiap butiran suara
- (41.28, "a12", 3.5),  # kat luar: angin (pengering rambut)
+ (41.28, "a12", 3.5),  # kat luar: angin (kipas)
  (46.9, "a12", 9.4),   # tapis angin
  (50.46, "a1", 10.6),  # ujian dalam kereta
  (54.71, "a7", 11.0),   # kemudian dihidupkan
