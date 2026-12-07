@@ -1,4 +1,4 @@
-# Hollyland Lark A1: 5 skrip video 1 minit 20 saat (±80 s)
+# Hollyland Lark A1: 5 skrip video 1 minit 20 saat (±80 s), hook masalah bateri & audio
 
 Semua skrip guna footage dalam folder Drive sahaja; rakam voice over (VO) dan terus edit.
 Gaya edit: gaya Lark A1 Video 2 (VO dari saat pertama, b-roll penuh skrin, flash oren, perkataan besar,
@@ -21,88 +21,88 @@ Isi kotak diambil dari footage (case, 2 transmitter, receiver Type-C, kabel, pou
 
 ---
 
-## Skrip 1: "Bawah kipas pun clear?" (±80 s)
+## Skrip 1: "Suara tenggelam bunyi kipas?" (hook masalah audio, ±80 s)
 
 | Masa | VO / bunyi | Visual | Grafik |
 |---|---|---|---|
-| 0–5 | Content creator! Rakam bawah kipas, bunyi angin masuk, suara tenggelam? | b3 0–3 s, a12, a11 (hook 5 shot) | "BUNYI KIPAS MASUK?" |
-| 5–12 | Masalah ni selalu jadi bila mic murah tak ada noise cancellation. Hari ni saya test Hollyland Lark A1. | a14, a3, b1 0:32 | Kad tajuk "Lark A1" |
-| 12–20 | Saya pasang terus bawah kipas siling, kipas laju. Mula-mula ANC tutup, lepas tu buka. | b3 0–8 s | Badge kipas |
-| 20–37 | **[DEMO b3 8.7–25.5 s]** "Okey, dengar tak? Ini tanpa ANC… lepas buka ANC, cuba dengar…" | b3 | "ANC OFF" → "ANC ON", "CLEAR!" |
-| 37–47 | Beza dia jelas kan? Lark A1 ada noise cancellation tiga tahap: lemah, sederhana dan kuat. | a12 0–6 s | Kad ciri gambar NC: "3 Tahap" |
-| 47–55 | Dia tapis bunyi angin, trafik, sampai gema bilik. Depan kipas, angin kena terus pada mic pun suara tetap jelas. | a12 6–14 s | Perkataan besar "ANGIN" |
-| 55–63 | Audio pula 48kHz/24-bit, setaraf studio. Jerit kuat pun tak pecah. | a15 5–10 s | "STUDIO" |
-| 63–71 | Transmitter 8 gram je, ada magnet, klip kat baju pun tak nampak. Bateri sampai 54 jam dengan case. | a15 0–4 s, a7 | Badge magnet, "54 JAM" |
-| 71–80 | Rakam dalam rumah, bawah kipas, luar rumah, suara tetap jelas. Tekan beg kuning sekarang, letak dalam troli dulu! | a13, a14 | CTA "Tekan beg kuning" |
+| 0–6 | Penat rakam video, tapi bila dengar balik, suara tenggelam dengan bunyi kipas. Audio macam ni, viewers terus scroll. | b3 0–3 s (bunyi kipas asal kuat), a12, a11 | "SUARA TENGGELAM?" (goyang) |
+| 6–12 | Masalahnya, mic murah tak ada noise cancellation. Jadi saya test Hollyland Lark A1. | a14, a3, b1 0:32 | Kad tajuk "Lark A1" |
+| 12–19 | Saya pasang terus bawah kipas siling, kipas laju. Mula-mula ANC tutup, lepas tu buka. | b3 0–8 s | Badge kipas |
+| 19–36 | **[DEMO b3 8.7–25.5 s]** "Okey, dengar tak? Ini tanpa ANC… lepas buka ANC, cuba dengar…" | b3 | "ANC OFF" → "ANC ON", "CLEAR!" |
+| 36–45 | Beza dia jelas kan? Lark A1 ada noise cancellation tiga tahap: lemah, sederhana dan kuat. | a12 0–6 s | Kad ciri NC: "3 Tahap" |
+| 45–53 | Dia tapis bunyi angin, trafik, sampai gema bilik. Depan kipas pun suara tetap jelas. | a12 6–14 s | Perkataan besar "ANGIN" |
+| 53–61 | Audio pula 48kHz/24-bit, setaraf studio. Jerit kuat pun tak pecah. | a15 5–10 s | "STUDIO" |
+| 61–70 | Bateri pun tak cepat habis: sampai 54 jam dengan case. Rakam seharian tak risau. | a7, a6 20–26 s | "54 JAM" |
+| 70–80 | Tak perlu lagi suara tenggelam. Tekan beg kuning sekarang, letak dalam troli dulu! | a13, a14 | CTA "Tekan beg kuning" |
 
 ---
 
-## Skrip 2: "Apa dalam kotak Lark A1?" (unboxing, ±80 s)
+## Skrip 2: "Mic habis bateri tengah rakam?" (hook masalah bateri + unboxing, ±80 s)
 
 | Masa | VO / bunyi | Visual | Grafik |
 |---|---|---|---|
-| 0–5 | Beli mic wireless ni, dalam kotak dapat apa je? Jom unboxing! | b1 0–4 s, b2 1:30 flat lay | "DAPAT APA JE?" |
-| 5–11 | Ni Hollyland Lark A1, mic wireless untuk phone. Saya ambil versi Type-C. | b1 4–8 s, a3 | Kad tajuk "Lark A1 · Type-C" |
-| 11–18 | Buka kotak, ada kad after-sale dan quick guide. Siap ada senarai isi untuk semak. | b1 10–20 s, b2 0:12–0:26 | Badge senarai |
-| 18–27 | Yang paling penting, charging case. Dalam ni ada dua transmitter dan satu receiver. | b1 0:24–0:40 | Badge "2 TX + 1 RX" |
-| 27–35 | Transmitter sebesar syiling 20 sen, berat 8 gram je. | a8 | "20 SEN" |
-| 35–42 | Receiver Type-C, cucuk terus ke phone. Plug and play, tak payah setting. | a7 receiver, a9 | Badge plug |
-| 42–49 | Ada kabel charging, dan pouch untuk simpan semua ni. | b1 0:52–1:04, a5 | Badge pouch |
-| 49–57 | Ni yang ramai tak tahu: windshield, bulu penahan angin. Pasang bila rakam luar rumah. | b1 1:08–1:24 | "WINDSHIELD" |
-| 57–64 | Charging case dia muat dalam genggaman, masuk poket beg pun boleh. | a13, a10 | |
-| 64–72 | Bateri sampai 54 jam dengan case, jarak sampai 200 meter. | a7, a11 | "54 JAM", "200 M" |
-| 72–80 | Lengkap dalam satu kotak, terus boleh guna. Tekan beg kuning sekarang! | b2 1:20–1:40 flat lay → a14 | CTA |
+| 0–6 | Tengah syok rakam, tiba-tiba mic mati. Bateri habis. Kena rakam semula dari awal. | a15 (pegang mic), a6 (case tertutup), skrin gelap sekejap | Ikon bateri merah berkelip "BATERI HABIS!" |
+| 6–12 | Saya dah penat dengan mic macam tu. Jadi saya tukar ke Hollyland Lark A1. Jom unboxing. | b1 0–8 s, a3 | Kad tajuk "Lark A1" |
+| 12–19 | Buka kotak, ada kad after-sale dan quick guide. Siap ada senarai isi untuk semak. | b1 10–20 s, b2 0:12–0:26 | Badge senarai |
+| 19–28 | Yang paling penting, charging case. Dalam ni ada dua transmitter dan satu receiver. | b1 0:24–0:40 | Badge "2 TX + 1 RX" |
+| 28–37 | Masukkan dalam case, terus dicas. Bateri sampai 54 jam dengan case. Dua transmitter boleh guna bergilir, satu rakam, satu cas. | b2 0:32–0:44 (lampu cas), a7 | "54 JAM", ikon bateri hijau |
+| 37–44 | Transmitter sebesar syiling 20 sen, berat 8 gram je. Receiver Type-C, cucuk terus ke phone. | a8, a7 receiver, a9 | "20 SEN", badge plug |
+| 44–51 | Ada kabel charging, dan pouch untuk simpan semua ni. | b1 0:52–1:04, a5 | Badge pouch |
+| 51–59 | Ni yang ramai tak tahu: windshield, bulu penahan angin. Pasang bila rakam luar rumah. | b1 1:08–1:24 | "WINDSHIELD" |
+| 59–66 | Charging case muat dalam genggaman, masuk poket beg pun boleh. Cas mana-mana. | a13, a10 | |
+| 66–73 | Jarak sampai 200 meter, audio setaraf studio. | a11, a15 | "200 M", "STUDIO" |
+| 73–80 | Tak ada lagi mic mati tengah rakam. Tekan beg kuning sekarang! | b2 1:20–1:40 flat lay → a14 | CTA |
 
 ---
 
-## Skrip 3: "Kuat ke magnet dia?" (saiz + magnet, ±80 s)
+## Skrip 3: "3 masalah mic lama saya" (hook masalah bateri + audio + klip, ±80 s)
 
 | Masa | VO / bunyi | Visual | Grafik |
 |---|---|---|---|
-| 0–5 | Mic sekecil ni, magnet dia kuat ke? Jatuh tak nanti? | a8, b2 0:37 (hook) | "MAGNET KUAT KE?" |
-| 5–11 | Ni Hollyland Lark A1. Tengok saiz transmitter dia, sebesar syiling 20 sen je. | a8 0–6 s | "20 SEN" |
-| 11–17 | Berat cuma 8 gram. Tapi belakang dia ada magnet. Kita test. | a6 13–19 s, b2 0:37–0:44 | Badge "8 GRAM" |
-| 17–30 | **[DEMO b2 0:44–0:57]** "…cabut… kuat, memang kuat lah." | b2 | Badge magnet "KUAT!" |
-| 30–38 | Sebab magnet kuat, klip kat kolar baju pun kemas. Tak nampak, tak menggelebeh. | a15 0–6 s | "TAK NAMPAK" |
-| 38–46 | Walaupun kecil, audio dia 48kHz/24-bit, setaraf studio. Dari bisikan sampai jeritan. | a15 6–10 s | "STUDIO" |
-| 46–54 | Ada noise cancellation tiga tahap, tapis bunyi angin dan bising sekeliling. | a12 | Kad NC "3 Tahap" |
-| 54–62 | Case pula muat dalam genggaman, masuk poket beg. Senang bawa ke mana-mana. | a13, a10 | |
-| 62–71 | Dua transmitter boleh guna bergilir, satu rakam, satu cas. Bateri sampai 54 jam. | a6 20–26 s, a7 | "54 JAM" |
-| 71–80 | Kecil, ringan, magnet kuat, suara jelas. Tekan beg kuning sekarang! | b2 1:32–1:40, a14 | CTA |
+| 0–7 | Mic lama saya ada tiga masalah: bateri cepat habis, suara tak clear, klip pula selalu tercabut. | a15, a12, a8 (hook 3 shot) | Senarai 3 pangkah merah ✕ ✕ ✕ |
+| 7–12 | Tiga-tiga saya selesaikan dengan satu mic: Hollyland Lark A1. | a14, a6 | Kad tajuk; pangkah bertukar tanda ✓ |
+| 12–19 | Masalah pertama, klip tercabut. Lark A1 ada magnet. Kecil, sebesar syiling 20 sen, 8 gram je. Kita test. | a8, b2 0:37–0:44 | "1", "20 SEN" |
+| 19–32 | **[DEMO b2 0:44–0:57]** "…cabut… kuat, memang kuat lah." | b2 | Badge magnet "KUAT!" |
+| 32–38 | Klip kat kolar baju pun kemas. Tak nampak, tak menggelebeh. | a15 0–6 s | "TAK NAMPAK" |
+| 38–49 | Masalah kedua, suara tak clear. Audio 48kHz/24-bit, setaraf studio, dan ada noise cancellation tiga tahap. Bunyi kipas, angin, bising sekeliling, semua ditapis. | a15 6–10 s, a12 | "2", "STUDIO", Kad NC |
+| 49–60 | Masalah ketiga, bateri cepat habis. Yang ni tahan sampai 54 jam dengan case. Dua transmitter boleh guna bergilir, satu rakam, satu cas. | a6 20–26 s, a7, b2 0:32–0:44 | "3", "54 JAM" |
+| 60–68 | Case pula muat dalam genggaman, masuk poket beg. Senang bawa ke mana-mana. | a13, a10 | |
+| 68–74 | Receiver Type-C, cucuk terus ke phone. Plug and play. | a7 receiver, a9 | Badge plug |
+| 74–80 | Tiga masalah, satu jawapan. Tekan beg kuning sekarang! | a14 | CTA |
 
 ---
 
-## Skrip 4: "3 tempat, 3 ujian ANC" (±80 s)
+## Skrip 4: "Audio tak memuaskan? Saya test 3 tempat" (hook masalah audio, ±80 s)
 
 | Masa | VO / bunyi | Visual | Grafik |
 |---|---|---|---|
-| 0–5 | Mic ni betul ke boleh buang bunyi bising? Saya test di tiga tempat. | b2 1:00, b3 4 s, a1 1 s (hook) | "3 TEMPAT, 3 UJIAN" |
-| 5–10 | Hollyland Lark A1, ada noise cancellation tiga tahap. Dengar sendiri. | a6, a7 | Kad tajuk |
+| 0–6 | Video cantik, tapi audio tak memuaskan: bunyi bising, suara tak jelas. Mic ni betul ke boleh selesaikan? Saya test di tiga tempat. | b2 1:00, b3 4 s, a1 1 s (hook) | "AUDIO TAK MEMUASKAN?" → "3 TEMPAT, 3 UJIAN" |
+| 6–10 | Hollyland Lark A1, ada noise cancellation tiga tahap. Dengar sendiri. | a6, a7 | Kad tajuk |
 | 10–13 | Ujian pertama: dalam bilik. | b2 0:57 | Nombor besar "1" |
 | 13–33 | **[DEMO b2 ±1:02–1:22]** "Cuba suara, satu dua tiga… kita cuba on kan… ada perbezaan tak bunyi?" (jangan potong selepas tekan butang) | b2 | "ANC OFF" → "ANC ON" |
 | 33–36 | Ujian kedua: bawah kipas. | b3 0–3 s | "2" |
 | 36–47 | **[DEMO b3 8.7–19.5 s]** | b3 | "ANC OFF" → "ANC ON" |
 | 47–50 | Ujian ketiga: dalam kereta. | a1 0 s | "3" |
 | 50–66 | **[DEMO a1 0–15.7 s]** "Okay, ni situasi tanpa ANC… bila jadi warna hijau, suara dia lebih clear." | a1 | "ANC OFF" → "ANC ON", "CLEAR!" |
-| 66–73 | Tiga tempat, suara tetap jelas. Audio 48kHz/24-bit, bateri sampai 54 jam. | a7, a15 | "54 JAM" |
-| 73–80 | Content creator, jangan rakam dengan bunyi bising lagi. Tekan beg kuning sekarang! | a14 | CTA |
+| 66–74 | Tiga tempat, suara tetap jelas. Bateri pun tahan sampai 54 jam, tak cepat habis. | a7, a15 | "54 JAM" |
+| 74–80 | Jangan biar audio rosakkan video anda. Tekan beg kuning sekarang! | a14 | CTA |
 
 ---
 
-## Skrip 5: "5 sebab Lark A1 berbaloi" (senarai, ±80 s)
+## Skrip 5: "Bateri cepat habis, audio tak best?" (hook 2 masalah, senarai 5 sebab, ±80 s)
 
 | Masa | VO / bunyi | Visual | Grafik |
 |---|---|---|---|
-| 0–5 | Kenapa ramai content creator pilih mic ni? Ni 5 sebab dia berbaloi. | a15, a6, a8 (hook 3 shot) | "5 SEBAB" |
-| 5–10 | Hollyland Lark A1, mic wireless untuk phone. | a14, a3 | Kad tajuk "Lark A1" |
-| 10–22 | Sebab pertama: kecil gila. Transmitter sebesar syiling 20 sen, berat 8 gram, ada magnet. Klip kat baju pun tak nampak. | a8, b2 0:44–0:50, a15 0–4 s | Nombor besar "1", "20 SEN" |
-| 22–33 | Sebab kedua: plug and play. Cucuk receiver Type-C ke phone, terus rakam. Tak payah setting rumit. | a7 receiver, a9 | "2", badge plug |
-| 33–47 | Sebab ketiga: noise cancellation tiga tahap. Dengar ni, bawah kipas laju. | b3 0–3 s | "3", Kad NC "3 Tahap" |
-| — | **[DEMO b3 ±13–23 s, ANC on]** (bunyi asal, ±8 s) | b3 | "CLEAR!" |
-| 47–58 | Sebab keempat: app HollyAudio. Laras gain enam tahap, pilih EQ dan reverb ikut gaya suara anda. | gambar app store dalam bulatan, gambar gain/EQ, a6 | "4", badge app |
-| 58–69 | Sebab kelima: tahan lama dan jauh. Bateri sampai 54 jam dengan case, jarak sampai 200 meter. | a7, a11, a10 | "5", "54 JAM", "200 M" |
-| 69–75 | Case pula muat dalam genggaman, bawa ke mana-mana. Cukup beli sekali je. | a13 | |
-| 75–80 | Tekan beg kuning sekarang, letak dulu dalam troli! | a14 | CTA "Tekan beg kuning" |
+| 0–6 | Mic bateri cepat habis? Audio pula tak memuaskan? Ni 5 sebab saya tukar ke mic ni. | a15, a12, a6 (hook 3 shot) | Ikon bateri merah + "AUDIO TAK BEST?" → "5 SEBAB" |
+| 6–10 | Hollyland Lark A1, mic wireless untuk phone. | a14, a3 | Kad tajuk "Lark A1" |
+| 10–21 | Sebab pertama: bateri tahan lama. Sampai 54 jam dengan case. Dua transmitter boleh guna bergilir, satu rakam, satu cas. | a6 20–26 s, b2 0:32–0:44, a7 | Nombor besar "1", "54 JAM" |
+| 21–30 | Sebab kedua: audio setaraf studio. 48kHz/24-bit, jerit kuat pun tak pecah. | a15 5–10 s | "2", "STUDIO" |
+| 30–36 | Sebab ketiga: noise cancellation tiga tahap. Dengar ni, bawah kipas laju. | b3 0–3 s | "3", Kad NC "3 Tahap" |
+| 36–44 | **[DEMO b3 ±13–21 s, ANC on]** (bunyi asal) | b3 | "CLEAR!" |
+| 44–54 | Sebab keempat: app HollyAudio. Laras gain enam tahap, pilih EQ dan reverb ikut gaya suara anda. | gambar app store dalam bulatan, gambar gain/EQ, a6 | "4", badge app |
+| 54–66 | Sebab kelima: kecil dan senang guna. Sebesar syiling 20 sen, 8 gram, ada magnet. Cucuk receiver Type-C ke phone, terus rakam. | a8, a15 0–4 s, a7 receiver, a9 | "5", "20 SEN", badge plug |
+| 66–74 | Jarak sampai 200 meter, case muat dalam genggaman. Cukup beli sekali je. | a11, a13 | "200 M" |
+| 74–80 | Tekan beg kuning sekarang, letak dulu dalam troli! | a14 | CTA "Tekan beg kuning" |
 
 ---
 
