@@ -1,0 +1,933 @@
+{
+ "c1": [
+  {
+   "start": 0.0,
+   "end": 17.9,
+   "text": " Ingat tragedi berakhir di Karbala? Sebenarnya belum. Dua kota suci pula bergolak. Pembunuhan Sayidina Husin mencetuskan kemarahan penduduk Madinah. Penduduk Bani dah bangkit marah. Lalu mengancam akan memulaukan Bani Umayyah di sana.",
+   "words": [
+    {
+     "w": " Ingat",
+     "s": 0.0,
+     "e": 1.08
+    },
+    {
+     "w": " tragedi",
+     "s": 1.08,
+     "e": 1.56
+    },
+    {
+     "w": " berakhir",
+     "s": 1.56,
+     "e": 2.02
+    },
+    {
+     "w": " di",
+     "s": 2.02,
+     "e": 2.12
+    },
+    {
+     "w": " Karbala?",
+     "s": 2.12,
+     "e": 2.76
+    },
+    {
+     "w": " Sebenarnya",
+     "s": 2.82,
+     "e": 3.62
+    },
+    {
+     "w": " belum.",
+     "s": 3.62,
+     "e": 3.9
+    },
+    {
+     "w": " Dua",
+     "s": 4.26,
+     "e": 5.06
+    },
+    {
+     "w": " kota",
+     "s": 5.06,
+     "e": 5.26
+    },
+    {
+     "w": " suci",
+     "s": 5.26,
+     "e": 5.66
+    },
+    {
+     "w": " pula",
+     "s": 5.66,
+     "e": 6.06
+    },
+    {
+     "w": " bergolak.",
+     "s": 6.06,
+     "e": 6.62
+    },
+    {
+     "w": " Pembunuhan",
+     "s": 7.26,
+     "e": 8.14
+    },
+    {
+     "w": " Sayidina",
+     "s": 8.14,
+     "e": 8.66
+    },
+    {
+     "w": " Husin",
+     "s": 8.66,
+     "e": 9.08
+    },
+    {
+     "w": " mencetuskan",
+     "s": 9.08,
+     "e": 9.8
+    },
+    {
+     "w": " kemarahan",
+     "s": 9.8,
+     "e": 10.28
+    },
+    {
+     "w": " penduduk",
+     "s": 10.28,
+     "e": 10.76
+    },
+    {
+     "w": " Madinah.",
+     "s": 10.76,
+     "e": 11.24
+    },
+    {
+     "w": " Penduduk",
+     "s": 11.8,
+     "e": 12.68
+    },
+    {
+     "w": " Bani",
+     "s": 12.68,
+     "e": 12.86
+    },
+    {
+     "w": " dah",
+     "s": 12.86,
+     "e": 13.04
+    },
+    {
+     "w": " bangkit",
+     "s": 13.04,
+     "e": 13.52
+    },
+    {
+     "w": " marah.",
+     "s": 13.52,
+     "e": 13.96
+    },
+    {
+     "w": " Lalu",
+     "s": 14.54,
+     "e": 15.42
+    },
+    {
+     "w": " mengancam",
+     "s": 15.42,
+     "e": 15.9
+    },
+    {
+     "w": " akan",
+     "s": 15.9,
+     "e": 16.1
+    },
+    {
+     "w": " memulaukan",
+     "s": 16.1,
+     "e": 16.8
+    },
+    {
+     "w": " Bani",
+     "s": 16.8,
+     "e": 17.22
+    },
+    {
+     "w": " Umayyah",
+     "s": 17.22,
+     "e": 17.58
+    },
+    {
+     "w": " di",
+     "s": 17.58,
+     "e": 17.7
+    },
+    {
+     "w": " sana.",
+     "s": 17.7,
+     "e": 17.9
+    }
+   ]
+  },
+  {
+   "start": 17.9,
+   "end": 29.02,
+   "text": " Menurut penulis, Yazid tidak mengarahkan pembunuhan Husin tetapi tetap boleh dipersalahkan kerana tidak menghukum Ubaidillah bin Ziyad.",
+   "words": [
+    {
+     "w": " Menurut",
+     "s": 17.9,
+     "e": 18.94
+    },
+    {
+     "w": " penulis,",
+     "s": 18.94,
+     "e": 19.52
+    },
+    {
+     "w": " Yazid",
+     "s": 19.54,
+     "e": 20.1
+    },
+    {
+     "w": " tidak",
+     "s": 20.1,
+     "e": 20.32
+    },
+    {
+     "w": " mengarahkan",
+     "s": 20.32,
+     "e": 21.02
+    },
+    {
+     "w": " pembunuhan",
+     "s": 21.02,
+     "e": 21.54
+    },
+    {
+     "w": " Husin",
+     "s": 21.54,
+     "e": 21.94
+    },
+    {
+     "w": " tetapi",
+     "s": 21.94,
+     "e": 23.28
+    },
+    {
+     "w": " tetap",
+     "s": 23.28,
+     "e": 25.7
+    },
+    {
+     "w": " boleh",
+     "s": 25.7,
+     "e": 25.78
+    },
+    {
+     "w": " dipersalahkan",
+     "s": 25.78,
+     "e": 26.58
+    },
+    {
+     "w": " kerana",
+     "s": 26.58,
+     "e": 26.98
+    },
+    {
+     "w": " tidak",
+     "s": 26.98,
+     "e": 27.24
+    },
+    {
+     "w": " menghukum",
+     "s": 27.24,
+     "e": 27.96
+    },
+    {
+     "w": " Ubaidillah",
+     "s": 27.96,
+     "e": 28.48
+    },
+    {
+     "w": " bin",
+     "s": 28.48,
+     "e": 28.7
+    },
+    {
+     "w": " Ziyad.",
+     "s": 28.7,
+     "e": 29.02
+    }
+   ]
+  },
+  {
+   "start": 29.26,
+   "end": 47.48,
+   "text": " Yazid menghantar tentera pimpinan Muslim bin Uqbah. Pentempuran berlaku di Harrah, kawasan batu hitam di pinggir Madinah. Penduduk Madinah tewas. Lalu tiga hari kota itu dilanda pembunuhan, rampasan dan pencabulan kehormatan.",
+   "words": [
+    {
+     "w": " Yazid",
+     "s": 29.26,
+     "e": 30.06
+    },
+    {
+     "w": " menghantar",
+     "s": 30.06,
+     "e": 30.58
+    },
+    {
+     "w": " tentera",
+     "s": 30.58,
+     "e": 30.9
+    },
+    {
+     "w": " pimpinan",
+     "s": 30.9,
+     "e": 31.36
+    },
+    {
+     "w": " Muslim",
+     "s": 31.36,
+     "e": 31.66
+    },
+    {
+     "w": " bin",
+     "s": 31.66,
+     "e": 32.02
+    },
+    {
+     "w": " Uqbah.",
+     "s": 32.02,
+     "e": 35.94
+    },
+    {
+     "w": " Pentempuran",
+     "s": 36.18,
+     "e": 36.98
+    },
+    {
+     "w": " berlaku",
+     "s": 36.98,
+     "e": 37.34
+    },
+    {
+     "w": " di",
+     "s": 37.34,
+     "e": 37.48
+    },
+    {
+     "w": " Harrah,",
+     "s": 37.48,
+     "e": 37.84
+    },
+    {
+     "w": " kawasan",
+     "s": 38.0,
+     "e": 38.8
+    },
+    {
+     "w": " batu",
+     "s": 38.8,
+     "e": 39.18
+    },
+    {
+     "w": " hitam",
+     "s": 39.18,
+     "e": 39.5
+    },
+    {
+     "w": " di",
+     "s": 39.5,
+     "e": 39.6
+    },
+    {
+     "w": " pinggir",
+     "s": 39.6,
+     "e": 40.02
+    },
+    {
+     "w": " Madinah.",
+     "s": 40.02,
+     "e": 40.52
+    },
+    {
+     "w": " Penduduk",
+     "s": 40.6,
+     "e": 41.4
+    },
+    {
+     "w": " Madinah",
+     "s": 41.4,
+     "e": 41.72
+    },
+    {
+     "w": " tewas.",
+     "s": 41.72,
+     "e": 42.12
+    },
+    {
+     "w": " Lalu",
+     "s": 42.22,
+     "e": 42.86
+    },
+    {
+     "w": " tiga",
+     "s": 42.86,
+     "e": 43.12
+    },
+    {
+     "w": " hari",
+     "s": 43.12,
+     "e": 43.36
+    },
+    {
+     "w": " kota",
+     "s": 43.36,
+     "e": 43.82
+    },
+    {
+     "w": " itu",
+     "s": 43.82,
+     "e": 44.12
+    },
+    {
+     "w": " dilanda",
+     "s": 44.12,
+     "e": 44.64
+    },
+    {
+     "w": " pembunuhan,",
+     "s": 44.64,
+     "e": 45.34
+    },
+    {
+     "w": " rampasan",
+     "s": 45.44,
+     "e": 46.14
+    },
+    {
+     "w": " dan",
+     "s": 46.14,
+     "e": 46.32
+    },
+    {
+     "w": " pencabulan",
+     "s": 46.32,
+     "e": 46.98
+    },
+    {
+     "w": " kehormatan.",
+     "s": 46.98,
+     "e": 47.48
+    }
+   ]
+  },
+  {
+   "start": 47.9,
+   "end": 61.6,
+   "text": " Tentera Umayyah marah ke Makkah menentang Abdullah bin Zubay, sahabat Nabi dan cucu Abu Bakar yang enggam berbaikah kepada Yazid. Muslim mati di dalam perjalanan. Namun kepungan diteruskan.",
+   "words": [
+    {
+     "w": " Tentera",
+     "s": 47.9,
+     "e": 48.64
+    },
+    {
+     "w": " Umayyah",
+     "s": 48.64,
+     "e": 49.02
+    },
+    {
+     "w": " marah",
+     "s": 49.02,
+     "e": 49.38
+    },
+    {
+     "w": " ke",
+     "s": 49.38,
+     "e": 49.52
+    },
+    {
+     "w": " Makkah",
+     "s": 49.52,
+     "e": 49.88
+    },
+    {
+     "w": " menentang",
+     "s": 49.88,
+     "e": 50.36
+    },
+    {
+     "w": " Abdullah",
+     "s": 50.36,
+     "e": 50.62
+    },
+    {
+     "w": " bin",
+     "s": 50.62,
+     "e": 50.92
+    },
+    {
+     "w": " Zubay,",
+     "s": 50.92,
+     "e": 51.28
+    },
+    {
+     "w": " sahabat",
+     "s": 51.42,
+     "e": 52.34
+    },
+    {
+     "w": " Nabi",
+     "s": 52.34,
+     "e": 52.62
+    },
+    {
+     "w": " dan",
+     "s": 52.62,
+     "e": 52.78
+    },
+    {
+     "w": " cucu",
+     "s": 52.78,
+     "e": 53.12
+    },
+    {
+     "w": " Abu",
+     "s": 53.12,
+     "e": 53.3
+    },
+    {
+     "w": " Bakar",
+     "s": 53.3,
+     "e": 53.72
+    },
+    {
+     "w": " yang",
+     "s": 53.72,
+     "e": 53.88
+    },
+    {
+     "w": " enggam",
+     "s": 53.88,
+     "e": 54.2
+    },
+    {
+     "w": " berbaikah",
+     "s": 54.2,
+     "e": 54.68
+    },
+    {
+     "w": " kepada",
+     "s": 54.68,
+     "e": 54.92
+    },
+    {
+     "w": " Yazid.",
+     "s": 54.92,
+     "e": 55.36
+    },
+    {
+     "w": " Muslim",
+     "s": 55.54,
+     "e": 56.3
+    },
+    {
+     "w": " mati",
+     "s": 56.3,
+     "e": 56.76
+    },
+    {
+     "w": " di",
+     "s": 56.76,
+     "e": 56.84
+    },
+    {
+     "w": " dalam",
+     "s": 56.84,
+     "e": 57.06
+    },
+    {
+     "w": " perjalanan.",
+     "s": 57.06,
+     "e": 57.82
+    },
+    {
+     "w": " Namun",
+     "s": 57.84,
+     "e": 58.48
+    },
+    {
+     "w": " kepungan",
+     "s": 58.48,
+     "e": 59.0
+    },
+    {
+     "w": " diteruskan.",
+     "s": 59.0,
+     "e": 61.6
+    }
+   ]
+  },
+  {
+   "start": 62.14,
+   "end": 74.42,
+   "text": " Manjanik, alat pelontar batu gergasi digunakan dan Kaabah turut terbakar. Apabila Yazid mati, tentera itu bernabai.",
+   "words": [
+    {
+     "w": " Manjanik,",
+     "s": 62.14,
+     "e": 62.9
+    },
+    {
+     "w": " alat",
+     "s": 62.92,
+     "e": 63.62
+    },
+    {
+     "w": " pelontar",
+     "s": 63.62,
+     "e": 67.42
+    },
+    {
+     "w": " batu",
+     "s": 67.42,
+     "e": 67.82
+    },
+    {
+     "w": " gergasi",
+     "s": 67.82,
+     "e": 68.22
+    },
+    {
+     "w": " digunakan",
+     "s": 68.22,
+     "e": 69.34
+    },
+    {
+     "w": " dan",
+     "s": 69.34,
+     "e": 69.58
+    },
+    {
+     "w": " Kaabah",
+     "s": 69.58,
+     "e": 70.02
+    },
+    {
+     "w": " turut",
+     "s": 70.02,
+     "e": 70.32
+    },
+    {
+     "w": " terbakar.",
+     "s": 70.32,
+     "e": 70.92
+    },
+    {
+     "w": " Apabila",
+     "s": 71.12,
+     "e": 71.88
+    },
+    {
+     "w": " Yazid",
+     "s": 71.88,
+     "e": 72.1
+    },
+    {
+     "w": " mati,",
+     "s": 72.1,
+     "e": 72.6
+    },
+    {
+     "w": " tentera",
+     "s": 72.6,
+     "e": 73.48
+    },
+    {
+     "w": " itu",
+     "s": 73.48,
+     "e": 73.74
+    },
+    {
+     "w": " bernabai.",
+     "s": 73.74,
+     "e": 74.42
+    }
+   ]
+  },
+  {
+   "start": 74.6,
+   "end": 77.86,
+   "text": " Apabila Yazid mati, tentera itu bernabai.",
+   "words": [
+    {
+     "w": " Apabila",
+     "s": 74.6,
+     "e": 75.36
+    },
+    {
+     "w": " Yazid",
+     "s": 75.36,
+     "e": 75.64
+    },
+    {
+     "w": " mati,",
+     "s": 75.64,
+     "e": 76.08
+    },
+    {
+     "w": " tentera",
+     "s": 76.08,
+     "e": 76.72
+    },
+    {
+     "w": " itu",
+     "s": 76.72,
+     "e": 77.02
+    },
+    {
+     "w": " bernabai.",
+     "s": 77.02,
+     "e": 77.86
+    }
+   ]
+  },
+  {
+   "start": 77.9,
+   "end": 104.8,
+   "text": " Lalu berundur. Muawiyah II menggantikan Yazid, tetapi tidak lama kemudian wafat. Pengajarannya, apabila kuasa jadi rebutan, rakyat yang menderita. Seterusnya, krisis kekosongan tahta. Siapa pengganti pemerintah? Adakah ini penamat Bani Umayyah? Nak tahu sambungannya, tekan beg kuning dan dapatkan buku Al-Fusanatin Kariyat Ibn Rijal sekarang.",
+   "words": [
+    {
+     "w": " Lalu",
+     "s": 77.9,
+     "e": 78.36
+    },
+    {
+     "w": " berundur.",
+     "s": 78.36,
+     "e": 78.92
+    },
+    {
+     "w": " Muawiyah",
+     "s": 79.28,
+     "e": 80.12
+    },
+    {
+     "w": " II",
+     "s": 80.12,
+     "e": 80.22
+    },
+    {
+     "w": " menggantikan",
+     "s": 80.22,
+     "e": 80.96
+    },
+    {
+     "w": " Yazid,",
+     "s": 80.96,
+     "e": 81.4
+    },
+    {
+     "w": " tetapi",
+     "s": 81.44,
+     "e": 81.94
+    },
+    {
+     "w": " tidak",
+     "s": 81.94,
+     "e": 82.16
+    },
+    {
+     "w": " lama",
+     "s": 82.16,
+     "e": 82.4
+    },
+    {
+     "w": " kemudian",
+     "s": 82.4,
+     "e": 82.92
+    },
+    {
+     "w": " wafat.",
+     "s": 82.92,
+     "e": 83.4
+    },
+    {
+     "w": " Pengajarannya,",
+     "s": 83.8,
+     "e": 84.64
+    },
+    {
+     "w": " apabila",
+     "s": 84.86,
+     "e": 85.8
+    },
+    {
+     "w": " kuasa",
+     "s": 85.8,
+     "e": 86.18
+    },
+    {
+     "w": " jadi",
+     "s": 86.18,
+     "e": 86.4
+    },
+    {
+     "w": " rebutan,",
+     "s": 86.4,
+     "e": 87.1
+    },
+    {
+     "w": " rakyat",
+     "s": 87.16,
+     "e": 87.88
+    },
+    {
+     "w": " yang",
+     "s": 87.88,
+     "e": 88.0
+    },
+    {
+     "w": " menderita.",
+     "s": 88.0,
+     "e": 88.6
+    },
+    {
+     "w": " Seterusnya,",
+     "s": 89.04,
+     "e": 89.88
+    },
+    {
+     "w": " krisis",
+     "s": 89.88,
+     "e": 93.26
+    },
+    {
+     "w": " kekosongan",
+     "s": 93.26,
+     "e": 93.82
+    },
+    {
+     "w": " tahta.",
+     "s": 93.82,
+     "e": 94.28
+    },
+    {
+     "w": " Siapa",
+     "s": 94.32,
+     "e": 95.16
+    },
+    {
+     "w": " pengganti",
+     "s": 95.16,
+     "e": 95.82
+    },
+    {
+     "w": " pemerintah?",
+     "s": 95.82,
+     "e": 96.52
+    },
+    {
+     "w": " Adakah",
+     "s": 96.6,
+     "e": 97.36
+    },
+    {
+     "w": " ini",
+     "s": 97.36,
+     "e": 97.64
+    },
+    {
+     "w": " penamat",
+     "s": 97.64,
+     "e": 98.06
+    },
+    {
+     "w": " Bani",
+     "s": 98.06,
+     "e": 98.38
+    },
+    {
+     "w": " Umayyah?",
+     "s": 98.38,
+     "e": 98.74
+    },
+    {
+     "w": " Nak",
+     "s": 98.9,
+     "e": 99.52
+    },
+    {
+     "w": " tahu",
+     "s": 99.52,
+     "e": 99.76
+    },
+    {
+     "w": " sambungannya,",
+     "s": 99.76,
+     "e": 100.34
+    },
+    {
+     "w": " tekan",
+     "s": 100.58,
+     "e": 101.22
+    },
+    {
+     "w": " beg",
+     "s": 101.22,
+     "e": 101.34
+    },
+    {
+     "w": " kuning",
+     "s": 101.34,
+     "e": 101.76
+    },
+    {
+     "w": " dan",
+     "s": 101.76,
+     "e": 101.92
+    },
+    {
+     "w": " dapatkan",
+     "s": 101.92,
+     "e": 102.38
+    },
+    {
+     "w": " buku",
+     "s": 102.38,
+     "e": 102.76
+    },
+    {
+     "w": " Al",
+     "s": 102.76,
+     "e": 102.94
+    },
+    {
+     "w": "-Fusanatin",
+     "s": 102.94,
+     "e": 103.54
+    },
+    {
+     "w": " Kariyat",
+     "s": 103.54,
+     "e": 104.08
+    },
+    {
+     "w": " Ibn",
+     "s": 104.08,
+     "e": 104.26
+    },
+    {
+     "w": " Rijal",
+     "s": 104.26,
+     "e": 104.58
+    },
+    {
+     "w": " sekarang.",
+     "s": 104.58,
+     "e": 104.8
+    }
+   ]
+  }
+ ]
+}

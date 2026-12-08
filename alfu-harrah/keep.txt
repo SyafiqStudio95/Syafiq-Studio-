@@ -1,0 +1,41 @@
+# Alfu Sanatin Bab 2 · Tragedi Harrah (voice only, Recorder - 20261208-1629.wav).
+# Dropped: 0.00-0.80 room tone ("Terima kasih" hallucination), 11.94-14.02 "Penduduk Ma(dinah) bangkit marah"
+#   (slurred, and repeats "penduduk Madinah" just said), 14.36-14.76 breath,
+# 22.88-24.30 false start "Tetapi tetap tidak..." (restarted 25.02), 29.80-32.60 false start "Yazid menghantar tentera pimpinan Muslim di-"
+#   (restarted 33.20), 58.22-59.18 "Namun kepungan" (restarted 59.88), 62.32-64.94 "Manjaniq, alat pe-" (restarted 65.44),
+# 71.54-74.58 first take "Apabila Yazid mati, tentera itu berdamai" (restarted 75.02 with "lalu berundur"),
+# 89.18-91.62 "Seterusnya, krisis, (emm)" (restarted 91.66 "Seterusnya" + 92.74 "krisis kekosongan takhta").
+# Spelling fixed in captions: Kota (Whisper "kata"), pertempuran, enggan, berbaiah, Manjaniq, berdamai, takhta, beg kuning.
+c1 0.84 2.92 . |
+c1 3.22 4.32 . | *SEBENARNYA* *BELUM.*
+c1 4.92 6.66 . | *DUA* *KOTA* *SUCI*|pula *BERGOLAK*
+c1 7.76 11.34 . | pembunuhan Sayidina *HUSIN*|mencetuskan *KEMARAHAN*|penduduk *MADINAH*
+c1 15.12 18.30 . | lalu *MENGANCAM*|akan *MEMULAUKAN*|Bani *UMAYYAH* di sana
+c1 18.68 19.64   | menurut *PENULIS*
+c1 19.88 22.20 . | Yazid *TIDAK* *MENGARAHKAN*|pembunuhan Husin
+c1 25.02 29.12 . | tetapi tetap boleh *DIPERSALAHKAN*|kerana tidak *MENGHUKUM*|*UBAIDILLAH* bin Ziyad
+c1 33.20 36.24 . | Yazid menghantar *TENTERA*|pimpinan *MUSLIM* *BIN* *UQBAH*
+c1 36.54 38.04 . | *PERTEMPURAN* berlaku|di *HARRAH*
+c1 38.50 40.62 . | kawasan *BATU* *HITAM*|di pinggir Madinah
+c1 41.08 42.36 . | penduduk Madinah *TEWAS*
+c1 42.64 47.88 . | lalu *TIGA* *HARI*|kota itu dilanda *PEMBUNUHAN*|*RAMPASAN*|dan *PENCABULAN* *KEHORMATAN*
+c1 48.12 51.52 . | dan tentera Umayyah|*MARA* ke *MAKKAH*|menentang *ABDULLAH* *BIN* *ZUBAIR*
+c1 51.74 55.46 . | *SAHABAT* *NABI*|dan cucu *ABU* *BAKAR*|yang *ENGGAN* *BERBAIAH*|kepada Yazid
+c1 55.82 57.90 . | Muslim *MATI*|dalam perjalanan
+c1 59.88 61.88 . | namun *KEPUNGAN* *DITERUSKAN*
+c1 65.42 66.12   | *MANJANIQ*
+c1 66.54 68.58   | alat *PELONTAR* *BATU* *GERGASI*
+c1 68.84 71.10 . | digunakan|dan *KAABAH* turut *TERBAKAR*
+c1 75.00 76.18   | apabila Yazid *MATI*
+c1 76.48 79.22 . | tentera itu *BERDAMAI*|lalu *BERUNDUR*
+c1 79.68 81.44 . | *MUAWIYAH* *II*|menggantikan Yazid
+c1 81.66 83.42 . | tetapi tidak lama kemudian|*WAFAT*
+c1 84.10 85.02   | *PENGAJARANNYA?*
+c1 85.46 87.26   | apabila *KUASA*|jadi *REBUTAN*
+c1 87.52 88.88 . | *RAKYAT* yang *MENDERITA*
+c1 91.66 92.46   | seterusnya
+c1 92.74 94.50 . | *KRISIS* *KEKOSONGAN* *TAKHTA!*
+c1 94.80 96.62 . | siapa *PENGGANTI* pemerintah?
+c1 97.12 98.96 . | adakah ini *PENAMAT*|*BANI* *UMAYYAH?*
+c1 99.28 100.66 . | nak tahu *SAMBUNGANNYA?*
+c1 100.98 105.26 . | tekan *BEG* *KUNING*|dan dapatkan buku|*ALFU* *SANATIN*|karya *IBNU* *RIJAL* sekarang
