@@ -1,0 +1,16 @@
+# src start end [. = sentence end] | caption groups (*word* = emphasis)
+c1 0.70 1.74 . | Cuti *sekolah*.
+c1 2.00 6.26 . | Cikgu baring di sofa,|minum teh, akhirnya|boleh *bernafas* *lega*.
+c1 6.62 8.34   | Tiba-tiba terlintas|di fikiran…
+c1 8.58 9.02   | *Alamak!*
+c1 9.68 11.50 . | Hiasan kelas|*belum* *beli!*
+c1 11.78 13.02 . | Jangan *panik*, Cikgu!
+c1 13.66 16.03   | *Set* *Keceriaan* *Kelas* 2027,|*ready* *stock*,
+c1 16.13 20.52 . | ada *43* pilihan design,|dihantar dalam|*1-2* *hari*.
+c1 20.74 25.14   | Ada Selamat Datang,|Peraturan Kelas,|Jadual Waktu,|Jadual Tugasan,
+c1 25.22 29.22 . | Carta Organisasi,|Carta Hari Lahir,|Parking Lot|dan Carta Ganjaran.
+c1 29.30 32.14 . | Bahannya *tebal*,|tahan lasak|dan *kalis* *air*.
+c1 32.64 36.46 . | Guna duit sendiri boleh,|atau kutip yuran|*2-3* *ringgit* pun boleh.
+c1 36.70 38.42 . | Murid pun lebih|*bertanggung-*|*jawab*.
+c1 38.50 40.08 . | Klik *beg* *kuning*|sekarang!
+c1 40.32 43.68 . | Kelas *ceria*,|anak murid *teruja*,|cikgu *meroket*!
