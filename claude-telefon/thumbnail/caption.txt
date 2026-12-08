@@ -1,0 +1,17 @@
+Edit video guna Claude AI, terus dari telefon. Tak ada laptop pun boleh! 📱✨
+
+Ramai share pasal Claude, tapi tak ramai tunjuk cara nak edit video dengan dia. Dalam video ni saya tunjuk step by step:
+1️⃣ Download Claude & GitHub, login + langgan Claude Pro
+2️⃣ Add repo GitHub
+3️⃣ Link Google Drive
+4️⃣ Upload video, set "Anyone with the link"
+5️⃣ Copy link Drive
+6️⃣ Buka Code › New session, bagi prompt
+7️⃣ Claude proses & bagi preview
+8️⃣ Semak, minta edit, kemudian render
+
+Claude buat semua: potong jeda janggal, hook, caption, SFX, color grade, sampai thumbnail. 🔥
+
+Save video ni dan cuba sendiri. Komen "CLAUDE" kalau nak prompt saya! 👇
+
+#ClaudeAI #EditVideo #TutorialEditVideo #EditGunaTelefon #AIMalaysia
