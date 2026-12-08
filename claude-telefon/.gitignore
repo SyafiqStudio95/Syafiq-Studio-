@@ -14,3 +14,5 @@ transcript/audio/
 *.log
 transcript/email_hits.json
 snapshots2/
+assets/fx/
+preview/film/assets/fx/

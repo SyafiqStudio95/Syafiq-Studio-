@@ -1,0 +1,79 @@
+<template>
+  <style>
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-600.woff2") format("woff2"); font-weight: 600; }
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-800.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-400.woff2") format("woff2"); font-weight: 400; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-700.woff2") format("woff2"); font-weight: 700; }
+      :root {
+        --ink: #0b0b0d;
+        --paper: #f6efe0;
+        --gold: #e2bf5a;
+        --gold-deep: #a8842c;
+        --gold-hi: #f3d98b;
+        --btn-ink: #141108;
+        --ember: #c8283a;
+        --serif: "Poppins", Arial, sans-serif;
+        --sans: "Inter", Arial, sans-serif;
+        --em-style: normal;
+        --cap-right: 210px;
+        --title-size: 104px;
+        --cta-size: 104px;
+        --slam-size: 150px;
+        --hook-scrim: .5;
+      }
+    #root { position: absolute; inset: 0; overflow: visible; pointer-events: none; }
+
+    #fc { position: absolute; inset: 0; width: 1080px; height: 1920px; }
+
+  </style>
+  <div id="root" data-composition-id="fx-fire" data-start="0" data-duration="1.6" data-width="1080" data-height="1920">
+    <canvas id="fc" width="1080" height="1920"></canvas>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const TR = [[-0.0333, 240, 1300], [0.0667, 260, 1290], [0.1667, 260, 1290], [0.2667, 240, 1320], [0.3667, 170, 1200], [0.4667, 150, 960], [0.5667, 180, 720], [0.6667, 215, 440], [0.7667, 200, 410], [0.8667, 180, 410], [0.9667, 235, 410], [1.0667, 220, 410], [1.1667, 215, 410], [1.2667, 200, 450], [1.3667, 180, 490], [1.4667, 150, 570], [1.5667, 140, 650], [1.6667, 140, 700]];
+    const D = 1.6, N = 220, LIFE = 0.55;
+    const cv = document.getElementById("fc"), cx = cv.getContext("2d");
+    const at = (t) => { if (t <= TR[0][0]) return [TR[0][1], TR[0][2]]; for (let i = 1; i < TR.length; i++) if (t <= TR[i][0]) {
+        const p = TR[i - 1], q = TR[i], u = (t - p[0]) / (q[0] - p[0]); return [p[1] + (q[1] - p[1]) * u, p[2] + (q[2] - p[2]) * u]; }
+      const l = TR[TR.length - 1]; return [l[1], l[2]]; };
+    const h = (i, k) => { const s = Math.sin(i * 127.1 + k * 311.7) * 43758.5453; return s - Math.floor(s); };
+    const env = (t) => Math.min(1, t / 0.18) * Math.min(1, (D - t) / 0.3);
+    const st = { t: 0 };
+    function draw() {
+      const t = st.t; cx.clearRect(0, 0, 1080, 1920);
+      const e = Math.max(0, env(t)); if (e <= 0) return;
+      cx.globalCompositeOperation = "lighter";
+      const [hx, hy] = at(t);
+      const g = cx.createRadialGradient(hx, hy - 60, 0, hx, hy - 60, 320);
+      g.addColorStop(0, `rgba(255,170,60,${0.55 * e})`); g.addColorStop(1, "rgba(255,80,0,0)");
+      cx.fillStyle = g; cx.fillRect(hx - 340, hy - 400, 680, 680);
+      for (let i = 0; i < N; i++) {
+        const ph = h(i, 1), age = ((t / LIFE + ph) % 1);
+        const born = t - age * LIFE; if (born < -0.05) continue;
+        const [bx, by] = at(Math.max(0, born));
+        const sp = 0.6 + h(i, 2) * 0.8, sw = (h(i, 3) - 0.5) * 2;
+        const x = bx + sw * 70 * (1 - age * 0.6) + Math.sin((t + ph) * 11 + i) * 18 * age;
+        const y = by - 40 - age * 520 * sp;
+        const r = (1 - age) * (38 + h(i, 4) * 46) + 6;
+        const hot = 1 - age;
+        const col = hot > 0.7 ? [255, 240, 190] : hot > 0.4 ? [255, 170, 50] : [230, 70, 20];
+        const al = Math.min(1, hot * 1.6) * 0.42 * e;
+        const gr = cx.createRadialGradient(x, y, 0, x, y, r);
+        gr.addColorStop(0, `rgba(${col[0]},${col[1]},${col[2]},${al})`);
+        gr.addColorStop(1, `rgba(${col[0]},${Math.max(0, col[1] - 60)},0,0)`);
+        cx.fillStyle = gr; cx.beginPath(); cx.arc(x, y, r, 0, 6.2832); cx.fill();
+      }
+      for (let i = 0; i < 40; i++) { // embers
+        const age = ((t / 0.9 + h(i, 7)) % 1), born = t - age * 0.9; if (born < 0) continue;
+        const [bx, by] = at(born);
+        const x = bx + (h(i, 8) - 0.5) * 220 * age + Math.sin(t * 6 + i) * 10, y = by - 60 - age * 700 * (0.5 + h(i, 9));
+        cx.fillStyle = `rgba(255,${150 + 80 * h(i, 5)},60,${(1 - age) * 0.9 * e})`;
+        cx.beginPath(); cx.arc(x, y, 2.5 + 3 * (1 - age), 0, 6.2832); cx.fill();
+      }
+      cx.globalCompositeOperation = "source-over";
+    }
+    tl.to(st, { t: D, duration: D, ease: "none", onUpdate: draw }, 0);
+    window.__timelines["fx-fire"] = tl;
+  </script>
+</template>

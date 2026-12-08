@@ -56,7 +56,7 @@
     .lbl { font: 600 40px/1.25 "Inter", Arial, sans-serif; color: #f3ead7; text-align: center; }
 
   </style>
-  <div id="root" data-composition-id="b-intro" data-start="0" data-duration="3.8333" data-width="1080" data-height="1920">
+  <div id="root" data-composition-id="b-intro" data-start="0" data-duration="4.1333" data-width="1080" data-height="1920">
     <div id="b-intro-bg">
       <div class="vbg"></div><div class="lines"></div>
       <div id="b-intro-b1" class="blob" style="left:-320px; top:-260px; width:1000px; height:1000px"></div>
@@ -69,14 +69,14 @@
   <script>
     const tl = gsap.timeline({ paused: true });
     tl.fromTo("#b-intro-bg", {opacity: 0}, {opacity: 1, duration: 0.25, ease: "power2.out"}, 0);
-    tl.to("#b-intro-bg", {opacity: 0, duration: 0.22, ease: "power2.in"}, 3.6);
-    tl.fromTo("#b-intro-b1", {x: 0, y: 0}, {x: 120, y: 90, duration: 3.8333, ease: "sine.inOut"}, 0);
-    tl.fromTo("#b-intro-b2", {x: 0, y: 0}, {x: -140, y: -100, duration: 3.8333, ease: "sine.inOut"}, 0);
-    tl.fromTo("#b-intro-bg .dust", {y: 0}, {y: -120, duration: 3.8333, ease: "none"}, 0);
+    tl.to("#b-intro-bg", {opacity: 0, duration: 0.22, ease: "power2.in"}, 3.9);
+    tl.fromTo("#b-intro-b1", {x: 0, y: 0}, {x: 120, y: 90, duration: 4.1333, ease: "sine.inOut"}, 0);
+    tl.fromTo("#b-intro-b2", {x: 0, y: 0}, {x: -140, y: -100, duration: 4.1333, ease: "sine.inOut"}, 0);
+    tl.fromTo("#b-intro-bg .dust", {y: 0}, {y: -120, duration: 4.1333, ease: "none"}, 0);
     tl.fromTo("#b-intro-k", {opacity: 0, scale: 0.6, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.45, ease: "back.out(1.7)"}, 0.07);
     tl.fromTo("#b-intro-t", {opacity: 0, y: 50, filter: "blur(8px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.45, ease: "expo.out"}, 0.17);
-    tl.fromTo("#b-intro-i0", {opacity: 0, scale: 0.6, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.45, ease: "back.out(1.7)"}, 2.2333);
-    tl.to("#b-intro-st", {opacity: 0, y: -24, filter: "blur(8px)", duration: 0.22, ease: "power2.in"}, 3.6);
+    tl.fromTo("#b-intro-i0", {opacity: 0, scale: 0.6, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.45, ease: "back.out(1.7)"}, 2.5333);
+    tl.to("#b-intro-st", {opacity: 0, y: -24, filter: "blur(8px)", duration: 0.22, ease: "power2.in"}, 3.9);
     window.__timelines["b-intro"] = tl;
   </script>
 </template>

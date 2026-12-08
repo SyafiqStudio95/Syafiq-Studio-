@@ -534,9 +534,67 @@ def outro_scene(cid, c):
     scenes[cid] = (a, d, scene(cid, css, body, "\n".join(js), d))
 
 
+
+def fire_scene(cid, c):
+    """Seek-safe canvas fire that follows a tracked point (the palm): every particle is a pure
+    function of time, drawn on each timeline update. c["track"] = [[src_t, x, y], ...] in the clip's source time."""
+    a, b = T(c["in"]), T(c["out"])
+    d = fr(b - a)
+    src = c["in"][0]
+    trk = [[fr(T([src, k[0]]) - a), k[1], k[2]] for k in c["track"]]
+    css = """
+    #fc { position: absolute; inset: 0; width: 1080px; height: 1920px; }
+"""
+    body = '    <canvas id="fc" width="1080" height="1920"></canvas>'
+    js = f"""    const TR = {json.dumps(trk)};
+    const D = {d}, N = 220, LIFE = 0.55;
+    const cv = document.getElementById("fc"), cx = cv.getContext("2d");
+    const at = (t) => {{ if (t <= TR[0][0]) return [TR[0][1], TR[0][2]]; for (let i = 1; i < TR.length; i++) if (t <= TR[i][0]) {{
+        const p = TR[i - 1], q = TR[i], u = (t - p[0]) / (q[0] - p[0]); return [p[1] + (q[1] - p[1]) * u, p[2] + (q[2] - p[2]) * u]; }}
+      const l = TR[TR.length - 1]; return [l[1], l[2]]; }};
+    const h = (i, k) => {{ const s = Math.sin(i * 127.1 + k * 311.7) * 43758.5453; return s - Math.floor(s); }};
+    const env = (t) => Math.min(1, t / 0.18) * Math.min(1, (D - t) / 0.3);
+    const st = {{ t: 0 }};
+    function draw() {{
+      const t = st.t; cx.clearRect(0, 0, 1080, 1920);
+      const e = Math.max(0, env(t)); if (e <= 0) return;
+      cx.globalCompositeOperation = "lighter";
+      const [hx, hy] = at(t);
+      const g = cx.createRadialGradient(hx, hy - 60, 0, hx, hy - 60, 320);
+      g.addColorStop(0, `rgba(255,170,60,${{0.55 * e}})`); g.addColorStop(1, "rgba(255,80,0,0)");
+      cx.fillStyle = g; cx.fillRect(hx - 340, hy - 400, 680, 680);
+      for (let i = 0; i < N; i++) {{
+        const ph = h(i, 1), age = ((t / LIFE + ph) % 1);
+        const born = t - age * LIFE; if (born < -0.05) continue;
+        const [bx, by] = at(Math.max(0, born));
+        const sp = 0.6 + h(i, 2) * 0.8, sw = (h(i, 3) - 0.5) * 2;
+        const x = bx + sw * 70 * (1 - age * 0.6) + Math.sin((t + ph) * 11 + i) * 18 * age;
+        const y = by - 40 - age * 520 * sp;
+        const r = (1 - age) * (38 + h(i, 4) * 46) + 6;
+        const hot = 1 - age;
+        const col = hot > 0.7 ? [255, 240, 190] : hot > 0.4 ? [255, 170, 50] : [230, 70, 20];
+        const al = Math.min(1, hot * 1.6) * 0.42 * e;
+        const gr = cx.createRadialGradient(x, y, 0, x, y, r);
+        gr.addColorStop(0, `rgba(${{col[0]}},${{col[1]}},${{col[2]}},${{al}})`);
+        gr.addColorStop(1, `rgba(${{col[0]}},${{Math.max(0, col[1] - 60)}},0,0)`);
+        cx.fillStyle = gr; cx.beginPath(); cx.arc(x, y, r, 0, 6.2832); cx.fill();
+      }}
+      for (let i = 0; i < 40; i++) {{ // embers
+        const age = ((t / 0.9 + h(i, 7)) % 1), born = t - age * 0.9; if (born < 0) continue;
+        const [bx, by] = at(born);
+        const x = bx + (h(i, 8) - 0.5) * 220 * age + Math.sin(t * 6 + i) * 10, y = by - 60 - age * 700 * (0.5 + h(i, 9));
+        cx.fillStyle = `rgba(255,${{150 + 80 * h(i, 5)}},60,${{(1 - age) * 0.9 * e}})`;
+        cx.beginPath(); cx.arc(x, y, 2.5 + 3 * (1 - age), 0, 6.2832); cx.fill();
+      }}
+      cx.globalCompositeOperation = "source-over";
+    }}
+    tl.to(st, {{ t: D, duration: D, ease: "none", onUpdate: draw }}, 0);"""
+    scenes[cid] = (a, d, scene(cid, css, body, js, d))
+
+
 for c in E["cards"]:
     {"title": title_scene, "chapter": chapter_scene, "trilogy": trilogy_scene, "cta": cta_scene,
-     "feature": feature_scene, "photo": photo_scene, "board": board_scene, "step": step_scene, "outro": outro_scene}[c["kind"]](c["id"], c)
+     "feature": feature_scene, "photo": photo_scene, "board": board_scene, "step": step_scene, "outro": outro_scene, "fire": fire_scene}[c["kind"]](c["id"], c)
 
 # ---------------------------------------------------------------- captions
 cap_start = hook_dur
@@ -784,6 +842,16 @@ for i, o in enumerate(OV):
         wraps_js.append(f'    tl.fromTo("#{wid}", {{opacity: 0, scale: 0.6, rotation: {-6 if side == "left" else 6}, y: 40}}, {{opacity: 1, scale: 1, rotation: {-2 if side == "left" else 2}, y: 0, duration: 0.5, ease: "back.out(1.6)"}}, {st});')
         wraps_js.append(f'    tl.to("#{wid}", {{opacity: 0, scale: 0.85, duration: 0.22, ease: "power2.in"}}, {fr(st + d - 0.22)});')
 
+# background swap: a still backdrop under a cut-out of the speaker (assets/fx/*.webm with alpha)
+for i, bs in enumerate(E.get("bgswap", [])):
+    st = fr(T(bs["in"])); d = fr(bs["dur"])
+    vids.append(f'      <div id="bgs{i}" class="bgswap clip" data-start="{st}" data-duration="{d}" data-track-index="1">'
+                f'<img id="bgsi{i}" src="{bs["image"]}" alt=""></div>')
+    vids.append(f'      <div id="bgc{i}" class="cam bgcut"><video id="bgcv{i}" class="clip" src="{bs["video"]}" data-start="{st}" data-duration="{d}" '
+                f'data-media-start="0" data-track-index="1" muted playsinline></video></div>')
+    wraps_js.append(f'    tl.fromTo("#bgs{i}", {{clipPath: "circle(0% at {bs.get("ox", 30)}% {bs.get("oy", 30)}%)"}}, {{clipPath: "circle(150% at {bs.get("ox", 30)}% {bs.get("oy", 30)}%)", duration: 0.45, ease: "power3.inOut"}}, {st});')
+    wraps_js.append(f'    tl.fromTo("#bgsi{i}", {{scale: 1.15}}, {{scale: 1.0, duration: {d}, ease: "power1.out"}}, {st});')
+
 cam("tailcam", "tail", "assets/video/tail.mp4", TAIL["start"], TAIL["dur"], 0, "muted", TAIL["src"], TAIL.get("z", 1.0))
 wraps_js.append(f'    tl.fromTo("#tailcam", {{scale: 1.1}}, {{scale: 1.0, duration: {TAIL["dur"]}, ease: "power2.out", immediateRender: false}}, {TAIL["start"]});')
 
@@ -832,6 +900,10 @@ index = f"""<!doctype html>
                  box-shadow: 0 12px 28px rgba(0,0,0,.35); }}
       .hookcam {{ z-index: 4; }}
       .tailcam {{ z-index: 3; }}
+      .bgswap {{ position: absolute; inset: 0; z-index: 5; overflow: hidden; }}
+      .bgswap img {{ width: 100%; height: 100%; object-fit: cover; display: block; transform-origin: 70% 30%; }}
+      .bgcut {{ z-index: 6; }}
+      #fx-fire {{ z-index: 7; }}
       .ovfull {{ z-index: 2; }}
       .pip {{ position: absolute; top: 300px; width: 330px; z-index: 5; transform-origin: 50% 0%; }}
       .pipFrame {{ position: relative; width: 330px; height: 587px; border-radius: 28px; overflow: hidden;

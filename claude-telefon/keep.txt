@@ -3,7 +3,7 @@
 c1 13.92 14.38   | Edit
 c1 14.60 17.72 . | pakai *Claude*|tapi guna *telefon* sahaja|sebab saya tak ada *laptop*.
 c1 0.00 3.76 .   | Kalau anda perasan,|sekarang dah ramai orang|share pasal *Claude*.
-c1 4.06 8.44 .   | Tapi semua bagi tutorial|keluar *API* lah,|tukar *background* lah.
+c1 4.06 8.44 .   | Tapi semua bagi tutorial|keluar *api* lah,|tukar *background* lah.
 c1 8.76 12.48 .  | Tapi mereka tak ajar pun|cara nak *edit* pakai Claude.|Jadi hari ni *saya* nak ajar.
 c1 18.20 20.46 . | Jadi *save* video ni.|Tonton sampai *habis*.
 # --- step 1: apps + Claude Pro

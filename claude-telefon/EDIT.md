@@ -7,7 +7,7 @@ Film length: 326.83s (111 cuts)
 | 0 | 0.00 | 0.60 | c1 | 13.87 | 14.46 | Edit |
 | 1 | 0.60 | 3.33 | c1 | 14.55 | 17.88 | pakai Claude tapi guna telefon sahaja sebab saya tak ada laptop. |
 | 2 | 3.93 | 3.93 | c1 | 0.00 | 3.92 | Kalau anda perasan, sekarang dah ramai orang share pasal Claude. |
-| 3 | 7.87 | 4.60 | c1 | 4.01 | 8.60 | Tapi semua bagi tutorial keluar API lah, tukar background lah. |
+| 3 | 7.87 | 4.60 | c1 | 4.01 | 8.60 | Tapi semua bagi tutorial keluar api lah, tukar background lah. |
 | 4 | 12.47 | 3.93 | c1 | 8.71 | 12.64 | Tapi mereka tak ajar pun cara nak edit pakai Claude. Jadi hari ni saya nak ajar. |
 | 5 | 16.40 | 2.50 | c1 | 18.15 | 20.62 | Jadi save video ni. Tonton sampai habis. |
 | 6 | 18.90 | 7.67 | c2 | 0.00 | 7.66 | Pertama sekali, anda kena download dua aplikasi ni. Pertama Claude, dan satu lagi GitHub. |

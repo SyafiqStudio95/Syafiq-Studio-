@@ -176,9 +176,9 @@
    "out": 8.6,
    "a": 4.06,
    "b": 8.44,
-   "z": 1.14,
-   "note": "Tapi semua bagi tutorial keluar API lah, tukar background lah.",
-   "cap": "Tapi semua bagi tutorial|keluar *API* lah,|tukar *background* lah."
+   "z": 1.0,
+   "note": "Tapi semua bagi tutorial keluar api lah, tukar background lah.",
+   "cap": "Tapi semua bagi tutorial|keluar *api* lah,|tukar *background* lah."
   },
   {
    "src": "c1",
@@ -1257,7 +1257,7 @@
    "id": "b-intro",
    "in": [
     "c1",
-    8.76
+    8.37
    ],
    "out": [
     "c1",
@@ -1273,6 +1273,110 @@
       11.0
      ]
     }
+   ]
+  },
+  {
+   "id": "fx-fire",
+   "kind": "fire",
+   "in": [
+    "c1",
+    5.35
+   ],
+   "out": [
+    "c1",
+    6.95
+   ],
+   "track": [
+    [
+     5.3,
+     240,
+     1300
+    ],
+    [
+     5.4,
+     260,
+     1290
+    ],
+    [
+     5.5,
+     260,
+     1290
+    ],
+    [
+     5.6,
+     240,
+     1320
+    ],
+    [
+     5.7,
+     170,
+     1200
+    ],
+    [
+     5.8,
+     150,
+     960
+    ],
+    [
+     5.9,
+     180,
+     720
+    ],
+    [
+     6.0,
+     215,
+     440
+    ],
+    [
+     6.1,
+     200,
+     410
+    ],
+    [
+     6.2,
+     180,
+     410
+    ],
+    [
+     6.3,
+     235,
+     410
+    ],
+    [
+     6.4,
+     220,
+     410
+    ],
+    [
+     6.5,
+     215,
+     410
+    ],
+    [
+     6.6,
+     200,
+     450
+    ],
+    [
+     6.7,
+     180,
+     490
+    ],
+    [
+     6.8,
+     150,
+     570
+    ],
+    [
+     6.9,
+     140,
+     650
+    ],
+    [
+     7.0,
+     140,
+     700
+    ]
    ]
   },
   {
@@ -2108,6 +2212,49 @@
    ],
    "dur": 1.8,
    "vol": 0.14
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    5.35
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.3,
+   "tag": "fx"
+  },
+  {
+   "file": "impact-bass-2.mp3",
+   "at": [
+    "c1",
+    5.9
+   ],
+   "lead": 0.04,
+   "dur": 2.0,
+   "vol": 0.25,
+   "tag": "fx"
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    6.9
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.3,
+   "tag": "fx"
+  },
+  {
+   "file": "sparkle.mp3",
+   "at": [
+    "c1",
+    7.0
+   ],
+   "dur": 1.8,
+   "vol": 0.2,
+   "tag": "fx"
   }
  ],
  "tail": {
@@ -2126,5 +2273,18 @@
    "c7",
    2.7
   ]
- }
+ },
+ "bgswap": [
+  {
+   "in": [
+    "c1",
+    6.9
+   ],
+   "dur": 1.7,
+   "image": "assets/images/space-earth.jpg",
+   "video": "assets/fx/cutout.webm",
+   "ox": 20,
+   "oy": 25
+  }
+ ]
 }
