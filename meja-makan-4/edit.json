@@ -451,24 +451,23 @@
  ],
  "cards": [
   {
-   "id": "t-lasak",
-   "kind": "title",
+   "id": "p-lasak",
+   "kind": "photo",
    "in": [
     "v1",
-    3.0
+    2.95
    ],
    "out": [
     "v1",
-    5.0
+    5.05
    ],
-   "kicker": "Meja makan pun kena",
-   "title": "Lasak!",
-   "sub": "sebulan di rumah",
-   "y": 330
+   "image": "assets/images/p-main.jpg",
+   "pos": "50% 50%",
+   "tag": "Meja pun kena lasak!"
   },
   {
-   "id": "t-pagi",
-   "kind": "title",
+   "id": "p-makan",
+   "kind": "photo",
    "in": [
     "v1",
     5.45
@@ -477,26 +476,39 @@
     "v1",
     8.5
    ],
-   "kicker": "Pagi · Tengah hari",
-   "title": "Sarapan & Makan",
-   "sub": "semua kat meja makan",
-   "y": 330
+   "image": "assets/images/p-makan.jpg",
+   "pos": "50% 50%",
+   "tag": "Sarapan & makan tengah hari"
   },
   {
-   "id": "t-petang",
-   "kind": "title",
+   "id": "p-aktiviti",
+   "kind": "photo",
    "in": [
     "v1",
     9.9
    ],
    "out": [
     "v1",
+    12.25
+   ],
+   "image": "assets/images/p-aktiviti.jpg",
+   "pos": "50% 50%",
+   "tag": "Petang: aktiviti anak"
+  },
+  {
+   "id": "p-lukis",
+   "kind": "photo",
+   "in": [
+    "v1",
+    12.3
+   ],
+   "out": [
+    "v1",
     13.5
    ],
-   "kicker": "Petang",
-   "title": "Aktiviti",
-   "sub": "& kerja sekolah",
-   "y": 330
+   "image": "assets/images/p-lukis.jpg",
+   "pos": "50% 45%",
+   "tag": "& kerja sekolah"
   },
   {
    "id": "t-goyang",
@@ -746,6 +758,16 @@
    "vol": 0.25
   },
   {
+   "file": "pop.mp3",
+   "at": [
+    "v1",
+    5.6
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
    "file": "whoosh.mp3",
    "at": [
     "v1",
@@ -754,6 +776,26 @@
    "lead": 0.13,
    "dur": 0.57,
    "vol": 0.25
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "v1",
+    10.0
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "v1",
+    12.4
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
   },
   {
    "file": "impact-bass-1.mp3",
