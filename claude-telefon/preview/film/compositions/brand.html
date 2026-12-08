@@ -1,0 +1,43 @@
+<template>
+  <style>
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-600.woff2") format("woff2"); font-weight: 600; }
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-800.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-400.woff2") format("woff2"); font-weight: 400; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-700.woff2") format("woff2"); font-weight: 700; }
+      :root {
+        --ink: #0b0b0d;
+        --paper: #f6efe0;
+        --gold: #e2bf5a;
+        --gold-deep: #a8842c;
+        --gold-hi: #f3d98b;
+        --btn-ink: #141108;
+        --ember: #c8283a;
+        --serif: "Poppins", Arial, sans-serif;
+        --sans: "Inter", Arial, sans-serif;
+        --em-style: normal;
+        --cap-right: 210px;
+        --title-size: 104px;
+        --cta-size: 104px;
+        --slam-size: 150px;
+        --hook-scrim: .5;
+      }
+    #root { position: absolute; inset: 0; overflow: visible; pointer-events: none; }
+
+    .brand { position: absolute; display: inline-flex; align-items: center; gap: 12px; padding: 8px 20px 8px 8px; border-radius: 999px;
+             background: rgba(8,8,10,.62); border: 1.5px solid rgba(212,175,55,.45); }
+    .bm { width: 46px; height: 46px; overflow: hidden; display: flex; align-items: center; justify-content: center; }
+    .bm img { width: 40px; height: auto; display: block; }
+    .bt2 { font: 700 28px/1 "Poppins", Arial, sans-serif; color: #f3ead7; letter-spacing: .16em; white-space: nowrap; }
+    #wm { left: 50%; top: 1372px; transform: translateX(-50%); opacity: 0; }
+
+  </style>
+  <div id="root" data-composition-id="brand" data-start="0" data-duration="324.7333" data-width="1080" data-height="1920">
+    <div id="wm" class="brand"><span class="bm"><img src="assets/images/logo-cam.png" alt=""></span><span class="bt2">SYAFIQ STUDIO</span></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#wm", {opacity: 0, y: 12}, {opacity: 0.92, y: 0, duration: 0.5, ease: "power2.out"}, 0.3);
+    tl.to("#wm", {opacity: 0, duration: 0.3}, 305.8667);
+    window.__timelines["brand"] = tl;
+  </script>
+</template>

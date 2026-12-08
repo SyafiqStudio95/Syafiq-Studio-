@@ -28,9 +28,9 @@ for i, (s, a, b, end, cap) in enumerate(K):
     nxt = K[i + 1] if i + 1 < len(K) else None
     if not prev or prev[0] != s: zi = 0
     ia = max(0.0, a - 0.05)
-    if prev and prev[0] == s: ia = max(ia, edl[-1]["out"])
+    if prev and prev[0] == s and prev[2] <= a: ia = max(ia, edl[-1]["out"])  # only when in source order
     ob = b + (0.16 if end else 0.08)
-    if nxt and nxt[0] == s and nxt[1] - 0.05 < ob: ob = max(b, nxt[1] - 0.05)
+    if nxt and nxt[0] == s and nxt[1] >= b and nxt[1] - 0.05 < ob: ob = max(b, nxt[1] - 0.05)
     seg = {"src": s, "in": round(ia, 2), "out": round(ob, 2), "a": a, "b": b, "z": zs[zi % 4], "note": cap.replace("|", " ").replace("*", ""), "cap": cap}
     if (s, a) in old:
         for k in ("punch", "z"):

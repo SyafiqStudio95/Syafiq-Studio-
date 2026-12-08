@@ -66,3 +66,7 @@ for name, src, a, b in broll:
                     "-g", "15", "-pix_fmt", "yuv420p", "-color_primaries", "bt709", "-color_trc", "bt709",
                     "-colorspace", "bt709", "-movflags", "+faststart", out], check=True)
     print(f"broll {name}: {src} {a}-{b} -> {os.path.relpath(out, ROOT)}")
+
+# privacy: blur the e-mail address seen on screen (hits from tools/find_email.py, git-ignored)
+if os.path.exists(os.path.join(ROOT, "transcript", "email_hits.json")) and not (only and not any(x.isdigit() for x in only)):
+    subprocess.run([sys.executable, os.path.join(ROOT, "tools", "blur_email.py")], check=True)

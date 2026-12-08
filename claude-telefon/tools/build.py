@@ -397,7 +397,7 @@ BOARD_CSS = """
     .chip.bad { background: #8e1f2a; border-color: #d04a57; color: #fff; }
     .chip svg { width: 38px; height: 38px; flex: none; }
     .chip .n { display: inline-flex; width: 48px; height: 48px; border-radius: 14px; align-items: center; justify-content: center;
-               background: #141108; color: #f3d98b; font: 800 30px/1 "Poppins", Arial, sans-serif; flex: none; }
+               background: #141108; color: #f3d98b; font: 800 34px/1 "Poppins", Arial, sans-serif; flex: none; }
     .num { display: inline-flex; align-items: center; justify-content: center; width: 120px; height: 120px; border-radius: 30px; flex: none;
            background: linear-gradient(135deg, #f3d98b 0%, #d4af37 45%, #a8842c 100%); color: #141108; font: 800 84px/1 "Poppins", Arial, sans-serif; box-shadow: 0 20px 50px rgba(0,0,0,.35); }
     .stat { font: 800 104px/1 "Poppins", Arial, sans-serif; color: #f3d98b; letter-spacing: -.02em; text-align: center; text-shadow: 0 10px 40px rgba(0,0,0,.45); }
@@ -446,11 +446,11 @@ def board_scene(cid, c):
     for k, it in enumerate(c.get("items", [])):
         ic = it.get("icon", "ok")
         lead = f'<span class="n">{esc(ic[1:])}</span>' if ic.startswith("#") else ICON.get(ic, "")
-        chips.append(f'<div id="{cid}-i{k}" class="chip {it.get("style", "on")} a">{lead}{esc(it["text"])}</div>')
+        chips.append(f'<div id="{cid}-i{k}" class="chip {it.get("style", "on")} a" style="font-size:{c.get("chipSize", 36)}px">{lead}{esc(it["text"])}</div>')
         t = fr(T(it["at"]) - a) if it.get("at") is not None else fr(0.9 + 0.7 * k)
         pop(f"{cid}-i{k}", min(t, d - 0.6))
     if chips:
-        inner.append(f'<div class="col" style="gap:20px; align-items:{c.get("align", "center")}">{"".join(chips)}</div>')
+        inner.append(f'<div class="col" style="gap:{c.get("chipGap", 20)}px; align-items:{c.get("align", "center")}">{"".join(chips)}</div>')
     body = f"""    <div id="{cid}-bg">
       <div class="vbg"></div><div class="lines"></div>
       <div id="{cid}-b1" class="blob" style="left:-320px; top:-260px; width:1000px; height:1000px"></div>
@@ -458,7 +458,7 @@ def board_scene(cid, c):
       {dust}
       <div class="vig"></div>
     </div>
-    <div id="{cid}-st" class="st"><div class="col" style="gap:30px">{"".join(inner)}</div></div>"""
+    <div id="{cid}-st" class="st" style="top:{c.get("top", 300)}px; height:{c.get("height", 760)}px"><div class="col" style="gap:{c.get("gap", 30)}px">{"".join(inner)}</div></div>"""
     js.append(f'    tl.to("#{cid}-st", {{opacity: 0, y: -24, filter: "blur(8px)", duration: 0.22, ease: "power2.in"}}, {fr(d - 0.23)});')
     scenes[cid] = (a, d, scene(cid, BOARD_CSS, body, "\n".join(js), d))
 
@@ -472,7 +472,7 @@ def step_scene(cid, c):
            border-radius: 28px; background: rgba(10,10,12,.86); border: 2px solid rgba(212,175,55,.6); box-shadow: 0 20px 50px rgba(0,0,0,.5); }
     .stp .n { display: inline-flex; width: 92px; height: 92px; border-radius: 22px; align-items: center; justify-content: center;
               background: linear-gradient(135deg, #f3d98b 0%, #d4af37 45%, #a8842c 100%); color: #141108; font: 800 60px/1 "Poppins", Arial, sans-serif; }
-    .stp .k { font: 800 24px/1 "Poppins", Arial, sans-serif; letter-spacing: .2em; color: #e2bf5a; text-transform: uppercase; }
+    .stp .k { font: 800 30px/1 "Poppins", Arial, sans-serif; letter-spacing: .2em; color: #e2bf5a; text-transform: uppercase; }
     .stp .t { font: 800 44px/1.05 "Poppins", Arial, sans-serif; color: #fff; margin-top: 8px; white-space: nowrap; }
 """
     body = f'    <div id="{cid}-b" class="stp"><div class="n">{esc(c["num"])}</div><div><div class="k">{esc(c.get("kicker", "Langkah " + str(c["num"])))}</div><div class="t">{esc(c["title"])}</div></div></div>'
@@ -481,9 +481,62 @@ def step_scene(cid, c):
     scenes[cid] = (a, d, scene(cid, css, body, js, d))
 
 
+
+def outro_scene(cid, c):
+    """Closing card (Edit Guna Claude style): 'Jangan lupa!', five gold social icons on their words, tag line, then the full logo with a shine."""
+    a = T(c["in"]); d = fr(TOTAL - a)
+    rel = lambda x: fr(T(x) - a)
+    soc = open(os.path.join(ROOT, "tools", "parts", "social-icons.html"), encoding="utf8").read()
+    dust = "".join(f'<div class="dust" style="left:{(113 + k * 397) % 1080}px; top:{(41 + k * 733) % 1900}px; width:{3 + k % 6}px; height:{3 + k % 6}px; opacity:{0.25 + (k * 0.13) % 0.5:.2f}"></div>' for k in range(26))
+    css = BOARD_CSS + """
+    .st2 { position: absolute; left: 120px; width: 840px; top: 470px; height: 900px; }
+    .soc { position: absolute; left: -40px; right: -40px; top: 210px; display: flex; justify-content: center; gap: 16px; }
+    .sc { display: flex; flex-direction: column; align-items: center; gap: 14px; opacity: 0; }
+    .si { width: 132px; height: 132px; border-radius: 36px; padding: 32px; color: #141108;
+          background: linear-gradient(135deg, #f3d98b 0%, #d4af37 45%, #a8842c 100%); box-shadow: 0 20px 50px rgba(0,0,0,.5); }
+    .si svg { width: 100%; height: 100%; }
+    .sl { font: 800 32px/1 "Poppins", Arial, sans-serif; color: #f3ead7; letter-spacing: .04em; }
+    .tag2 { position: absolute; left: 0; right: 0; top: 470px; text-align: center; font: 700 46px/1.25 "Poppins", Arial, sans-serif; color: #f3ead7; }
+    .tag2 b { color: #e2bf5a; }
+    .endb { position: absolute; left: 120px; width: 600px; top: -170px; height: 668px; overflow: hidden; }
+    .endb img { width: 600px; display: block; }
+    .shine { position: absolute; top: -100px; left: 150px; width: 160px; height: 900px; transform: rotate(18deg);
+             background: linear-gradient(90deg, rgba(255,240,200,0), rgba(255,240,200,.22), rgba(255,240,200,0)); mix-blend-mode: screen; }
+"""
+    body = f"""    <div id="{cid}-bg">
+      <div class="vbg"></div><div class="lines"></div>
+      <div id="{cid}-b1" class="blob" style="left:-320px; top:-260px; width:1000px; height:1000px"></div>
+      <div id="{cid}-b2" class="blob" style="left:480px; top:1000px; width:900px; height:900px; opacity:.6"></div>
+      {dust}
+      <div class="vig"></div>
+    </div>
+    <div id="{cid}-st" class="st2">
+      <div id="ct-jl" class="big a" style="position:absolute; left:0; right:0; top:20px; font-size:88px">Jangan <span class="bx">lupa!</span></div>
+      {soc}
+      <div id="ct-tag" class="tag2 a">{c.get("tag", "Semoga <b>bermanfaat</b>")}</div>
+      <div id="ct-brand" class="endb a"><img src="assets/images/logo-full.png" alt="Syafiq Studio"><div id="ct-shine" class="shine"></div></div>
+    </div>"""
+    js = [f'    tl.fromTo("#{cid}-bg", {{opacity: 0}}, {{opacity: 1, duration: 0.3, ease: "power2.out"}}, 0);',
+          f'    tl.fromTo("#{cid}-b1", {{x: 0, y: 0}}, {{x: 120, y: 90, duration: {d}, ease: "sine.inOut"}}, 0);',
+          f'    tl.fromTo("#{cid}-b2", {{x: 0, y: 0}}, {{x: -140, y: -100, duration: {d}, ease: "sine.inOut"}}, 0);',
+          f'    tl.fromTo("#{cid}-bg .dust", {{y: 0}}, {{y: -160, duration: {d}, ease: "none"}}, 0);',
+          f'    tl.fromTo("#ct-jl", {{opacity: 0, scale: 1.3, y: 30}}, {{opacity: 1, scale: 1, y: 0, duration: 0.5, ease: "back.out(1.7)"}}, 0.05);']
+    for k, t in enumerate(c["icons"]):
+        tt = rel(t)
+        js.append(f'    tl.fromTo("#ct-s{k}", {{opacity: 0, scale: 0.4, y: 30}}, {{opacity: 1, scale: 1, y: 0, duration: 0.45, ease: "back.out(1.7)"}}, {tt});')
+        js.append(f'    tl.to("#ct-s{k} .si", {{boxShadow: "0 0 0 6px rgba(212,175,55,.35), 0 20px 50px rgba(0,0,0,.5)", duration: 0.3, ease: "power2.out"}}, {fr(tt + 0.45)});')
+    js.append(f'    tl.fromTo("#ct-tag", {{opacity: 0, y: 30, filter: "blur(8px)"}}, {{opacity: 1, y: 0, filter: "blur(0px)", duration: 0.5, ease: "expo.out"}}, {rel(c["tagAt"])});')
+    lo = rel(c["logoAt"])
+    js.append(f'    tl.to("#ct-jl, #ct-soc, #ct-tag", {{y: -80, opacity: 0, duration: 0.35, ease: "power2.in"}}, {fr(lo - 0.3)});')
+    js.append(f'    tl.fromTo("#ct-brand", {{opacity: 0, scale: 0.4, y: 30}}, {{opacity: 1, scale: 1, y: 0, duration: 0.7, ease: "back.out(1.7)"}}, {lo});')
+    js.append(f'    tl.fromTo("#ct-shine", {{x: -700}}, {{x: 700, duration: 1.1, ease: "power2.inOut"}}, {fr(lo + 0.4)});')
+    js.append(f'    tl.fromTo("#ct-shine", {{x: -700}}, {{x: 700, duration: 1.1, ease: "power2.inOut", immediateRender: false}}, {fr(lo + 2.4)});')
+    scenes[cid] = (a, d, scene(cid, css, body, "\n".join(js), d))
+
+
 for c in E["cards"]:
     {"title": title_scene, "chapter": chapter_scene, "trilogy": trilogy_scene, "cta": cta_scene,
-     "feature": feature_scene, "photo": photo_scene, "board": board_scene, "step": step_scene}[c["kind"]](c["id"], c)
+     "feature": feature_scene, "photo": photo_scene, "board": board_scene, "step": step_scene, "outro": outro_scene}[c["kind"]](c["id"], c)
 
 # ---------------------------------------------------------------- captions
 cap_start = hook_dur
@@ -612,7 +665,7 @@ if X.get("hookFlash") is not None:
 if X.get("lower3"):
     la = T(X["lower3"]); ld = 2.7
     css = """
-    .l3 { position: absolute; left: 120px; top: 985px; display: flex; align-items: center; gap: 22px; padding: 18px 34px 18px 18px;
+    .l3 { position: absolute; left: 120px; top: 360px; display: flex; align-items: center; gap: 22px; padding: 18px 34px 18px 18px;
           border-radius: 26px; background: linear-gradient(160deg, rgba(24,22,20,.92), rgba(12,12,13,.92)); border: 1.5px solid rgba(212,175,55,.55);
           box-shadow: 0 20px 60px rgba(0,0,0,.5); overflow: hidden; }
     .l3 img { width: 92px; height: auto; display: block; }
@@ -734,9 +787,12 @@ for i, o in enumerate(OV):
 cam("tailcam", "tail", "assets/video/tail.mp4", TAIL["start"], TAIL["dur"], 0, "muted", TAIL["src"], TAIL.get("z", 1.0))
 wraps_js.append(f'    tl.fromTo("#tailcam", {{scale: 1.1}}, {{scale: 1.0, duration: {TAIL["dur"]}, ease: "power2.out", immediateRender: false}}, {TAIL["start"]});')
 
-sfx, lane_end = [], []
+sfx, lane_end, seen_sfx = [], [], set()
 for k, x in enumerate(sorted(E["sfx"], key=lambda x: T(x["at"]) - x.get("lead", 0))):
     st = fr(max(0, T(x["at"]) - x.get("lead", 0)))
+    if any((x["file"], round(st * 30)) == (f, round(t * 30) + dt) for f, t in seen_sfx for dt in (-3, -2, -1, 0, 1, 2, 3)):
+        continue  # the same sound within 0.1 s (a step badge on a source change): play it once
+    seen_sfx.add((x["file"], st))
     lane = next((i for i, e in enumerate(lane_end) if e <= st), None)
     if lane is None:
         lane_end.append(0); lane = len(lane_end) - 1

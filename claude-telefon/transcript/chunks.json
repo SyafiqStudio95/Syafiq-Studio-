@@ -1,0 +1,761 @@
+{
+ "c1": [
+  {
+   "a": 0.0,
+   "b": 3.76,
+   "text": "Kalau anda perasan, sekarang dah banyak orang share berkenaan dengan Claude."
+  },
+  {
+   "a": 4.06,
+   "b": 8.44,
+   "text": "Tapi semua bagi tutorial keluar api lah, keluar tukar background lah."
+  },
+  {
+   "a": 8.76,
+   "b": 12.48,
+   "text": "Tapi mereka tak ajar pun cara nak edit pakai Claude. Jadi hari ni saya nak ajar."
+  },
+  {
+   "a": 12.9,
+   "b": 13.54,
+   "text": "Itu Zed."
+  },
+  {
+   "a": 13.92,
+   "b": 14.38,
+   "text": "Edit."
+  },
+  {
+   "a": 14.6,
+   "b": 17.72,
+   "text": "Pakai Claude tapi guna telefon sahaja sebab saya tak ada laptop."
+  },
+  {
+   "a": 18.2,
+   "b": 20.46,
+   "text": "Jadi boleh save video ni. Tonton sampai habis."
+  }
+ ],
+ "c2": [
+  {
+   "a": 0.0,
+   "b": 7.5,
+   "text": "Pertama sekali anda kena download dua aplikasi ni. Pertama Claude dan yang satu lagi GitHub."
+  },
+  {
+   "a": 8.0,
+   "b": 11.98,
+   "text": "Ok, bila anda dah download dua aplikasi ni, anda kena login lah."
+  },
+  {
+   "a": 12.26,
+   "b": 13.72,
+   "text": "Ok, kita buka dekat Claude."
+  },
+  {
+   "a": 14.12,
+   "b": 16.3,
+   "text": "Ok, bila buka dekat Claude, pertama,"
+  },
+  {
+   "a": 16.52,
+   "b": 17.96,
+   "text": "anda kena"
+  },
+  {
+   "a": 18.38,
+   "b": 19.7,
+   "text": "bayar Claude."
+  },
+  {
+   "a": 20.06,
+   "b": 20.4,
+   "text": "Pro."
+  },
+  {
+   "a": 20.94,
+   "b": 22.24,
+   "text": "Kena beli Claude Pro."
+  },
+  {
+   "a": 22.48,
+   "b": 25.66,
+   "text": "Harga dia RM99.90 sebulan."
+  },
+  {
+   "a": 25.98,
+   "b": 26.92,
+   "text": "Kenapa kena beli?"
+  },
+  {
+   "a": 27.34,
+   "b": 29.22,
+   "text": "Sebab anda nak guna bahagian"
+  },
+  {
+   "a": 29.54,
+   "b": 29.98,
+   "text": "kot ni."
+  },
+  {
+   "a": 30.36,
+   "b": 33.58,
+   "text": "Dekat bahagian kot ni. Anda perlu bayar."
+  },
+  {
+   "a": 33.84,
+   "b": 35.04,
+   "text": "Baru boleh pakai."
+  },
+  {
+   "a": 35.42,
+   "b": 35.82,
+   "text": "Okey."
+  },
+  {
+   "a": 36.16,
+   "b": 36.74,
+   "text": "Yang kedua."
+  },
+  {
+   "a": 38.22,
+   "b": 42.34,
+   "text": "Apa yang anda kena buat adalah kita kena buka dekat GitHub ni."
+  },
+  {
+   "a": 42.78,
+   "b": 44.82,
+   "text": "Kita kena add repo dulu."
+  },
+  {
+   "a": 46.14,
+   "b": 47.14,
+   "text": "Ni o reponi."
+  },
+  {
+   "a": 47.64,
+   "b": 50.0,
+   "text": "Masukkan sahaja nambah anda kat sini. Masukkan dulu."
+  },
+  {
+   "a": 50.36,
+   "b": 52.26,
+   "text": "Bila dah masukkan nambah anda."
+  },
+  {
+   "a": 52.92,
+   "b": 54.84,
+   "text": "Okey. Anda buka balik dekat."
+  },
+  {
+   "a": 55.14,
+   "b": 55.9,
+   "text": "Claude."
+  },
+  {
+   "a": 56.32,
+   "b": 56.92,
+   "text": "Tekan dekat."
+  },
+  {
+   "a": 57.36,
+   "b": 58.26,
+   "text": "Buka dekat Claude."
+  },
+  {
+   "a": 58.68,
+   "b": 60.68,
+   "text": "Buatkan code ni. Tekan new season."
+  },
+  {
+   "a": 61.14,
+   "b": 65.22,
+   "text": "Ni dah keluar nama dah. Okey. Ni macam nama saya lah. Syafiq Studio dah keluar dekat sini."
+  },
+  {
+   "a": 65.52,
+   "b": 66.36,
+   "text": "Okey."
+  },
+  {
+   "a": 66.84,
+   "b": 68.58,
+   "text": "Itu step yang kedua."
+  },
+  {
+   "a": 69.24,
+   "b": 70.94,
+   "text": "Okey. Dan step yang ketiga."
+  },
+  {
+   "a": 71.24,
+   "b": 73.6,
+   "text": "Claude ni macam mana kita nak"
+  },
+  {
+   "a": 73.82,
+   "b": 76.94,
+   "text": "upload kita punya bahan media kita."
+  },
+  {
+   "a": 77.46,
+   "b": 79.12,
+   "text": "Kita kena"
+  },
+  {
+   "a": 80.16,
+   "b": 82.04,
+   "text": "kita kena link dengan"
+  },
+  {
+   "a": 82.76,
+   "b": 83.9,
+   "text": "aa"
+  },
+  {
+   "a": 84.34,
+   "b": 86.52,
+   "text": "kita pergi kat sini kita kena link"
+  },
+  {
+   "a": 87.32,
+   "b": 88.84,
+   "text": "dengan connector"
+  },
+  {
+   "a": 89.56,
+   "b": 92.54,
+   "text": "dengan Google Drive kita kena link dengan Google Drive kita lah."
+  },
+  {
+   "a": 92.96,
+   "b": 93.36,
+   "text": "Okay."
+  },
+  {
+   "a": 93.74,
+   "b": 93.88,
+   "text": "Terima kasih."
+  }
+ ],
+ "c3": [
+  {
+   "a": 0.0,
+   "b": 4.16,
+   "text": "Ok, ni adalah step yang keempat."
+  },
+  {
+   "a": 4.42,
+   "b": 5.88,
+   "text": "Anda kena"
+  },
+  {
+   "a": 6.14,
+   "b": 7.86,
+   "text": "upload bahan media anda"
+  },
+  {
+   "a": 8.66,
+   "b": 9.36,
+   "text": "dekat"
+  },
+  {
+   "a": 9.6,
+   "b": 17.12,
+   "text": "Google Drive. Macam saya ni saya upload kat sini. Ok, tengok dekat sini bahan-bahan apa yang ada dalam ni kita download kita punya."
+  },
+  {
+   "a": 17.4,
+   "b": 21.64,
+   "text": "Raw video, lepas tu kita punya contoh lagi."
+  },
+  {
+   "a": 21.88,
+   "b": 23.06,
+   "text": "Contoh-contoh."
+  },
+  {
+   "a": 23.44,
+   "b": 24.1,
+   "text": "Maklumat."
+  },
+  {
+   "a": 24.72,
+   "b": 29.1,
+   "text": "Kita nak upload berkenaan dengan skrip ke? Boleh. Semua boleh kat sini."
+  },
+  {
+   "a": 29.48,
+   "b": 29.64,
+   "text": "Terima kasih."
+  },
+  {
+   "a": 30.2,
+   "b": 33.5,
+   "text": "Seterusnya, bila anda dah upload dekat sini, apa yang anda kena buat?"
+  },
+  {
+   "a": 33.74,
+   "b": 37.8,
+   "text": "Saya ambil contoh dekat sini. Kita ambil dekat set kecil dalam kelas ni."
+  },
+  {
+   "a": 38.52,
+   "b": 40.1,
+   "text": "Pergi dekat butang 3 ke atas."
+  },
+  {
+   "a": 40.36,
+   "b": 41.96,
+   "text": "Tekan, pilih."
+  },
+  {
+   "a": 42.24,
+   "b": 43.5,
+   "text": "Manage access."
+  },
+  {
+   "a": 44.0,
+   "b": 44.14,
+   "text": "Terima kasih kerana menonton!"
+  },
+  {
+   "a": 44.36,
+   "b": 46.44,
+   "text": "Kemudian, anda kena pilih dekat ni."
+  },
+  {
+   "a": 46.96,
+   "b": 48.86,
+   "text": "Generate access ni, anda kena..."
+  },
+  {
+   "a": 49.4,
+   "b": 54.38,
+   "text": "pilih everyone with the link. Ok, anda kena bagi link ni untuk..."
+  },
+  {
+   "a": 54.62,
+   "b": 57.42,
+   "text": "Jangan restrict, ambil dekat everyone."
+  },
+  {
+   "a": 57.74,
+   "b": 60.14,
+   "text": "With the link. Untuk anda letak dalam."
+  },
+  {
+   "a": 60.38,
+   "b": 60.54,
+   "text": "Terima kasih kerana menonton!"
+  },
+  {
+   "a": 60.76,
+   "b": 61.72,
+   "text": "Err..."
+  },
+  {
+   "a": 62.06,
+   "b": 62.26,
+   "text": "Claude."
+  },
+  {
+   "a": 62.86,
+   "b": 63.22,
+   "text": "Okey."
+  },
+  {
+   "a": 63.48,
+   "b": 66.8,
+   "text": "Kita pergi pada step yang kelima pula. Macam mana nak edit dekat Claude."
+  },
+  {
+   "a": 67.7,
+   "b": 69.3,
+   "text": "Copy dulu link dekat sini. Copy."
+  },
+  {
+   "a": 70.64,
+   "b": 71.78,
+   "text": "Kemudian kita buka dekat Claude."
+  }
+ ],
+ "c4": [
+  {
+   "a": 0.0,
+   "b": 6.76,
+   "text": "Ok, buka step yang ke-6, kita dah nak edit dah, buka dekat Claude."
+  },
+  {
+   "a": 7.6,
+   "b": 8.72,
+   "text": "Kita pergi dekat"
+  },
+  {
+   "a": 9.04,
+   "b": 10.18,
+   "text": "bahagian code."
+  },
+  {
+   "a": 10.5,
+   "b": 11.78,
+   "text": "Tekan new season."
+  },
+  {
+   "a": 12.8,
+   "b": 13.16,
+   "text": "Ok."
+  },
+  {
+   "a": 13.52,
+   "b": 14.54,
+   "text": "Masukkan."
+  },
+  {
+   "a": 14.88,
+   "b": 16.96,
+   "text": "Kita punya Google Drive tadi."
+  },
+  {
+   "a": 17.68,
+   "b": 19.6,
+   "text": "Kemudian, masukkan."
+  },
+  {
+   "a": 19.96,
+   "b": 20.94,
+   "text": "Prompt yang macam ni."
+  },
+  {
+   "a": 21.4,
+   "b": 24.24,
+   "text": "Tengok prompt saya ni. Nanti saya akan paste dekat komen lah."
+  },
+  {
+   "a": 24.74,
+   "b": 27.44,
+   "text": "Prompt dia apa? Install HyperFrames dahulu."
+  },
+  {
+   "a": 27.66,
+   "b": 29.22,
+   "text": "Kemudian edit video ini."
+  },
+  {
+   "a": 29.62,
+   "b": 30.34,
+   "text": "Mula-mula."
+  },
+  {
+   "a": 30.74,
+   "b": 36.28,
+   "text": "Transcribe video ini supaya anda faham isinya dan tahu di mana sesuai untuk masukkan animasi."
+  },
+  {
+   "a": 36.52,
+   "b": 37.4,
+   "text": "Sun Effect."
+  },
+  {
+   "a": 38.0,
+   "b": 40.3,
+   "text": "Dan motion design. Buang semua."
+  },
+  {
+   "a": 40.76,
+   "b": 42.52,
+   "text": "Jeda janggal awkward pause."
+  },
+  {
+   "a": 43.12,
+   "b": 46.44,
+   "text": "Dan bahagian yang berulang. Letakkan hook yang paling kuat."
+  },
+  {
+   "a": 47.04,
+   "b": 57.98,
+   "text": "Dalam 3 saat pertama, tambah animasi, sound effect dan motion design di bahagian yang anda rasa sesuai. Kemudian buat color grading supaya video nampak premium dan betulkan lighting."
+  },
+  {
+   "a": 58.34,
+   "b": 63.38,
+   "text": "Jangan render dahulu, tunjukkan preview kepada saya untuk disemak sebelum render akhir."
+  },
+  {
+   "a": 63.98,
+   "b": 64.3,
+   "text": "k"
+  },
+  {
+   "a": 64.72,
+   "b": 69.16,
+   "text": "Apabila anda dah masukkan prompt macam ni, tekan je bahagian."
+  },
+  {
+   "a": 69.6,
+   "b": 71.3,
+   "text": "Butang ni untuk dia"
+  },
+  {
+   "a": 71.52,
+   "b": 74.58,
+   "text": "proses. Saya akan tunjukkan video saya yang dah saya buat."
+  }
+ ],
+ "c5": [
+  {
+   "a": 0.0,
+   "b": 8.18,
+   "text": "Ok, dia akan proses. Bila dia proses, dia akan keluar macam ni lah. Dia tengah proses ni, dia akan pilih mana-mana contoh gambar."
+  },
+  {
+   "a": 8.58,
+   "b": 10.48,
+   "text": "Mana-mana kita punya video."
+  },
+  {
+   "a": 10.98,
+   "b": 13.86,
+   "text": "Yang mana nak letak lagi sebagai A-roll, B-roll."
+  },
+  {
+   "a": 14.1,
+   "b": 17.52,
+   "text": "Dia akan cek kita punya suara macam mana."
+  },
+  {
+   "a": 18.08,
+   "b": 22.7,
+   "text": "Dia akan, lepas tu dia dah siap, dia akan jadi macam ni. Okay, dia akan bagi preview dekat kita."
+  },
+  {
+   "a": 22.98,
+   "b": 24.98,
+   "text": "Dan kita tekan sahaja preview kat sini."
+  },
+  {
+   "a": 25.52,
+   "b": 26.3,
+   "text": "Untuk kita semak."
+  },
+  {
+   "a": 26.52,
+   "b": 30.4,
+   "text": "Okay, dia akan bagi ringkasan syutingan dia, berapa kali dia potong."
+  },
+  {
+   "a": 30.94,
+   "b": 32.28,
+   "text": "Okay, kita tekan kat sini."
+  },
+  {
+   "a": 32.68,
+   "b": 37.02,
+   "text": "Kita boleh semak dekat bahagian preview. Sebab dia tak akan render ye, sebab kita nak tengok dulu."
+  },
+  {
+   "a": 37.76,
+   "b": 37.94,
+   "text": "Terima kasih."
+  },
+  {
+   "a": 38.34,
+   "b": 41.66,
+   "text": "Dan dekat sini, ringkasan suntingan ni kita boleh tengok."
+  },
+  {
+   "a": 42.18,
+   "b": 43.96,
+   "text": "Setiap beberapa saat tu, apa yang..."
+  },
+  {
+   "a": 44.4,
+   "b": 46.0,
+   "text": "Dalam tu ada apa poin-poin dia lah."
+  },
+  {
+   "a": 46.92,
+   "b": 48.74,
+   "text": "Dia sunting berapa kali."
+  },
+  {
+   "a": 49.28,
+   "b": 50.54,
+   "text": "Bunyi dia macam mana."
+  },
+  {
+   "a": 50.82,
+   "b": 51.3,
+   "text": "Okay."
+  },
+  {
+   "a": 52.1,
+   "b": 54.52,
+   "text": "Dan kita pun tekan dah play kat sini."
+  },
+  {
+   "a": 54.8,
+   "b": 57.96,
+   "text": "Play kat sini kita boleh tengok review macam ni video saya yang dah buat lah."
+  },
+  {
+   "a": 58.48,
+   "b": 58.9,
+   "text": "Anak bata."
+  },
+  {
+   "a": 59.78,
+   "b": 60.26,
+   "text": "Okay."
+  },
+  {
+   "a": 61.82,
+   "b": 63.1,
+   "text": "Dah selesai satu video."
+  }
+ ],
+ "c6": [
+  {
+   "a": 0.0,
+   "b": 9.28,
+   "text": "Bila video dah selesai, anda kena semak dulu. Tengok dekat sini dia akan bagi perincian video apa yang kita perlu sahkan. Betul tak?"
+  },
+  {
+   "a": 9.82,
+   "b": 11.74,
+   "text": "Ada beberapa poin yang kita kena tengok balik."
+  },
+  {
+   "a": 12.24,
+   "b": 15.14,
+   "text": "Apa yang kita tak puas hati kita bagitahu dia untuk dia edit."
+  },
+  {
+   "a": 15.86,
+   "b": 16.86,
+   "text": "Bila dah selesai,"
+  },
+  {
+   "a": 17.46,
+   "b": 21.86,
+   "text": "dia akan masukkan, dia akan save lah. Kita akan minta dia untuk save."
+  },
+  {
+   "a": 22.3,
+   "b": 26.22,
+   "text": "Kita punya style editing macam ni untuk kita nak gunakan datang. Next."
+  },
+  {
+   "a": 26.62,
+   "b": 29.86,
+   "text": "Kita hanya boleh paste dia. Kita punya Google Drive dan dia akan"
+  },
+  {
+   "a": 30.44,
+   "b": 32.1,
+   "text": "buat balik editing yang sama."
+  },
+  {
+   "a": 32.34,
+   "b": 33.64,
+   "text": "Macam kita buat sebelum ni."
+  },
+  {
+   "a": 34.2,
+   "b": 34.42,
+   "text": "Dan..."
+  },
+  {
+   "a": 34.68,
+   "b": 40.02,
+   "text": "Apa yang lagi menarik saya buat kat sini, saya minta dia bila dia dah siap preview, saya minta dia render. Buat thumbnail."
+  },
+  {
+   "a": 40.8,
+   "b": 43.22,
+   "text": "Dan captions untuk saya nak post dekat TikTok."
+  },
+  {
+   "a": 43.56,
+   "b": 48.34,
+   "text": "Jadi dia dah buat siap thumbnail. Saya tak puas hati thumbnail ni tak cantik. Saya minta dia tukar thumbnail yang lebih menarik."
+  },
+  {
+   "a": 48.68,
+   "b": 50.52,
+   "text": "Ni contoh thumbnail dah siap. Dia dah buat thumbnail."
+  },
+  {
+   "a": 51.28,
+   "b": 53.74,
+   "text": "Dan bila video dah siap, dia akan bagi kita ni macam ni."
+  },
+  {
+   "a": 54.22,
+   "b": 57.88,
+   "text": "Ni kita punya caption lah. Caption dan hashtag. Yang ni copy sahaja."
+  },
+  {
+   "a": 58.7,
+   "b": 63.74,
+   "text": "Kemudian bila video dah siap, macam ni. MP4 ni kita hanya tekan je, kita download kat situ."
+  },
+  {
+   "a": 64.36,
+   "b": 65.14,
+   "text": "Ok, ni video yang dah siap."
+  },
+  {
+   "a": 66.3,
+   "b": 66.46,
+   "text": "Ok."
+  },
+  {
+   "a": 66.74,
+   "b": 67.9,
+   "text": "Tekan butang naul ke atas."
+  },
+  {
+   "a": 69.04,
+   "b": 70.38,
+   "text": "Itu sahaja."
+  }
+ ],
+ "c7": [
+  {
+   "a": 0.0,
+   "b": 6.54,
+   "text": "Jadi, anda dah dapat tutorial nak edit video pakai Claude. Jangan lupa tekan butang follow, like, komen dan share."
+  },
+  {
+   "a": 6.8,
+   "b": 7.0,
+   "text": "Terima kasih kerana menonton!"
+  },
+  {
+   "a": 7.24,
+   "b": 8.34,
+   "text": "Dan save video ni."
+  },
+  {
+   "a": 8.72,
+   "b": 12.76,
+   "text": "Semoga bermanfaat untuk anda dan jangan lupalah sebar pada kawan-kawan."
+  },
+  {
+   "a": 13.0,
+   "b": 14.62,
+   "text": "Untuk belajar, saya..."
+  },
+  {
+   "a": 14.88,
+   "b": 16.88,
+   "text": "kongsikan ilmu ni secara percuma je."
+  },
+  {
+   "a": 17.64,
+   "b": 19.76,
+   "text": "Moga bermanfaat pada semua, insyaAllah."
+  }
+ ]
+}

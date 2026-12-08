@@ -1,0 +1,156 @@
+===== c1  (21.8s)
+   0.00-   3.76 | Kalau anda perasan, sekarang dah banyak orang share berkenaan dengan Claude.
+   4.06-   8.44 | Tapi semua bagi tutorial keluar api lah, keluar tukar background lah.
+   8.76-  12.48 | Tapi mereka tak ajar pun cara nak edit pakai Claude. Jadi hari ni saya nak ajar.
+  12.90-  13.54 | Itu Zed.
+  13.92-  14.38 | Edit.
+  14.60-  17.72 | Pakai Claude tapi guna telefon sahaja sebab saya tak ada laptop.
+  18.20-  20.46 | Jadi boleh save video ni. Tonton sampai habis.
+===== c2  (95.8s)
+   0.00-   7.50 | Pertama sekali anda kena download dua aplikasi ni. Pertama Claude dan yang satu lagi GitHub.
+   8.00-  11.98 | Ok, bila anda dah download dua aplikasi ni, anda kena login lah.
+  12.26-  13.72 | Ok, kita buka dekat Claude.
+  14.12-  16.30 | Ok, bila buka dekat Claude, pertama,
+  16.52-  17.96 | anda kena
+  18.38-  19.70 | bayar Claude.
+  20.06-  20.40 | Pro.
+  20.94-  22.24 | Kena beli Claude Pro.
+  22.48-  25.66 | Harga dia RM99.90 sebulan.
+  25.98-  26.92 | Kenapa kena beli?
+  27.34-  29.22 | Sebab anda nak guna bahagian
+  29.54-  29.98 | kot ni.
+  30.36-  33.58 | Dekat bahagian kot ni. Anda perlu bayar.
+  33.84-  35.04 | Baru boleh pakai.
+  35.42-  35.82 | Okey.
+  36.16-  36.74 | Yang kedua.
+  38.22-  42.34 | Apa yang anda kena buat adalah kita kena buka dekat GitHub ni.
+  42.78-  44.82 | Kita kena add repo dulu.
+  46.14-  47.14 | Ni o reponi.
+  47.64-  50.00 | Masukkan sahaja nambah anda kat sini. Masukkan dulu.
+  50.36-  52.26 | Bila dah masukkan nambah anda.
+  52.92-  54.84 | Okey. Anda buka balik dekat.
+  55.14-  55.90 | Claude.
+  56.32-  56.92 | Tekan dekat.
+  57.36-  58.26 | Buka dekat Claude.
+  58.68-  60.68 | Buatkan code ni. Tekan new season.
+  61.14-  65.22 | Ni dah keluar nama dah. Okey. Ni macam nama saya lah. Syafiq Studio dah keluar dekat sini.
+  65.52-  66.36 | Okey.
+  66.84-  68.58 | Itu step yang kedua.
+  69.24-  70.94 | Okey. Dan step yang ketiga.
+  71.24-  73.60 | Claude ni macam mana kita nak
+  73.82-  76.94 | upload kita punya bahan media kita.
+  77.46-  79.12 | Kita kena
+  80.16-  82.04 | kita kena link dengan
+  82.76-  83.90 | aa
+  84.34-  86.52 | kita pergi kat sini kita kena link
+  87.32-  88.84 | dengan connector
+  89.56-  92.54 | dengan Google Drive kita kena link dengan Google Drive kita lah.
+  92.96-  93.36 | Okay.
+  93.74-  93.88 | Terima kasih.
+===== c3  (73.0s)
+   0.00-   4.16 | Ok, ni adalah step yang keempat.
+   4.42-   5.88 | Anda kena
+   6.14-   7.86 | upload bahan media anda
+   8.66-   9.36 | dekat
+   9.60-  17.12 | Google Drive. Macam saya ni saya upload kat sini. Ok, tengok dekat sini bahan-bahan apa yang ada dalam ni kita download kita punya.
+  17.40-  21.64 | Raw video, lepas tu kita punya contoh lagi.
+  21.88-  23.06 | Contoh-contoh.
+  23.44-  24.10 | Maklumat.
+  24.72-  29.10 | Kita nak upload berkenaan dengan skrip ke? Boleh. Semua boleh kat sini.
+  29.48-  29.64 | Terima kasih.
+  30.20-  33.50 | Seterusnya, bila anda dah upload dekat sini, apa yang anda kena buat?
+  33.74-  37.80 | Saya ambil contoh dekat sini. Kita ambil dekat set kecil dalam kelas ni.
+  38.52-  40.10 | Pergi dekat butang 3 ke atas.
+  40.36-  41.96 | Tekan, pilih.
+  42.24-  43.50 | Manage access.
+  44.00-  44.14 | Terima kasih kerana menonton!
+  44.36-  46.44 | Kemudian, anda kena pilih dekat ni.
+  46.96-  48.86 | Generate access ni, anda kena...
+  49.40-  54.38 | pilih everyone with the link. Ok, anda kena bagi link ni untuk...
+  54.62-  57.42 | Jangan restrict, ambil dekat everyone.
+  57.74-  60.14 | With the link. Untuk anda letak dalam.
+  60.38-  60.54 | Terima kasih kerana menonton!
+  60.76-  61.72 | Err...
+  62.06-  62.26 | Claude.
+  62.86-  63.22 | Okey.
+  63.48-  66.80 | Kita pergi pada step yang kelima pula. Macam mana nak edit dekat Claude.
+  67.70-  69.30 | Copy dulu link dekat sini. Copy.
+  70.64-  71.78 | Kemudian kita buka dekat Claude.
+===== c4  (75.9s)
+   0.00-   6.76 | Ok, buka step yang ke-6, kita dah nak edit dah, buka dekat Claude.
+   7.60-   8.72 | Kita pergi dekat
+   9.04-  10.18 | bahagian code.
+  10.50-  11.78 | Tekan new season.
+  12.80-  13.16 | Ok.
+  13.52-  14.54 | Masukkan.
+  14.88-  16.96 | Kita punya Google Drive tadi.
+  17.68-  19.60 | Kemudian, masukkan.
+  19.96-  20.94 | Prompt yang macam ni.
+  21.40-  24.24 | Tengok prompt saya ni. Nanti saya akan paste dekat komen lah.
+  24.74-  27.44 | Prompt dia apa? Install HyperFrames dahulu.
+  27.66-  29.22 | Kemudian edit video ini.
+  29.62-  30.34 | Mula-mula.
+  30.74-  36.28 | Transcribe video ini supaya anda faham isinya dan tahu di mana sesuai untuk masukkan animasi.
+  36.52-  37.40 | Sun Effect.
+  38.00-  40.30 | Dan motion design. Buang semua.
+  40.76-  42.52 | Jeda janggal awkward pause.
+  43.12-  46.44 | Dan bahagian yang berulang. Letakkan hook yang paling kuat.
+  47.04-  57.98 | Dalam 3 saat pertama, tambah animasi, sound effect dan motion design di bahagian yang anda rasa sesuai. Kemudian buat color grading supaya video nampak premium dan betulkan lighting.
+  58.34-  63.38 | Jangan render dahulu, tunjukkan preview kepada saya untuk disemak sebelum render akhir.
+  63.98-  64.30 | k
+  64.72-  69.16 | Apabila anda dah masukkan prompt macam ni, tekan je bahagian.
+  69.60-  71.30 | Butang ni untuk dia
+  71.52-  74.58 | proses. Saya akan tunjukkan video saya yang dah saya buat.
+===== c5  (64.4s)
+   0.00-   8.18 | Ok, dia akan proses. Bila dia proses, dia akan keluar macam ni lah. Dia tengah proses ni, dia akan pilih mana-mana contoh gambar.
+   8.58-  10.48 | Mana-mana kita punya video.
+  10.98-  13.86 | Yang mana nak letak lagi sebagai A-roll, B-roll.
+  14.10-  17.52 | Dia akan cek kita punya suara macam mana.
+  18.08-  22.70 | Dia akan, lepas tu dia dah siap, dia akan jadi macam ni. Okay, dia akan bagi preview dekat kita.
+  22.98-  24.98 | Dan kita tekan sahaja preview kat sini.
+  25.52-  26.30 | Untuk kita semak.
+  26.52-  30.40 | Okay, dia akan bagi ringkasan syutingan dia, berapa kali dia potong.
+  30.94-  32.28 | Okay, kita tekan kat sini.
+  32.68-  37.02 | Kita boleh semak dekat bahagian preview. Sebab dia tak akan render ye, sebab kita nak tengok dulu.
+  37.76-  37.94 | Terima kasih.
+  38.34-  41.66 | Dan dekat sini, ringkasan suntingan ni kita boleh tengok.
+  42.18-  43.96 | Setiap beberapa saat tu, apa yang...
+  44.40-  46.00 | Dalam tu ada apa poin-poin dia lah.
+  46.92-  48.74 | Dia sunting berapa kali.
+  49.28-  50.54 | Bunyi dia macam mana.
+  50.82-  51.30 | Okay.
+  52.10-  54.52 | Dan kita pun tekan dah play kat sini.
+  54.80-  57.96 | Play kat sini kita boleh tengok review macam ni video saya yang dah buat lah.
+  58.48-  58.90 | Anak bata.
+  59.78-  60.26 | Okay.
+  61.82-  63.10 | Dah selesai satu video.
+===== c6  (71.7s)
+   0.00-   9.28 | Bila video dah selesai, anda kena semak dulu. Tengok dekat sini dia akan bagi perincian video apa yang kita perlu sahkan. Betul tak?
+   9.82-  11.74 | Ada beberapa poin yang kita kena tengok balik.
+  12.24-  15.14 | Apa yang kita tak puas hati kita bagitahu dia untuk dia edit.
+  15.86-  16.86 | Bila dah selesai,
+  17.46-  21.86 | dia akan masukkan, dia akan save lah. Kita akan minta dia untuk save.
+  22.30-  26.22 | Kita punya style editing macam ni untuk kita nak gunakan datang. Next.
+  26.62-  29.86 | Kita hanya boleh paste dia. Kita punya Google Drive dan dia akan
+  30.44-  32.10 | buat balik editing yang sama.
+  32.34-  33.64 | Macam kita buat sebelum ni.
+  34.20-  34.42 | Dan...
+  34.68-  40.02 | Apa yang lagi menarik saya buat kat sini, saya minta dia bila dia dah siap preview, saya minta dia render. Buat thumbnail.
+  40.80-  43.22 | Dan captions untuk saya nak post dekat TikTok.
+  43.56-  48.34 | Jadi dia dah buat siap thumbnail. Saya tak puas hati thumbnail ni tak cantik. Saya minta dia tukar thumbnail yang lebih menarik.
+  48.68-  50.52 | Ni contoh thumbnail dah siap. Dia dah buat thumbnail.
+  51.28-  53.74 | Dan bila video dah siap, dia akan bagi kita ni macam ni.
+  54.22-  57.88 | Ni kita punya caption lah. Caption dan hashtag. Yang ni copy sahaja.
+  58.70-  63.74 | Kemudian bila video dah siap, macam ni. MP4 ni kita hanya tekan je, kita download kat situ.
+  64.36-  65.14 | Ok, ni video yang dah siap.
+  66.30-  66.46 | Ok.
+  66.74-  67.90 | Tekan butang naul ke atas.
+  69.04-  70.38 | Itu sahaja.
+===== c7  (20.3s)
+   0.00-   6.54 | Jadi, anda dah dapat tutorial nak edit video pakai Claude. Jangan lupa tekan butang follow, like, komen dan share.
+   6.80-   7.00 | Terima kasih kerana menonton!
+   7.24-   8.34 | Dan save video ni.
+   8.72-  12.76 | Semoga bermanfaat untuk anda dan jangan lupalah sebar pada kawan-kawan.
+  13.00-  14.62 | Untuk belajar, saya...
+  14.88-  16.88 | kongsikan ilmu ni secara percuma je.
+  17.64-  19.76 | Moga bermanfaat pada semua, insyaAllah.

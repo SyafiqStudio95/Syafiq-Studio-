@@ -1,0 +1,122 @@
+# src start end [. = sentence end] | caption groups (*word* = emphasis)
+# --- hook + intro (talking head)
+c1 13.92 14.38   | Edit
+c1 14.60 17.72 . | pakai *Claude*|tapi guna *telefon* sahaja|sebab saya tak ada *laptop*.
+c1 0.00 3.76 .   | Kalau anda perasan,|sekarang dah ramai orang|share pasal *Claude*.
+c1 4.06 8.44 .   | Tapi semua bagi tutorial|keluar *API* lah,|tukar *background* lah.
+c1 8.76 12.48 .  | Tapi mereka tak ajar pun|cara nak *edit* pakai Claude.|Jadi hari ni *saya* nak ajar.
+c1 18.20 20.46 . | Jadi *save* video ni.|Tonton sampai *habis*.
+# --- step 1: apps + Claude Pro
+c2 0.00 7.50 .   | Pertama sekali, anda kena|download *dua* aplikasi ni.|Pertama *Claude*,|dan satu lagi *GitHub*.
+c2 8.00 11.98 .  | Bila anda dah download|dua aplikasi ni,|anda kena *login*.
+c2 12.26 13.72 . | Kita buka dekat *Claude*.
+c2 16.52 17.96   | Anda kena
+c2 18.38 19.70   | bayar *Claude*
+c2 20.06 20.40 . | *Pro*.
+c2 22.48 25.66 . | Harga dia|*RM99.90* sebulan.
+c2 25.98 26.92 . | Kenapa kena *beli*?
+c2 27.34 29.22   | Sebab anda nak guna bahagian
+c2 29.54 29.98 . | *Code* ni.
+c2 33.84 35.04 . | Baru boleh *pakai*.
+# --- step 2: GitHub repo
+c2 36.16 36.74 . | Yang *kedua*.
+c2 38.22 42.34 . | Kita kena buka|dekat *GitHub* ni.
+c2 42.78 44.82 . | Kita kena *add* *repo* dulu.
+c2 47.64 50.00 . | Masukkan sahaja|*nama* anda kat sini.
+c2 50.36 52.26   | Bila dah masukkan nama anda,
+c2 52.92 54.84   | anda buka balik dekat
+c2 55.14 55.90 . | *Claude*.
+c2 58.68 60.68 . | Buka *Code* ni,|tekan *New* *session*.
+c2 61.14 65.22 . | Ni dah keluar nama.|*Syafiq* *Studio*|dah keluar dekat sini.
+# --- step 3: connector Google Drive
+c2 69.24 70.94 . | Dan step yang *ketiga*.
+c2 71.24 73.60   | Macam mana kita nak
+c2 73.82 76.94 . | *upload* bahan media kita?
+c2 84.34 86.52   | Kita pergi kat sini,|kita kena *link*
+c2 87.32 88.84   | dengan *connector*,
+c2 89.56 92.54 . | dengan *Google* *Drive*.|Kita kena link|dengan Google Drive kita.
+# --- step 4: upload + share link
+c3 0.00 4.16 .   | Ni adalah step yang *keempat*.
+c3 4.42 5.88     | Anda kena
+c3 6.14 7.86     | *upload* bahan media anda
+c3 8.66 9.36     | dekat
+c3 9.60 17.12 .  | *Google* *Drive*.|Macam saya, saya upload kat sini.|Tengok bahan-bahan|apa yang ada dalam ni.
+c3 17.40 21.64 . | *Raw* *video*,|lepas tu contoh lagi.
+c3 23.44 24.10 . | *Maklumat*.
+c3 24.72 29.10 . | Nak upload *skrip* ke?|Boleh. *Semua* boleh kat sini.
+c3 30.20 33.50 . | Bila dah upload,|apa yang anda kena *buat*?
+c3 33.74 37.80 . | Saya ambil contoh|*Set* *Keceriaan* *Kelas* ni.
+c3 38.52 40.10 . | Pergi dekat butang|*tiga* *titik* kat atas.
+c3 40.36 41.96   | Tekan, pilih
+c3 42.24 43.50 . | *Manage* *access*.
+c3 44.36 46.44 . | Kemudian anda kena|pilih dekat ni.
+c3 46.96 48.86   | *General* *access* ni,|anda kena
+c3 54.62 57.42   | jangan *restrict*,|ambil dekat *everyone*
+c3 57.74 60.14   | *with* *the* *link*,|untuk anda letak dalam
+c3 62.06 62.26 . | *Claude*.
+# --- step 5: copy link
+c3 63.48 66.80 . | Kita pergi step yang *kelima*.|Macam mana nak *edit*|dekat Claude.
+c3 67.70 69.30 . | *Copy* dulu link|dekat sini.
+c3 70.64 71.78 . | Kemudian kita buka|dekat *Claude*.
+# --- step 6: Code session + prompt
+c4 0.00 6.76 .   | Step yang *keenam*,|kita dah nak *edit* dah.|Buka dekat Claude.
+c4 7.60 8.72     | Kita pergi dekat
+c4 9.04 10.18    | bahagian *Code*,
+c4 10.50 11.78 . | tekan *New* *session*.
+c4 13.52 14.54   | Masukkan
+c4 14.88 16.96 . | link *Google* *Drive* tadi.
+c4 17.68 19.60   | Kemudian masukkan
+c4 19.96 20.94 . | *prompt* macam ni.
+c4 21.40 24.24 . | Tengok prompt saya ni.|Nanti saya *paste*|dekat *komen*.
+c4 24.74 27.44 . | Prompt dia apa?|*Install* *HyperFrames* dahulu.
+c4 27.66 29.22 . | Kemudian *edit* video ini.
+c4 29.62 30.34   | Mula-mula,
+c4 30.74 36.28   | *transcribe* video ini|supaya anda faham isinya|dan tahu di mana sesuai|untuk masukkan *animasi*,
+c4 36.52 37.40   | *sound* *effect*
+c4 38.00 40.30   | dan *motion* *design*.|Buang semua
+c4 40.76 42.52   | *jeda* *janggal*,|awkward pause,
+c4 43.12 46.44   | dan bahagian yang *berulang*.|Letakkan *hook*|yang paling kuat
+c4 47.04 57.98 . | dalam *3* *saat* pertama.|Tambah animasi, sound effect|dan motion design|di bahagian yang sesuai.|Kemudian buat *color* *grading*|supaya video nampak *premium*|dan betulkan *lighting*.
+c4 58.34 63.38 . | Jangan *render* dahulu.|Tunjukkan *preview*|untuk disemak|sebelum render akhir.
+c4 64.72 69.16   | Bila dah masukkan prompt|macam ni, tekan je
+c4 69.60 71.30   | *butang* ni
+c4 71.52 74.58 . | untuk dia *proses*.|Saya tunjukkan video|yang saya dah buat.
+# --- step 7: processing + preview
+c5 0.00 8.18 .   | Dia akan *proses*.|Bila dia proses,|dia keluar macam ni.|Dia akan pilih|mana-mana *gambar*,
+c5 8.58 10.48    | mana-mana *video*,
+c5 10.98 13.86 . | yang mana nak letak|sebagai *A-roll*, *B-roll*.
+c5 14.10 17.52 . | Dia akan cek|*suara* kita macam mana.
+c5 18.08 22.70 . | Bila dia dah *siap*,|dia jadi macam ni.|Dia bagi *preview*|dekat kita.
+c5 22.98 24.98   | Kita tekan sahaja|*preview* kat sini
+c5 25.52 26.30 . | untuk kita *semak*.
+c5 26.52 30.40 . | Dia bagi *ringkasan* suntingan,|berapa kali dia *potong*.
+c5 32.68 37.02 . | Kita boleh semak|dekat bahagian *preview*.|Dia *tak* akan render,|sebab kita nak tengok dulu.
+c5 52.10 54.52   | Dan kita tekan *play* kat sini.
+c5 54.80 57.96 . | Kita boleh tengok *preview*|video yang dah siap.
+c5 61.82 63.10 . | Dah *selesai* satu video.
+# --- step 8: review, save style, render, thumbnail, caption
+c6 0.00 9.28 .   | Bila video dah siap,|anda kena *semak* dulu.|Dia bagi *perincian*|apa yang kita perlu sahkan.
+c6 9.82 11.74 .  | Ada beberapa poin|kita kena tengok balik.
+c6 12.24 15.14 . | Apa yang tak *puas* *hati*,|bagitahu dia untuk *edit*.
+c6 15.86 16.86   | Bila dah selesai,
+c6 17.46 21.86 . | dia akan *save*.|Kita minta dia *save*
+c6 22.30 26.22 . | *style* *editing* ni|untuk kita guna|akan datang.
+c6 26.62 29.86   | Kita hanya *paste*|Google Drive kita
+c6 30.44 32.10 . | dan dia buat balik|editing yang *sama*.
+c6 34.68 40.02 . | Lagi *menarik*,|bila preview siap,|saya minta dia *render*,|buat *thumbnail*,
+c6 40.80 43.22 . | dan *caption*|untuk post dekat *TikTok*.
+c6 43.56 48.34 . | Thumbnail ni saya|*tak* *puas* *hati*,|saya minta dia tukar|yang lebih *menarik*.
+c6 48.68 50.52 . | Ni *thumbnail*|yang dah siap.
+c6 51.28 53.74   | Bila video dah siap,|dia bagi macam ni.
+c6 54.22 57.88 . | Ni *caption* dan *hashtag*.|*Copy* sahaja.
+c6 58.70 63.74 . | Bila video dah siap,|*MP4* ni kita tekan je,|*download* kat situ.
+c6 64.36 65.14 . | Ni video yang dah *siap*.
+c6 66.74 67.90 . | Tekan butang *download*|kat atas.
+c6 69.04 70.38 . | Itu *sahaja*.
+# --- outro (talking head)
+c7 0.00 6.54 .   | Jadi anda dah dapat tutorial|*edit* video pakai *Claude*.|Jangan lupa tekan *follow*,|*like*, *komen* dan *share*.
+c7 7.24 8.34 .   | Dan *save* video ni.
+c7 8.72 12.76 .  | Semoga *bermanfaat*|dan jangan lupa|sebar pada *kawan-kawan*.
+c7 13.00 14.62   | Saya
+c7 14.88 16.88 . | kongsikan ilmu ni|secara *percuma* je.
+c7 17.64 19.76 . | Moga bermanfaat pada semua,|*InsyaAllah*.

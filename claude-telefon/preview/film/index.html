@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="ms" data-resolution="portrait">
+  <head>
+    <script src="../runtime.js"></script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="../gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-600.woff2") format("woff2"); font-weight: 600; }
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-800.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-400.woff2") format("woff2"); font-weight: 400; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-700.woff2") format("woff2"); font-weight: 700; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: #05090b; }
+      #root { position: relative; width: 100%; height: 100%; overflow: hidden; }
+      .cam { position: absolute; inset: 0; z-index: 3; }
+      .cam.scr { clip-path: inset(150px 162px 90px 162px round 46px); }
+      #vo-bg { z-index: 1; }
+      #vo-fx { z-index: 19; } #hookfx { z-index: 18; } #lower3 { z-index: 21; } #brand { z-index: 22; }
+      .cam video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+      .layer { position: absolute; inset: 0; z-index: 10; }
+      .imgCard { position: absolute; left: 140px; right: 220px; top: 330px; z-index: 6; }
+      .imgFrame { width: 100%; aspect-ratio: 3 / 2; border-radius: 30px; overflow: hidden; border: 6px solid #fff;
+                   box-shadow: 0 26px 70px rgba(0,0,0,.5); background: #111; }
+      .imgFrame img { width: 100%; height: 100%; object-fit: cover; display: block; transform-origin: 50% 50%; }
+      .imgTag { margin: -30px auto 0; position: relative; width: max-content; white-space: nowrap; padding: 14px 26px; border-radius: 999px;
+                 background: var(--img-tag-bg, #e8452f); color: #fff; font: 800 40px/1 "Poppins", Arial, sans-serif;
+                 box-shadow: 0 12px 28px rgba(0,0,0,.35); }
+      .hookcam { z-index: 4; }
+      .tailcam { z-index: 3; }
+      .ovfull { z-index: 2; }
+      .pip { position: absolute; top: 300px; width: 330px; z-index: 5; transform-origin: 50% 0%; }
+      .pipFrame { position: relative; width: 330px; height: 587px; border-radius: 28px; overflow: hidden;
+                  border: 6px solid #fff; box-shadow: 0 24px 60px rgba(0,0,0,.45); background: #000; }
+      .pipFrame video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+      .pipTag { margin: -22px auto 0; position: relative; width: max-content; white-space: nowrap; padding: 10px 18px; border-radius: 999px;
+                background: var(--pip-tag-bg, #ffd23f); color: var(--pip-tag-ink, #1d1400); font: 800 32px/1 "Poppins", Arial, sans-serif;
+                box-shadow: 0 10px 24px rgba(0,0,0,.3); }
+      #captions { z-index: 20; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="326.8333" data-fps="30" data-width="1080" data-height="1920">
+      <!-- footage: one <video> per kept cut; wrappers carry punch-ins -->
+      <div id="hookcam0" class="cam hookcam"><video id="hook0" class="clip footage" src="assets/video/hook_0.mp4" data-start="0.0" data-duration="0.7" data-media-start="0" data-track-index="0" muted playsinline></video></div>
+      <div id="hookcam1" class="cam hookcam"><video id="hook1" class="clip footage" src="assets/video/hook_1.mp4" data-start="0.7" data-duration="0.7" data-media-start="0" data-track-index="0" muted playsinline></video></div>
+      <div id="hookcam2" class="cam hookcam"><video id="hook2" class="clip footage" src="assets/video/hook_2.mp4" data-start="1.4" data-duration="0.7" data-media-start="0" data-track-index="0" muted playsinline></video></div>
+      <div id="cam0" class="cam"><video id="aroll0" class="clip footage" src="assets/video/aroll_r0.mp4" data-start="0.0" data-duration="18.9" data-media-start="0" data-track-index="0" data-has-audio="true" playsinline></video></div>
+      <div id="cam1" class="cam scr"><video id="aroll1" class="clip footage" src="assets/video/aroll_r1.mp4" data-start="18.9" data-duration="62.0" data-media-start="0" data-track-index="0" data-has-audio="true" playsinline></video></div>
+      <div id="cam2" class="cam scr"><video id="aroll2" class="clip footage" src="assets/video/aroll_r2.mp4" data-start="80.9" data-duration="55.9667" data-media-start="0" data-track-index="0" data-has-audio="true" playsinline></video></div>
+      <div id="cam3" class="cam scr"><video id="aroll3" class="clip footage" src="assets/video/aroll_r3.mp4" data-start="136.8667" data-duration="66.7333" data-media-start="0" data-track-index="0" data-has-audio="true" playsinline></video></div>
+      <div id="cam4" class="cam scr"><video id="aroll4" class="clip footage" src="assets/video/aroll_r4.mp4" data-start="203.6" data-duration="41.1" data-media-start="0" data-track-index="0" data-has-audio="true" playsinline></video></div>
+      <div id="cam5" class="cam scr"><video id="aroll5" class="clip footage" src="assets/video/aroll_r5.mp4" data-start="244.7" data-duration="60.5667" data-media-start="0" data-track-index="0" data-has-audio="true" playsinline></video></div>
+      <div id="cam6" class="cam"><video id="aroll6" class="clip footage" src="assets/video/aroll_r6.mp4" data-start="305.2667" data-duration="18.5667" data-media-start="0" data-track-index="0" data-has-audio="true" playsinline></video></div>
+      <div id="tailcam" class="cam"><video id="tail" class="clip footage" src="assets/video/tail.mp4" data-start="323.8333" data-duration="3.0" data-media-start="0" data-track-index="0" muted playsinline></video></div>
+      <!-- motion graphics and captions -->
+      <div id="hook" class="layer" data-composition-id="hook" data-composition-src="compositions/hook.html" data-start="0" data-duration="2.1" data-track-index="10" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="b-intro" class="layer" data-composition-id="b-intro" data-composition-src="compositions/b-intro.html" data-start="12.5333" data-duration="3.8333" data-track-index="10" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="b-apps" class="layer" data-composition-id="b-apps" data-composition-src="compositions/b-apps.html" data-start="18.9" data-duration="7.5667" data-track-index="10" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="b-pro" class="layer" data-composition-id="b-pro" data-composition-src="compositions/b-pro.html" data-start="32.4667" data-duration="6.8" data-track-index="10" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="s2" class="layer" data-composition-id="s2" data-composition-src="compositions/s2.html" data-start="44.6333" data-duration="4.0667" data-track-index="10" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="s3" class="layer" data-composition-id="s3" data-composition-src="compositions/s3.html" data-start="66.0667" data-duration="5.0667" data-track-index="10" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="s4" class="layer" data-composition-id="s4" data-composition-src="compositions/s4.html" data-start="80.9" data-duration="5.4667" data-track-index="10" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="s4b" class="layer" data-composition-id="s4b" data-composition-src="compositions/s4b.html" data-start="120.0333" data-duration="4.2667" data-track-index="10" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="s5" class="layer" data-composition-id="s5" data-composition-src="compositions/s5.html" data-start="130.2333" data-duration="4.3333" data-track-index="10" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="s6" class="layer" data-composition-id="s6" data-composition-src="compositions/s6.html" data-start="136.8667" data-duration="5.5" data-track-index="10" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="b-prompt" class="layer" data-composition-id="b-prompt" data-composition-src="compositions/b-prompt.html" data-start="157.6333" data-duration="36.1667" data-track-index="10" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="s7" class="layer" data-composition-id="s7" data-composition-src="compositions/s7.html" data-start="203.6" data-duration="5.5" data-track-index="10" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="s8" class="layer" data-composition-id="s8" data-composition-src="compositions/s8.html" data-start="244.7" data-duration="5.5" data-track-index="10" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="b-render" class="layer" data-composition-id="b-render" data-composition-src="compositions/b-render.html" data-start="274.5333" data-duration="8.0" data-track-index="10" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="b-outro" class="layer" data-composition-id="b-outro" data-composition-src="compositions/b-outro.html" data-start="308.0667" data-duration="18.7667" data-track-index="10" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="captions" class="layer" data-composition-id="captions" data-composition-src="compositions/captions.html" data-start="2.1" data-duration="321.7333" data-track-index="11" data-track-kind="captions" data-width="1080" data-height="1920"></div>
+      <div id="vo-bg" class="layer" data-composition-id="vo-bg" data-composition-src="compositions/vo-bg.html" data-start="18.9" data-duration="286.3667" data-track-index="10" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="vo-fx" class="layer" data-composition-id="vo-fx" data-composition-src="compositions/vo-fx.html" data-start="12.2333" data-duration="311.6" data-track-index="10" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="hookfx" class="layer" data-composition-id="hookfx" data-composition-src="compositions/hookfx.html" data-start="0" data-duration="2.2" data-track-index="10" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="lower3" class="layer" data-composition-id="lower3" data-composition-src="compositions/lower3.html" data-start="4.2333" data-duration="2.7" data-track-index="10" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="brand" class="layer" data-composition-id="brand" data-composition-src="compositions/brand.html" data-start="2.1" data-duration="324.7333" data-track-index="10" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <!-- sound effects -->
+      <audio id="sfx00" class="clip" src="assets/sfx/whoosh.mp3" data-start="0.0" data-duration="0.57" data-volume="0.2" data-track-index="2"></audio>
+      <audio id="sfx01" class="clip" src="assets/sfx/pop.mp3" data-start="0.0" data-duration="0.72" data-volume="0.2" data-track-index="3"></audio>
+      <audio id="sfx02" class="clip" src="assets/sfx/impact-bass-1.mp3" data-start="1.1" data-duration="2.1" data-volume="0.3" data-track-index="2"></audio>
+      <audio id="sfx03" class="clip" src="assets/sfx/whoosh.mp3" data-start="1.8667" data-duration="0.57" data-volume="0.2" data-track-index="3"></audio>
+      <audio id="sfx04" class="clip" src="assets/sfx/whoosh.mp3" data-start="12.4" data-duration="0.57" data-volume="0.22" data-track-index="2"></audio>
+      <audio id="sfx05" class="clip" src="assets/sfx/sparkle.mp3" data-start="13.7667" data-duration="1.8" data-volume="0.14" data-track-index="2"></audio>
+      <audio id="sfx06" class="clip" src="assets/sfx/pop.mp3" data-start="14.6667" data-duration="0.72" data-volume="0.22" data-track-index="3"></audio>
+      <audio id="sfx07" class="clip" src="assets/sfx/whoosh.mp3" data-start="16.2333" data-duration="0.57" data-volume="0.15" data-track-index="2"></audio>
+      <audio id="sfx08" class="clip" src="assets/sfx/whoosh.mp3" data-start="18.7667" data-duration="0.57" data-volume="0.22" data-track-index="2"></audio>
+      <audio id="sfx10" class="clip" src="assets/sfx/pop.mp3" data-start="24.3" data-duration="0.72" data-volume="0.22" data-track-index="2"></audio>
+      <audio id="sfx11" class="clip" src="assets/sfx/pop.mp3" data-start="25.7" data-duration="0.72" data-volume="0.22" data-track-index="2"></audio>
+      <audio id="sfx12" class="clip" src="assets/sfx/whoosh.mp3" data-start="26.3333" data-duration="0.57" data-volume="0.15" data-track-index="3"></audio>
+      <audio id="sfx13" class="clip" src="assets/sfx/whoosh.mp3" data-start="32.3333" data-duration="0.57" data-volume="0.22" data-track-index="2"></audio>
+      <audio id="sfx14" class="clip" src="assets/sfx/impact-bass-1.mp3" data-start="36.7333" data-duration="2.1" data-volume="0.25" data-track-index="2"></audio>
+      <audio id="sfx15" class="clip" src="assets/sfx/whoosh.mp3" data-start="39.1333" data-duration="0.57" data-volume="0.15" data-track-index="2"></audio>
+      <audio id="sfx16" class="clip" src="assets/sfx/whoosh.mp3" data-start="44.5" data-duration="0.57" data-volume="0.22" data-track-index="2"></audio>
+      <audio id="sfx17" class="clip" src="assets/sfx/whoosh.mp3" data-start="65.9333" data-duration="0.57" data-volume="0.22" data-track-index="2"></audio>
+      <audio id="sfx18" class="clip" src="assets/sfx/whoosh.mp3" data-start="80.7667" data-duration="0.57" data-volume="0.22" data-track-index="2"></audio>
+      <audio id="sfx20" class="clip" src="assets/sfx/whoosh.mp3" data-start="119.9" data-duration="0.57" data-volume="0.22" data-track-index="2"></audio>
+      <audio id="sfx21" class="clip" src="assets/sfx/whoosh.mp3" data-start="130.1" data-duration="0.57" data-volume="0.22" data-track-index="2"></audio>
+      <audio id="sfx22" class="clip" src="assets/sfx/whoosh.mp3" data-start="136.7333" data-duration="0.57" data-volume="0.22" data-track-index="2"></audio>
+      <audio id="sfx24" class="clip" src="assets/sfx/whoosh.mp3" data-start="157.5" data-duration="0.57" data-volume="0.22" data-track-index="2"></audio>
+      <audio id="sfx25" class="clip" src="assets/sfx/pop.mp3" data-start="158.4667" data-duration="0.72" data-volume="0.22" data-track-index="2"></audio>
+      <audio id="sfx26" class="clip" src="assets/sfx/pop.mp3" data-start="163.0" data-duration="0.72" data-volume="0.22" data-track-index="2"></audio>
+      <audio id="sfx27" class="clip" src="assets/sfx/pop.mp3" data-start="168.1" data-duration="0.72" data-volume="0.22" data-track-index="2"></audio>
+      <audio id="sfx28" class="clip" src="assets/sfx/pop.mp3" data-start="171.1333" data-duration="0.72" data-volume="0.22" data-track-index="2"></audio>
+      <audio id="sfx29" class="clip" src="assets/sfx/pop.mp3" data-start="175.7333" data-duration="0.72" data-volume="0.22" data-track-index="2"></audio>
+      <audio id="sfx30" class="clip" src="assets/sfx/pop.mp3" data-start="184.7667" data-duration="0.72" data-volume="0.22" data-track-index="2"></audio>
+      <audio id="sfx31" class="clip" src="assets/sfx/pop.mp3" data-start="188.4667" data-duration="0.72" data-volume="0.22" data-track-index="2"></audio>
+      <audio id="sfx32" class="clip" src="assets/sfx/whoosh.mp3" data-start="193.6667" data-duration="0.57" data-volume="0.15" data-track-index="2"></audio>
+      <audio id="sfx33" class="clip" src="assets/sfx/whoosh.mp3" data-start="203.4667" data-duration="0.57" data-volume="0.22" data-track-index="2"></audio>
+      <audio id="sfx35" class="clip" src="assets/sfx/whoosh.mp3" data-start="244.5667" data-duration="0.57" data-volume="0.22" data-track-index="2"></audio>
+      <audio id="sfx37" class="clip" src="assets/sfx/whoosh.mp3" data-start="274.4" data-duration="0.57" data-volume="0.22" data-track-index="2"></audio>
+      <audio id="sfx38" class="clip" src="assets/sfx/pop.mp3" data-start="278.6333" data-duration="0.72" data-volume="0.22" data-track-index="2"></audio>
+      <audio id="sfx39" class="clip" src="assets/sfx/pop.mp3" data-start="279.3333" data-duration="0.72" data-volume="0.22" data-track-index="3"></audio>
+      <audio id="sfx40" class="clip" src="assets/sfx/pop.mp3" data-start="280.3667" data-duration="0.72" data-volume="0.22" data-track-index="2"></audio>
+      <audio id="sfx41" class="clip" src="assets/sfx/whoosh.mp3" data-start="282.4" data-duration="0.57" data-volume="0.15" data-track-index="2"></audio>
+      <audio id="sfx42" class="clip" src="assets/sfx/whoosh.mp3" data-start="305.1333" data-duration="0.57" data-volume="0.22" data-track-index="2"></audio>
+      <audio id="sfx43" class="clip" src="assets/sfx/whoosh.mp3" data-start="307.9333" data-duration="0.57" data-volume="0.22" data-track-index="2"></audio>
+      <audio id="sfx44" class="clip" src="assets/sfx/pop.mp3" data-start="309.6667" data-duration="0.72" data-volume="0.25" data-track-index="2"></audio>
+      <audio id="sfx45" class="clip" src="assets/sfx/pop.mp3" data-start="310.2667" data-duration="0.72" data-volume="0.25" data-track-index="3"></audio>
+      <audio id="sfx46" class="clip" src="assets/sfx/pop.mp3" data-start="310.7667" data-duration="0.72" data-volume="0.25" data-track-index="2"></audio>
+      <audio id="sfx47" class="clip" src="assets/sfx/pop.mp3" data-start="311.3667" data-duration="0.72" data-volume="0.25" data-track-index="3"></audio>
+      <audio id="sfx48" class="clip" src="assets/sfx/pop.mp3" data-start="312.2667" data-duration="0.72" data-volume="0.25" data-track-index="2"></audio>
+      <audio id="sfx49" class="clip" src="assets/sfx/whoosh.mp3" data-start="317.8333" data-duration="0.57" data-volume="0.22" data-track-index="2"></audio>
+      <audio id="sfx50" class="clip" src="assets/sfx/impact-bass-1.mp3" data-start="317.9333" data-duration="2.1" data-volume="0.26" data-track-index="3"></audio>
+      <audio id="sfx51" class="clip" src="assets/sfx/sparkle.mp3" data-start="317.9667" data-duration="1.8" data-volume="0.18" data-track-index="4"></audio>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+    tl.set("#hookcam0", {scale: 1.0, transformOrigin: "50% 46%"}, 0);
+    tl.fromTo("#hookcam0", {scale: 1.140}, {scale: 1.0, duration: 0.45, ease: "expo.out", immediateRender: false}, 0.0);
+    tl.set("#hookcam1", {scale: 1.15, transformOrigin: "50% 46%"}, 0);
+    tl.fromTo("#hookcam1", {scale: 1.311}, {scale: 1.15, duration: 0.45, ease: "expo.out", immediateRender: false}, 0.7);
+    tl.set("#hookcam2", {scale: 1.3, transformOrigin: "50% 46%"}, 0);
+    tl.fromTo("#hookcam2", {scale: 1.482}, {scale: 1.3, duration: 0.45, ease: "expo.out", immediateRender: false}, 1.4);
+    tl.set("#cam0", {scale: 1.0, transformOrigin: "50% 46%"}, 0);
+    tl.fromTo("#cam0", {scale: 1.120, y: 70}, {scale: 1.0, y: 0, duration: 0.5, ease: "expo.out", immediateRender: false}, 0.0);
+    tl.set("#cam0", {scale: 1.08}, 0.6);
+    tl.set("#cam0", {scale: 1.0}, 3.9333);
+    tl.set("#cam0", {scale: 1.14}, 7.8667);
+    tl.set("#cam0", {scale: 1.0}, 12.4667);
+    tl.set("#cam0", {scale: 1.08}, 16.4);
+    tl.set("#cam1", {scale: 1.0, transformOrigin: "50% 46%"}, 0);
+    tl.fromTo("#cam1", {scale: 1.120, y: 70}, {scale: 1.0, y: 0, duration: 0.5, ease: "expo.out", immediateRender: false}, 18.9);
+    tl.set("#cam1", {scale: 1.08}, 26.5667);
+    tl.set("#cam1", {scale: 1.0}, 30.7667);
+    tl.set("#cam1", {scale: 1.14}, 32.4333);
+    tl.set("#cam1", {scale: 1.0}, 34.0);
+    tl.set("#cam1", {scale: 1.08}, 35.4333);
+    tl.set("#cam1", {scale: 1.0}, 36.0);
+    tl.set("#cam1", {scale: 1.14}, 39.4);
+    tl.set("#cam1", {scale: 1.0}, 40.5333);
+    tl.set("#cam1", {scale: 1.08}, 42.5333);
+    tl.set("#cam1", {scale: 1.0}, 43.1667);
+    tl.set("#cam1", {scale: 1.14}, 44.5667);
+    tl.set("#cam1", {scale: 1.0}, 45.3667);
+    tl.set("#cam1", {scale: 1.08}, 49.7);
+    tl.set("#cam1", {scale: 1.0}, 51.9333);
+    tl.set("#cam1", {scale: 1.14}, 54.5);
+    tl.set("#cam1", {scale: 1.0}, 56.5333);
+    tl.set("#cam1", {scale: 1.08}, 58.6);
+    tl.set("#cam1", {scale: 1.0}, 59.5667);
+    tl.set("#cam1", {scale: 1.14}, 61.7667);
+    tl.set("#cam1", {scale: 1.0}, 66.0333);
+    tl.set("#cam1", {scale: 1.08}, 67.9333);
+    tl.set("#cam1", {scale: 1.0}, 70.4);
+    tl.set("#cam1", {scale: 1.14}, 73.7333);
+    tl.set("#cam1", {scale: 1.0}, 76.0333);
+    tl.set("#cam1", {scale: 1.08}, 77.7);
+    tl.set("#cam2", {scale: 1.0, transformOrigin: "50% 46%"}, 0);
+    tl.fromTo("#cam2", {scale: 1.120, y: 70}, {scale: 1.0, y: 0, duration: 0.5, ease: "expo.out", immediateRender: false}, 80.9);
+    tl.set("#cam2", {scale: 1.08}, 85.2333);
+    tl.set("#cam2", {scale: 1.0}, 86.8333);
+    tl.set("#cam2", {scale: 1.14}, 88.6667);
+    tl.set("#cam2", {scale: 1.0}, 89.5);
+    tl.set("#cam2", {scale: 1.08}, 97.2333);
+    tl.set("#cam2", {scale: 1.0}, 101.7);
+    tl.set("#cam2", {scale: 1.14}, 102.5667);
+    tl.set("#cam2", {scale: 1.0}, 107.1667);
+    tl.set("#cam2", {scale: 1.08}, 110.7);
+    tl.set("#cam2", {scale: 1.0}, 114.9667);
+    tl.set("#cam2", {scale: 1.14}, 116.7667);
+    tl.set("#cam2", {scale: 1.0}, 118.5);
+    tl.set("#cam2", {scale: 1.08}, 119.9667);
+    tl.set("#cam2", {scale: 1.0}, 122.2667);
+    tl.set("#cam2", {scale: 1.14}, 124.3);
+    tl.set("#cam2", {scale: 1.0}, 127.2333);
+    tl.set("#cam2", {scale: 1.08}, 129.7667);
+    tl.set("#cam2", {scale: 1.0}, 130.2);
+    tl.set("#cam2", {scale: 1.14}, 133.7333);
+    tl.set("#cam2", {scale: 1.0}, 135.5333);
+    tl.set("#cam3", {scale: 1.0, transformOrigin: "50% 46%"}, 0);
+    tl.fromTo("#cam3", {scale: 1.120, y: 70}, {scale: 1.0, y: 0, duration: 0.5, ease: "expo.out", immediateRender: false}, 136.8667);
+    tl.set("#cam3", {scale: 1.08}, 143.8);
+    tl.set("#cam3", {scale: 1.0}, 145.0667);
+    tl.set("#cam3", {scale: 1.14}, 146.3333);
+    tl.set("#cam3", {scale: 1.0}, 147.8);
+    tl.set("#cam3", {scale: 1.08}, 148.9667);
+    tl.set("#cam3", {scale: 1.0}, 151.2667);
+    tl.set("#cam3", {scale: 1.14}, 153.3);
+    tl.set("#cam3", {scale: 1.0}, 154.5);
+    tl.set("#cam3", {scale: 1.08}, 157.5667);
+    tl.set("#cam3", {scale: 1.0}, 160.4667);
+    tl.set("#cam3", {scale: 1.14}, 162.2333);
+    tl.set("#cam3", {scale: 1.0}, 163.1);
+    tl.set("#cam3", {scale: 1.08}, 168.7667);
+    tl.set("#cam3", {scale: 1.0}, 169.7667);
+    tl.set("#cam3", {scale: 1.14}, 172.2);
+    tl.set("#cam3", {scale: 1.0}, 174.1);
+    tl.set("#cam3", {scale: 1.08}, 177.5667);
+    tl.set("#cam3", {scale: 1.0}, 188.7);
+    tl.set("#cam3", {scale: 1.14}, 193.9333);
+    tl.set("#cam3", {scale: 1.0}, 198.5);
+    tl.set("#cam3", {scale: 1.08}, 200.3333);
+    tl.set("#cam4", {scale: 1.0, transformOrigin: "50% 46%"}, 0);
+    tl.fromTo("#cam4", {scale: 1.120, y: 70}, {scale: 1.0, y: 0, duration: 0.5, ease: "expo.out", immediateRender: false}, 203.6);
+    tl.set("#cam4", {scale: 1.08}, 211.9333);
+    tl.set("#cam4", {scale: 1.0}, 213.9667);
+    tl.set("#cam4", {scale: 1.14}, 217.0667);
+    tl.set("#cam4", {scale: 1.0}, 220.6667);
+    tl.set("#cam4", {scale: 1.08}, 225.5);
+    tl.set("#cam4", {scale: 1.0}, 227.6333);
+    tl.set("#cam4", {scale: 1.14}, 228.6333);
+    tl.set("#cam4", {scale: 1.0}, 232.7333);
+    tl.set("#cam4", {scale: 1.08}, 237.2667);
+    tl.set("#cam4", {scale: 1.0}, 239.8);
+    tl.set("#cam4", {scale: 1.14}, 243.2);
+    tl.set("#cam5", {scale: 1.0, transformOrigin: "50% 46%"}, 0);
+    tl.fromTo("#cam5", {scale: 1.120, y: 70}, {scale: 1.0, y: 0, duration: 0.5, ease: "expo.out", immediateRender: false}, 244.7);
+    tl.set("#cam5", {scale: 1.08}, 254.1333);
+    tl.set("#cam5", {scale: 1.0}, 256.2667);
+    tl.set("#cam5", {scale: 1.14}, 259.3667);
+    tl.set("#cam5", {scale: 1.0}, 260.5);
+    tl.set("#cam5", {scale: 1.08}, 265.1333);
+    tl.set("#cam5", {scale: 1.0}, 269.2333);
+    tl.set("#cam5", {scale: 1.14}, 272.6);
+    tl.set("#cam5", {scale: 1.0}, 274.4667);
+    tl.set("#cam5", {scale: 1.08}, 280.0);
+    tl.set("#cam5", {scale: 1.0}, 282.6333);
+    tl.set("#cam5", {scale: 1.14}, 287.6333);
+    tl.set("#cam5", {scale: 1.0}, 289.6667);
+    tl.set("#cam5", {scale: 1.08}, 292.2667);
+    tl.set("#cam5", {scale: 1.0}, 296.1333);
+    tl.set("#cam5", {scale: 1.14}, 301.3667);
+    tl.set("#cam5", {scale: 1.0}, 302.3667);
+    tl.set("#cam5", {scale: 1.08}, 303.7333);
+    tl.set("#cam6", {scale: 1.0, transformOrigin: "50% 46%"}, 0);
+    tl.fromTo("#cam6", {scale: 1.120, y: 70}, {scale: 1.0, y: 0, duration: 0.5, ease: "expo.out", immediateRender: false}, 305.2667);
+    tl.set("#cam6", {scale: 1.08}, 311.9667);
+    tl.set("#cam6", {scale: 1.0}, 313.2667);
+    tl.set("#cam6", {scale: 1.14}, 317.5333);
+    tl.set("#cam6", {scale: 1.0}, 319.3);
+    tl.set("#cam6", {scale: 1.08}, 321.5);
+    tl.set("#tailcam", {scale: 1.0, transformOrigin: "50% 46%"}, 0);
+    tl.fromTo("#tailcam", {scale: 1.1}, {scale: 1.0, duration: 3.0, ease: "power2.out", immediateRender: false}, 323.8333);
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

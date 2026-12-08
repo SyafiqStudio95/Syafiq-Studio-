@@ -1,0 +1,2130 @@
+{
+ "sources": {
+  "c1": "assets/video/c1.mp4",
+  "c2": "assets/video/c2.mp4",
+  "c3": "assets/video/c3.mp4",
+  "c4": "assets/video/c4.mp4",
+  "c5": "assets/video/c5.mp4",
+  "c6": "assets/video/c6.mp4",
+  "c7": "assets/video/c7.mp4"
+ },
+ "theme": {
+  "fonts": [
+   [
+    "Poppins",
+    "assets/fonts/Poppins-600.woff2",
+    600
+   ],
+   [
+    "Poppins",
+    "assets/fonts/Poppins-800.woff2",
+    800
+   ],
+   [
+    "Inter",
+    "assets/fonts/Inter-400.woff2",
+    400
+   ],
+   [
+    "Inter",
+    "assets/fonts/Inter-700.woff2",
+    700
+   ]
+  ],
+  "tokens": {
+   "--ink": "#0b0b0d",
+   "--paper": "#f6efe0",
+   "--gold": "#e2bf5a",
+   "--gold-deep": "#a8842c",
+   "--gold-hi": "#f3d98b",
+   "--btn-ink": "#141108",
+   "--ember": "#c8283a",
+   "--serif": "\"Poppins\", Arial, sans-serif",
+   "--sans": "\"Inter\", Arial, sans-serif",
+   "--em-style": "normal",
+   "--cap-right": "210px",
+   "--title-size": "104px",
+   "--cta-size": "104px",
+   "--slam-size": "150px",
+   "--hook-scrim": ".5"
+  }
+ },
+ "grade": {
+  "note": "Talking head: darker, warmer, premium (like Edit Guna Claude). Screen recordings: neutral, true UI colours.",
+  "base": {
+   "intensity": 1,
+   "adjust": {
+    "contrast": 0.14,
+    "highlights": -0.2,
+    "shadows": 0.04,
+    "whites": -0.02,
+    "blacks": -0.06,
+    "temperature": 0.06,
+    "vibrance": 0.08,
+    "saturation": -0.04
+   },
+   "wheels": {
+    "highlights": {
+     "hue": 45,
+     "amount": 0.05,
+     "level": 0
+    },
+    "shadows": {
+     "hue": 200,
+     "amount": 0.03,
+     "level": 0
+    }
+   },
+   "details": {
+    "vignette": 0.18,
+    "vignetteFeather": 0.7
+   }
+  },
+  "exposure": {
+   "c1": -0.12,
+   "c7": -0.06
+  },
+  "neutral": [
+   "c2",
+   "c3",
+   "c4",
+   "c5",
+   "c6"
+  ],
+  "bakedLut": "grading/teal-amber.cube"
+ },
+ "hook": {
+  "overVoice": true,
+  "clips": [
+   {
+    "src": "c1",
+    "in": 4.0,
+    "out": 4.7,
+    "z": 1.0
+   },
+   {
+    "src": "c1",
+    "in": 12.0,
+    "out": 12.7,
+    "z": 1.15
+   },
+   {
+    "src": "c1",
+    "in": 16.1,
+    "out": 16.8,
+    "z": 1.3
+   }
+  ],
+  "lines": [
+   {
+    "text": "EDIT VIDEO GUNA",
+    "style": "kicker",
+    "y": 820,
+    "in": 0.05,
+    "out": 1.1
+   },
+   {
+    "text": "Claude",
+    "style": "question",
+    "y": 890,
+    "in": 0.12,
+    "out": 1.1
+   },
+   {
+    "text": "TELEFON JE!",
+    "style": "slam",
+    "y": 860,
+    "in": 1.13,
+    "out": 2.1
+   }
+  ]
+ },
+ "edl": [
+  {
+   "src": "c1",
+   "in": 13.87,
+   "out": 14.46,
+   "a": 13.92,
+   "b": 14.38,
+   "z": 1.0,
+   "note": "Edit",
+   "cap": "Edit"
+  },
+  {
+   "src": "c1",
+   "in": 14.55,
+   "out": 17.88,
+   "a": 14.6,
+   "b": 17.72,
+   "z": 1.08,
+   "note": "pakai Claude tapi guna telefon sahaja sebab saya tak ada laptop.",
+   "cap": "pakai *Claude*|tapi guna *telefon* sahaja|sebab saya tak ada *laptop*."
+  },
+  {
+   "src": "c1",
+   "in": 0.0,
+   "out": 3.92,
+   "a": 0.0,
+   "b": 3.76,
+   "z": 1.0,
+   "note": "Kalau anda perasan, sekarang dah ramai orang share pasal Claude.",
+   "cap": "Kalau anda perasan,|sekarang dah ramai orang|share pasal *Claude*."
+  },
+  {
+   "src": "c1",
+   "in": 4.01,
+   "out": 8.6,
+   "a": 4.06,
+   "b": 8.44,
+   "z": 1.14,
+   "note": "Tapi semua bagi tutorial keluar API lah, tukar background lah.",
+   "cap": "Tapi semua bagi tutorial|keluar *API* lah,|tukar *background* lah."
+  },
+  {
+   "src": "c1",
+   "in": 8.71,
+   "out": 12.64,
+   "a": 8.76,
+   "b": 12.48,
+   "z": 1.0,
+   "note": "Tapi mereka tak ajar pun cara nak edit pakai Claude. Jadi hari ni saya nak ajar.",
+   "cap": "Tapi mereka tak ajar pun|cara nak *edit* pakai Claude.|Jadi hari ni *saya* nak ajar."
+  },
+  {
+   "src": "c1",
+   "in": 18.15,
+   "out": 20.62,
+   "a": 18.2,
+   "b": 20.46,
+   "z": 1.08,
+   "note": "Jadi save video ni. Tonton sampai habis.",
+   "cap": "Jadi *save* video ni.|Tonton sampai *habis*."
+  },
+  {
+   "src": "c2",
+   "in": 0.0,
+   "out": 7.66,
+   "a": 0.0,
+   "b": 7.5,
+   "z": 1.0,
+   "note": "Pertama sekali, anda kena download dua aplikasi ni. Pertama Claude, dan satu lagi GitHub.",
+   "cap": "Pertama sekali, anda kena|download *dua* aplikasi ni.|Pertama *Claude*,|dan satu lagi *GitHub*."
+  },
+  {
+   "src": "c2",
+   "in": 7.95,
+   "out": 12.14,
+   "a": 8.0,
+   "b": 11.98,
+   "z": 1.08,
+   "note": "Bila anda dah download dua aplikasi ni, anda kena login.",
+   "cap": "Bila anda dah download|dua aplikasi ni,|anda kena *login*."
+  },
+  {
+   "src": "c2",
+   "in": 12.21,
+   "out": 13.88,
+   "a": 12.26,
+   "b": 13.72,
+   "z": 1.0,
+   "note": "Kita buka dekat Claude.",
+   "cap": "Kita buka dekat *Claude*."
+  },
+  {
+   "src": "c2",
+   "in": 16.47,
+   "out": 18.04,
+   "a": 16.52,
+   "b": 17.96,
+   "z": 1.14,
+   "note": "Anda kena",
+   "cap": "Anda kena"
+  },
+  {
+   "src": "c2",
+   "in": 18.33,
+   "out": 19.78,
+   "a": 18.38,
+   "b": 19.7,
+   "z": 1.0,
+   "note": "bayar Claude",
+   "cap": "bayar *Claude*"
+  },
+  {
+   "src": "c2",
+   "in": 20.01,
+   "out": 20.56,
+   "a": 20.06,
+   "b": 20.4,
+   "z": 1.08,
+   "note": "Pro.",
+   "cap": "*Pro*."
+  },
+  {
+   "src": "c2",
+   "in": 22.43,
+   "out": 25.82,
+   "a": 22.48,
+   "b": 25.66,
+   "z": 1.0,
+   "note": "Harga dia RM99.90 sebulan.",
+   "cap": "Harga dia|*RM99.90* sebulan."
+  },
+  {
+   "src": "c2",
+   "in": 25.93,
+   "out": 27.08,
+   "a": 25.98,
+   "b": 26.92,
+   "z": 1.14,
+   "note": "Kenapa kena beli?",
+   "cap": "Kenapa kena *beli*?"
+  },
+  {
+   "src": "c2",
+   "in": 27.29,
+   "out": 29.3,
+   "a": 27.34,
+   "b": 29.22,
+   "z": 1.0,
+   "note": "Sebab anda nak guna bahagian",
+   "cap": "Sebab anda nak guna bahagian"
+  },
+  {
+   "src": "c2",
+   "in": 29.49,
+   "out": 30.14,
+   "a": 29.54,
+   "b": 29.98,
+   "z": 1.08,
+   "note": "Code ni.",
+   "cap": "*Code* ni."
+  },
+  {
+   "src": "c2",
+   "in": 33.79,
+   "out": 35.2,
+   "a": 33.84,
+   "b": 35.04,
+   "z": 1.0,
+   "note": "Baru boleh pakai.",
+   "cap": "Baru boleh *pakai*."
+  },
+  {
+   "src": "c2",
+   "in": 36.11,
+   "out": 36.9,
+   "a": 36.16,
+   "b": 36.74,
+   "z": 1.14,
+   "note": "Yang kedua.",
+   "cap": "Yang *kedua*."
+  },
+  {
+   "src": "c2",
+   "in": 38.17,
+   "out": 42.5,
+   "a": 38.22,
+   "b": 42.34,
+   "z": 1.0,
+   "note": "Kita kena buka dekat GitHub ni.",
+   "cap": "Kita kena buka|dekat *GitHub* ni."
+  },
+  {
+   "src": "c2",
+   "in": 42.73,
+   "out": 44.98,
+   "a": 42.78,
+   "b": 44.82,
+   "z": 1.08,
+   "note": "Kita kena add repo dulu.",
+   "cap": "Kita kena *add* *repo* dulu."
+  },
+  {
+   "src": "c2",
+   "in": 47.59,
+   "out": 50.16,
+   "a": 47.64,
+   "b": 50.0,
+   "z": 1.0,
+   "note": "Masukkan sahaja nama anda kat sini.",
+   "cap": "Masukkan sahaja|*nama* anda kat sini."
+  },
+  {
+   "src": "c2",
+   "in": 50.31,
+   "out": 52.34,
+   "a": 50.36,
+   "b": 52.26,
+   "z": 1.14,
+   "note": "Bila dah masukkan nama anda,",
+   "cap": "Bila dah masukkan nama anda,"
+  },
+  {
+   "src": "c2",
+   "in": 52.87,
+   "out": 54.92,
+   "a": 52.92,
+   "b": 54.84,
+   "z": 1.0,
+   "note": "anda buka balik dekat",
+   "cap": "anda buka balik dekat"
+  },
+  {
+   "src": "c2",
+   "in": 55.09,
+   "out": 56.06,
+   "a": 55.14,
+   "b": 55.9,
+   "z": 1.08,
+   "note": "Claude.",
+   "cap": "*Claude*."
+  },
+  {
+   "src": "c2",
+   "in": 58.63,
+   "out": 60.84,
+   "a": 58.68,
+   "b": 60.68,
+   "z": 1.0,
+   "note": "Buka Code ni, tekan New session.",
+   "cap": "Buka *Code* ni,|tekan *New* *session*."
+  },
+  {
+   "src": "c2",
+   "in": 61.09,
+   "out": 65.38,
+   "a": 61.14,
+   "b": 65.22,
+   "z": 1.14,
+   "note": "Ni dah keluar nama. Syafiq Studio dah keluar dekat sini.",
+   "cap": "Ni dah keluar nama.|*Syafiq* *Studio*|dah keluar dekat sini."
+  },
+  {
+   "src": "c2",
+   "in": 69.19,
+   "out": 71.1,
+   "a": 69.24,
+   "b": 70.94,
+   "z": 1.0,
+   "note": "Dan step yang ketiga.",
+   "cap": "Dan step yang *ketiga*."
+  },
+  {
+   "src": "c2",
+   "in": 71.19,
+   "out": 73.68,
+   "a": 71.24,
+   "b": 73.6,
+   "z": 1.08,
+   "note": "Macam mana kita nak",
+   "cap": "Macam mana kita nak"
+  },
+  {
+   "src": "c2",
+   "in": 73.77,
+   "out": 77.1,
+   "a": 73.82,
+   "b": 76.94,
+   "z": 1.0,
+   "note": "upload bahan media kita?",
+   "cap": "*upload* bahan media kita?"
+  },
+  {
+   "src": "c2",
+   "in": 84.29,
+   "out": 86.6,
+   "a": 84.34,
+   "b": 86.52,
+   "z": 1.14,
+   "note": "Kita pergi kat sini, kita kena link",
+   "cap": "Kita pergi kat sini,|kita kena *link*"
+  },
+  {
+   "src": "c2",
+   "in": 87.27,
+   "out": 88.92,
+   "a": 87.32,
+   "b": 88.84,
+   "z": 1.0,
+   "note": "dengan connector,",
+   "cap": "dengan *connector*,"
+  },
+  {
+   "src": "c2",
+   "in": 89.51,
+   "out": 92.7,
+   "a": 89.56,
+   "b": 92.54,
+   "z": 1.08,
+   "note": "dengan Google Drive. Kita kena link dengan Google Drive kita.",
+   "cap": "dengan *Google* *Drive*.|Kita kena link|dengan Google Drive kita."
+  },
+  {
+   "src": "c3",
+   "in": 0.0,
+   "out": 4.32,
+   "a": 0.0,
+   "b": 4.16,
+   "z": 1.0,
+   "note": "Ni adalah step yang keempat.",
+   "cap": "Ni adalah step yang *keempat*."
+  },
+  {
+   "src": "c3",
+   "in": 4.37,
+   "out": 5.96,
+   "a": 4.42,
+   "b": 5.88,
+   "z": 1.08,
+   "note": "Anda kena",
+   "cap": "Anda kena"
+  },
+  {
+   "src": "c3",
+   "in": 6.09,
+   "out": 7.94,
+   "a": 6.14,
+   "b": 7.86,
+   "z": 1.0,
+   "note": "upload bahan media anda",
+   "cap": "*upload* bahan media anda"
+  },
+  {
+   "src": "c3",
+   "in": 8.61,
+   "out": 9.44,
+   "a": 8.66,
+   "b": 9.36,
+   "z": 1.14,
+   "note": "dekat",
+   "cap": "dekat"
+  },
+  {
+   "src": "c3",
+   "in": 9.55,
+   "out": 17.28,
+   "a": 9.6,
+   "b": 17.12,
+   "z": 1.0,
+   "note": "Google Drive. Macam saya, saya upload kat sini. Tengok bahan-bahan apa yang ada dalam ni.",
+   "cap": "*Google* *Drive*.|Macam saya, saya upload kat sini.|Tengok bahan-bahan|apa yang ada dalam ni."
+  },
+  {
+   "src": "c3",
+   "in": 17.35,
+   "out": 21.8,
+   "a": 17.4,
+   "b": 21.64,
+   "z": 1.08,
+   "note": "Raw video, lepas tu contoh lagi.",
+   "cap": "*Raw* *video*,|lepas tu contoh lagi."
+  },
+  {
+   "src": "c3",
+   "in": 23.39,
+   "out": 24.26,
+   "a": 23.44,
+   "b": 24.1,
+   "z": 1.0,
+   "note": "Maklumat.",
+   "cap": "*Maklumat*."
+  },
+  {
+   "src": "c3",
+   "in": 24.67,
+   "out": 29.26,
+   "a": 24.72,
+   "b": 29.1,
+   "z": 1.14,
+   "note": "Nak upload skrip ke? Boleh. Semua boleh kat sini.",
+   "cap": "Nak upload *skrip* ke?|Boleh. *Semua* boleh kat sini."
+  },
+  {
+   "src": "c3",
+   "in": 30.15,
+   "out": 33.66,
+   "a": 30.2,
+   "b": 33.5,
+   "z": 1.0,
+   "note": "Bila dah upload, apa yang anda kena buat?",
+   "cap": "Bila dah upload,|apa yang anda kena *buat*?"
+  },
+  {
+   "src": "c3",
+   "in": 33.69,
+   "out": 37.96,
+   "a": 33.74,
+   "b": 37.8,
+   "z": 1.08,
+   "note": "Saya ambil contoh Set Keceriaan Kelas ni.",
+   "cap": "Saya ambil contoh|*Set* *Keceriaan* *Kelas* ni."
+  },
+  {
+   "src": "c3",
+   "in": 38.47,
+   "out": 40.26,
+   "a": 38.52,
+   "b": 40.1,
+   "z": 1.0,
+   "note": "Pergi dekat butang tiga titik kat atas.",
+   "cap": "Pergi dekat butang|*tiga* *titik* kat atas."
+  },
+  {
+   "src": "c3",
+   "in": 40.31,
+   "out": 42.04,
+   "a": 40.36,
+   "b": 41.96,
+   "z": 1.14,
+   "note": "Tekan, pilih",
+   "cap": "Tekan, pilih"
+  },
+  {
+   "src": "c3",
+   "in": 42.19,
+   "out": 43.66,
+   "a": 42.24,
+   "b": 43.5,
+   "z": 1.0,
+   "note": "Manage access.",
+   "cap": "*Manage* *access*."
+  },
+  {
+   "src": "c3",
+   "in": 44.31,
+   "out": 46.6,
+   "a": 44.36,
+   "b": 46.44,
+   "z": 1.08,
+   "note": "Kemudian anda kena pilih dekat ni.",
+   "cap": "Kemudian anda kena|pilih dekat ni."
+  },
+  {
+   "src": "c3",
+   "in": 46.91,
+   "out": 48.94,
+   "a": 46.96,
+   "b": 48.86,
+   "z": 1.0,
+   "note": "General access ni, anda kena",
+   "cap": "*General* *access* ni,|anda kena"
+  },
+  {
+   "src": "c3",
+   "in": 54.57,
+   "out": 57.5,
+   "a": 54.62,
+   "b": 57.42,
+   "z": 1.14,
+   "note": "jangan restrict, ambil dekat everyone",
+   "cap": "jangan *restrict*,|ambil dekat *everyone*"
+  },
+  {
+   "src": "c3",
+   "in": 57.69,
+   "out": 60.22,
+   "a": 57.74,
+   "b": 60.14,
+   "z": 1.0,
+   "note": "with the link, untuk anda letak dalam",
+   "cap": "*with* *the* *link*,|untuk anda letak dalam"
+  },
+  {
+   "src": "c3",
+   "in": 62.01,
+   "out": 62.42,
+   "a": 62.06,
+   "b": 62.26,
+   "z": 1.08,
+   "note": "Claude.",
+   "cap": "*Claude*."
+  },
+  {
+   "src": "c3",
+   "in": 63.43,
+   "out": 66.96,
+   "a": 63.48,
+   "b": 66.8,
+   "z": 1.0,
+   "note": "Kita pergi step yang kelima. Macam mana nak edit dekat Claude.",
+   "cap": "Kita pergi step yang *kelima*.|Macam mana nak *edit*|dekat Claude."
+  },
+  {
+   "src": "c3",
+   "in": 67.65,
+   "out": 69.46,
+   "a": 67.7,
+   "b": 69.3,
+   "z": 1.14,
+   "note": "Copy dulu link dekat sini.",
+   "cap": "*Copy* dulu link|dekat sini."
+  },
+  {
+   "src": "c3",
+   "in": 70.59,
+   "out": 71.94,
+   "a": 70.64,
+   "b": 71.78,
+   "z": 1.0,
+   "note": "Kemudian kita buka dekat Claude.",
+   "cap": "Kemudian kita buka|dekat *Claude*."
+  },
+  {
+   "src": "c4",
+   "in": 0.0,
+   "out": 6.92,
+   "a": 0.0,
+   "b": 6.76,
+   "z": 1.0,
+   "note": "Step yang keenam, kita dah nak edit dah. Buka dekat Claude.",
+   "cap": "Step yang *keenam*,|kita dah nak *edit* dah.|Buka dekat Claude."
+  },
+  {
+   "src": "c4",
+   "in": 7.55,
+   "out": 8.8,
+   "a": 7.6,
+   "b": 8.72,
+   "z": 1.08,
+   "note": "Kita pergi dekat",
+   "cap": "Kita pergi dekat"
+  },
+  {
+   "src": "c4",
+   "in": 8.99,
+   "out": 10.26,
+   "a": 9.04,
+   "b": 10.18,
+   "z": 1.0,
+   "note": "bahagian Code,",
+   "cap": "bahagian *Code*,"
+  },
+  {
+   "src": "c4",
+   "in": 10.45,
+   "out": 11.94,
+   "a": 10.5,
+   "b": 11.78,
+   "z": 1.14,
+   "note": "tekan New session.",
+   "cap": "tekan *New* *session*."
+  },
+  {
+   "src": "c4",
+   "in": 13.47,
+   "out": 14.62,
+   "a": 13.52,
+   "b": 14.54,
+   "z": 1.0,
+   "note": "Masukkan",
+   "cap": "Masukkan"
+  },
+  {
+   "src": "c4",
+   "in": 14.83,
+   "out": 17.12,
+   "a": 14.88,
+   "b": 16.96,
+   "z": 1.08,
+   "note": "link Google Drive tadi.",
+   "cap": "link *Google* *Drive* tadi."
+  },
+  {
+   "src": "c4",
+   "in": 17.63,
+   "out": 19.68,
+   "a": 17.68,
+   "b": 19.6,
+   "z": 1.0,
+   "note": "Kemudian masukkan",
+   "cap": "Kemudian masukkan"
+  },
+  {
+   "src": "c4",
+   "in": 19.91,
+   "out": 21.1,
+   "a": 19.96,
+   "b": 20.94,
+   "z": 1.14,
+   "note": "prompt macam ni.",
+   "cap": "*prompt* macam ni."
+  },
+  {
+   "src": "c4",
+   "in": 21.35,
+   "out": 24.4,
+   "a": 21.4,
+   "b": 24.24,
+   "z": 1.0,
+   "note": "Tengok prompt saya ni. Nanti saya paste dekat komen.",
+   "cap": "Tengok prompt saya ni.|Nanti saya *paste*|dekat *komen*."
+  },
+  {
+   "src": "c4",
+   "in": 24.69,
+   "out": 27.6,
+   "a": 24.74,
+   "b": 27.44,
+   "z": 1.08,
+   "note": "Prompt dia apa? Install HyperFrames dahulu.",
+   "cap": "Prompt dia apa?|*Install* *HyperFrames* dahulu."
+  },
+  {
+   "src": "c4",
+   "in": 27.61,
+   "out": 29.38,
+   "a": 27.66,
+   "b": 29.22,
+   "z": 1.0,
+   "note": "Kemudian edit video ini.",
+   "cap": "Kemudian *edit* video ini."
+  },
+  {
+   "src": "c4",
+   "in": 29.57,
+   "out": 30.42,
+   "a": 29.62,
+   "b": 30.34,
+   "z": 1.14,
+   "note": "Mula-mula,",
+   "cap": "Mula-mula,"
+  },
+  {
+   "src": "c4",
+   "in": 30.69,
+   "out": 36.36,
+   "a": 30.74,
+   "b": 36.28,
+   "z": 1.0,
+   "note": "transcribe video ini supaya anda faham isinya dan tahu di mana sesuai untuk masukkan animasi,",
+   "cap": "*transcribe* video ini|supaya anda faham isinya|dan tahu di mana sesuai|untuk masukkan *animasi*,"
+  },
+  {
+   "src": "c4",
+   "in": 36.47,
+   "out": 37.48,
+   "a": 36.52,
+   "b": 37.4,
+   "z": 1.08,
+   "note": "sound effect",
+   "cap": "*sound* *effect*"
+  },
+  {
+   "src": "c4",
+   "in": 37.95,
+   "out": 40.38,
+   "a": 38.0,
+   "b": 40.3,
+   "z": 1.0,
+   "note": "dan motion design. Buang semua",
+   "cap": "dan *motion* *design*.|Buang semua"
+  },
+  {
+   "src": "c4",
+   "in": 40.71,
+   "out": 42.6,
+   "a": 40.76,
+   "b": 42.52,
+   "z": 1.14,
+   "note": "jeda janggal, awkward pause,",
+   "cap": "*jeda* *janggal*,|awkward pause,"
+  },
+  {
+   "src": "c4",
+   "in": 43.07,
+   "out": 46.52,
+   "a": 43.12,
+   "b": 46.44,
+   "z": 1.0,
+   "note": "dan bahagian yang berulang. Letakkan hook yang paling kuat",
+   "cap": "dan bahagian yang *berulang*.|Letakkan *hook*|yang paling kuat"
+  },
+  {
+   "src": "c4",
+   "in": 46.99,
+   "out": 58.14,
+   "a": 47.04,
+   "b": 57.98,
+   "z": 1.08,
+   "note": "dalam 3 saat pertama. Tambah animasi, sound effect dan motion design di bahagian yang sesuai. Kemudian buat color grading supaya video nampak premium dan betulkan lighting.",
+   "cap": "dalam *3* *saat* pertama.|Tambah animasi, sound effect|dan motion design|di bahagian yang sesuai.|Kemudian buat *color* *grading*|supaya video nampak *premium*|dan betulkan *lighting*."
+  },
+  {
+   "src": "c4",
+   "in": 58.29,
+   "out": 63.54,
+   "a": 58.34,
+   "b": 63.38,
+   "z": 1.0,
+   "note": "Jangan render dahulu. Tunjukkan preview untuk disemak sebelum render akhir.",
+   "cap": "Jangan *render* dahulu.|Tunjukkan *preview*|untuk disemak|sebelum render akhir."
+  },
+  {
+   "src": "c4",
+   "in": 64.67,
+   "out": 69.24,
+   "a": 64.72,
+   "b": 69.16,
+   "z": 1.14,
+   "note": "Bila dah masukkan prompt macam ni, tekan je",
+   "cap": "Bila dah masukkan prompt|macam ni, tekan je"
+  },
+  {
+   "src": "c4",
+   "in": 69.55,
+   "out": 71.38,
+   "a": 69.6,
+   "b": 71.3,
+   "z": 1.0,
+   "note": "butang ni",
+   "cap": "*butang* ni"
+  },
+  {
+   "src": "c4",
+   "in": 71.47,
+   "out": 74.74,
+   "a": 71.52,
+   "b": 74.58,
+   "z": 1.08,
+   "note": "untuk dia proses. Saya tunjukkan video yang saya dah buat.",
+   "cap": "untuk dia *proses*.|Saya tunjukkan video|yang saya dah buat."
+  },
+  {
+   "src": "c5",
+   "in": 0.0,
+   "out": 8.34,
+   "a": 0.0,
+   "b": 8.18,
+   "z": 1.0,
+   "note": "Dia akan proses. Bila dia proses, dia keluar macam ni. Dia akan pilih mana-mana gambar,",
+   "cap": "Dia akan *proses*.|Bila dia proses,|dia keluar macam ni.|Dia akan pilih|mana-mana *gambar*,"
+  },
+  {
+   "src": "c5",
+   "in": 8.53,
+   "out": 10.56,
+   "a": 8.58,
+   "b": 10.48,
+   "z": 1.08,
+   "note": "mana-mana video,",
+   "cap": "mana-mana *video*,"
+  },
+  {
+   "src": "c5",
+   "in": 10.93,
+   "out": 14.02,
+   "a": 10.98,
+   "b": 13.86,
+   "z": 1.0,
+   "note": "yang mana nak letak sebagai A-roll, B-roll.",
+   "cap": "yang mana nak letak|sebagai *A-roll*, *B-roll*."
+  },
+  {
+   "src": "c5",
+   "in": 14.05,
+   "out": 17.68,
+   "a": 14.1,
+   "b": 17.52,
+   "z": 1.14,
+   "note": "Dia akan cek suara kita macam mana.",
+   "cap": "Dia akan cek|*suara* kita macam mana."
+  },
+  {
+   "src": "c5",
+   "in": 18.03,
+   "out": 22.86,
+   "a": 18.08,
+   "b": 22.7,
+   "z": 1.0,
+   "note": "Bila dia dah siap, dia jadi macam ni. Dia bagi preview dekat kita.",
+   "cap": "Bila dia dah *siap*,|dia jadi macam ni.|Dia bagi *preview*|dekat kita."
+  },
+  {
+   "src": "c5",
+   "in": 22.93,
+   "out": 25.06,
+   "a": 22.98,
+   "b": 24.98,
+   "z": 1.08,
+   "note": "Kita tekan sahaja preview kat sini",
+   "cap": "Kita tekan sahaja|*preview* kat sini"
+  },
+  {
+   "src": "c5",
+   "in": 25.47,
+   "out": 26.46,
+   "a": 25.52,
+   "b": 26.3,
+   "z": 1.0,
+   "note": "untuk kita semak.",
+   "cap": "untuk kita *semak*."
+  },
+  {
+   "src": "c5",
+   "in": 26.47,
+   "out": 30.56,
+   "a": 26.52,
+   "b": 30.4,
+   "z": 1.14,
+   "note": "Dia bagi ringkasan suntingan, berapa kali dia potong.",
+   "cap": "Dia bagi *ringkasan* suntingan,|berapa kali dia *potong*."
+  },
+  {
+   "src": "c5",
+   "in": 32.63,
+   "out": 37.18,
+   "a": 32.68,
+   "b": 37.02,
+   "z": 1.0,
+   "note": "Kita boleh semak dekat bahagian preview. Dia tak akan render, sebab kita nak tengok dulu.",
+   "cap": "Kita boleh semak|dekat bahagian *preview*.|Dia *tak* akan render,|sebab kita nak tengok dulu."
+  },
+  {
+   "src": "c5",
+   "in": 52.05,
+   "out": 54.6,
+   "a": 52.1,
+   "b": 54.52,
+   "z": 1.08,
+   "note": "Dan kita tekan play kat sini.",
+   "cap": "Dan kita tekan *play* kat sini."
+  },
+  {
+   "src": "c5",
+   "in": 54.75,
+   "out": 58.12,
+   "a": 54.8,
+   "b": 57.96,
+   "z": 1.0,
+   "note": "Kita boleh tengok preview video yang dah siap.",
+   "cap": "Kita boleh tengok *preview*|video yang dah siap."
+  },
+  {
+   "src": "c5",
+   "in": 61.77,
+   "out": 63.26,
+   "a": 61.82,
+   "b": 63.1,
+   "z": 1.14,
+   "note": "Dah selesai satu video.",
+   "cap": "Dah *selesai* satu video."
+  },
+  {
+   "src": "c6",
+   "in": 0.0,
+   "out": 9.44,
+   "a": 0.0,
+   "b": 9.28,
+   "z": 1.0,
+   "note": "Bila video dah siap, anda kena semak dulu. Dia bagi perincian apa yang kita perlu sahkan.",
+   "cap": "Bila video dah siap,|anda kena *semak* dulu.|Dia bagi *perincian*|apa yang kita perlu sahkan."
+  },
+  {
+   "src": "c6",
+   "in": 9.77,
+   "out": 11.9,
+   "a": 9.82,
+   "b": 11.74,
+   "z": 1.08,
+   "note": "Ada beberapa poin kita kena tengok balik.",
+   "cap": "Ada beberapa poin|kita kena tengok balik."
+  },
+  {
+   "src": "c6",
+   "in": 12.19,
+   "out": 15.3,
+   "a": 12.24,
+   "b": 15.14,
+   "z": 1.0,
+   "note": "Apa yang tak puas hati, bagitahu dia untuk edit.",
+   "cap": "Apa yang tak *puas* *hati*,|bagitahu dia untuk *edit*."
+  },
+  {
+   "src": "c6",
+   "in": 15.81,
+   "out": 16.94,
+   "a": 15.86,
+   "b": 16.86,
+   "z": 1.14,
+   "note": "Bila dah selesai,",
+   "cap": "Bila dah selesai,"
+  },
+  {
+   "src": "c6",
+   "in": 17.41,
+   "out": 22.02,
+   "a": 17.46,
+   "b": 21.86,
+   "z": 1.0,
+   "note": "dia akan save. Kita minta dia save",
+   "cap": "dia akan *save*.|Kita minta dia *save*"
+  },
+  {
+   "src": "c6",
+   "in": 22.25,
+   "out": 26.38,
+   "a": 22.3,
+   "b": 26.22,
+   "z": 1.08,
+   "note": "style editing ni untuk kita guna akan datang.",
+   "cap": "*style* *editing* ni|untuk kita guna|akan datang."
+  },
+  {
+   "src": "c6",
+   "in": 26.57,
+   "out": 29.94,
+   "a": 26.62,
+   "b": 29.86,
+   "z": 1.0,
+   "note": "Kita hanya paste Google Drive kita",
+   "cap": "Kita hanya *paste*|Google Drive kita"
+  },
+  {
+   "src": "c6",
+   "in": 30.39,
+   "out": 32.26,
+   "a": 30.44,
+   "b": 32.1,
+   "z": 1.14,
+   "note": "dan dia buat balik editing yang sama.",
+   "cap": "dan dia buat balik|editing yang *sama*."
+  },
+  {
+   "src": "c6",
+   "in": 34.63,
+   "out": 40.18,
+   "a": 34.68,
+   "b": 40.02,
+   "z": 1.0,
+   "note": "Lagi menarik, bila preview siap, saya minta dia render, buat thumbnail,",
+   "cap": "Lagi *menarik*,|bila preview siap,|saya minta dia *render*,|buat *thumbnail*,"
+  },
+  {
+   "src": "c6",
+   "in": 40.75,
+   "out": 43.38,
+   "a": 40.8,
+   "b": 43.22,
+   "z": 1.08,
+   "note": "dan caption untuk post dekat TikTok.",
+   "cap": "dan *caption*|untuk post dekat *TikTok*."
+  },
+  {
+   "src": "c6",
+   "in": 43.51,
+   "out": 48.5,
+   "a": 43.56,
+   "b": 48.34,
+   "z": 1.0,
+   "note": "Thumbnail ni saya tak puas hati, saya minta dia tukar yang lebih menarik.",
+   "cap": "Thumbnail ni saya|*tak* *puas* *hati*,|saya minta dia tukar|yang lebih *menarik*."
+  },
+  {
+   "src": "c6",
+   "in": 48.63,
+   "out": 50.68,
+   "a": 48.68,
+   "b": 50.52,
+   "z": 1.14,
+   "note": "Ni thumbnail yang dah siap.",
+   "cap": "Ni *thumbnail*|yang dah siap."
+  },
+  {
+   "src": "c6",
+   "in": 51.23,
+   "out": 53.82,
+   "a": 51.28,
+   "b": 53.74,
+   "z": 1.0,
+   "note": "Bila video dah siap, dia bagi macam ni.",
+   "cap": "Bila video dah siap,|dia bagi macam ni."
+  },
+  {
+   "src": "c6",
+   "in": 54.17,
+   "out": 58.04,
+   "a": 54.22,
+   "b": 57.88,
+   "z": 1.08,
+   "note": "Ni caption dan hashtag. Copy sahaja.",
+   "cap": "Ni *caption* dan *hashtag*.|*Copy* sahaja."
+  },
+  {
+   "src": "c6",
+   "in": 58.65,
+   "out": 63.9,
+   "a": 58.7,
+   "b": 63.74,
+   "z": 1.0,
+   "note": "Bila video dah siap, MP4 ni kita tekan je, download kat situ.",
+   "cap": "Bila video dah siap,|*MP4* ni kita tekan je,|*download* kat situ."
+  },
+  {
+   "src": "c6",
+   "in": 64.31,
+   "out": 65.3,
+   "a": 64.36,
+   "b": 65.14,
+   "z": 1.14,
+   "note": "Ni video yang dah siap.",
+   "cap": "Ni video yang dah *siap*."
+  },
+  {
+   "src": "c6",
+   "in": 66.69,
+   "out": 68.06,
+   "a": 66.74,
+   "b": 67.9,
+   "z": 1.0,
+   "note": "Tekan butang download kat atas.",
+   "cap": "Tekan butang *download*|kat atas."
+  },
+  {
+   "src": "c6",
+   "in": 68.99,
+   "out": 70.54,
+   "a": 69.04,
+   "b": 70.38,
+   "z": 1.08,
+   "note": "Itu sahaja.",
+   "cap": "Itu *sahaja*."
+  },
+  {
+   "src": "c7",
+   "in": 0.0,
+   "out": 6.7,
+   "a": 0.0,
+   "b": 6.54,
+   "z": 1.0,
+   "note": "Jadi anda dah dapat tutorial edit video pakai Claude. Jangan lupa tekan follow, like, komen dan share.",
+   "cap": "Jadi anda dah dapat tutorial|*edit* video pakai *Claude*.|Jangan lupa tekan *follow*,|*like*, *komen* dan *share*."
+  },
+  {
+   "src": "c7",
+   "in": 7.19,
+   "out": 8.5,
+   "a": 7.24,
+   "b": 8.34,
+   "z": 1.08,
+   "note": "Dan save video ni.",
+   "cap": "Dan *save* video ni."
+  },
+  {
+   "src": "c7",
+   "in": 8.67,
+   "out": 12.92,
+   "a": 8.72,
+   "b": 12.76,
+   "z": 1.0,
+   "note": "Semoga bermanfaat dan jangan lupa sebar pada kawan-kawan.",
+   "cap": "Semoga *bermanfaat*|dan jangan lupa|sebar pada *kawan-kawan*."
+  },
+  {
+   "src": "c7",
+   "in": 12.95,
+   "out": 14.7,
+   "a": 13.0,
+   "b": 14.62,
+   "z": 1.14,
+   "note": "Saya",
+   "cap": "Saya"
+  },
+  {
+   "src": "c7",
+   "in": 14.83,
+   "out": 17.04,
+   "a": 14.88,
+   "b": 16.88,
+   "z": 1.0,
+   "note": "kongsikan ilmu ni secara percuma je.",
+   "cap": "kongsikan ilmu ni|secara *percuma* je."
+  },
+  {
+   "src": "c7",
+   "in": 17.59,
+   "out": 19.92,
+   "a": 17.64,
+   "b": 19.76,
+   "z": 1.08,
+   "note": "Moga bermanfaat pada semua, InsyaAllah.",
+   "cap": "Moga bermanfaat pada semua,|*InsyaAllah*."
+  }
+ ],
+ "cards": [
+  {
+   "kind": "board",
+   "id": "b-intro",
+   "in": [
+    "c1",
+    8.76
+   ],
+   "out": [
+    "c1",
+    12.6
+   ],
+   "kicker": "Tutorial",
+   "title": "Edit video|guna <<Claude>>|di [[telefon]]",
+   "items": [
+    {
+     "text": "Tanpa laptop",
+     "at": [
+      "c1",
+      11.0
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "board",
+   "id": "b-apps",
+   "in": [
+    "c2",
+    0.0
+   ],
+   "out": [
+    "c2",
+    7.55
+   ],
+   "kicker": "Langkah 1",
+   "title": "Download|[[2 aplikasi]]",
+   "items": [
+    {
+     "text": "Claude",
+     "icon": "#1",
+     "at": [
+      "c2",
+      5.5
+     ]
+    },
+    {
+     "text": "GitHub",
+     "icon": "#2",
+     "at": [
+      "c2",
+      6.9
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "board",
+   "id": "b-pro",
+   "in": [
+    "c2",
+    16.52
+   ],
+   "out": [
+    "c2",
+    25.7
+   ],
+   "kicker": "Wajib langgan",
+   "title": "<<Claude>>|[[Pro]]",
+   "stat": "RM99.90",
+   "statAt": [
+    "c2",
+    23.2
+   ],
+   "lbl": "sebulan",
+   "lblAt": [
+    "c2",
+    24.2
+   ]
+  },
+  {
+   "id": "s2",
+   "kind": "step",
+   "in": [
+    "c2",
+    36.16
+   ],
+   "out": [
+    "c2",
+    41.5
+   ],
+   "num": "2",
+   "title": "Add repo GitHub"
+  },
+  {
+   "id": "s3",
+   "kind": "step",
+   "in": [
+    "c2",
+    69.24
+   ],
+   "out": [
+    "c2",
+    74.5
+   ],
+   "num": "3",
+   "title": "Link Google Drive"
+  },
+  {
+   "id": "s4",
+   "kind": "step",
+   "in": [
+    "c3",
+    0.0
+   ],
+   "out": [
+    "c3",
+    5.5
+   ],
+   "num": "4",
+   "title": "Upload bahan media"
+  },
+  {
+   "id": "s4b",
+   "kind": "step",
+   "in": [
+    "c3",
+    44.36
+   ],
+   "out": [
+    "c3",
+    49.0
+   ],
+   "num": "✓",
+   "title": "Anyone with the link"
+  },
+  {
+   "id": "s5",
+   "kind": "step",
+   "in": [
+    "c3",
+    63.48
+   ],
+   "out": [
+    "c3",
+    68.5
+   ],
+   "num": "5",
+   "title": "Copy link Drive"
+  },
+  {
+   "id": "s6",
+   "kind": "step",
+   "in": [
+    "c4",
+    0.0
+   ],
+   "out": [
+    "c4",
+    5.5
+   ],
+   "num": "6",
+   "title": "Code › New session"
+  },
+  {
+   "kind": "board",
+   "id": "b-prompt",
+   "in": [
+    "c4",
+    24.74
+   ],
+   "out": [
+    "c4",
+    63.38
+   ],
+   "kicker": "Prompt · copy di komen",
+   "title": "Prompt [[saya]]",
+   "size": 76,
+   "top": 300,
+   "height": 780,
+   "gap": 22,
+   "chipSize": 31,
+   "chipGap": 14,
+   "align": "center",
+   "items": [
+    {
+     "text": "Install HyperFrames",
+     "icon": "#1",
+     "at": [
+      "c4",
+      25.7
+     ]
+    },
+    {
+     "text": "Transcribe video",
+     "icon": "#2",
+     "at": [
+      "c4",
+      30.5
+     ]
+    },
+    {
+     "text": "Animasi · SFX · motion",
+     "icon": "#3",
+     "at": [
+      "c4",
+      35.8
+     ]
+    },
+    {
+     "text": "Buang jeda & ulangan",
+     "icon": "#4",
+     "at": [
+      "c4",
+      39.4
+     ]
+    },
+    {
+     "text": "Hook kuat 3 saat pertama",
+     "icon": "#5",
+     "at": [
+      "c4",
+      44.8
+     ]
+    },
+    {
+     "text": "Color grade + lighting",
+     "icon": "#6",
+     "at": [
+      "c4",
+      54.3
+     ]
+    },
+    {
+     "text": "Preview dulu, jangan render",
+     "icon": "#7",
+     "at": [
+      "c4",
+      58.0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "kind": "step",
+   "in": [
+    "c5",
+    0.0
+   ],
+   "out": [
+    "c5",
+    5.5
+   ],
+   "num": "7",
+   "title": "Claude proses & preview"
+  },
+  {
+   "id": "s8",
+   "kind": "step",
+   "in": [
+    "c6",
+    0.0
+   ],
+   "out": [
+    "c6",
+    5.5
+   ],
+   "num": "8",
+   "title": "Semak & minta edit"
+  },
+  {
+   "kind": "board",
+   "id": "b-render",
+   "in": [
+    "c6",
+    34.68
+   ],
+   "out": [
+    "c6",
+    43.3
+   ],
+   "kicker": "Lagi menarik",
+   "title": "Claude buat|[[semua]]",
+   "items": [
+    {
+     "text": "Render MP4",
+     "icon": "#1",
+     "at": [
+      "c6",
+      38.9
+     ]
+    },
+    {
+     "text": "Thumbnail",
+     "icon": "#2",
+     "at": [
+      "c6",
+      39.6
+     ]
+    },
+    {
+     "text": "Caption + hashtag TikTok",
+     "icon": "#3",
+     "at": [
+      "c6",
+      41.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b-outro",
+   "kind": "outro",
+   "in": [
+    "c7",
+    2.8
+   ],
+   "icons": [
+    [
+     "c7",
+     4.5
+    ],
+    [
+     "c7",
+     5.1
+    ],
+    [
+     "c7",
+     5.6
+    ],
+    [
+     "c7",
+     6.2
+    ],
+    [
+     "c7",
+     7.6
+    ]
+   ],
+   "tagAt": [
+    "c7",
+    9.3
+   ],
+   "tag": "Semoga <b>bermanfaat</b><br>sebar pada kawan-kawan",
+   "logoAt": [
+    "c7",
+    13.4
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "file": "whoosh.mp3",
+   "at": 0.0,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.2
+  },
+  {
+   "file": "pop.mp3",
+   "at": 0.1,
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.2
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": 1.13,
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.3
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 2.0,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.2
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    8.76
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    12.6
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.15
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    11.0
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c2",
+    0.0
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c2",
+    7.55
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.15
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c2",
+    5.5
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c2",
+    6.9
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c2",
+    16.52
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c2",
+    25.7
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.15
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": [
+    "c2",
+    23.2
+   ],
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c2",
+    36.16
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c2",
+    69.24
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c3",
+    0.0
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c3",
+    44.36
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c3",
+    63.48
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c4",
+    0.0
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c4",
+    24.74
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c4",
+    63.38
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.15
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c4",
+    25.7
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c4",
+    30.5
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c4",
+    35.8
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c4",
+    39.4
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c4",
+    44.8
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c4",
+    54.3
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c4",
+    58.0
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c5",
+    0.0
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c6",
+    0.0
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c6",
+    34.68
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c6",
+    43.3
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.15
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c6",
+    38.9
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c6",
+    39.6
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c6",
+    41.2
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c7",
+    2.8
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c7",
+    4.5
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.25
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c7",
+    5.1
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.25
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c7",
+    5.6
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.25
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c7",
+    6.2
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.25
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c7",
+    7.6
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c7",
+    13.4
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": [
+    "c7",
+    13.4
+   ],
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.26
+  },
+  {
+   "file": "sparkle.mp3",
+   "at": [
+    "c7",
+    13.4
+   ],
+   "dur": 1.8,
+   "vol": 0.18
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c2",
+    0.01
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c3",
+    0.01
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c4",
+    0.01
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c5",
+    0.01
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c6",
+    0.01
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c7",
+    0.01
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "sparkle.mp3",
+   "at": [
+    "c1",
+    10.0
+   ],
+   "dur": 1.8,
+   "vol": 0.14
+  }
+ ],
+ "tail": {
+  "src": "c7",
+  "in": 17.0,
+  "dur": 3.0
+ },
+ "extras": {
+  "hookFlash": 1.08,
+  "lower3": [
+   "c1",
+   0.3
+  ],
+  "brand": true,
+  "brandOut": [
+   "c7",
+   2.7
+  ]
+ }
+}
