@@ -13,3 +13,4 @@ grading/*.jpg
 transcript/audio/
 *.log
 transcript/email_hits.json
+snapshots2/
