@@ -1,6 +1,6 @@
 # Alfu Sanatin Bab 2 · Harrah di Madinah & Makkah (folder alfu-harrah) — status & cara sambung
 
-**Status (8 Dis 2026):** preview siap, menunggu kelulusan pengguna (belum dirender). Tajuk: "Harrah di Madinah & Makkah" (pengguna: bukan bab Karbala, tiada khemah Karbala di pembukaan). 1:19 (79.2 s), 1080×1920, 30 fps,
+**Status (8 Dis 2026):** diluluskan & dirender: `renders/alfu-bab2-harrah-madinah-makkah-master.mp4` + `-social.mp4` (8.4 MB, -14 LUFS; renders/ tidak masuk git). Thumbnail `thumbnail/cover.jpg` (`python3 tools/make_thumbnail.py`). Tajuk: "Harrah di Madinah & Makkah" (pengguna: bukan bab Karbala, tiada khemah Karbala di pembukaan). 1:19 (79.2 s), 1080×1920, 30 fps,
 suara sahaja + animasi "review bab" (gaya Jalan ke Karbala / Tragedi Karbala). Caption TikTok: `CAPTION.txt`.
 - Preview (Artifact peribadi): https://claude.ai/artifact/Jr1o6SHTLwVs2Rn1UXZVSr
 - Sumber: folder Drive "Harrah Madinah & Makkah" https://drive.google.com/drive/folders/13uvblYOMnUJ_SbZi6UyU9qEmo9zFcoSh
