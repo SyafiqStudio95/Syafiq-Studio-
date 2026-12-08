@@ -32,7 +32,7 @@
             background: var(--ember); color: #fff; font: 800 40px/1 var(--serif); box-shadow: 0 12px 28px rgba(0,0,0,.35); }
 
   </style>
-  <div id="root" data-composition-id="p-sahur" data-start="0" data-duration="1.6667" data-width="1080" data-height="1920">
+  <div id="root" data-composition-id="p-sahur" data-start="0" data-duration="1.6333" data-width="1080" data-height="1920">
     <div id="p-sahur-card" class="pcard">
       <div class="pframe"><img id="p-sahur-img" src="assets/images/p-feast.jpg" alt="" style="object-position:50% 50%"></div>
       <div id="p-sahur-tag" class="ptag">Bersahur bersama</div>
@@ -41,9 +41,9 @@
   <script>
     const tl = gsap.timeline({ paused: true });
     tl.fromTo("#p-sahur-card", {opacity: 0, y: 60, scale: 0.85, rotation: -2}, {opacity: 1, y: 0, scale: 1, rotation: 0, duration: 0.45, ease: "back.out(1.5)"}, 0);
-    tl.fromTo("#p-sahur-img", {scale: 1.12}, {scale: 1.0, duration: 1.6667, ease: "power1.out"}, 0);
+    tl.fromTo("#p-sahur-img", {scale: 1.12}, {scale: 1.0, duration: 1.6333, ease: "power1.out"}, 0);
     tl.fromTo("#p-sahur-tag", {opacity: 0, y: 20}, {opacity: 1, y: 0, duration: 0.3, ease: "expo.out"}, 0.25);
-    tl.to("#p-sahur-card", {opacity: 0, scale: 0.9, duration: 0.2, ease: "power2.in"}, 1.4333);
+    tl.to("#p-sahur-card", {opacity: 0, scale: 0.9, duration: 0.2, ease: "power2.in"}, 1.4);
     window.__timelines["p-sahur"] = tl;
   </script>
 </template>
