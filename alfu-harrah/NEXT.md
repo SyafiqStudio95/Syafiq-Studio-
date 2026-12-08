@@ -1,6 +1,6 @@
-# Alfu Sanatin Bab 2 · Tragedi Harrah, Madinah & Makkah (folder alfu-harrah) — status & cara sambung
+# Alfu Sanatin Bab 2 · Harrah di Madinah & Makkah (folder alfu-harrah) — status & cara sambung
 
-**Status (8 Dis 2026):** preview siap, menunggu kelulusan pengguna (belum dirender). 1:19 (79.2 s), 1080×1920, 30 fps,
+**Status (8 Dis 2026):** preview siap, menunggu kelulusan pengguna (belum dirender). Tajuk: "Harrah di Madinah & Makkah" (pengguna: bukan bab Karbala, tiada khemah Karbala di pembukaan). 1:19 (79.2 s), 1080×1920, 30 fps,
 suara sahaja + animasi "review bab" (gaya Jalan ke Karbala / Tragedi Karbala). Caption TikTok: `CAPTION.txt`.
 - Preview (Artifact peribadi): https://claude.ai/artifact/Jr1o6SHTLwVs2Rn1UXZVSr
 - Sumber: folder Drive "Harrah Madinah & Makkah" https://drive.google.com/drive/folders/13uvblYOMnUJ_SbZi6UyU9qEmo9zFcoSh
@@ -15,7 +15,7 @@ ffmpeg -f lavfi -i color=c=black:s=1080x1920:r=30 -i "$S/h/Recorder - 20261208-1
   -c:v libx264 -preset veryfast -crf 35 -g 30 -pix_fmt yuv420p -c:a aac -b:a 192k -ar 48000 alfu-harrah/assets/video/c1.mp4
 cd alfu-harrah && python3 tools/cut.py && python3 tools/build.py && npx hyperframes check && cd ..
 toolkit/preview.sh alfu-harrah && python3 toolkit/smooth_preview.py alfu-harrah
-toolkit/finish.sh alfu-harrah alfu-bab2-tragedi-harrah      # render selepas pengguna setuju
+toolkit/finish.sh alfu-harrah alfu-bab2-harrah-madinah-makkah      # render selepas pengguna setuju
 ```
 Ubah potongan: edit `keep.txt` →
 `python3 ../toolkit/make_edl.py . && python3 tools/fixups.py && python3 tools/panels_spec.py && python3 tools/cut.py && python3 tools/build.py`

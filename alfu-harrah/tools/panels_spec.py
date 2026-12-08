@@ -1,4 +1,4 @@
-"""Panels for Alfu Sanatin Bab 2 · Tragedi Harrah, Madinah & Makkah (writes edit.json 'panels' and 'sfx'). Cues: (src, t) source anchors.
+"""Panels for Alfu Sanatin Bab 2 · Harrah di Madinah & Makkah (writes edit.json 'panels' and 'sfx'). Cues: (src, t) source anchors.
 Sahabah / Ahlul Bait are never drawn: they are lights with a name tag (Husin, Abdullah bin Zubair).
 No killing is shown: Harrah is told with black rocks, a calendar and a burning house."""
 import json
@@ -12,11 +12,11 @@ TOTAL = round(sum(round(s["out"] * 30) - round(s["in"] * 30) for s in E["edl"]) 
 HUSIN = "Sayidina Husin r.a."
 RB = lambda x, at, arm="up", label=None, s=0.6: dict(t="person", kind="rebel", x=x, face="angry", at=at, s=s, arm=arm, label=label)
 P = [
- ("soalan", c(0.84), c(4.92), [dict(t="tent", x=380, s=0.9, at=c(1.9), label="Karbala", labelStyle="solid", labelAbove=True),
-     dict(t="glyph", ch="?", x=780, y=1200, s=1.3, at=c(2.2)), TAG("belum berakhir", "red", 540, 640, c(3.4), shake=c(3.6))]),
- ("kota", c(4.92), c(7.76), [dict(t="mosque", x=290, s=0.85, at=c(5.0), label="Madinah", labelStyle="solid", labelAbove=True),
-     dict(t="kaabah", x=790, s=0.85, at=c(5.4), label="Makkah", labelStyle="solid", labelAbove=True),
-     TAG("bergolak", "red", 540, 640, c(6.0), shake=c(6.2))]),
+ ("soalan", c(0.84), c(7.76), [dict(t="mosque", x=290, s=0.85, at=c(1.0), label="Madinah", labelStyle="solid", labelAbove=True),
+     dict(t="kaabah", x=790, s=0.85, at=c(1.3), label="Makkah", labelStyle="solid", labelAbove=True),
+     TAG("belum berakhir", "red", 540, 640, c(3.6), shake=c(3.8), outAt=c(5.6)),
+     dict(t="fire", x=200, y=1330, s=0.45, at=c(6.1)), dict(t="fire", x=900, y=1330, s=0.45, at=c(6.2)),
+     TAG("dua kota suci bergolak", "red", 540, 640, c(5.8), shake=c(6.0))]),
  ("marah", c(7.76), c(15.12), [L(270, 1060, HUSIN, c(7.9), s=0.5), TAG("kemarahan", "red", 540, 600, c(9.6), shake=c(9.8)),
      RB(620, c(10.3), label="Penduduk Madinah"), RB(780, c(10.45)), RB(930, c(10.6))]),
  ("pulau", c(15.12), c(18.68), [RB(200, c(15.15), arm="point", label="Madinah"), RB(360, c(15.3), arm="point"),

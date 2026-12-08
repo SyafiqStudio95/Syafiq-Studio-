@@ -1,4 +1,4 @@
-# Alfu Sanatin Bab 2 · Tragedi Harrah (voice only, Recorder - 20261208-1629.wav).
+# Alfu Sanatin Bab 2 · Harrah di Madinah & Makkah (voice only, Recorder - 20261208-1629.wav).
 # Dropped: 0.00-0.80 room tone ("Terima kasih" hallucination), 11.94-14.02 "Penduduk Ma(dinah) bangkit marah"
 #   (slurred, and repeats "penduduk Madinah" just said), 14.36-14.76 breath,
 # 22.88-24.30 false start "Tetapi tetap tidak..." (restarted 25.02), 29.80-32.60 false start "Yazid menghantar tentera pimpinan Muslim di-"
@@ -7,7 +7,7 @@
 # 89.18-91.62 "Seterusnya, krisis, (emm)" (restarted 91.66 "Seterusnya" + 92.74 "krisis kekosongan takhta").
 # Spelling fixed in captions: Kota (Whisper "kata"), pertempuran, enggan, berbaiah, Manjaniq, berdamai, takhta, beg kuning.
 c1 0.84 2.92 . |
-c1 3.22 4.32 . | *SEBENARNYA* *BELUM.*
+c1 3.22 4.32 . |
 c1 4.92 6.66 . | *DUA* *KOTA* *SUCI*|pula *BERGOLAK*
 c1 7.76 11.34 . | pembunuhan Sayidina *HUSIN*|mencetuskan *KEMARAHAN*|penduduk *MADINAH*
 c1 15.12 18.30 . | lalu *MENGANCAM*|akan *MEMULAUKAN*|Bani *UMAYYAH* di sana

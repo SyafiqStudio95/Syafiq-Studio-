@@ -36,16 +36,16 @@
   <div id="root" data-composition-id="bg" data-start="0" data-duration="79.2" data-width="1080" data-height="1920">
     <div class="board"></div>
     <div class="frame"></div>
-    <div id="pill" class="pill" style="--pill-top: 186px; --pill-r: 30px; font-size: 34px; padding: 16px 40px 15px">BAB 2 · TRAGEDI HARRAH<br>MADINAH &amp; MAKKAH</div>
+    <div id="pill" class="pill" style="--pill-top: 186px; --pill-r: 30px; font-size: 34px; padding: 16px 40px 15px">BAB 2 · HARRAH DI<br>MADINAH &amp; MAKKAH</div>
     <div class="ground"></div>
-    <div id="bigtitle" class="bt"><div class="bt-k">Bab 2 · Alfu Sanatin</div><div class="bt-l">Tragedi</div><div class="bt-l"><em>Harrah</em></div><div class="bt-s">Dua Kota Suci bergolak</div></div>
+    <div id="bigtitle" class="bt"><div class="bt-k">Bab 2 · Alfu Sanatin</div><div class="bt-l">Harrah</div><div class="bt-s">di Madinah &amp; Makkah</div></div>
   </div>
   <script>
     const tl = gsap.timeline({ paused: true });
     tl.set("#pill", {opacity: 0}, 0);
-    tl.fromTo("#bigtitle .bt-l", {scale: 1.0}, {scale: 1.04, duration: 3.0, ease: "none"}, 0);
-    tl.to("#bigtitle", {y: -170, scale: 0.42, opacity: 0, duration: 0.45, ease: "power3.in"}, 3.0);
-    tl.fromTo("#pill", {opacity: 0, scale: 1.3}, {opacity: 1, scale: 1, duration: 0.4, ease: "back.out(1.8)"}, 3.3);
+    tl.fromTo("#bigtitle .bt-l", {scale: 1.0}, {scale: 1.04, duration: 3.25, ease: "none"}, 0);
+    tl.to("#bigtitle", {y: -170, scale: 0.42, opacity: 0, duration: 0.45, ease: "power3.in"}, 3.25);
+    tl.fromTo("#pill", {opacity: 0, scale: 1.3}, {opacity: 1, scale: 1, duration: 0.4, ease: "back.out(1.8)"}, 3.55);
     window.__timelines["bg"] = tl;
   </script>
 </template>

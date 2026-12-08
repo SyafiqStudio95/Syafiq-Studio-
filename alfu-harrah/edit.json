@@ -37,17 +37,16 @@
  },
  "captionStyle": "headline",
  "frame": {
-  "pill": "BAB 2 · TRAGEDI HARRAH|MADINAH & MAKKAH",
+  "pill": "BAB 2 · HARRAH DI|MADINAH & MAKKAH",
   "watermark": "SYAFIQ STUDIO",
   "pillStyle": "--pill-top: 186px; --pill-r: 30px; font-size: 34px; padding: 16px 40px 15px",
   "bigTitle": {
    "kicker": "Bab 2 · Alfu Sanatin",
    "lines": [
-    "Tragedi",
-    "<em>Harrah</em>"
+    "Harrah"
    ],
-   "sub": "Dua Kota Suci bergolak",
-   "until": 3.0
+   "sub": "di Madinah & Makkah",
+   "until": 3.25
   }
  },
  "grade": {
@@ -78,7 +77,7 @@
    "b": 4.32,
    "z": 1.08,
    "note": "SEBENARNYA BELUM.",
-   "cap": "*SEBENARNYA* *BELUM.*"
+   "cap": ""
   },
   {
    "src": "c1",
@@ -402,27 +401,17 @@
    "file": "pop.mp3",
    "at": [
     "c1",
-    3.4
+    3.6
    ],
    "lead": 0.1,
    "dur": 0.4,
    "vol": 0.22
   },
   {
-   "file": "whoosh.mp3",
-   "at": [
-    "c1",
-    4.92
-   ],
-   "lead": 0.13,
-   "dur": 0.6,
-   "vol": 0.18
-  },
-  {
    "file": "pop.mp3",
    "at": [
     "c1",
-    6.0
+    5.8
    ],
    "lead": 0.1,
    "dur": 0.4,
@@ -938,57 +927,6 @@
    ],
    "out": [
     "c1",
-    4.92
-   ],
-   "items": [
-    {
-     "t": "tent",
-     "x": 380,
-     "s": 0.9,
-     "at": [
-      "c1",
-      1.9
-     ],
-     "label": "Karbala",
-     "labelStyle": "solid",
-     "labelAbove": true
-    },
-    {
-     "t": "glyph",
-     "ch": "?",
-     "x": 780,
-     "y": 1200,
-     "s": 1.3,
-     "at": [
-      "c1",
-      2.2
-     ]
-    },
-    {
-     "t": "tag",
-     "text": "belum berakhir",
-     "style": "red",
-     "x": 540,
-     "y": 640,
-     "at": [
-      "c1",
-      3.4
-     ],
-     "shake": [
-      "c1",
-      3.6
-     ]
-    }
-   ]
-  },
-  {
-   "id": "kota",
-   "in": [
-    "c1",
-    4.92
-   ],
-   "out": [
-    "c1",
     7.76
    ],
    "items": [
@@ -998,7 +936,7 @@
      "s": 0.85,
      "at": [
       "c1",
-      5.0
+      1.0
      ],
      "label": "Madinah",
      "labelStyle": "solid",
@@ -1010,7 +948,7 @@
      "s": 0.85,
      "at": [
       "c1",
-      5.4
+      1.3
      ],
      "label": "Makkah",
      "labelStyle": "solid",
@@ -1018,17 +956,56 @@
     },
     {
      "t": "tag",
-     "text": "bergolak",
+     "text": "belum berakhir",
      "style": "red",
      "x": 540,
      "y": 640,
      "at": [
       "c1",
-      6.0
+      3.6
      ],
      "shake": [
       "c1",
+      3.8
+     ],
+     "outAt": [
+      "c1",
+      5.6
+     ]
+    },
+    {
+     "t": "fire",
+     "x": 200,
+     "y": 1330,
+     "s": 0.45,
+     "at": [
+      "c1",
+      6.1
+     ]
+    },
+    {
+     "t": "fire",
+     "x": 900,
+     "y": 1330,
+     "s": 0.45,
+     "at": [
+      "c1",
       6.2
+     ]
+    },
+    {
+     "t": "tag",
+     "text": "dua kota suci bergolak",
+     "style": "red",
+     "x": 540,
+     "y": 640,
+     "at": [
+      "c1",
+      5.8
+     ],
+     "shake": [
+      "c1",
+      6.0
      ]
     }
    ]
