@@ -537,9 +537,124 @@ css = """
 """
 scenes["captions"] = (cap_start, cap_dur, scene("captions", css, "\n".join(groups), "\n".join(cjs), cap_dur))
 
+
+# ---------------------------------------------------------------- house extras ("Edit Guna Claude" look)
+NEUTRAL = set(E["grade"].get("neutral", []))
+X = E.get("extras", {})
+
+
+def GOLD_DUST(n, seed=0):
+    return "".join(
+        f'<div class="dust" style="left:{(543 + seed + k * 857) % 1080}px; top:{(11 + k * 1534) % 1920}px; width:{3 + (k * 5) % 6}px; height:{3 + (k * 5) % 6}px; opacity:{0.25 + (k * 0.1) % 0.5:.2f}"></div>'
+        for k in range(n))
+
+
+# black-gold animated ground behind the screen-recording runs, with the gold phone frame
+scr_runs = [r for r in runs if r["src"] in NEUTRAL]
+if scr_runs:
+    va = scr_runs[0]["start"]; vb = fr(scr_runs[-1]["start"] + scr_runs[-1]["dur"])
+    vd = fr(vb - va)
+    js = ['    tl.fromTo("#root", {clipPath: "circle(0% at 50% 45%)"}, {clipPath: "circle(120% at 50% 45%)", duration: 0.7, ease: "power3.inOut"}, 0);']
+    k = 0.0; flip = 1
+    while k < vd:
+        js.append(f'    tl.to("#vb1", {{x: {160 * flip}, y: {120 * flip}, duration: 9, ease: "sine.inOut"}}, {k:.2f});')
+        js.append(f'    tl.to("#vb2", {{x: {-180 * flip}, y: {-140 * flip}, duration: 9, ease: "sine.inOut"}}, {k:.2f});')
+        k += 9; flip = -flip
+    js.append(f'    tl.fromTo("#vo-bg-d .dust", {{y: 0}}, {{y: -260, duration: {vd}, ease: "none"}}, 0);')
+    js.append(f'    tl.fromTo("#pf", {{opacity: 0, scale: 0.9}}, {{opacity: 1, scale: 1, duration: 0.6, ease: "expo.out"}}, 0.25);')
+    css = BOARD_CSS + """
+    #pf { position: absolute; left: 154px; top: 142px; width: 772px; height: 1696px; border-radius: 52px;
+          border: 4px solid #d4af37; box-shadow: 0 0 0 1px rgba(243,217,139,.35), 0 0 60px rgba(212,175,55,.35), 0 40px 120px rgba(0,0,0,.7);
+          background: #000; }
+"""
+    body = f"""    <div class="vbg"></div><div class="lines"></div>
+    <div id="vb1" class="blob" style="left:-320px; top:-260px; width:1000px; height:1000px"></div>
+    <div id="vb2" class="blob" style="left:480px; top:1000px; width:900px; height:900px; opacity:.6"></div>
+    <div id="vo-bg-d">{GOLD_DUST(30)}</div>
+    <div class="vig"></div>
+    <div id="pf"></div>"""
+    scenes["vo-bg"] = (va, vd, scene("vo-bg", css, body, "\n".join(js), vd))
+
+# gold light sweep on every scene change (source change, board card in and out)
+sw = sorted(set([r["start"] for r in runs[1:]] + [T(c["in"]) for c in E["cards"] if c["kind"] == "board"]
+                + [T(c["out"]) for c in E["cards"] if c["kind"] == "board"] + [T(t) for t in X.get("sweeps", [])]))
+sw = [t for t in sw if hook_dur < t < AROLL_END - 0.3]
+if sw:
+    fa = fr(sw[0] - 0.3); fd = fr(AROLL_END - fa)
+    js = []
+    for t in sw:
+        lt = fr(t - fa - 0.25)
+        js.append(f'    tl.fromTo("#sw", {{x: -1500, opacity: 1}}, {{x: 1500, opacity: 1, duration: 0.55, ease: "power2.inOut", immediateRender: false}}, {lt});')
+        js.append(f'    tl.set("#sw", {{opacity: 0}}, {fr(lt + 0.5667)});')
+    css = """
+    #sw { position: absolute; top: -400px; left: 240px; width: 600px; height: 2700px; opacity: 0; transform-origin: 50% 50%;
+          background: linear-gradient(90deg, rgba(243,217,139,0) 0%, rgba(243,217,139,.10) 40%, rgba(255,244,214,.32) 50%, rgba(243,217,139,.10) 60%, rgba(243,217,139,0) 100%);
+          rotate: 16deg; }
+"""
+    scenes["vo-fx"] = (fa, fd, scene("vo-fx", css, '    <div id="sw"></div>', "\n".join(js), fd))
+
+# cinematic letterbox + gold flash on the hook's slam line
+if X.get("hookFlash") is not None:
+    fl = fr(X["hookFlash"]); hd = fr(hook_dur + 0.1)
+    css = """
+    #fl { position: absolute; inset: 0; background: radial-gradient(circle at 50% 45%, rgba(255,246,220,.95), rgba(243,217,139,.5) 45%, rgba(0,0,0,0) 80%); opacity: 0; }
+    #bars i { position: absolute; left: 0; right: 0; height: 120px; background: #000; }
+"""
+    js = f"""    tl.fromTo("#fl", {{opacity: 0}}, {{opacity: 0.85, duration: 0.05, ease: "none"}}, {fl});
+    tl.to("#fl", {{opacity: 0, duration: 0.35, ease: "power2.out"}}, {fr(fl + 0.05)});
+    tl.fromTo("#bt", {{y: -120}}, {{y: 0, duration: 0.4, ease: "expo.out"}}, 0);
+    tl.fromTo("#bb", {{y: 120}}, {{y: 0, duration: 0.4, ease: "expo.out"}}, 0);
+    tl.to("#bt", {{y: -120, duration: 0.3, ease: "power2.in"}}, {fr(hd - 0.35)});
+    tl.to("#bb", {{y: 120, duration: 0.3, ease: "power2.in"}}, {fr(hd - 0.35)});"""
+    scenes["hookfx"] = (0, hd, scene("hookfx", css, '    <div id="fl"></div><div id="bars"><i id="bt" style="top:0"></i><i id="bb" style="bottom:0"></i></div>', js, hd))
+
+# lower third: SYAFIQ STUDIO · Video Editor
+if X.get("lower3"):
+    la = T(X["lower3"]); ld = 2.7
+    css = """
+    .l3 { position: absolute; left: 120px; top: 985px; display: flex; align-items: center; gap: 22px; padding: 18px 34px 18px 18px;
+          border-radius: 26px; background: linear-gradient(160deg, rgba(24,22,20,.92), rgba(12,12,13,.92)); border: 1.5px solid rgba(212,175,55,.55);
+          box-shadow: 0 20px 60px rgba(0,0,0,.5); overflow: hidden; }
+    .l3 img { width: 92px; height: auto; display: block; }
+    .l3 .n { font: 800 44px/1.05 "Poppins", Arial, sans-serif; color: #f3ead7; letter-spacing: .06em; }
+    .l3 .r { font: 700 26px/1.2 "Inter", Arial, sans-serif; color: #d4af37; letter-spacing: .22em; text-transform: uppercase; margin-top: 8px; }
+    .l3 .bar { position: absolute; left: 0; top: 0; bottom: 0; width: 6px; background: linear-gradient(#f3d98b, #a8842c); }
+    .l3 .gl { position: absolute; top: -40px; left: -200px; width: 120px; height: 300px; transform: rotate(20deg);
+              background: linear-gradient(90deg, rgba(255,240,200,0), rgba(255,240,200,.28), rgba(255,240,200,0)); }
+"""
+    body = ('    <div id="l3" class="l3"><div class="bar"></div><img src="assets/images/logo-cam.png" alt="">'
+            '<div><div class="n">SYAFIQ STUDIO</div><div class="r">' + esc(X.get("lower3Role", "Video Editor")) + '</div></div><div id="l3g" class="gl"></div></div>')
+    js = """    tl.fromTo("#l3", {opacity: 0, x: -80, clipPath: "inset(0 100% 0 0 round 26px)"}, {opacity: 1, x: 0, clipPath: "inset(0 0% 0 0 round 26px)", duration: 0.6, ease: "expo.out"}, 0.05);
+    tl.fromTo("#l3g", {x: 0}, {x: 900, duration: 0.9, ease: "power2.inOut"}, 0.5);
+    tl.to("#l3", {opacity: 0, x: -40, duration: 0.3, ease: "power2.in"}, 2.3667);"""
+    scenes["lower3"] = (la, ld, scene("lower3", css, body, js, ld))
+
+# watermark pill
+if X.get("brand", True):
+    ba = hook_dur; bd = fr(TOTAL - ba)
+    bo = fr(T(X["brandOut"]) - ba) if X.get("brandOut") else fr(bd - 0.5)
+    css = """
+    .brand { position: absolute; display: inline-flex; align-items: center; gap: 12px; padding: 8px 20px 8px 8px; border-radius: 999px;
+             background: rgba(8,8,10,.62); border: 1.5px solid rgba(212,175,55,.45); }
+    .bm { width: 46px; height: 46px; overflow: hidden; display: flex; align-items: center; justify-content: center; }
+    .bm img { width: 40px; height: auto; display: block; }
+    .bt2 { font: 700 28px/1 "Poppins", Arial, sans-serif; color: #f3ead7; letter-spacing: .16em; white-space: nowrap; }
+    #wm { left: 50%; top: """ + str(X.get("brandY", 1372)) + """px; transform: translateX(-50%); opacity: 0; }
+"""
+    js = f"""    tl.fromTo("#wm", {{opacity: 0, y: 12}}, {{opacity: 0.92, y: 0, duration: 0.5, ease: "power2.out"}}, 0.3);
+    tl.to("#wm", {{opacity: 0, duration: 0.3}}, {bo});"""
+    scenes["brand"] = (ba, bd, scene("brand", css, '    <div id="wm" class="brand"><span class="bm"><img src="assets/images/logo-cam.png" alt=""></span><span class="bt2">SYAFIQ STUDIO</span></div>', js, bd))
+
+# hand-written compositions kept in compositions/ (e.g. the closing CTA): {"id", "in", "dur"}
+for c in X.get("custom", []):
+    a = T(c["in"]); d = fr(c.get("dur", TOTAL - a))
+    scenes[c["id"]] = (a, d, None)
+
 # ---------------------------------------------------------------- write scenes
 os.makedirs(os.path.join(ROOT, "compositions"), exist_ok=True)
 for cid, (_, _, txt) in scenes.items():
+    if txt is None:
+        continue
     open(os.path.join(ROOT, "compositions", f"{cid}.html"), "w", encoding="utf8").write(txt)
 
 # ---------------------------------------------------------------- root
@@ -559,7 +674,7 @@ def grade_attr(src):
 
 def cam(wid, vid, src_path, start, dur, mstart, audio, src_key, z=1.0, oy=46):
     vids.append(
-        f'      <div id="{wid}" class="cam"><video id="{vid}" class="clip footage" src="{src_path}" '
+        f'      <div id="{wid}" class="{"cam scr" if src_key in GRADE.get("neutral", []) else "cam"}"><video id="{vid}" class="clip footage" src="{src_path}" '
         f'data-start="{start}" data-duration="{dur}" data-media-start="{mstart}" data-track-index="0" {audio} '
         f'data-color-grading="{grade_attr(src_key)}" playsinline></video></div>')
     wraps_js.append(f'    tl.set("#{wid}", {{scale: {z}, transformOrigin: "50% {oy}%"}}, 0);')
@@ -646,7 +761,10 @@ index = f"""<!doctype html>
       * {{ margin: 0; padding: 0; box-sizing: border-box; }}
       html, body {{ width: {W}px; height: {H}px; overflow: hidden; background: #05090b; }}
       #root {{ position: relative; width: 100%; height: 100%; overflow: hidden; }}
-      .cam {{ position: absolute; inset: 0; }}
+      .cam {{ position: absolute; inset: 0; z-index: 3; }}
+      .cam.scr {{ clip-path: inset(150px 162px 90px 162px round 46px); }}
+      #vo-bg {{ z-index: 1; }}
+      #vo-fx {{ z-index: 19; }} #hookfx {{ z-index: 18; }} #lower3 {{ z-index: 21; }} #brand {{ z-index: 22; }}
       .cam video {{ position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }}
       .layer {{ position: absolute; inset: 0; z-index: 10; }}
       .imgCard {{ position: absolute; left: 140px; right: 220px; top: 330px; z-index: 6; }}
@@ -657,6 +775,7 @@ index = f"""<!doctype html>
                  background: var(--img-tag-bg, #e8452f); color: #fff; font: 800 40px/1 "Poppins", Arial, sans-serif;
                  box-shadow: 0 12px 28px rgba(0,0,0,.35); }}
       .hookcam {{ z-index: 4; }}
+      .tailcam {{ z-index: 3; }}
       .ovfull {{ z-index: 2; }}
       .pip {{ position: absolute; top: 300px; width: 330px; z-index: 5; transform-origin: 50% 0%; }}
       .pipFrame {{ position: relative; width: 330px; height: 587px; border-radius: 28px; overflow: hidden;
