@@ -1,0 +1,805 @@
+{
+ "c1": [
+  {
+   "start": 0.0,
+   "end": 4.72,
+   "text": " Anak-anak cuti sekolah sebulan, meja makan pun kena lasak sekali kan?",
+   "words": [
+    {
+     "w": " Anak",
+     "s": 0.0,
+     "e": 0.98
+    },
+    {
+     "w": "-anak",
+     "s": 0.98,
+     "e": 1.18
+    },
+    {
+     "w": " cuti",
+     "s": 1.18,
+     "e": 1.5
+    },
+    {
+     "w": " sekolah",
+     "s": 1.5,
+     "e": 1.88
+    },
+    {
+     "w": " sebulan,",
+     "s": 1.88,
+     "e": 2.44
+    },
+    {
+     "w": " meja",
+     "s": 2.48,
+     "e": 3.04
+    },
+    {
+     "w": " makan",
+     "s": 3.04,
+     "e": 3.36
+    },
+    {
+     "w": " pun",
+     "s": 3.36,
+     "e": 3.64
+    },
+    {
+     "w": " kena",
+     "s": 3.64,
+     "e": 3.88
+    },
+    {
+     "w": " lasak",
+     "s": 3.88,
+     "e": 4.16
+    },
+    {
+     "w": " sekali",
+     "s": 4.16,
+     "e": 4.4
+    },
+    {
+     "w": " kan?",
+     "s": 4.4,
+     "e": 4.72
+    }
+   ]
+  },
+  {
+   "start": 5.16,
+   "end": 15.76,
+   "text": " Untuk pagi, sarapan, tengah hari, makan tengah hari, petang, eh petang, petang untuk anak buat aktiviti dan siapkan kerja sekolah, meja biasa memang cepat goyang dan rosak.",
+   "words": [
+    {
+     "w": " Untuk",
+     "s": 5.16,
+     "e": 5.72
+    },
+    {
+     "w": " pagi,",
+     "s": 5.72,
+     "e": 6.14
+    },
+    {
+     "w": " sarapan,",
+     "s": 6.14,
+     "e": 6.66
+    },
+    {
+     "w": " tengah",
+     "s": 6.78,
+     "e": 7.06
+    },
+    {
+     "w": " hari,",
+     "s": 7.06,
+     "e": 7.34
+    },
+    {
+     "w": " makan",
+     "s": 7.5,
+     "e": 7.74
+    },
+    {
+     "w": " tengah",
+     "s": 7.74,
+     "e": 8.06
+    },
+    {
+     "w": " hari,",
+     "s": 8.06,
+     "e": 8.3
+    },
+    {
+     "w": " petang,",
+     "s": 8.42,
+     "e": 9.12
+    },
+    {
+     "w": " eh",
+     "s": 9.16,
+     "e": 9.42
+    },
+    {
+     "w": " petang,",
+     "s": 9.42,
+     "e": 9.98
+    },
+    {
+     "w": " petang",
+     "s": 10.0,
+     "e": 10.92
+    },
+    {
+     "w": " untuk",
+     "s": 10.92,
+     "e": 11.04
+    },
+    {
+     "w": " anak",
+     "s": 11.04,
+     "e": 11.4
+    },
+    {
+     "w": " buat",
+     "s": 11.4,
+     "e": 11.6
+    },
+    {
+     "w": " aktiviti",
+     "s": 11.6,
+     "e": 12.16
+    },
+    {
+     "w": " dan",
+     "s": 12.16,
+     "e": 12.3
+    },
+    {
+     "w": " siapkan",
+     "s": 12.3,
+     "e": 12.64
+    },
+    {
+     "w": " kerja",
+     "s": 12.64,
+     "e": 12.9
+    },
+    {
+     "w": " sekolah,",
+     "s": 12.9,
+     "e": 13.38
+    },
+    {
+     "w": " meja",
+     "s": 13.46,
+     "e": 14.02
+    },
+    {
+     "w": " biasa",
+     "s": 14.02,
+     "e": 14.46
+    },
+    {
+     "w": " memang",
+     "s": 14.46,
+     "e": 14.64
+    },
+    {
+     "w": " cepat",
+     "s": 14.64,
+     "e": 15.02
+    },
+    {
+     "w": " goyang",
+     "s": 15.02,
+     "e": 15.28
+    },
+    {
+     "w": " dan",
+     "s": 15.28,
+     "e": 15.38
+    },
+    {
+     "w": " rosak.",
+     "s": 15.38,
+     "e": 15.76
+    }
+   ]
+  },
+  {
+   "start": 15.98,
+   "end": 25.34,
+   "text": " Sebab itu, Lavin Stock Set Meja Makan 6 Rattan Seater dibuat berkualiti, kukuh dan tak mudah goyang, dan tahan digunakan setiap hari oleh satu family.",
+   "words": [
+    {
+     "w": " Sebab",
+     "s": 15.98,
+     "e": 16.54
+    },
+    {
+     "w": " itu,",
+     "s": 16.54,
+     "e": 16.78
+    },
+    {
+     "w": " Lavin",
+     "s": 16.94,
+     "e": 17.42
+    },
+    {
+     "w": " Stock",
+     "s": 17.42,
+     "e": 17.68
+    },
+    {
+     "w": " Set",
+     "s": 17.68,
+     "e": 17.98
+    },
+    {
+     "w": " Meja",
+     "s": 17.98,
+     "e": 18.26
+    },
+    {
+     "w": " Makan",
+     "s": 18.26,
+     "e": 18.64
+    },
+    {
+     "w": " 6",
+     "s": 18.64,
+     "e": 19.04
+    },
+    {
+     "w": " Rattan",
+     "s": 19.04,
+     "e": 19.3
+    },
+    {
+     "w": " Seater",
+     "s": 19.3,
+     "e": 19.7
+    },
+    {
+     "w": " dibuat",
+     "s": 19.7,
+     "e": 20.14
+    },
+    {
+     "w": " berkualiti,",
+     "s": 20.14,
+     "e": 20.74
+    },
+    {
+     "w": " kukuh",
+     "s": 20.9,
+     "e": 21.56
+    },
+    {
+     "w": " dan",
+     "s": 21.56,
+     "e": 21.68
+    },
+    {
+     "w": " tak",
+     "s": 21.68,
+     "e": 21.88
+    },
+    {
+     "w": " mudah",
+     "s": 21.88,
+     "e": 22.12
+    },
+    {
+     "w": " goyang,",
+     "s": 22.12,
+     "e": 22.52
+    },
+    {
+     "w": " dan",
+     "s": 22.58,
+     "e": 22.94
+    },
+    {
+     "w": " tahan",
+     "s": 22.94,
+     "e": 23.38
+    },
+    {
+     "w": " digunakan",
+     "s": 23.38,
+     "e": 23.88
+    },
+    {
+     "w": " setiap",
+     "s": 23.88,
+     "e": 24.24
+    },
+    {
+     "w": " hari",
+     "s": 24.24,
+     "e": 24.52
+    },
+    {
+     "w": " oleh",
+     "s": 24.52,
+     "e": 24.7
+    },
+    {
+     "w": " satu",
+     "s": 24.7,
+     "e": 24.9
+    },
+    {
+     "w": " family.",
+     "s": 24.9,
+     "e": 25.34
+    }
+   ]
+  },
+  {
+   "start": 25.34,
+   "end": 30.42,
+   "text": " Desain minimalis moden sesuai untuk rumah teres, apartment, atau rumah banglo.",
+   "words": [
+    {
+     "w": " Desain",
+     "s": 25.34,
+     "e": 26.24
+    },
+    {
+     "w": " minimalis",
+     "s": 26.24,
+     "e": 26.8
+    },
+    {
+     "w": " moden",
+     "s": 26.8,
+     "e": 27.16
+    },
+    {
+     "w": " sesuai",
+     "s": 27.16,
+     "e": 27.86
+    },
+    {
+     "w": " untuk",
+     "s": 27.86,
+     "e": 28.02
+    },
+    {
+     "w": " rumah",
+     "s": 28.02,
+     "e": 28.3
+    },
+    {
+     "w": " teres,",
+     "s": 28.3,
+     "e": 28.82
+    },
+    {
+     "w": " apartment,",
+     "s": 28.88,
+     "e": 29.14
+    },
+    {
+     "w": " atau",
+     "s": 29.44,
+     "e": 29.8
+    },
+    {
+     "w": " rumah",
+     "s": 29.8,
+     "e": 30.08
+    },
+    {
+     "w": " banglo.",
+     "s": 30.08,
+     "e": 30.42
+    }
+   ]
+  },
+  {
+   "start": 30.62,
+   "end": 34.58,
+   "text": " Lagi satu, tukar awal meja makan, lepas ni dah nak puasa.",
+   "words": [
+    {
+     "w": " Lagi",
+     "s": 30.62,
+     "e": 31.26
+    },
+    {
+     "w": " satu,",
+     "s": 31.26,
+     "e": 31.56
+    },
+    {
+     "w": " tukar",
+     "s": 31.82,
+     "e": 32.52
+    },
+    {
+     "w": " awal",
+     "s": 32.52,
+     "e": 32.84
+    },
+    {
+     "w": " meja",
+     "s": 32.84,
+     "e": 32.98
+    },
+    {
+     "w": " makan,",
+     "s": 32.98,
+     "e": 33.22
+    },
+    {
+     "w": " lepas",
+     "s": 33.44,
+     "e": 33.84
+    },
+    {
+     "w": " ni",
+     "s": 33.84,
+     "e": 34.0
+    },
+    {
+     "w": " dah",
+     "s": 34.0,
+     "e": 34.18
+    },
+    {
+     "w": " nak",
+     "s": 34.18,
+     "e": 34.3
+    },
+    {
+     "w": " puasa.",
+     "s": 34.3,
+     "e": 34.58
+    }
+   ]
+  },
+  {
+   "start": 34.9,
+   "end": 38.28,
+   "text": " Bila sampai bulan puasa, tak perlu fikir nak beli meja lagi.",
+   "words": [
+    {
+     "w": " Bila",
+     "s": 34.9,
+     "e": 35.52
+    },
+    {
+     "w": " sampai",
+     "s": 35.52,
+     "e": 35.76
+    },
+    {
+     "w": " bulan",
+     "s": 35.76,
+     "e": 36.2
+    },
+    {
+     "w": " puasa,",
+     "s": 36.2,
+     "e": 36.48
+    },
+    {
+     "w": " tak",
+     "s": 36.68,
+     "e": 36.86
+    },
+    {
+     "w": " perlu",
+     "s": 36.86,
+     "e": 37.08
+    },
+    {
+     "w": " fikir",
+     "s": 37.08,
+     "e": 37.48
+    },
+    {
+     "w": " nak",
+     "s": 37.48,
+     "e": 37.6
+    },
+    {
+     "w": " beli",
+     "s": 37.6,
+     "e": 37.86
+    },
+    {
+     "w": " meja",
+     "s": 37.86,
+     "e": 38.12
+    },
+    {
+     "w": " lagi.",
+     "s": 38.12,
+     "e": 38.28
+    }
+   ]
+  },
+  {
+   "start": 38.56,
+   "end": 41.96,
+   "text": " Satu family terus boleh bersahur dan berbuka bersama-sama.",
+   "words": [
+    {
+     "w": " Satu",
+     "s": 38.56,
+     "e": 39.04
+    },
+    {
+     "w": " family",
+     "s": 39.04,
+     "e": 39.24
+    },
+    {
+     "w": " terus",
+     "s": 39.24,
+     "e": 39.58
+    },
+    {
+     "w": " boleh",
+     "s": 39.58,
+     "e": 39.92
+    },
+    {
+     "w": " bersahur",
+     "s": 39.92,
+     "e": 40.52
+    },
+    {
+     "w": " dan",
+     "s": 40.52,
+     "e": 40.72
+    },
+    {
+     "w": " berbuka",
+     "s": 40.72,
+     "e": 41.22
+    },
+    {
+     "w": " bersama",
+     "s": 41.22,
+     "e": 41.64
+    },
+    {
+     "w": "-sama.",
+     "s": 41.64,
+     "e": 41.96
+    }
+   ]
+  },
+  {
+   "start": 42.38,
+   "end": 44.38,
+   "text": " Jangan beli meja murah cepat.",
+   "words": [
+    {
+     "w": " Jangan",
+     "s": 42.38,
+     "e": 42.94
+    },
+    {
+     "w": " beli",
+     "s": 42.94,
+     "e": 43.32
+    },
+    {
+     "w": " meja",
+     "s": 43.32,
+     "e": 43.68
+    },
+    {
+     "w": " murah",
+     "s": 43.68,
+     "e": 43.98
+    },
+    {
+     "w": " cepat.",
+     "s": 43.98,
+     "e": 44.38
+    }
+   ]
+  },
+  {
+   "start": 44.48,
+   "end": 46.88,
+   "text": " Jangan beli meja murah yang cepat rosak.",
+   "words": [
+    {
+     "w": " Jangan",
+     "s": 44.48,
+     "e": 45.12
+    },
+    {
+     "w": " beli",
+     "s": 45.12,
+     "e": 45.4
+    },
+    {
+     "w": " meja",
+     "s": 45.4,
+     "e": 45.72
+    },
+    {
+     "w": " murah",
+     "s": 45.72,
+     "e": 46.1
+    },
+    {
+     "w": " yang",
+     "s": 46.1,
+     "e": 46.22
+    },
+    {
+     "w": " cepat",
+     "s": 46.22,
+     "e": 46.5
+    },
+    {
+     "w": " rosak.",
+     "s": 46.5,
+     "e": 46.88
+    }
+   ]
+  },
+  {
+   "start": 47.0,
+   "end": 48.3,
+   "text": " Pilih yang berkualiti.",
+   "words": [
+    {
+     "w": " Pilih",
+     "s": 47.0,
+     "e": 47.62
+    },
+    {
+     "w": " yang",
+     "s": 47.62,
+     "e": 47.72
+    },
+    {
+     "w": " berkualiti.",
+     "s": 47.72,
+     "e": 48.3
+    }
+   ]
+  },
+  {
+   "start": 48.58,
+   "end": 51.94,
+   "text": " Tekan link sekarang dan dapatkan harga istimewa sepenyel.",
+   "words": [
+    {
+     "w": " Tekan",
+     "s": 48.58,
+     "e": 49.14
+    },
+    {
+     "w": " link",
+     "s": 49.14,
+     "e": 49.3
+    },
+    {
+     "w": " sekarang",
+     "s": 49.3,
+     "e": 49.64
+    },
+    {
+     "w": " dan",
+     "s": 49.64,
+     "e": 49.98
+    },
+    {
+     "w": " dapatkan",
+     "s": 49.98,
+     "e": 50.42
+    },
+    {
+     "w": " harga",
+     "s": 50.42,
+     "e": 50.88
+    },
+    {
+     "w": " istimewa",
+     "s": 50.88,
+     "e": 51.48
+    },
+    {
+     "w": " sepenyel.",
+     "s": 51.48,
+     "e": 51.94
+    }
+   ]
+  },
+  {
+   "start": 52.58,
+   "end": 55.32,
+   "text": " Tekan link sekarang dan dapatkan harga istimewa sepenyel.",
+   "words": [
+    {
+     "w": " Tekan",
+     "s": 52.58,
+     "e": 53.22
+    },
+    {
+     "w": " link",
+     "s": 53.22,
+     "e": 53.34
+    },
+    {
+     "w": " sekarang",
+     "s": 53.34,
+     "e": 54.52
+    },
+    {
+     "w": " dan",
+     "s": 54.52,
+     "e": 54.92
+    },
+    {
+     "w": " dapatkan",
+     "s": 54.92,
+     "e": 55.32
+    },
+    {
+     "w": " harga",
+     "s": 55.32,
+     "e": 55.32
+    },
+    {
+     "w": " istimewa",
+     "s": 55.32,
+     "e": 55.32
+    },
+    {
+     "w": " sepenyel.",
+     "s": 55.32,
+     "e": 55.32
+    }
+   ]
+  },
+  {
+   "start": 55.34,
+   "end": 56.9,
+   "text": " Dan dapatkan harga istimewa sepenyel.",
+   "words": [
+    {
+     "w": " Dan",
+     "s": 55.34,
+     "e": 55.34
+    },
+    {
+     "w": " dapatkan",
+     "s": 55.34,
+     "e": 55.48
+    },
+    {
+     "w": " harga",
+     "s": 55.48,
+     "e": 55.88
+    },
+    {
+     "w": " istimewa",
+     "s": 55.88,
+     "e": 56.44
+    },
+    {
+     "w": " sepenyel.",
+     "s": 56.44,
+     "e": 56.9
+    }
+   ]
+  }
+ ]
+}

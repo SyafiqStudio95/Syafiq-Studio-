@@ -1,0 +1,21 @@
+# src start end [. = sentence end] | caption groups (*word* = emphasis)
+# voice over: Drive folder "Video 4" (Recorder - 20261208-1638.wav) -> assets/video/v1.mp4 (Skrip 2 "Anak-anak Ada di Rumah")
+# dropped: 0.38-0.52 breath (Whisper "Terima kasih kerana menonton")
+# dropped: 8.68-9.80 "petang, eh" (restart; "Petang untuk anak..." kept at 9.82)
+# dropped: 42.42-44.38 false start "Jangan beli meja murah cepat" (re-read at 44.60)
+# dropped: 48.94-52.04 first CTA "Tekan link sekarang ... harga istimewa sem-" (cut short; second read kept at 53.00)
+v1 0.82 2.60 | *Anak-anak* cuti sekolah|*sebulan*,
+v1 2.90 4.96 . | meja makan pun kena|*lasak* sekali, kan?
+v1 5.40 8.46 | Untuk pagi, *sarapan*,|tengah hari, *makan* tengah hari,
+v1 9.82 13.44 . | *petang* untuk anak|buat aktiviti dan siapkan|*kerja sekolah*.
+v1 13.90 15.84 . | Meja biasa memang cepat|*goyang* dan *rosak*.
+v1 16.28 20.94 . | Sebab itu, *LAVIN* *STOCK*|Set Meja Makan Rattan|*6* *Seater* dibuat *berkualiti*.
+v1 21.28 25.60 . | *Kukuh*, tak mudah *goyang*,|dan tahan digunakan|*setiap* *hari* oleh satu family.
+v1 26.00 30.64 . | Design minimalis *moden*,|sesuai untuk rumah *teres*,|*apartment* atau|rumah *banglo*.
+v1 31.10 31.90 | Lagi satu,
+v1 32.32 34.94 . | *tukar* *awal* meja makan,|lepas ni dah nak *puasa*.
+v1 35.18 38.50 . | Bila sampai bulan *puasa*,|tak perlu fikir|nak beli meja lagi.
+v1 38.80 42.16 . | Satu family terus boleh|*bersahur* dan *berbuka*|bersama-sama.
+v1 44.60 46.94 . | Jangan beli meja *murah*|yang cepat *rosak*.
+v1 47.34 48.64 . | Pilih yang *berkualiti*!
+v1 53.00 57.94 . | Tekan *beg* *kuning*,|tekan link *sekarang*|dan dapatkan harga *istimewa*|sempena *cuti* *sekolah* ini.

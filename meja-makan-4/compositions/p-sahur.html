@@ -1,0 +1,49 @@
+<template>
+  <style>
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-600.woff2") format("woff2"); font-weight: 600; }
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-800.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-400.woff2") format("woff2"); font-weight: 400; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-700.woff2") format("woff2"); font-weight: 700; }
+      :root {
+        --ink: #0b1a12;
+        --paper: #ffffff;
+        --gold: #ffc65c;
+        --gold-deep: #ffb400;
+        --gold-hi: #ffe45c;
+        --btn-ink: #1d1400;
+        --ember: #ff5a5f;
+        --serif: "Poppins", Arial, sans-serif;
+        --sans: "Inter", Arial, sans-serif;
+        --em-style: normal;
+        --cap-right: 300px;
+        --cta-size: 96px;
+        --title-size: 112px;
+        --slam-size: 140px;
+        --hook-scrim: .45;
+        --panel: 440px;
+      }
+    #root { position: absolute; inset: 0; overflow: visible; pointer-events: none; }
+
+    .pcard { position: absolute; left: 140px; right: 220px; top: 330px; }
+    .pframe { width: 100%; aspect-ratio: 3 / 2; border-radius: 30px; overflow: hidden; border: 6px solid #fff;
+              box-shadow: 0 26px 70px rgba(0,0,0,.5); background: #111; }
+    .pframe img { width: 100%; height: 100%; object-fit: cover; display: block; transform-origin: 50% 50%; }
+    .ptag { margin: -30px auto 0; position: relative; width: max-content; white-space: nowrap; padding: 14px 26px; border-radius: 999px;
+            background: var(--ember); color: #fff; font: 800 40px/1 var(--serif); box-shadow: 0 12px 28px rgba(0,0,0,.35); }
+
+  </style>
+  <div id="root" data-composition-id="p-sahur" data-start="0" data-duration="1.6667" data-width="1080" data-height="1920">
+    <div id="p-sahur-card" class="pcard">
+      <div class="pframe"><img id="p-sahur-img" src="assets/images/p-feast.jpg" alt="" style="object-position:50% 50%"></div>
+      <div id="p-sahur-tag" class="ptag">Bersahur bersama</div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#p-sahur-card", {opacity: 0, y: 60, scale: 0.85, rotation: -2}, {opacity: 1, y: 0, scale: 1, rotation: 0, duration: 0.45, ease: "back.out(1.5)"}, 0);
+    tl.fromTo("#p-sahur-img", {scale: 1.12}, {scale: 1.0, duration: 1.6667, ease: "power1.out"}, 0);
+    tl.fromTo("#p-sahur-tag", {opacity: 0, y: 20}, {opacity: 1, y: 0, duration: 0.3, ease: "expo.out"}, 0.25);
+    tl.to("#p-sahur-card", {opacity: 0, scale: 0.9, duration: 0.2, ease: "power2.in"}, 1.4333);
+    window.__timelines["p-sahur"] = tl;
+  </script>
+</template>
