@@ -1,0 +1,14 @@
+# src start end [. = sentence end] | caption groups (*word* = emphasis)
+c1 0.52 3.74 . | Apa yang cikgu paling suka|tentang menjadi seorang *guru*?
+c1 4.56 6.52 . | Mungkin ketika|murid *tersenyum*.
+c1 6.92 10.56 . | Ketika mereka berkata,|"Cikgu, kelas kita *cantik*!"
+c1 11.06 13.92 . | Senyuman itu bermula|dari *hari* *pertama*.
+c1 14.38 18.10 | Walaupun cikgu|baru teringat sekarang,
+c1 18.60 19.66 . | masih belum *terlambat*!
+c1 20.26 24.20 | *Set* *Keceriaan* *Kelas* 2027|ada *43* pilihan design,
+c1 24.22 27.94 . | *ready* *stock*,|dihantar dalam *1–2* *hari*.
+c1 27.96 30.44 . | Bahannya *tebal*,|tahan lasak & *kalis* *air*.
+c1 31.04 34.64 | Duit sendiri boleh,|kutip yuran *RM2–3*|pun boleh,
+c1 34.66 36.68 . | supaya murid lebih|*bertanggungjawab*.
+c1 37.02 40.22 . | Klik *beg* *kuning* sekarang|atau letak dulu dalam *troli*.
+c1 40.44 44.78 . | Kelas *Ceria*,|Anak Murid *Teruja*,|Cikgu *Meroket*!
