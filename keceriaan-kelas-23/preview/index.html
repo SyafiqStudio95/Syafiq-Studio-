@@ -87,7 +87,7 @@
       <section>
         <h2>Ringkasan suntingan</h2>
         <div class="stats">
-          <div class="stat"><div class="v">44.2s</div><div class="k">daripada 45.6s voice-over</div></div>
+          <div class="stat"><div class="v">42.3s</div><div class="k">daripada 45.6s voice-over</div></div>
           <div class="stat"><div class="v">13</div><div class="k">potongan</div></div>
           <div class="stat"><div class="v">9:16</div><div class="k">1080×1920, 30 fps</div></div>
         </div>
@@ -101,7 +101,7 @@
       <section>
         <h2>Cara disunting</h2>
         <ul class="list">
-          <li>Voice-over folder Video 23 (rakaman audio, ikut skrip). Bacaan bersih: tiada ayat diulang atau tersasul, jadi tiada ayat dibuang; hanya jeda dan senyap di awal/hujung dipendekkan.</li>
+          <li>Voice-over folder Video 23 (rakaman audio, ikut skrip). Dibuang: <q>Walaupun cikgu baru teringat…</q> yang tersasul (ambilan pertama), disimpan ulangan yang lengkap. Jeda dan senyap di awal/hujung dipendekkan.</li>
           <li>Semua visual ialah footage poster dari folder (penuh skrin) atas voice-over: pintu Selamat Datang, Peraturan Kelas, Carta Organisasi, Jadual Bertugas, Hari Lahir. Klip pintu dan dinding kosong dipakai untuk <q>baru teringat sekarang</q> (kelas sebelum dihias).</li>
           <li>Gambar dari folder: murid tersenyum, kelas berhias, murid hari pertama, cikgu dengan murid, murid aktif; tangkapan skrin <q>Warna (43)</q> untuk kad 43 design dan gambar set (Space, Ocean) untuk kad produk. Gambar kartun cikgu tidak digunakan (ada watermark pngtree).</li>
           <li>Caption: <q>letak duluan troli</q> (bunyi rakaman) ditulis <q>letak dulu dalam troli</q>; <q>pelajar</q> kekal ikut suara; <q>2-3 ringgit</q> → <q>RM2–3</q>.</li>
@@ -132,14 +132,14 @@
     [5.6, "Kelas cantik", "Cikgu, kelas kita cantik!"],
     [9.47, "Hari pertama", "Senyuman bermula dari hari pertama"],
     [12.53, "Belum terlambat", "Baru teringat sekarang? Masih sempat"],
-    [17.63, "Kenalkan", "Set Keceriaan Kelas 2027"],
-    [19.4, "43 design", "43 pilihan design"],
-    [21.63, "1–2 hari", "Ready stock, dihantar 1–2 hari"],
-    [25.37, "Kalis air", "Tebal, tahan lasak, kalis air"],
-    [28.03, "RM2–3", "Duit sendiri atau kutip yuran"],
-    [31.7, "Tanggungjawab", "Murid lebih bertanggungjawab"],
-    [33.9, "CTA", "Klik beg kuning / letak dalam troli"],
-    [37.3, "Slogan", "Kelas Ceria, Anak Murid Teruja, Cikgu Meroket"]
+    [15.73, "Kenalkan", "Set Keceriaan Kelas 2027"],
+    [17.5, "43 design", "43 pilihan design"],
+    [19.73, "1–2 hari", "Ready stock, dihantar 1–2 hari"],
+    [23.47, "Kalis air", "Tebal, tahan lasak, kalis air"],
+    [26.13, "RM2–3", "Duit sendiri atau kutip yuran"],
+    [29.8, "Tanggungjawab", "Murid lebih bertanggungjawab"],
+    [32.0, "CTA", "Klik beg kuning / letak dalam troli"],
+    [35.4, "Slogan", "Kelas Ceria, Anak Murid Teruja, Cikgu Meroket"]
   ];
   const player = document.getElementById("player");
   const status = document.getElementById("status");
@@ -162,7 +162,7 @@
 
   player.addEventListener("ready", () => {
     const d = player.duration;
-    status.innerHTML = `Sedia · <b>${Number.isFinite(d) ? d.toFixed(1) : "44.2"}s</b> · tekan main untuk tonton dengan bunyi`;
+    status.innerHTML = `Sedia · <b>${Number.isFinite(d) ? d.toFixed(1) : "42.3"}s</b> · tekan main untuk tonton dengan bunyi`;
   });
   player.addEventListener("error", (e) => {
     status.textContent = "Filem gagal dimuat. Muat semula halaman untuk cuba lagi.";
