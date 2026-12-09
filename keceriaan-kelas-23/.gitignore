@@ -14,3 +14,5 @@ transcript/audio/
 *.log
 assets/images/
 preview/film/assets/images/
+thumb/*.jpg
+thumb/*.woff2
