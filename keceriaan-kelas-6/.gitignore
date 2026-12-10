@@ -1,0 +1,19 @@
+# large media: originals live in the Google Drive folder; regenerate with tools/prep_media.sh
+assets/video/
+preview/media/
+renders/
+snapshots/
+grading/*.png
+.hyperframes/
+node_modules/
+preview/film/assets/video/
+.media/
+grading/teal-amber.cube
+grading/*.jpg
+transcript/audio/
+*.log
+assets/images/
+preview/film/assets/images/
+thumb/*.jpg
+thumb/*.woff2
+/set-keceriaan-kelas-2027-v6-thumb.jpg

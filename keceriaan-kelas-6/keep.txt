@@ -1,0 +1,14 @@
+# src start end [. = sentence end] | caption groups (*word* = emphasis)
+# dropped: 0.00-0.28 noise ("Terima kasih kerana menonton" hallucination); 7.02-8.76 false start "Ubah kelas cikgu kepada"
+c1 0.52 3.18 . | Kelas kosong,|murid pun rasa *kosong*.
+c1 3.52 6.40 . | Tapi kelas yang *ceria*,|semangat pun *naik*!
+c1 9.48 13.10 . | Ubah kelas cikgu dengan|*Set* *Keceriaan* *Kelas* 2027!
+c1 13.80 16.08 . | Pilih daripada|*43* design yang menarik.
+c1 16.62 23.50 | 
+c1 23.66 25.33 . | 
+c1 25.50 28.17 . | Bahannya *tebal*,|tahan lasak & *kalis* *air*.
+c1 28.34 30.43 | Guna duit sendiri *boleh*,
+c1 30.53 32.95 . | atau nak kutip yuran|*RM2–3* seorang pun boleh.
+c1 33.13 35.20 . | Murid akan rasa lebih|*bertanggungjawab*.
+c1 35.74 38.49 . | Klik *beg* *kuning* sekarang|atau letak dulu dalam *troli*.
+c1 38.82 42.30 . | Kelas *Ceria*,|Anak Murid *Teruja*,|Cikgu *Meroket*!

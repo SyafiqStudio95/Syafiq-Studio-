@@ -1,0 +1,78 @@
+<template>
+  <style>
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-600.woff2") format("woff2"); font-weight: 600; }
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-800.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-400.woff2") format("woff2"); font-weight: 400; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-700.woff2") format("woff2"); font-weight: 700; }
+      :root {
+        --ink: #0b1a12;
+        --paper: #ffffff;
+        --gold: #ffd23f;
+        --gold-deep: #ffb400;
+        --gold-hi: #ffe45c;
+        --btn-ink: #1d1400;
+        --ember: #ff4f7b;
+        --serif: "Poppins", Arial, sans-serif;
+        --sans: "Inter", Arial, sans-serif;
+        --em-style: normal;
+        --cap-right: 300px;
+        --cta-size: 104px;
+        --title-size: 112px;
+        --slam-size: 124px;
+        --hook-scrim: .45;
+        --panel: 440px;
+      }
+    #root { position: absolute; inset: 0; overflow: visible; pointer-events: none; }
+
+    .cscrim { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(6,14,22,0) 38%, rgba(6,14,22,.55) 52%, rgba(6,14,22,.8) 72%, rgba(6,14,22,.4) 100%); }
+    .clist { position: absolute; left: 112px; right: 304px; top: 860px; }
+    .chead { font: 700 30px/1 var(--sans); letter-spacing: .3em; text-transform: uppercase; color: var(--gold);
+             text-align: center; text-shadow: 0 2px 14px rgba(0,0,0,.7); }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 22px; }
+    .pill { display: flex; align-items: center; gap: 8px; padding: 13px 10px; border-radius: 18px;
+            background: rgba(255,255,255,.96); box-shadow: 0 12px 30px rgba(0,0,0,.35); opacity: 0; }
+    .tick { flex: none; display: grid; place-items: center; width: 38px; height: 38px; border-radius: 50%;
+            background: var(--gold); color: var(--btn-ink, #1d1400); }
+    .txt { font: 800 28px/1.05 var(--serif); color: #1b1f2a; white-space: nowrap; }
+
+  </style>
+  <div id="root" data-composition-id="c-set" data-start="0" data-duration="8.7333" data-width="1080" data-height="1920">
+    <div id="c-set-scrim" class="cscrim"></div>
+    <div id="c-set-wrap" class="clist">
+      <div id="c-set-head" class="chead">Dalam set</div>
+      <div class="grid">
+      <div id="c-set-i0" class="pill"><span id="c-set-k0" class="tick"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="currentColor" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="txt">Selamat Datang</span></div>
+      <div id="c-set-i1" class="pill"><span id="c-set-k1" class="tick"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="currentColor" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="txt">Peraturan Kelas</span></div>
+      <div id="c-set-i2" class="pill"><span id="c-set-k2" class="tick"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="currentColor" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="txt">Jadual Waktu</span></div>
+      <div id="c-set-i3" class="pill"><span id="c-set-k3" class="tick"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="currentColor" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="txt">Jadual Tugasan</span></div>
+      <div id="c-set-i4" class="pill"><span id="c-set-k4" class="tick"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="currentColor" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="txt">Carta Organisasi</span></div>
+      <div id="c-set-i5" class="pill"><span id="c-set-k5" class="tick"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="currentColor" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="txt">Carta Hari Lahir</span></div>
+      <div id="c-set-i6" class="pill"><span id="c-set-k6" class="tick"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="currentColor" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="txt">Parking Lot</span></div>
+      <div id="c-set-i7" class="pill"><span id="c-set-k7" class="tick"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="currentColor" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="txt">Carta Ganjaran</span></div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#c-set-scrim", {opacity: 0}, {opacity: 1, duration: 0.3, ease: "power2.out"}, 0);
+    tl.fromTo("#c-set-head", {opacity: 0, y: 16, filter: "blur(6px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.4, ease: "expo.out"}, 0.02);
+    tl.fromTo("#c-set-i0", {opacity: 0, y: 30, scale: 0.85}, {opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "back.out(1.8)"}, 0.0667);
+    tl.fromTo("#c-set-k0", {scale: 0, rotation: -30}, {scale: 1, rotation: 0, duration: 0.35, ease: "back.out(2.4)"}, 0.2);
+    tl.fromTo("#c-set-i1", {opacity: 0, y: 30, scale: 0.85}, {opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "back.out(1.8)"}, 0.9667);
+    tl.fromTo("#c-set-k1", {scale: 0, rotation: -30}, {scale: 1, rotation: 0, duration: 0.35, ease: "back.out(2.4)"}, 1.1);
+    tl.fromTo("#c-set-i2", {opacity: 0, y: 30, scale: 0.85}, {opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "back.out(1.8)"}, 2.3333);
+    tl.fromTo("#c-set-k2", {scale: 0, rotation: -30}, {scale: 1, rotation: 0, duration: 0.35, ease: "back.out(2.4)"}, 2.4667);
+    tl.fromTo("#c-set-i3", {opacity: 0, y: 30, scale: 0.85}, {opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "back.out(1.8)"}, 3.1333);
+    tl.fromTo("#c-set-k3", {scale: 0, rotation: -30}, {scale: 1, rotation: 0, duration: 0.35, ease: "back.out(2.4)"}, 3.2667);
+    tl.fromTo("#c-set-i4", {opacity: 0, y: 30, scale: 0.85}, {opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "back.out(1.8)"}, 4.3);
+    tl.fromTo("#c-set-k4", {scale: 0, rotation: -30}, {scale: 1, rotation: 0, duration: 0.35, ease: "back.out(2.4)"}, 4.4333);
+    tl.fromTo("#c-set-i5", {opacity: 0, y: 30, scale: 0.85}, {opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "back.out(1.8)"}, 5.6667);
+    tl.fromTo("#c-set-k5", {scale: 0, rotation: -30}, {scale: 1, rotation: 0, duration: 0.35, ease: "back.out(2.4)"}, 5.8);
+    tl.fromTo("#c-set-i6", {opacity: 0, y: 30, scale: 0.85}, {opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "back.out(1.8)"}, 7.0);
+    tl.fromTo("#c-set-k6", {scale: 0, rotation: -30}, {scale: 1, rotation: 0, duration: 0.35, ease: "back.out(2.4)"}, 7.1333);
+    tl.fromTo("#c-set-i7", {opacity: 0, y: 30, scale: 0.85}, {opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "back.out(1.8)"}, 7.6333);
+    tl.fromTo("#c-set-k7", {scale: 0, rotation: -30}, {scale: 1, rotation: 0, duration: 0.35, ease: "back.out(2.4)"}, 7.7667);
+    tl.to(["#c-set-wrap", "#c-set-scrim"], {opacity: 0, filter: "blur(10px)", duration: 0.22, ease: "power2.in"}, 8.5);
+    window.__timelines["c-set"] = tl;
+  </script>
+</template>
