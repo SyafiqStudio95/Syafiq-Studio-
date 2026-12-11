@@ -1,0 +1,446 @@
+<!doctype html>
+<html lang="ms" data-resolution="portrait">
+  <head>
+    <script src="../runtime.js"></script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="../gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-600.woff2") format("woff2"); font-weight: 600; }
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-800.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-400.woff2") format("woff2"); font-weight: 400; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-700.woff2") format("woff2"); font-weight: 700; }
+      @font-face { font-family: "Mono"; src: url("assets/fonts/JetBrainsMono.woff2") format("woff2"); font-weight: 400 800; }
+      :root { --cream:#f4f1ea; --ink:#1b2236; --navy:#1f2b4a; --green:#1f8a5b; --red:#d4553a; --gold:#d9a531; --line:#2a2f3d; --grey:#59606f; }
+      * { margin:0; padding:0; box-sizing:border-box; }
+      html, body { width:1080px; height:1920px; overflow:hidden; background:var(--cream); }
+      #root { position:relative; width:100%; height:100%; overflow:hidden; background:var(--cream); color:var(--ink); font-family:"Inter",Arial,sans-serif; }
+      .paper { position:absolute; inset:0; background:
+          radial-gradient(1200px 900px at 50% 40%, rgba(255,255,255,.55), rgba(255,255,255,0) 70%), var(--cream); }
+      .mono { font-family:"Mono",monospace; font-weight:700; letter-spacing:.08em; text-transform:uppercase; }
+      /* header */
+      #hdr { position:absolute; left:120px; right:180px; top:292px; height:74px; display:flex; align-items:center; gap:18px; z-index:30; }
+      #hdr img { width:68px; height:auto; }
+      #hdr .who { font-size:19px; line-height:1.25; color:var(--ink); }
+      #hdr .who b { color:var(--green); }
+      #chap { margin-left:auto; position:relative; height:30px; width:300px; text-align:right; font-size:18px; color:var(--grey); }
+      #chap span { position:absolute; right:0; top:0; white-space:nowrap; opacity:0; }
+      #rule { position:absolute; left:120px; right:180px; top:380px; height:3px; background:var(--line); z-index:30; transform-origin:0 50%; }
+      /* scenes */
+      .scene { position:absolute; left:120px; right:180px; top:420px; height:640px; opacity:0; z-index:10; }
+      .lbl { display:inline-block; border:3px solid var(--line); background:#fff; padding:14px 22px 16px; }
+      .lbl small { display:block; font-size:22px; color:var(--grey); margin-bottom:6px; }
+      .lbl strong { font:800 54px/1.08 "Poppins",sans-serif; color:var(--ink); }
+      .lbl.navy { background:var(--navy); border-color:var(--navy); } .lbl.navy small { color:#aab3c8; } .lbl.navy strong { color:#fff; }
+      .lbl.green { background:var(--green); border-color:var(--green); } .lbl.green small { color:#cfeadc; } .lbl.green strong { color:#fff; }
+      .lbl.red { background:var(--red); border-color:var(--red); } .lbl.red small { color:#ffd9cf; } .lbl.red strong { color:#fff; }
+      .card { border:3px solid var(--line); background:#fff; }
+      .card .bar { background:var(--navy); color:#fff; text-align:center; font-size:22px; padding:14px; }
+      .card .body { padding:30px 34px 34px; text-align:center; }
+      .card .big { font:800 56px/1.12 "Poppins",sans-serif; color:var(--red); }
+      .card .sub { margin-top:16px; font-size:24px; color:var(--grey); }
+      .flow { display:flex; align-items:center; justify-content:center; gap:22px; margin-top:34px; }
+      .box { border:3px solid var(--line); padding:18px 24px; text-align:center; background:#fff; }
+      .box b { display:block; font:800 36px/1.1 "Poppins",sans-serif; }
+      .box small { display:block; margin-top:6px; font-size:18px; color:var(--grey); }
+      .box.navy { background:var(--navy); border-color:var(--navy); color:#fff; } .box.navy small { color:#aab3c8; }
+      .box.green { background:var(--green); border-color:var(--green); color:#fff; } .box.green small { color:#cfeadc; }
+      .box.red { background:var(--red); border-color:var(--red); color:#fff; } .box.red small { color:#ffd9cf; }
+      .arrow { width:110px; height:6px; background:var(--line); position:relative; transform-origin:0 50%; }
+      .arrow::after { content:""; position:absolute; right:-4px; top:-11px; border:14px solid transparent; border-left:20px solid var(--line); border-right:0; }
+      .person { width:120px; height:120px; margin:0 auto; background:var(--green); display:grid; place-items:center; position:relative; }
+      .person svg { width:70px; height:70px; }
+      .person.navy { background:var(--navy); }
+      .stamp { display:inline-block; border:4px solid var(--green); color:var(--green); padding:10px 22px; font-size:22px; transform:rotate(-4deg); background:#fff; }
+      .stamp.red { border-color:var(--red); color:var(--red); }
+      /* s1: memberi vs memulangkan */
+      .swap { display:flex; align-items:center; justify-content:center; gap:26px; margin-top:110px; }
+      .hand { width:150px; height:150px; border:3px solid var(--line); background:#fff; display:grid; place-items:center; text-align:center; }
+      .hand b { font:800 26px/1.1 "Poppins",sans-serif; } .hand small { display:block; font-size:16px; color:var(--grey); margin-top:4px; }
+      .coin { width:96px; height:96px; border-radius:50%; background:var(--gold); border:5px solid #b9861b; display:grid; place-items:center;
+              font:800 30px/1 "Poppins",sans-serif; color:#3b2a00; position:relative; z-index:2; }
+      .q2 { display:flex; justify-content:center; gap:24px; margin-top:50px; }
+      .q2 .box { width:360px; padding:18px 12px; } .q2 .box b { font-size:36px; }
+      .strike { position:relative; }
+      .strike i { position:absolute; left:-6%; right:-6%; top:50%; height:7px; margin-top:-3px; background:var(--red); transform-origin:0 50%; }
+      /* s2: ayat card */
+      #s2card .body { text-align:left; padding:28px 36px 30px; }
+      .ln { font:800 42px/1.22 "Poppins",sans-serif; color:var(--ink); margin-top:10px; }
+      .ln .hk { color:#fff; background:var(--red); padding:0 12px; }
+      .quote { font:800 120px/0.7 "Poppins",sans-serif; color:var(--red); height:58px; }
+      .src { margin-top:18px; font-size:18px; color:var(--grey); }
+      /* s3: HAK */
+      #hak { font:800 230px/1 "Poppins",sans-serif; color:var(--red); text-align:center; margin-top:16px; letter-spacing:.02em; }
+      .nots { display:flex; justify-content:center; gap:26px; margin-top:26px; }
+      .nots .box { width:300px; } .nots .box b { font-size:38px; color:var(--grey); }
+      /* s4: pie */
+      .pie { display:flex; align-items:center; justify-content:center; gap:40px; margin-top:40px; }
+      .pie svg { width:330px; height:330px; display:block; }
+      .legend { display:grid; gap:18px; }
+      .lg { display:flex; align-items:center; gap:14px; font:800 30px/1.1 "Poppins",sans-serif; }
+      .lg i { width:44px; height:44px; flex:none; }
+      .lg small { display:block; font:700 16px "Mono",monospace; letter-spacing:.06em; color:var(--grey); margin-top:4px; }
+      /* s5 / s6: two groups */
+      .two { display:flex; justify-content:center; gap:60px; margin-top:56px; }
+      .grp { width:300px; text-align:center; }
+      .grp .person { width:170px; height:170px; } .grp .person svg { width:100px; height:100px; }
+      .grp b { display:block; font:800 32px/1.15 "Poppins",sans-serif; margin-top:20px; }
+      .grp small { display:block; font-size:18px; color:var(--grey); margin-top:8px; }
+      .tick { position:absolute; right:-22px; top:-22px; width:64px; height:64px; border-radius:50%; background:var(--green); border:4px solid #fff;
+              display:grid; place-items:center; } .tick svg { width:38px; height:38px; }
+      /* captions */
+      #caps { position:absolute; left:120px; right:180px; top:1105px; height:120px; z-index:40; }
+      .cap { position:absolute; inset:0; display:flex; align-items:center; justify-content:center; text-align:center;
+              font:800 44px/1.2 "Poppins",sans-serif; color:var(--ink); opacity:0; }
+      .kw { color:var(--red); text-decoration:underline; text-decoration-thickness:5px; text-underline-offset:8px; }
+      /* presenter */
+      #host { position:absolute; left:50%; bottom:-6px; width:660px; margin-left:-330px; z-index:35; transform-origin:50% 100%; }
+      #host img { display:block; width:100%; height:auto; }
+      #tag { position:absolute; left:640px; top:1450px; z-index:36; background:var(--navy); color:#fff; padding:12px 20px; font-size:22px; opacity:0; }
+      #tag b { display:block; font:800 30px/1.1 "Poppins",sans-serif; letter-spacing:0; text-transform:none; margin-top:4px; }
+      #wipe { position:absolute; top:0; bottom:0; left:0; width:1080px; background:var(--red); z-index:80; }
+      /* logo reveal */
+      #revealcam { position:absolute; inset:0; z-index:60; opacity:0; }
+      #revealcam video { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+      #revealTxt { position:absolute; left:120px; right:180px; top:330px; z-index:61; text-align:center; color:#fff; opacity:0; }
+      #revealTxt .mono { font-size:24px; color:#e9c46a; }
+      #revealTxt h2 { font:800 58px/1.12 "Poppins",sans-serif; margin-top:12px; }
+      #revealBadge { position:absolute; left:120px; right:180px; top:1380px; z-index:61; text-align:center; opacity:0; }
+      #revealBadge span { display:inline-block; background:var(--gold); color:#1d1400; padding:16px 28px; font:800 34px "Poppins",sans-serif; }
+      /* end card */
+      #endc { position:absolute; inset:0; z-index:50; opacity:0; }
+      #endc .logo { position:absolute; left:405px; top:300px; width:210px; }
+      #endc .name { position:absolute; left:120px; right:180px; top:535px; text-align:center; font:800 42px/1.15 "Poppins",sans-serif; }
+      #endc .amil { position:absolute; left:120px; right:180px; top:700px; }
+      #endc .amil .body { padding:22px 26px 24px; }
+      #endc .amil .big { font-size:40px; color:var(--green); }
+      #endc .amil .sub { font-size:20px; margin-top:10px; color:var(--ink); }
+      #endc .amil .sub b { color:var(--red); }
+      #endc .pct { position:absolute; right:210px; top:330px; width:150px; height:150px; border-radius:50%; background:var(--red); color:#fff;
+                    display:grid; place-items:center; text-align:center; font:800 46px/1 "Poppins",sans-serif; transform:rotate(8deg); }
+      #endc .pct small { display:block; font:700 18px "Mono",monospace; letter-spacing:.05em; margin-top:6px; }
+      #endc .contact { position:absolute; left:120px; right:180px; top:960px; }
+      #endc .crow { display:flex; align-items:center; border:3px solid var(--line); background:#fff; margin-top:12px; }
+      #endc .crow .k { background:var(--navy); color:#fff; padding:14px 16px; font-size:17px; width:200px; flex:none; }
+      #endc .crow .v { padding:10px 18px; font:800 28px/1.15 "Poppins",sans-serif; }
+      #endc .crow .v small { display:block; font:600 18px "Poppins",sans-serif; color:var(--grey); }
+      #endc .jom { position:absolute; left:120px; right:180px; top:1250px; text-align:center; font:800 40px/1.2 "Poppins",sans-serif; color:var(--ink); }
+      #endc .jom span { color:var(--green); }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="57.6" data-fps="30" data-width="1080" data-height="1920">
+      <div class="paper"></div>
+
+      <div id="hdr">
+        <img src="assets/images/logo.png" alt="" />
+        <div class="who mono"><b>MUST</b> · Penolong Amil<br/>Bertauliah Zakat Selangor</div>
+        <div id="chap" class="mono"><span id="ch_s1">BAB 01 / 03 · SOALAN</span><span id="ch_s2">BAB 01 / 03 · FIRMAN</span><span id="ch_s3">BAB 02 / 03 · PERKATAAN</span><span id="ch_s4">BAB 02 / 03 · BAHAGIAN</span><span id="ch_s5">BAB 03 / 03 · DUA GOLONGAN</span><span id="ch_s6">BAB 03 / 03 · ZAKAT</span><span id="ch_s7">TUNAIKAN ZAKAT</span></div>
+      </div>
+      <div id="rule"></div>
+
+      <!-- S1 title + question: memberi atau memulangkan? -->
+      <div id="s1" class="scene">
+        <div class="lbl navy" id="s1a"><small class="mono">Tadabbur Zakat</small><strong>Hak, Bukan Hadiah</strong></div>
+        <div class="swap">
+          <div class="hand" id="s1h1"><div><b>Kita</b><small class="mono">Pembayar</small></div></div>
+          <div class="coin" id="s1coin">RM</div>
+          <div class="hand" id="s1h2"><div><b>Asnaf</b><small class="mono">Penerima</small></div></div>
+        </div>
+        <div class="q2">
+          <div class="box" id="s1q1"><small class="mono">Adakah kita</small><b>Memberi?</b></div>
+          <div class="box red" id="s1q2"><small class="mono">Atau sebenarnya</small><b>Memulangkan?</b></div>
+        </div>
+      </div>
+
+      <!-- S2 Surah Az-Zariyat 51:19 -->
+      <div id="s2" class="scene">
+        <div class="card" id="s2card">
+          <div class="bar mono">Allah berfirman · Surah Az-Zariyat : 19</div>
+          <div class="body">
+            <div class="quote" id="s2q">“</div>
+            <div class="ln" id="s2l1">Dan pada harta-harta mereka,</div>
+            <div class="ln" id="s2l2">ada <span class="hk" id="s2hk">hak</span> untuk orang miskin yang meminta,</div>
+            <div class="ln" id="s2l3">dan orang miskin yang menahan diri daripada meminta.</div>
+            <div class="src mono" id="s2src">Al-Quran 51:19 · terjemahan maksud</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- S3 the word Allah chose: HAK, not hadiah, not belas ihsan -->
+      <div id="s3" class="scene">
+        <div class="lbl" id="s3a"><small class="mono">Perhatikan perkataan</small><strong>Yang Allah pilih</strong></div>
+        <div id="hak">HAK</div>
+        <div class="nots">
+          <div class="box" id="s3n1"><small class="mono">Bukan</small><b class="strike">Hadiah<i id="s3x1"></i></b></div>
+          <div class="box" id="s3n2"><small class="mono">Bukan</small><b class="strike">Belas ihsan<i id="s3x2"></i></b></div>
+        </div>
+      </div>
+
+      <!-- S4 a share of our wealth belongs to others -->
+      <div id="s4" class="scene">
+        <div class="lbl" id="s4a"><small class="mono">Dalam harta kita</small><strong>Ada bahagian orang lain</strong></div>
+        <div class="pie">
+          <svg viewBox="0 0 200 200" id="s4pie">
+            <circle cx="100" cy="100" r="92" fill="#1f2b4a"/>
+            <path id="s4w" d="M100 100 L100 8 A92 92 0 0 1 165.05 34.95 Z" fill="#d4553a"/>
+            <circle cx="100" cy="100" r="92" fill="none" stroke="#2a2f3d" stroke-width="4"/>
+          </svg>
+          <div class="legend">
+            <div class="lg" id="s4l1"><i style="background:var(--navy)"></i><div>Harta kita<small>Yang kita miliki</small></div></div>
+            <div class="lg" id="s4l2"><i style="background:var(--red)"></i><div>Hak orang lain<small>Allah tetapkan</small></div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- S5 those who ask, those who keep their dignity -->
+      <div id="s5" class="scene">
+        <div class="lbl" id="s5a"><small class="mono">Orang miskin</small><strong>Dua golongan</strong></div>
+        <div class="two">
+          <div class="grp" id="s5g1"><div class="person navy"><svg viewBox="0 0 24 24" fill="#fff"><circle cx="10" cy="7" r="4.2"/><path d="M1.5 22c0-5 3.8-8.2 8.5-8.2 2.2 0 4.2.7 5.6 2L19.5 9l2.3 1.2-4.2 8.3c.3 1.1.4 2.3.4 3.5z"/></svg></div><b>Yang meminta</b><small class="mono">Datang memohon</small></div>
+          <div class="grp" id="s5g2"><div class="person navy"><svg viewBox="0 0 24 24" fill="#fff"><circle cx="12" cy="7" r="4.2"/><path d="M3.5 22c0-5 3.8-8.2 8.5-8.2s8.5 3.2 8.5 8.2z"/></svg></div><b>Yang tidak meminta</b><small class="mono">Menahan diri</small></div>
+        </div>
+        <div style="text-align:center;margin-top:44px"><span class="stamp red mono" id="s5s">Kerana menjaga maruah</span></div>
+      </div>
+
+      <!-- S6 zakat makes sure neither is missed -->
+      <div id="s6" class="scene">
+        <div class="card" id="s6card">
+          <div class="bar mono">Peranan zakat</div>
+          <div class="body" style="padding:24px 30px 26px"><div class="big" style="color:var(--ink);font-size:48px">Kedua-duanya <span style="color:var(--green)">tidak terlepas</span></div></div>
+        </div>
+        <div class="two" style="margin-top:50px">
+          <div class="grp" id="s6g1"><div class="person"><svg viewBox="0 0 24 24" fill="#fff"><circle cx="10" cy="7" r="4.2"/><path d="M1.5 22c0-5 3.8-8.2 8.5-8.2 2.2 0 4.2.7 5.6 2L19.5 9l2.3 1.2-4.2 8.3c.3 1.1.4 2.3.4 3.5z"/></svg><div class="tick" id="s6t1"><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5" fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div><b>Yang meminta</b></div>
+          <div class="grp" id="s6g2"><div class="person"><svg viewBox="0 0 24 24" fill="#fff"><circle cx="12" cy="7" r="4.2"/><path d="M3.5 22c0-5 3.8-8.2 8.5-8.2s8.5 3.2 8.5 8.2z"/></svg><div class="tick" id="s6t2"><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5" fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div><b>Yang tidak meminta</b></div>
+        </div>
+      </div>
+
+      <!-- S7 tunaikan -->
+      <div id="s7" class="scene">
+        <div class="lbl red" id="s7a"><small class="mono">Jom</small><strong>Tunaikan zakat anda</strong></div>
+        <div class="flow" style="margin-top:70px">
+          <div class="box navy" id="s7b1"><small class="mono">Lembaga</small><b>Zakat Selangor</b></div>
+          <div class="arrow" id="s7ar"></div>
+          <div class="box green" id="s7b2"><small class="mono">Penolong Amil</small><b>MUST</b></div>
+        </div>
+        <div style="text-align:center;margin-top:50px"><span class="stamp mono" id="s7s">Pulangkan hak mereka</span></div>
+      </div>
+
+      <div id="caps"><div class="cap" id="cap0"><span>Bila kita membayar <span class="kw">zakat</span>,</span></div><div class="cap" id="cap1"><span>adakah kita sedang <span class="kw">memberi</span>?</span></div><div class="cap" id="cap2"><span>atau sebenarnya <span class="kw">memulangkan</span>?</span></div><div class="cap" id="cap3"><span>Allah berfirman dalam</span></div><div class="cap" id="cap4"><span><span class="kw">Surah Az-Zariyat</span> ayat 19</span></div><div class="cap" id="cap5"><span>yang bermaksud:</span></div><div class="cap" id="cap6"><span>“Dan pada harta-harta mereka</span></div><div class="cap" id="cap7"><span>ada <span class="kw">hak</span> untuk orang miskin</span></div><div class="cap" id="cap8"><span>yang meminta,</span></div><div class="cap" id="cap9"><span>dan orang miskin yang</span></div><div class="cap" id="cap10"><span><span class="kw">menahan diri</span> daripada meminta.”</span></div><div class="cap" id="cap11"><span>Perhatikan perkataan</span></div><div class="cap" id="cap12"><span>yang <span class="kw">Allah pilih</span>.</span></div><div class="cap" id="cap13"><span><span class="kw">Hak</span>,</span></div><div class="cap" id="cap14"><span>bukan hadiah,</span></div><div class="cap" id="cap15"><span>bukan belas ihsan.</span></div><div class="cap" id="cap16"><span>Dalam harta yang kita miliki,</span></div><div class="cap" id="cap17"><span>ada <span class="kw">bahagian</span></span></div><div class="cap" id="cap18"><span>yang Allah tetapkan</span></div><div class="cap" id="cap19"><span>untuk <span class="kw">orang lain</span>.</span></div><div class="cap" id="cap20"><span>Ada yang <span class="kw">meminta</span> dan ada yang</span></div><div class="cap" id="cap21"><span><span class="kw">tidak pernah</span> meminta</span></div><div class="cap" id="cap22"><span>kerana menjaga <span class="kw">maruah</span>.</span></div><div class="cap" id="cap23"><span>Zakat memastikan</span></div><div class="cap" id="cap24"><span><span class="kw">kedua-duanya</span></span></div><div class="cap" id="cap25"><span>tidak terlepas.</span></div><div class="cap" id="cap26"><span><span class="kw">Tunaikan zakat</span> anda</span></div><div class="cap" id="cap27"><span>di Lembaga Zakat Selangor.</span></div></div>
+
+      <div id="host"><img src="assets/images/pengetua.png" alt="" /></div>
+      <div id="tag" class="mono" data-layout-allow-safe-zone>Pengetua<b>MUST</b></div>
+
+      <!-- logo reveal -->
+      <div id="revealcam"><video id="reveal" class="clip" src="assets/video/logo_reveal.mp4" data-start="43.6" data-duration="6.0" data-media-start="0" data-has-audio="true" data-volume="0.7" data-track-index="1" playsinline></video></div>
+      <div id="revealTxt"><div class="mono">Tunaikan zakat melalui</div><h2>Madrasah Uthmaniyah<br/>Smart Tahfiz</h2></div>
+      <div id="revealBadge"><span>Penolong Amil Bertauliah</span><div class="mono" style="color:#fff;font-size:24px;margin-top:18px">Dilantik rasmi oleh Lembaga Zakat Selangor</div></div>
+
+      <!-- end card -->
+      <div id="endc">
+        <img class="logo" id="e_logo" src="assets/images/logo.png" alt="" />
+        <div class="name" id="e_name">Madrasah Uthmaniyah<br/>Smart Tahfiz (MUST)</div>
+        <div class="pct" id="e_pct"><div>2.5%<small>sahaja</small></div></div>
+        <div class="card amil" id="e_amil">
+          <div class="bar mono">Penolong Amil Bertauliah</div>
+          <div class="body"><div class="big">Dilantik rasmi oleh<br/>Lembaga Zakat Selangor</div>
+          <div class="sub">Tunai zakat, <b>sokong institusi ilmu agama</b> anak-anak kita</div></div>
+        </div>
+        <div class="contact">
+          <div class="crow" id="e_c1"><div class="k mono">Hubungi</div><div class="v">Ustaz Abdul Baith<small>011-1521 3259</small></div></div>
+          <div class="crow" id="e_c2"><div class="k mono">Hubungi</div><div class="v">Ustaz Firas<small>011-2069 3250</small></div></div>
+          <div class="crow" id="e_c3"><div class="k mono">E-mel</div><div class="v">mutahfiz@gmail.com</div></div>
+        </div>
+        <div class="jom" id="e_jom">Jom sucikan harta,<br/><span>suburkan pahala!</span></div>
+      </div>
+
+      <div id="wipe"></div>
+
+      <audio id="vo" class="clip" src="assets/audio/vo.mp3" data-start="0" data-duration="43.6" data-media-start="0" data-volume="1" data-track-index="0"></audio>
+      <audio id="sfx00" class="clip" src="assets/sfx/impact-bass-1.mp3" data-start="0.10" data-duration="1.6" data-volume="0.3" data-track-index="2"></audio>
+      <audio id="sfx01" class="clip" src="assets/sfx/pop.mp3" data-start="2.95" data-duration="0.4" data-volume="0.45" data-track-index="2"></audio>
+      <audio id="sfx02" class="clip" src="assets/sfx/pop.mp3" data-start="5.25" data-duration="0.4" data-volume="0.5" data-track-index="2"></audio>
+      <audio id="sfx03" class="clip" src="assets/sfx/whoosh.mp3" data-start="6.77" data-duration="0.6" data-volume="0.22" data-track-index="2"></audio>
+      <audio id="sfx04" class="clip" src="assets/sfx/pop.mp3" data-start="8.20" data-duration="0.4" data-volume="0.4" data-track-index="2"></audio>
+      <audio id="sfx05" class="clip" src="assets/sfx/pop.mp3" data-start="11.35" data-duration="0.4" data-volume="0.35" data-track-index="2"></audio>
+      <audio id="sfx06" class="clip" src="assets/sfx/pop.mp3" data-start="14.25" data-duration="0.4" data-volume="0.5" data-track-index="2"></audio>
+      <audio id="sfx07" class="clip" src="assets/sfx/pop.mp3" data-start="17.00" data-duration="0.4" data-volume="0.35" data-track-index="2"></audio>
+      <audio id="sfx08" class="clip" src="assets/sfx/whoosh.mp3" data-start="20.07" data-duration="0.6" data-volume="0.25" data-track-index="2"></audio>
+      <audio id="sfx09" class="clip" src="assets/sfx/impact-bass-1.mp3" data-start="22.95" data-duration="1.6" data-volume="0.35" data-track-index="2"></audio>
+      <audio id="sfx10" class="clip" src="assets/sfx/pop.mp3" data-start="23.95" data-duration="0.4" data-volume="0.45" data-track-index="2"></audio>
+      <audio id="sfx11" class="clip" src="assets/sfx/pop.mp3" data-start="25.25" data-duration="0.4" data-volume="0.45" data-track-index="2"></audio>
+      <audio id="sfx12" class="clip" src="assets/sfx/whoosh.mp3" data-start="25.77" data-duration="0.6" data-volume="0.22" data-track-index="2"></audio>
+      <audio id="sfx13" class="clip" src="assets/sfx/pop.mp3" data-start="28.70" data-duration="0.4" data-volume="0.4" data-track-index="2"></audio>
+      <audio id="sfx14" class="clip" src="assets/sfx/sparkle.mp3" data-start="29.65" data-duration="1.2" data-volume="0.3" data-track-index="2"></audio>
+      <audio id="sfx15" class="clip" src="assets/sfx/whoosh.mp3" data-start="31.42" data-duration="0.6" data-volume="0.22" data-track-index="2"></audio>
+      <audio id="sfx16" class="clip" src="assets/sfx/pop.mp3" data-start="32.05" data-duration="0.4" data-volume="0.45" data-track-index="2"></audio>
+      <audio id="sfx17" class="clip" src="assets/sfx/pop.mp3" data-start="33.75" data-duration="0.4" data-volume="0.45" data-track-index="2"></audio>
+      <audio id="sfx18" class="clip" src="assets/sfx/pop.mp3" data-start="35.65" data-duration="0.4" data-volume="0.4" data-track-index="2"></audio>
+      <audio id="sfx19" class="clip" src="assets/sfx/whoosh.mp3" data-start="36.77" data-duration="0.6" data-volume="0.25" data-track-index="2"></audio>
+      <audio id="sfx20" class="clip" src="assets/sfx/pop.mp3" data-start="38.60" data-duration="0.4" data-volume="0.4" data-track-index="2"></audio>
+      <audio id="sfx21" class="clip" src="assets/sfx/sparkle.mp3" data-start="39.35" data-duration="1.2" data-volume="0.4" data-track-index="2"></audio>
+      <audio id="sfx22" class="clip" src="assets/sfx/whoosh.mp3" data-start="40.12" data-duration="0.6" data-volume="0.22" data-track-index="2"></audio>
+      <audio id="sfx23" class="clip" src="assets/sfx/pop.mp3" data-start="41.85" data-duration="0.4" data-volume="0.4" data-track-index="2"></audio>
+      <audio id="sfx24" class="clip" src="assets/sfx/pop.mp3" data-start="42.80" data-duration="0.4" data-volume="0.5" data-track-index="2"></audio>
+      <audio id="sfx25" class="clip" src="assets/sfx/impact-bass-1.mp3" data-start="47.95" data-duration="1.6" data-volume="0.3" data-track-index="2"></audio>
+      <audio id="sfx26" class="clip" src="assets/sfx/whoosh.mp3" data-start="49.60" data-duration="0.6" data-volume="0.3" data-track-index="2"></audio>
+      <audio id="sfx27" class="clip" src="assets/sfx/pop.mp3" data-start="50.35" data-duration="0.4" data-volume="0.4" data-track-index="2"></audio>
+      <audio id="sfx28" class="clip" src="assets/sfx/pop.mp3" data-start="51.20" data-duration="0.4" data-volume="0.5" data-track-index="2"></audio>
+      <audio id="sfx29" class="clip" src="assets/sfx/pop.mp3" data-start="51.90" data-duration="0.4" data-volume="0.3" data-track-index="2"></audio>
+      <audio id="sfx30" class="clip" src="assets/sfx/pop.mp3" data-start="52.20" data-duration="0.4" data-volume="0.3" data-track-index="2"></audio>
+      <audio id="sfx31" class="clip" src="assets/sfx/pop.mp3" data-start="52.50" data-duration="0.4" data-volume="0.3" data-track-index="2"></audio>
+      <audio id="sfx32" class="clip" src="assets/sfx/sparkle.mp3" data-start="53.20" data-duration="1.2" data-volume="0.35" data-track-index="2"></audio>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      const E = "expo.out", B = "back.out(1.7)";
+      const IN = (sel, t, from, d) => { const f = Object.assign({opacity:0, y:40}, from || {}); const kr = f.keepRot; delete f.keepRot; tl.set(sel, {opacity:0}, 0); return tl.fromTo(sel, f, {opacity:1, x:0, y:0, scale:1, rotation: kr ? f.rotation : 0, duration:d||0.45, ease:E, immediateRender:false}, t); };
+      tl.set("#wipe", {x:-1100}, 0);
+      tl.fromTo("#hdr", {opacity:0, y:-20}, {opacity:1, y:0, duration:0.5, ease:E, immediateRender:false}, 0.05);
+      tl.fromTo("#rule", {scaleX:0}, {scaleX:1, duration:0.7, ease:E, immediateRender:false}, 0.1);
+      tl.set(["#hdr","#rule"], {opacity:0}, 43.6);
+      tl.set("#s1", {opacity:1}, 0.0); tl.set("#s1", {opacity:0}, 6.9);
+      tl.fromTo("#ch_s1", {opacity:0, y:12}, {opacity:1, y:0, duration:0.35, ease:E, immediateRender:false}, 0.0); tl.set("#ch_s1", {opacity:0}, 6.9);
+      tl.set("#s2", {opacity:1}, 6.9); tl.set("#s2", {opacity:0}, 20.2);
+      tl.fromTo("#ch_s2", {opacity:0, y:12}, {opacity:1, y:0, duration:0.35, ease:E, immediateRender:false}, 6.9); tl.set("#ch_s2", {opacity:0}, 20.2);
+      tl.set("#s3", {opacity:1}, 20.2); tl.set("#s3", {opacity:0}, 25.9);
+      tl.fromTo("#ch_s3", {opacity:0, y:12}, {opacity:1, y:0, duration:0.35, ease:E, immediateRender:false}, 20.2); tl.set("#ch_s3", {opacity:0}, 25.9);
+      tl.set("#s4", {opacity:1}, 25.9); tl.set("#s4", {opacity:0}, 31.55);
+      tl.fromTo("#ch_s4", {opacity:0, y:12}, {opacity:1, y:0, duration:0.35, ease:E, immediateRender:false}, 25.9); tl.set("#ch_s4", {opacity:0}, 31.55);
+      tl.set("#s5", {opacity:1}, 31.55); tl.set("#s5", {opacity:0}, 36.9);
+      tl.fromTo("#ch_s5", {opacity:0, y:12}, {opacity:1, y:0, duration:0.35, ease:E, immediateRender:false}, 31.55); tl.set("#ch_s5", {opacity:0}, 36.9);
+      tl.set("#s6", {opacity:1}, 36.9); tl.set("#s6", {opacity:0}, 40.25);
+      tl.fromTo("#ch_s6", {opacity:0, y:12}, {opacity:1, y:0, duration:0.35, ease:E, immediateRender:false}, 36.9); tl.set("#ch_s6", {opacity:0}, 40.25);
+      tl.set("#s7", {opacity:1}, 40.25); tl.set("#s7", {opacity:0}, 43.6);
+      tl.fromTo("#ch_s7", {opacity:0, y:12}, {opacity:1, y:0, duration:0.35, ease:E, immediateRender:false}, 40.25); tl.set("#ch_s7", {opacity:0}, 43.6);
+      tl.fromTo("#cap0", {opacity:0, y:14}, {opacity:1, y:0, duration:0.22, ease:"power2.out", immediateRender:false}, 0.0); tl.set("#cap0", {opacity:0}, 2.2);
+      tl.fromTo("#cap1", {opacity:0, y:14}, {opacity:1, y:0, duration:0.22, ease:"power2.out", immediateRender:false}, 2.26); tl.set("#cap1", {opacity:0}, 3.5);
+      tl.fromTo("#cap2", {opacity:0, y:14}, {opacity:1, y:0, duration:0.22, ease:"power2.out", immediateRender:false}, 3.56); tl.set("#cap2", {opacity:0}, 6.6);
+      tl.fromTo("#cap3", {opacity:0, y:14}, {opacity:1, y:0, duration:0.22, ease:"power2.out", immediateRender:false}, 7.1); tl.set("#cap3", {opacity:0}, 8.2);
+      tl.fromTo("#cap4", {opacity:0, y:14}, {opacity:1, y:0, duration:0.22, ease:"power2.out", immediateRender:false}, 8.24); tl.set("#cap4", {opacity:0}, 10.1);
+      tl.fromTo("#cap5", {opacity:0, y:14}, {opacity:1, y:0, duration:0.22, ease:"power2.out", immediateRender:false}, 10.2); tl.set("#cap5", {opacity:0}, 11.35);
+      tl.fromTo("#cap6", {opacity:0, y:14}, {opacity:1, y:0, duration:0.22, ease:"power2.out", immediateRender:false}, 11.42); tl.set("#cap6", {opacity:0}, 13.85);
+      tl.fromTo("#cap7", {opacity:0, y:14}, {opacity:1, y:0, duration:0.22, ease:"power2.out", immediateRender:false}, 13.9); tl.set("#cap7", {opacity:0}, 15.6);
+      tl.fromTo("#cap8", {opacity:0, y:14}, {opacity:1, y:0, duration:0.22, ease:"power2.out", immediateRender:false}, 15.66); tl.set("#cap8", {opacity:0}, 16.3);
+      tl.fromTo("#cap9", {opacity:0, y:14}, {opacity:1, y:0, duration:0.22, ease:"power2.out", immediateRender:false}, 16.34); tl.set("#cap9", {opacity:0}, 17.9);
+      tl.fromTo("#cap10", {opacity:0, y:14}, {opacity:1, y:0, duration:0.22, ease:"power2.out", immediateRender:false}, 17.98); tl.set("#cap10", {opacity:0}, 19.95);
+      tl.fromTo("#cap11", {opacity:0, y:14}, {opacity:1, y:0, duration:0.22, ease:"power2.out", immediateRender:false}, 20.38); tl.set("#cap11", {opacity:0}, 21.5);
+      tl.fromTo("#cap12", {opacity:0, y:14}, {opacity:1, y:0, duration:0.22, ease:"power2.out", immediateRender:false}, 21.54); tl.set("#cap12", {opacity:0}, 22.95);
+      tl.fromTo("#cap13", {opacity:0, y:14}, {opacity:1, y:0, duration:0.22, ease:"power2.out", immediateRender:false}, 23.02); tl.set("#cap13", {opacity:0}, 23.68);
+      tl.fromTo("#cap14", {opacity:0, y:14}, {opacity:1, y:0, duration:0.22, ease:"power2.out", immediateRender:false}, 23.72); tl.set("#cap14", {opacity:0}, 24.9);
+      tl.fromTo("#cap15", {opacity:0, y:14}, {opacity:1, y:0, duration:0.22, ease:"power2.out", immediateRender:false}, 24.96); tl.set("#cap15", {opacity:0}, 25.98);
+      tl.fromTo("#cap16", {opacity:0, y:14}, {opacity:1, y:0, duration:0.22, ease:"power2.out", immediateRender:false}, 26.02); tl.set("#cap16", {opacity:0}, 28.4);
+      tl.fromTo("#cap17", {opacity:0, y:14}, {opacity:1, y:0, duration:0.22, ease:"power2.out", immediateRender:false}, 28.46); tl.set("#cap17", {opacity:0}, 29.2);
+      tl.fromTo("#cap18", {opacity:0, y:14}, {opacity:1, y:0, duration:0.22, ease:"power2.out", immediateRender:false}, 29.24); tl.set("#cap18", {opacity:0}, 30.38);
+      tl.fromTo("#cap19", {opacity:0, y:14}, {opacity:1, y:0, duration:0.22, ease:"power2.out", immediateRender:false}, 30.42); tl.set("#cap19", {opacity:0}, 31.6);
+      tl.fromTo("#cap20", {opacity:0, y:14}, {opacity:1, y:0, duration:0.22, ease:"power2.out", immediateRender:false}, 31.7); tl.set("#cap20", {opacity:0}, 33.58);
+      tl.fromTo("#cap21", {opacity:0, y:14}, {opacity:1, y:0, duration:0.22, ease:"power2.out", immediateRender:false}, 33.62); tl.set("#cap21", {opacity:0}, 35.08);
+      tl.fromTo("#cap22", {opacity:0, y:14}, {opacity:1, y:0, duration:0.22, ease:"power2.out", immediateRender:false}, 35.12); tl.set("#cap22", {opacity:0}, 36.95);
+      tl.fromTo("#cap23", {opacity:0, y:14}, {opacity:1, y:0, duration:0.22, ease:"power2.out", immediateRender:false}, 37.02); tl.set("#cap23", {opacity:0}, 38.1);
+      tl.fromTo("#cap24", {opacity:0, y:14}, {opacity:1, y:0, duration:0.22, ease:"power2.out", immediateRender:false}, 38.14); tl.set("#cap24", {opacity:0}, 39.0);
+      tl.fromTo("#cap25", {opacity:0, y:14}, {opacity:1, y:0, duration:0.22, ease:"power2.out", immediateRender:false}, 39.04); tl.set("#cap25", {opacity:0}, 40.3);
+      tl.fromTo("#cap26", {opacity:0, y:14}, {opacity:1, y:0, duration:0.22, ease:"power2.out", immediateRender:false}, 40.38); tl.set("#cap26", {opacity:0}, 41.46);
+      tl.fromTo("#cap27", {opacity:0, y:14}, {opacity:1, y:0, duration:0.22, ease:"power2.out", immediateRender:false}, 41.5); tl.set("#cap27", {opacity:0}, 43.45);
+      tl.fromTo("#host", {y:700}, {y:0, duration:0.8, ease:E, immediateRender:false}, 0);
+      tl.to("#host", {rotation:1.2, duration:1.6, ease:"sine.inOut", yoyo:true, repeat:25}, 0.8);
+      tl.to("#host", {scale:1.025, duration:0.16, ease:"power2.out", yoyo:true, repeat:1}, 2.26);
+      tl.to("#host", {scale:1.025, duration:0.16, ease:"power2.out", yoyo:true, repeat:1}, 3.56);
+      tl.to("#host", {scale:1.025, duration:0.16, ease:"power2.out", yoyo:true, repeat:1}, 7.1);
+      tl.to("#host", {scale:1.025, duration:0.16, ease:"power2.out", yoyo:true, repeat:1}, 8.24);
+      tl.to("#host", {scale:1.025, duration:0.16, ease:"power2.out", yoyo:true, repeat:1}, 10.2);
+      tl.to("#host", {scale:1.025, duration:0.16, ease:"power2.out", yoyo:true, repeat:1}, 11.42);
+      tl.to("#host", {scale:1.025, duration:0.16, ease:"power2.out", yoyo:true, repeat:1}, 13.9);
+      tl.to("#host", {scale:1.025, duration:0.16, ease:"power2.out", yoyo:true, repeat:1}, 15.66);
+      tl.to("#host", {scale:1.025, duration:0.16, ease:"power2.out", yoyo:true, repeat:1}, 16.34);
+      tl.to("#host", {scale:1.025, duration:0.16, ease:"power2.out", yoyo:true, repeat:1}, 17.98);
+      tl.to("#host", {scale:1.025, duration:0.16, ease:"power2.out", yoyo:true, repeat:1}, 20.38);
+      tl.to("#host", {scale:1.025, duration:0.16, ease:"power2.out", yoyo:true, repeat:1}, 21.54);
+      tl.to("#host", {scale:1.025, duration:0.16, ease:"power2.out", yoyo:true, repeat:1}, 23.02);
+      tl.to("#host", {scale:1.025, duration:0.16, ease:"power2.out", yoyo:true, repeat:1}, 23.72);
+      tl.to("#host", {scale:1.025, duration:0.16, ease:"power2.out", yoyo:true, repeat:1}, 24.96);
+      tl.to("#host", {scale:1.025, duration:0.16, ease:"power2.out", yoyo:true, repeat:1}, 26.02);
+      tl.to("#host", {scale:1.025, duration:0.16, ease:"power2.out", yoyo:true, repeat:1}, 28.46);
+      tl.to("#host", {scale:1.025, duration:0.16, ease:"power2.out", yoyo:true, repeat:1}, 29.24);
+      tl.to("#host", {scale:1.025, duration:0.16, ease:"power2.out", yoyo:true, repeat:1}, 30.42);
+      tl.to("#host", {scale:1.025, duration:0.16, ease:"power2.out", yoyo:true, repeat:1}, 31.7);
+      tl.to("#host", {scale:1.025, duration:0.16, ease:"power2.out", yoyo:true, repeat:1}, 33.62);
+      tl.to("#host", {scale:1.025, duration:0.16, ease:"power2.out", yoyo:true, repeat:1}, 35.12);
+      tl.to("#host", {scale:1.025, duration:0.16, ease:"power2.out", yoyo:true, repeat:1}, 37.02);
+      tl.to("#host", {scale:1.025, duration:0.16, ease:"power2.out", yoyo:true, repeat:1}, 38.14);
+      tl.to("#host", {scale:1.025, duration:0.16, ease:"power2.out", yoyo:true, repeat:1}, 39.04);
+      tl.to("#host", {scale:1.025, duration:0.16, ease:"power2.out", yoyo:true, repeat:1}, 40.38);
+      tl.to("#host", {scale:1.025, duration:0.16, ease:"power2.out", yoyo:true, repeat:1}, 41.5);
+      tl.fromTo("#tag", {opacity:0, x:-30}, {opacity:1, x:0, duration:0.45, ease:E, immediateRender:false}, 0.7); tl.to("#tag", {opacity:0, duration:0.3}, 4.6);
+      tl.to("#host", {y:700, duration:0.4, ease:"power2.in"}, 43.2);
+      tl.fromTo("#wipe", {x:-1100}, {x:0, duration:0.22, ease:"power2.in", immediateRender:false}, 19.98);
+      tl.to("#wipe", {x:1100, duration:0.28, ease:"power2.out"}, 20.2);
+      tl.fromTo("#wipe", {x:-1100}, {x:0, duration:0.22, ease:"power2.in", immediateRender:false}, 36.68);
+      tl.to("#wipe", {x:1100, duration:0.28, ease:"power2.out"}, 36.9);
+      tl.fromTo("#wipe", {x:-1100}, {x:0, duration:0.22, ease:"power2.in", immediateRender:false}, 43.38);
+      tl.to("#wipe", {x:1100, duration:0.28, ease:"power2.out"}, 43.6);
+
+      // S1: pembayar → asnaf, then the coin turns back: memberi? / memulangkan?
+      IN("#s1a", 0.15, {y:-30, scale:0.92});
+      IN("#s1h1", 0.6, {x:-50}); IN("#s1h2", 0.8, {x:50}); IN("#s1coin", 1.1, {scale:0.3}, 0.5);
+      tl.fromTo("#s1coin", {x:0, y:0}, {x:150, y:-118, duration:0.9, ease:"power2.inOut", immediateRender:false}, 2.4);
+      IN("#s1q1", 2.95, {y:30, scale:0.9});
+      tl.to("#s1coin", {x:0, y:0, rotation:360, duration:0.8, ease:"power2.inOut"}, 4.4);
+      tl.to("#s1h2", {borderColor:"#d4553a", duration:0.2}, 5.2);
+      IN("#s1q2", 5.25, {scale:0.7}, 0.5);
+      tl.to("#s1q2", {scale:1.06, duration:0.2, yoyo:true, repeat:1}, 6.0);
+
+      // S2: the ayat, line by line, "hak" stamped
+      IN("#s2card", 6.95, {y:50}); IN("#s2q", 8.2, {scale:0.5}, 0.4);
+      IN("#s2l1", 11.35, {y:20}); tl.set("#s2l1", {opacity:0}, 6.9);
+      IN("#s2l2", 13.85, {y:20}); tl.set("#s2l2", {opacity:0}, 6.9);
+      tl.fromTo("#s2hk", {scale:1}, {scale:1.25, duration:0.18, yoyo:true, repeat:1, ease:"power2.out", immediateRender:false}, 14.3);
+      IN("#s2l3", 16.95, {y:20}); tl.set("#s2l3", {opacity:0}, 6.9);
+      IN("#s2src", 18.2, {y:10}); tl.set("#s2src", {opacity:0}, 6.9);
+
+      // S3: HAK slams in, hadiah + belas ihsan struck through
+      IN("#s3a", 20.3, {y:-30});
+      IN("#hak", 22.98, {scale:2.2}, 0.35); tl.set("#hak", {opacity:0}, 20.2);
+      tl.to("#hak", {x:-10, duration:0.06, yoyo:true, repeat:5}, 23.33);
+      IN("#s3n1", 23.75, {y:30}); IN("#s3n2", 24.95, {y:30});
+      tl.set(["#s3x1","#s3x2"], {scaleX:0}, 0);
+      tl.fromTo("#s3x1", {scaleX:0}, {scaleX:1, duration:0.3, ease:"power2.out", immediateRender:false}, 24.0);
+      tl.fromTo("#s3x2", {scaleX:0}, {scaleX:1, duration:0.3, ease:"power2.out", immediateRender:false}, 25.3);
+
+      // S4: our wealth, with a share set aside
+      IN("#s4a", 26.0, {y:-30}); IN("#s4pie", 26.6, {scale:0.5, rotation:-90}, 0.7);
+      IN("#s4l1", 27.4, {x:40});
+      tl.fromTo("#s4w", {opacity:0, scale:0.6, transformOrigin:"100px 100px"}, {opacity:1, scale:1, duration:0.45, ease:B, immediateRender:false}, 28.7);
+      tl.set("#s4w", {opacity:0}, 25.9);
+      tl.to("#s4w", {x:10, y:-10, duration:0.5, ease:B}, 30.45);
+      IN("#s4l2", 29.3, {x:40});
+
+      // S5: two groups
+      IN("#s5a", 31.65, {y:-30}); IN("#s5g1", 32.0, {y:40, scale:0.8}, 0.5); IN("#s5g2", 33.7, {y:40, scale:0.8}, 0.5);
+      tl.to("#s5g1 .person", {y:-12, duration:0.25, yoyo:true, repeat:3, ease:"sine.inOut"}, 32.5);
+      IN("#s5s", 35.6, {scale:1.8, keepRot:true, rotation:-4}, 0.35);
+
+      // S6: both ticked
+      IN("#s6card", 37.0, {y:50}); IN("#s6g1", 38.1, {y:40}); IN("#s6g2", 38.35, {y:40});
+      IN("#s6t1", 39.3, {scale:0.2}, 0.4); IN("#s6t2", 39.5, {scale:0.2}, 0.4);
+
+      // S7: tunaikan, LZS → MUST
+      IN("#s7a", 40.35, {scale:0.85}); IN("#s7b1", 41.5, {x:-50});
+      tl.fromTo("#s7ar", {scaleX:0}, {scaleX:1, duration:0.4, ease:E, immediateRender:false}, 42.2); IN("#s7b2", 42.75, {scale:0.6}, 0.45);
+      IN("#s7s", 43.0, {scale:1.6, keepRot:true, rotation:-4}, 0.3);
+
+      // MUST logo reveal + end card
+      tl.set("#revealcam", {opacity:1}, 43.6); tl.set("#revealcam", {opacity:0}, 49.6);
+      IN("#revealTxt", 43.6 + 3.4, {y:-30}, 0.6); tl.set("#revealTxt", {opacity:0}, 49.6);
+      IN("#revealBadge", 43.6 + 4.2, {scale:0.6}, 0.5); tl.set("#revealBadge", {opacity:0}, 49.6);
+      tl.set("#endc", {opacity:1}, 49.6);
+      IN("#e_logo", 49.6 + 0.05, {scale:0.5}, 0.6); IN("#e_name", 49.6 + 0.35); IN("#e_amil", 49.6 + 0.75, {y:50});
+      IN("#e_pct", 49.6 + 1.6, {scale:0.3, keepRot:true, rotation:8}, 0.5);
+      IN("#e_c1", 49.6 + 2.3, {x:-50}); IN("#e_c2", 49.6 + 2.6, {x:-50}); IN("#e_c3", 49.6 + 2.9, {x:-50}); IN("#e_jom", 49.6 + 3.6, {scale:0.85});
+      tl.fromTo("#host", {y:700, scale:0.72, rotation:0}, {y:90, scale:0.72, duration:0.7, ease:E, immediateRender:false}, 49.6 + 1.0);
+      tl.to("#e_logo", {rotation:4, duration:1.5, ease:"sine.inOut", yoyo:true, repeat:2}, 49.6 + 0.8);
+      tl.set({}, {}, 57.6);
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>
