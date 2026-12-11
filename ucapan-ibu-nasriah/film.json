@@ -213,7 +213,7 @@
      false
     ],
     [
-     "EMAS",
+     "MUST",
      41.68,
      true
     ]
@@ -1339,7 +1339,7 @@
    "kind": "chip",
    "t0": 39.8,
    "t1": 46.26,
-   "text": "Terima kasih <i>EMAS</i> &amp; Isparta"
+   "text": "Terima kasih <i>MUST</i> &amp; Isparta"
   },
   {
    "id": "c2",
@@ -1426,9 +1426,10 @@
    "kind": "end",
    "chip": "Pesanan Ibu",
    "pre": "Selamat berjuang,",
-   "big": "Ahnaf &amp; Atmam!",
+   "big": "Ahnaf &amp;<br>Atmam!",
    "sub": "Semoga cemerlang<br>dunia dan akhirat",
-   "from": "Puan Nasriah bt Ali"
+   "from": "Puan Nasriah bt Ali",
+   "tiny": "MUST &#183; Isparta, Turki"
   }
  ]
 }

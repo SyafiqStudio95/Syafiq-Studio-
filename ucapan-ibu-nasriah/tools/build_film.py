@@ -97,13 +97,15 @@ def build_html():
             body = '<div class="list" style="top:300px">' + "".join(
                 f'<div class="li" id="{cid}-li{i}"><span class="tick">&#10003;</span>{it["text"]}</div>' for i, it in enumerate(c["items"])) + "</div>"
         elif k == "end":
-            body = f'''<div class="blk" style="top:430px">
+            body = f'''<div class="scrim full"></div>
+  <div class="blk endb" style="top:420px">
     <div class="chip gold a">{c["chip"]}</div>
     <div class="pre a">{c["pre"]}</div>
     <div class="name1 big a">{c["big"]}</div>
     <div class="rule"></div>
     <div class="sub a">{c["sub"]}</div>
     <div class="from a">{c["from"]}</div>
+    <div class="tiny a">{c.get("tiny", "")}</div>
   </div>'''
         cards.append(f'<div id="{cid}" class="card">\n  {body}\n</div>')
         tl.append(f'tl.set("#{cid}", {{opacity: 1}}, {t0:.3f});')
@@ -119,7 +121,7 @@ def build_html():
                 tl.append(f'tl.fromTo("#{cid}-li{i} .tick", {{scale: 0}}, {{scale: 1, duration: 0.35, ease: "back.out(3)"}}, {ti+0.2:.3f});')
                 sfx("pop", ti, 0.72, 0.28)
         elif k == "end":
-            A("#" + cid, t0); tl.append(f'tl.fromTo("#{cid} .rule", {{scaleX: 0}}, {{scaleX: 1, duration: 0.7, ease: "expo.out"}}, {t0+0.3:.3f});')
+            tl.append(f'tl.fromTo("#{cid} .scrim", {{opacity: 0}}, {{opacity: 1, duration: 0.5}}, {t0:.3f});'); A("#" + cid, t0); tl.append(f'tl.fromTo("#{cid} .rule", {{scaleX: 0}}, {{scaleX: 1, duration: 0.7, ease: "expo.out"}}, {t0+0.3:.3f});')
             tl.append(f'tl.to("#cam", {{filter: "brightness(0.8) blur(6px)", duration: 0.5}}, {t0-0.2:.3f});')
             sfx("whoosh", t0 - 0.2, 0.57, 0.3); sfx("impact-bass-2", t0, 1.1, 0.35); sfx("sparkle", t0 + 0.2, 1.8, 0.25)
         else:

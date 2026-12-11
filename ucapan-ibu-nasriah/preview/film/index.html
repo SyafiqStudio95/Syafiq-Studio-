@@ -54,6 +54,15 @@
       .w { display: inline-block; font: 800 56px/1.15 var(--pop); color: #ffffff; text-shadow: 0 4px 16px rgba(0,0,0,.6); opacity: .42; }
       .w.em { color: var(--gold); }
       #fadeout, #fadein { position: absolute; inset: 0; background: #000; z-index: 50; opacity: 0; pointer-events: none; }
+      .scrim.full { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 45%, rgba(20,6,12,.55) 0%, rgba(20,6,12,.78) 70%, rgba(20,6,12,.88) 100%); }
+      .endb { left: 110px; right: 110px; }
+      .endb .chip { font-size: 42px; padding: 22px 40px; }
+      .endb .pre { font-size: 84px; margin-top: 46px; }
+      .endb .name1.big { font-size: 168px; line-height: 1.0; margin-top: 18px; }
+      .endb .rule { width: 520px; height: 4px; margin: 44px auto; }
+      .endb .sub { font-size: 54px; line-height: 1.25; }
+      .endb .from { font-size: 66px; margin-top: 48px; }
+      .tiny { font: 700 34px/1.3 var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--cream); opacity: .85; margin-top: 26px; }
 
     </style>
   </head>
@@ -79,7 +88,7 @@
   </div>
 </div>
 <div id="card-c1" class="card">
-  <div class="blk" style="top:330px"><div class="chip big a">Terima kasih <i>EMAS</i> &amp; Isparta</div></div>
+  <div class="blk" style="top:330px"><div class="chip big a">Terima kasih <i>MUST</i> &amp; Isparta</div></div>
 </div>
 <div id="card-c2" class="card">
   <div class="blk" style="top:330px"><div class="chip big a">Nasihat seorang <i>ibu</i></div></div>
@@ -109,13 +118,15 @@
   <div class="blk" style="top:330px"><div class="chip big a">Cemerlang <i>dunia &amp; akhirat</i></div></div>
 </div>
 <div id="card-end" class="card">
-  <div class="blk" style="top:430px">
+  <div class="scrim full"></div>
+  <div class="blk endb" style="top:420px">
     <div class="chip gold a">Pesanan Ibu</div>
     <div class="pre a">Selamat berjuang,</div>
-    <div class="name1 big a">Ahnaf &amp; Atmam!</div>
+    <div class="name1 big a">Ahnaf &amp;<br>Atmam!</div>
     <div class="rule"></div>
     <div class="sub a">Semoga cemerlang<br>dunia dan akhirat</div>
     <div class="from a">Puan Nasriah bt Ali</div>
+    <div class="tiny a">MUST &#183; Isparta, Turki</div>
   </div>
 </div>
       <div id="cap0" class="cap"><div class="line"><span class="w">Saya</span> <span class="w em">ibu</span> <span class="w">kepada</span></div></div>
@@ -127,7 +138,7 @@
 <div id="cap6" class="cap"><div class="line"><span class="w">Pertama-tama</span> <span class="w">sekali</span></div></div>
 <div id="cap7" class="cap"><div class="line"><span class="w">saya</span> <span class="w">ucapkan</span></div></div>
 <div id="cap8" class="cap"><div class="line"><span class="w em">terima</span> <span class="w em">kasih</span></div></div>
-<div id="cap9" class="cap"><div class="line"><span class="w">kepada</span> <span class="w">pihak</span> <span class="w em">EMAS</span></div></div>
+<div id="cap9" class="cap"><div class="line"><span class="w">kepada</span> <span class="w">pihak</span> <span class="w em">MUST</span></div></div>
 <div id="cap10" class="cap"><div class="line"><span class="w">dengan</span> <span class="w">pihak</span> <span class="w">Turki,</span> <span class="w em">Isparta,</span></div></div>
 <div id="cap11" class="cap"><div class="line"><span class="w">Mekke</span> <span class="w">Kur&#x27;an</span> <span class="w">Kursu</span></div></div>
 <div id="cap12" class="cap"><div class="line"><span class="w">yang</span> <span class="w">memberi</span> <span class="w em">peluang</span></div></div>
@@ -263,6 +274,7 @@
     tl.fromTo("#card-c9 .a", {opacity: 0, y: 24, filter: "blur(8px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.5, ease: "back.out(1.6)", stagger: 0.12}, 92.080);
     tl.to("#card-c9", {opacity: 0, duration: 0.3, ease: "power2.in"}, 94.760);
     tl.set("#card-end", {opacity: 1}, 98.820);
+    tl.fromTo("#card-end .scrim", {opacity: 0}, {opacity: 1, duration: 0.5}, 98.820);
     tl.fromTo("#card-end .a", {opacity: 0, y: 24, filter: "blur(8px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.5, ease: "back.out(1.6)", stagger: 0.12}, 98.840);
     tl.fromTo("#card-end .rule", {scaleX: 0}, {scaleX: 1, duration: 0.7, ease: "expo.out"}, 99.120);
     tl.to("#cam", {filter: "brightness(0.8) blur(6px)", duration: 0.5}, 98.620);

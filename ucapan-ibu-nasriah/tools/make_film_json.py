@@ -11,7 +11,7 @@ TEXT = [
     "Saya *ibu kepada dua orang | anak saya yang akan | menyambung pelajaran | ke *Isparta.",
     "*Alhamdulillah.",
     "Pertama-tama sekali | saya ucapkan | *terima *kasih",
-    "kepada pihak *EMAS",
+    "kepada pihak *MUST",
     "dengan pihak Turki, *Isparta, | Mekke Kur'an Kursu",
     "yang memberi *peluang | kepada dua orang anak saya | untuk sambung belajar.",
     "So, kat sini saya",
@@ -78,7 +78,7 @@ cards = [
      "line1": "Muhammad", "line2": "Ahnaf Nufail", "line3": "Muhammad", "line4": "Atmam Najjad"},
     {"id": "ibu", "kind": "plate", "t0": 28.1, "t1": 36.92, "k": "Ibu",
      "t": "Puan Nasriah bt Ali", "s": "Ibu kepada Muhammad Ahnaf Nufail<br>&amp; Muhammad Atmam Najjad"},
-    {"id": "c1", "kind": "chip", "t0": 39.8, "t1": 46.26, "text": "Terima kasih <i>EMAS</i> &amp; Isparta"},
+    {"id": "c1", "kind": "chip", "t0": 39.8, "t1": 46.26, "text": "Terima kasih <i>MUST</i> &amp; Isparta"},
     {"id": "c2", "kind": "chip", "t0": 53.9, "t1": 59.86, "text": "Nasihat seorang <i>ibu</i>"},
     {"id": "c3", "kind": "chip", "t0": 73.4, "t1": 77.1, "text": "Dipermudahkan &amp; <i>diberkati</i>"},
     {"id": "c4", "kind": "chip", "t0": 77.3, "t1": 80.14, "text": "Jangan lupa <i>tujuan</i>"},
@@ -91,7 +91,7 @@ cards = [
     {"id": "c8", "kind": "chip", "t0": 123.4, "t1": 124.7, "text": "<i>Do your best</i>"},
     {"id": "c9", "kind": "chip", "t0": 127.3, "t1": 130.3, "text": "Cemerlang <i>dunia &amp; akhirat</i>"},
     {"id": "end", "kind": "end", "chip": "Pesanan Ibu", "pre": "Selamat berjuang,",
-     "big": "Ahnaf &amp; Atmam!", "sub": "Semoga cemerlang<br>dunia dan akhirat", "from": "Puan Nasriah bt Ali"},
+     "big": "Ahnaf &amp;<br>Atmam!", "sub": "Semoga cemerlang<br>dunia dan akhirat", "from": "Puan Nasriah bt Ali", "tiny": "MUST &#183; Isparta, Turki"},
 ]
 segs = [[s["a"], s["b"]] for s in SW]
 # keep short natural pauses: merge neighbours closer than 0.45 s
