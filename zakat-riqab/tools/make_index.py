@@ -77,15 +77,15 @@ HTML = f"""<!doctype html>
           radial-gradient(1200px 900px at 50% 40%, rgba(255,255,255,.55), rgba(255,255,255,0) 70%), var(--cream); }}
       .mono {{ font-family:"Mono",monospace; font-weight:700; letter-spacing:.08em; text-transform:uppercase; }}
       /* header */
-      #hdr {{ position:absolute; left:120px; right:180px; top:292px; height:74px; display:flex; align-items:center; gap:18px; z-index:30; }}
-      #hdr img {{ width:68px; height:auto; }}
-      #hdr .who {{ font-size:19px; line-height:1.25; color:var(--ink); }}
+      #hdr {{ position:absolute; left:70px; right:70px; top:110px; height:130px; display:flex; align-items:center; gap:24px; z-index:30; }}
+      #hdr img {{ width:120px; height:auto; }}
+      #hdr .who {{ font-size:31px; line-height:1.25; color:var(--ink); }}
       #hdr .who b {{ color:var(--green); }}
-      #chap {{ margin-left:auto; position:relative; height:30px; width:250px; text-align:right; font-size:18px; color:#59606f; }}
+      #chap {{ margin-left:auto; position:relative; height:40px; width:330px; text-align:right; font-size:26px; color:#59606f; }}
       #chap span {{ position:absolute; right:0; top:0; white-space:nowrap; opacity:0; }}
-      #rule {{ position:absolute; left:120px; right:180px; top:380px; height:3px; background:var(--line); z-index:30; transform-origin:0 50%; }}
+      #rule {{ position:absolute; left:70px; right:70px; top:262px; height:5px; background:var(--line); z-index:30; transform-origin:0 50%; }}
       /* scenes */
-      .scene {{ position:absolute; left:120px; right:180px; top:420px; height:640px; opacity:0; z-index:10; }}
+      .scene {{ position:absolute; left:70px; width:783px; top:300px; height:640px; transform:scale(1.2); transform-origin:0 0; opacity:0; z-index:10; }}
       .lbl {{ display:inline-block; border:3px solid var(--line); background:#fff; padding:14px 22px 16px; }}
       .lbl small {{ display:block; font-size:22px; color:#59606f; margin-bottom:6px; }}
       .lbl strong {{ font:800 54px/1.08 "Poppins",sans-serif; color:var(--ink); }}
@@ -129,44 +129,44 @@ HTML = f"""<!doctype html>
       .person svg {{ width:70px; height:70px; }}
       .stamp {{ display:inline-block; border:4px solid var(--green); color:var(--green); padding:10px 22px; font-size:22px; transform:rotate(-4deg); background:#fff; }}
       /* captions */
-      #caps {{ position:absolute; left:120px; right:180px; top:1105px; height:120px; z-index:40; }}
+      #caps {{ position:absolute; left:60px; right:60px; top:1095px; height:120px; z-index:40; }}
       .cap {{ position:absolute; inset:0; display:flex; align-items:center; justify-content:center; text-align:center;
-              font:800 44px/1.2 "Poppins",sans-serif; color:var(--ink); opacity:0; }}
+              font:800 54px/1.15 "Poppins",sans-serif; color:var(--ink); opacity:0; }}
       .kw {{ color:var(--red); text-decoration:underline; text-decoration-thickness:5px; text-underline-offset:8px; }}
       /* presenter */
-      #host {{ position:absolute; left:50%; bottom:-6px; width:660px; margin-left:-330px; z-index:35; transform-origin:50% 100%; }}
+      #host {{ position:absolute; left:50%; bottom:-6px; width:720px; margin-left:-360px; z-index:35; transform-origin:50% 100%; }}
       #host img {{ display:block; width:100%; height:auto; }}
-      #tag {{ position:absolute; left:640px; top:1450px; z-index:36; background:var(--navy); color:#fff; padding:12px 20px; font-size:22px; opacity:0; }}
-      #tag b {{ display:block; font:800 30px/1.1 "Poppins",sans-serif; letter-spacing:0; text-transform:none; margin-top:4px; }}
+      #tag {{ position:absolute; left:680px; top:1420px; z-index:36; background:var(--navy); color:#fff; padding:14px 24px; font-size:28px; opacity:0; }}
+      #tag b {{ display:block; font:800 40px/1.1 "Poppins",sans-serif; letter-spacing:0; text-transform:none; margin-top:4px; }}
       /* wipe */
       #wipe {{ position:absolute; top:0; bottom:0; left:0; width:1080px; background:var(--red); z-index:80; }}
       /* logo reveal */
       #revealcam {{ position:absolute; inset:0; z-index:60; opacity:0; }}
       #revealcam video {{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }}
-      #revealTxt {{ position:absolute; left:120px; right:180px; top:330px; z-index:61; text-align:center; color:#fff; opacity:0; }}
-      #revealTxt .mono {{ font-size:24px; color:#e9c46a; }}
-      #revealTxt h2 {{ font:800 58px/1.12 "Poppins",sans-serif; margin-top:12px; }}
-      #revealBadge {{ position:absolute; left:120px; right:180px; top:1380px; z-index:61; text-align:center; opacity:0; }}
-      #revealBadge span {{ display:inline-block; background:var(--gold); color:#1d1400; padding:16px 28px; font:800 34px "Poppins",sans-serif; }}
+      #revealTxt {{ position:absolute; left:60px; right:60px; top:200px; z-index:61; text-align:center; color:#fff; opacity:0; }}
+      #revealTxt .mono {{ font-size:34px; color:#e9c46a; }}
+      #revealTxt h2 {{ font:800 76px/1.1 "Poppins",sans-serif; margin-top:12px; }}
+      #revealBadge {{ position:absolute; left:60px; right:60px; top:1370px; z-index:61; text-align:center; opacity:0; }}
+      #revealBadge span {{ display:inline-block; background:var(--gold); color:#1d1400; padding:20px 36px; font:800 52px "Poppins",sans-serif; }}
       /* end card */
       #endc {{ position:absolute; inset:0; z-index:50; opacity:0; }}
-      #endc .logo {{ position:absolute; left:405px; top:300px; width:210px; }}
-      #endc .name {{ position:absolute; left:120px; right:180px; top:535px; text-align:center; font:800 42px/1.15 "Poppins",sans-serif; }}
+      #endc .logo {{ position:absolute; left:365px; top:110px; width:350px; }}
+      #endc .name {{ position:absolute; left:60px; right:60px; top:495px; text-align:center; font:800 68px/1.1 "Poppins",sans-serif; }}
       #endc .name small {{ display:block; font:700 22px "Mono",monospace; letter-spacing:.08em; color:var(--green); margin-top:8px; }}
-      #endc .amil {{ position:absolute; left:120px; right:180px; top:700px; }}
-      #endc .amil .body {{ padding:22px 26px 24px; }}
-      #endc .amil .big {{ font-size:40px; color:var(--green); }}
-      #endc .amil .sub {{ font-size:20px; margin-top:10px; color:var(--ink); }}
+      #endc .amil {{ position:absolute; left:70px; right:70px; top:690px; }}
+      #endc .amil .body {{ padding:28px 30px 32px; }} #endc .amil .bar {{ font-size:34px; padding:20px; }}
+      #endc .amil .big {{ font-size:62px; line-height:1.1; color:var(--green); }}
+      #endc .amil .sub {{ font-size:32px; line-height:1.3; margin-top:16px; color:var(--ink); }}
       #endc .amil .sub b {{ color:var(--red); }}
-      #endc .pct {{ position:absolute; right:210px; top:330px; width:150px; height:150px; border-radius:50%; background:var(--red); color:#fff;
-                    display:grid; place-items:center; text-align:center; font:800 46px/1 "Poppins",sans-serif; transform:rotate(8deg); }}
-      #endc .pct small {{ display:block; font:700 18px "Mono",monospace; letter-spacing:.05em; margin-top:6px; }}
-      #endc .contact {{ position:absolute; left:120px; right:180px; top:960px; }}
-      #endc .crow {{ display:flex; align-items:center; border:3px solid var(--line); background:#fff; margin-top:12px; }}
-      #endc .crow .k {{ background:var(--navy); color:#fff; padding:14px 16px; font-size:17px; width:200px; flex:none; }}
-      #endc .crow .v {{ padding:10px 18px; font:800 28px/1.15 "Poppins",sans-serif; }}
-      #endc .crow .v small {{ display:block; font:600 18px "Poppins",sans-serif; color:#59606f; }}
-      #endc .jom {{ position:absolute; left:120px; right:180px; top:1250px; text-align:center; font:800 40px/1.2 "Poppins",sans-serif; color:var(--ink); }}
+      #endc .pct {{ position:absolute; right:70px; top:150px; width:230px; height:230px; border-radius:50%; background:var(--red); color:#fff;
+                    display:grid; place-items:center; text-align:center; font:800 72px/1 "Poppins",sans-serif; transform:rotate(8deg); }}
+      #endc .pct small {{ display:block; font:700 28px "Mono",monospace; letter-spacing:.05em; margin-top:6px; }}
+      #endc .contact {{ position:absolute; left:70px; right:70px; top:1120px; }}
+      #endc .crow {{ display:flex; align-items:stretch; border:4px solid var(--line); background:#fff; margin-top:18px; }}
+      #endc .crow .k {{ background:var(--navy); color:#fff; padding:14px 18px; font-size:28px; width:230px; flex:none; display:flex; align-items:center; }}
+      #endc .crow .v {{ padding:14px 24px; font:800 46px/1.1 "Poppins",sans-serif; }}
+      #endc .crow .v small {{ display:block; font:700 36px "Poppins",sans-serif; color:#59606f; }}
+      #endc .jom {{ position:absolute; left:60px; right:60px; top:1610px; text-align:center; font:800 66px/1.15 "Poppins",sans-serif; color:var(--ink); }}
       #endc .jom span {{ color:var(--green); }}
     </style>
   </head>
@@ -291,7 +291,7 @@ HTML = f"""<!doctype html>
       <!-- logo reveal -->
       <div id="revealcam"><video id="reveal" class="clip" src="assets/video/logo_reveal.mp4" data-start="{REVEAL[0]}" data-duration="{REVEAL[1]}" data-media-start="0" data-has-audio="true" data-volume="0.7" data-track-index="1" playsinline></video></div>
       <div id="revealTxt"><div class="mono">Tunaikan zakat melalui</div><h2>Madrasah Uthmaniyah<br/>Smart Tahfiz</h2></div>
-      <div id="revealBadge"><span>Penolong Amil Bertauliah</span><div class="mono" style="color:#fff;font-size:24px;margin-top:18px">Dilantik rasmi oleh Lembaga Zakat Selangor</div></div>
+      <div id="revealBadge"><span>Penolong Amil Bertauliah</span><div class="mono" style="color:#fff;font-size:32px;line-height:1.35;margin-top:24px">Dilantik rasmi oleh<br/>Lembaga Zakat Selangor</div></div>
 
       <!-- end card -->
       <div id="endc">
@@ -301,7 +301,7 @@ HTML = f"""<!doctype html>
         <div class="card amil" id="e_amil">
           <div class="bar mono">Penolong Amil Bertauliah</div>
           <div class="body"><div class="big">Dilantik rasmi oleh<br/>Lembaga Zakat Selangor</div>
-          <div class="sub">Tunai zakat, <b>sokong institusi ilmu agama</b> anak-anak kita</div></div>
+          <div class="sub">Tunai zakat, <b>sokong institusi ilmu agama</b><br/>anak-anak kita</div></div>
         </div>
         <div class="contact">
           <div class="crow" id="e_c1"><div class="k mono">Hubungi</div><div class="v">Ustaz Abdul Baith<small>011-1521 3259</small></div></div>
@@ -399,7 +399,7 @@ sfx(31.1, "pop", 0.4); sfx(34.1, "pop", 0.4); sfx(37.5, "sparkle", 0.35)
 
 # S7
 L('IN("#s7a", 40.1); IN("#s7L", 40.4, {x:-60}); IN("#s7R", 40.4, {x:60}); IN("#s7p", 40.6, {scale:0.5});')
-L('tl.to("#s7L", {x:-120, rotation:-14, opacity:0.25, duration:0.6, ease:E}, 43.0); tl.to("#s7R", {x:120, rotation:14, opacity:0.25, duration:0.6, ease:E}, 43.0);')
+L('tl.to("#s7L", {x:-50, rotation:-14, opacity:0.25, duration:0.6, ease:E}, 43.0); tl.to("#s7R", {x:50, rotation:14, opacity:0.25, duration:0.6, ease:E}, 43.0);')
 L('tl.to("#s7p", {y:-40, scale:1.25, duration:0.6, ease:B}, 43.0);')
 L('IN("#s7s", 44.8, {scale:1.8, keepRot:true, rotation:-4}, 0.35);')
 sfx(42.95, "impact-bass-1", 0.35); sfx(44.75, "pop", 0.5)
@@ -432,7 +432,6 @@ L(f'tl.set("#endc", {{opacity:1}}, {e0});')
 L(f'IN("#e_logo", {e0 + 0.05}, {{scale:0.5}}, 0.6); IN("#e_name", {e0 + 0.35}); IN("#e_amil", {e0 + 0.75}, {{y:50}});')
 L(f'IN("#e_pct", {e0 + 1.6}, {{scale:0.3, keepRot:true, rotation:8}}, 0.5);')
 L(f'IN("#e_c1", {e0 + 2.3}, {{x:-50}}); IN("#e_c2", {e0 + 2.6}, {{x:-50}}); IN("#e_c3", {e0 + 2.9}, {{x:-50}}); IN("#e_jom", {e0 + 3.6}, {{scale:0.85}});')
-L(f'tl.fromTo("#host", {{y:700, scale:0.72, rotation:0}}, {{y:90, scale:0.72, duration:0.7, ease:E, immediateRender:false}}, {e0 + 1.0});')
 L(f'tl.to("#e_logo", {{rotation:4, duration:1.5, ease:"sine.inOut", yoyo:true, repeat:2}}, {e0 + 0.8});')
 sfx(e0, "whoosh", 0.3); sfx(e0 + 0.75, "pop", 0.4); sfx(e0 + 1.6, "pop", 0.5)
 for k in range(3): sfx(e0 + 2.3 + 0.3 * k, "pop", 0.3)
