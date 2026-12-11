@@ -1,0 +1,17 @@
+# Voice over: Video 7/Recorder - 20261207-1621.wav (c1). "Genud!" at 27.1 s is not in the script: dropped.
+c1 0.60 3.52   | Mengajar, menanda buku,|mesyuarat,
+c1 3.76 4.62 . | kertas kerja.
+c1 4.88 6.02 . | Cikgu memang *sibuk!*
+c1 6.40 8.20   | Jadi *hiasan* *kelas*,
+c1 8.50 9.92 . | biar kami yang sediakan.
+c1 10.14 12.56 . | Set *Keceriaan* *Kelas* 2027,
+c1 12.80 15.34 . | ada *43* *design* siap cetak.|Cikgu *pilih*.
+c1 15.70 16.68 . | *Pasang*. *Siap*.
+c1 17.12 23.86 . | Ada *Selamat* *Datang*,|*Peraturan* Kelas,|*Jadual* *Waktu*,|*Jadual* *Tugasan*,|Carta *Hari* *Lahir*,|*Parking* *Lot*|dan banyak lagi.
+c1 24.16 26.62 . | Bahannya *tebal*,|tahan *lasak*|dan kalis *air*.
+c1 27.90 29.36   | Guna duit sendiri boleh,
+c1 29.64 32.30 . | atau nak kutip yuran|*RM2–3* seorang pun boleh.
+c1 32.72 34.70 . | Jadi, murid akan rasa|lebih *bertanggungjawab*.
+c1 35.24 36.16 . | Klik *beg* *kuning*.
+c1 36.46 38.26 . | Belum sempat?|Letak dulu dalam *troli*.
+c1 38.58 41.62 . | Kelas *Ceria*,|Anak Murid *Teruja*,|Cikgu *Meroket!*
