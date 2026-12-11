@@ -47,7 +47,7 @@ card("doa",68.3,76.45,'''
 card("c3",78.0,81.2,'<div class="blk" style="top:280px"><div class="chip big a">Allah jaga<br>mereka semua</div></div>')
 card("c4",88.3,96.0,'<div class="blk" style="top:280px"><div class="chip big a">Bawa Al-Quran dalam<br><i>kehidupan seharian</i></div></div>')
 card("end",SPEECH_END,TOTAL,'''
-  <div class="blk" style="top:470px">
+  <div class="blk endc">
     <div class="chip gold a">Pesanan Ayah</div>
     <div class="pre a">Selamat berjaya,</div>
     <div class="name1 big a">Rayyan!</div>
@@ -154,6 +154,15 @@ CSS='''
       .lh { font: 800 30px/1 var(--pop); letter-spacing: .16em; text-transform: uppercase; color: #2a1d05; background: var(--gold);
             justify-self: start; padding: 14px 24px; border-radius: 999px; }
       .nw { white-space: nowrap; }
+      .endc { top: 250px; bottom: 330px; left: 70px; right: 70px; display: flex; flex-direction: column; align-items: center; justify-content: center;
+              background: radial-gradient(ellipse at 50% 50%, rgba(12,8,3,.55) 0%, rgba(12,8,3,.25) 60%, rgba(12,8,3,0) 80%); }
+      .endc .chip { font-size: 44px; padding: 22px 42px; }
+      .endc .pre { font-size: 84px; margin-top: 44px; }
+      .endc .name1.big { font-size: 250px; margin-top: 10px; line-height: .95; }
+      .endc .rule { width: 560px; height: 4px; margin: 40px auto; }
+      .endc .sub { font-size: 58px; line-height: 1.22; }
+      .endc .from { font-size: 66px; margin-top: 46px; }
+      .endc .tiny { font-size: 40px; margin-top: 26px; line-height: 1.3; }
       .cap { position: absolute; left: 90px; right: 230px; bottom: 430px; text-align: center; opacity: 0; z-index: 20; }
       .line { display: inline-flex; flex-wrap: wrap; justify-content: center; align-items: baseline; column-gap: 26px; row-gap: 4px;
               padding: 14px 24px 18px; border-radius: 22px; background: rgba(12,8,3,.55); }
