@@ -18,3 +18,4 @@ assets/audio/*.wav
 .broll_*
 transcript/*.wav
 transcript/asr.log
+.vo_raw.wav
