@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<meta charset="utf-8">
+<title>Kemiskinan Tidak Selesai · MUST Penolong Amil</title>
+<meta name="claude:search" content="Preview video animasi menegak tentang kenapa masih ada orang miskin walaupun zakat berkesan, dalam gaya infografik krim dengan penyampai kartun Pengetua MUST. Penonton memainkan filem dan melompat ke setiap bab. Video promosi zakat untuk media sosial.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;0,700;1,500&family=Inter:wght@400;600;700&display=swap">
+<style>
+  /* Layout: a screening room. The 9:16 film sits on the left like a phone on a desk,
+     the editor's notes and chapter list sit beside it; one column on phones. */
+  :root {
+    --ink: #0b1418; --panel: #12201f; --line: #23332f; --paper: #f3e9d2; --muted: #9aaba4; --gold: #e2b35a;
+    --serif: "EB Garamond", Georgia, "Times New Roman", serif;
+    --sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+    color-scheme: dark;
+  }
+  * { box-sizing: border-box; }
+  body {
+    background: var(--ink); color: var(--paper); font: 400 15px/1.55 var(--sans);
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+    padding-block: 28px 48px;
+  }
+  .wrap { max-width: 1120px; margin: 0 auto; display: grid; gap: 28px; }
+  header { display: grid; gap: 6px; }
+  .eyebrow { font: 700 12px/1 var(--sans); letter-spacing: .22em; text-transform: uppercase; color: var(--gold); }
+  h1 { margin: 0; font: 700 clamp(34px, 6vw, 56px)/1 var(--serif); text-wrap: balance; }
+  .lede { margin: 4px 0 0; color: var(--muted); max-width: 62ch; }
+  .stage { display: grid; grid-template-columns: minmax(0, 400px) minmax(0, 1fr); gap: 32px; align-items: start; }
+  @media (max-width: 820px) { .stage { grid-template-columns: minmax(0, 1fr); } }
+  .film { position: sticky; top: calc(env(safe-area-inset-top, 0px) + 12px); display: grid; gap: 12px; justify-items: center; }
+  @media (max-width: 820px) { .film { position: static; } }
+  .phone {
+    width: 100%; max-width: 400px; aspect-ratio: 9 / 16; border-radius: 22px; overflow: hidden;
+    background: #000; border: 1px solid var(--line); box-shadow: 0 30px 80px rgba(0,0,0,.45);
+  }
+  hyperframes-player { display: block; width: 100%; height: 100%; }
+  .status { font: 400 13px/1.4 var(--sans); color: var(--muted); text-align: center; min-height: 1.4em; }
+  .status b { color: var(--paper); font-weight: 600; }
+  .notes { display: grid; gap: 22px; min-width: 0; }
+  section { display: grid; gap: 10px; }
+  h2 { margin: 0; font: 700 22px/1.2 var(--serif); }
+  .stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+  .stat { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; }
+  .stat .v { font: 700 28px/1 var(--serif); color: var(--gold); font-variant-numeric: tabular-nums; }
+  .stat .k { font-size: 12px; color: var(--muted); margin-top: 6px; }
+  ol.chapters { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+  .chap {
+    width: 100%; display: grid; grid-template-columns: 58px minmax(0, 1fr); gap: 12px; align-items: baseline;
+    text-align: left; background: transparent; color: var(--paper); border: 0; border-radius: 10px;
+    padding: 9px 12px; font: inherit; cursor: pointer;
+  }
+  .chap:hover { background: var(--panel); }
+  .chap:focus-visible { outline: 2px solid var(--gold); outline-offset: 1px; }
+  .chap[aria-current="true"] { background: var(--panel); box-shadow: inset 3px 0 0 var(--gold); }
+  .chap .t { font: 600 13px/1 var(--sans); color: var(--gold); font-variant-numeric: tabular-nums; }
+  .chap .n { font-weight: 600; }
+  .chap .d { display: block; color: var(--muted); font-size: 13px; margin-top: 2px; }
+  ul.list { margin: 0; padding-left: 18px; display: grid; gap: 6px; color: var(--paper); }
+  ul.list li::marker { color: var(--gold); }
+  q { font-family: var(--serif); font-style: italic; font-size: 1.06em; }
+  .note { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 14px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <div class="eyebrow">Preview · belum dirender</div>
+    <h1>Kemiskinan Tidak Selesai · Zakat bersama MUST</h1>
+    <p class="lede">Video animasi gaya infografik yang sama seperti <q>Riqab Hari Ini</q>, bersama Pengetua MUST sebagai penyampai, atas suara latar <q>Agihan: Kemiskinan Tidak Selesai</q> dari folder Zakat. Tekan main untuk tonton dengan bunyi, atau pilih bab di sebelah untuk lompat.</p>
+  </header>
+
+  <div class="stage">
+    <div class="film">
+      <div class="phone">
+        <hyperframes-player id="player" src="film/index.html" runtime-src="runtime.js" controls></hyperframes-player>
+      </div>
+      <div class="status" id="status" aria-live="polite">Memuatkan filem…</div>
+    </div>
+
+    <div class="notes">
+      <section>
+        <h2>Ringkasan suntingan</h2>
+        <div class="stats">
+          <div class="stat"><div class="v">108s</div><div class="k">94s penerangan + 14s penutup MUST</div></div>
+          <div class="stat"><div class="v">11</div><div class="k">babak animasi</div></div>
+          <div class="stat"><div class="v">9:16</div><div class="k">1080×1920, 30 fps</div></div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Bab</h2>
+        <ol class="chapters" id="chapters"></ol>
+      </section>
+
+      <section>
+        <h2>Isi</h2>
+        <ul class="list">
+          <li><b>Gaya:</b> sama seperti video Riqab: latar krim, kad navy/hijau/merah, label mono, caption dengan kata kunci merah bergaris dan Pengetua kartun di bawah.</li>
+          <li><b>Penyampai:</b> Pengetua MUST (gambar kartun dari folder, dipotong paras dada tanpa sijil), dengan anggukan kecil pada setiap frasa.</li>
+          <li><b>Data:</b> 2,800+ keluarga keluar daripada kategori miskin, 14,000+ asnaf baharu pada 2025 (dari video LZS), dengan cop <q>Masuk ≈ 5× keluar</q>.</li>
+          <li><b>Visual baharu:</b> graf tangga teori lawan gelombang realiti, grid titik <q>baru ditemui</q>, pintu keluar &amp; masuk, bar gaji lawan kos hidup, tangga &amp; jaring, soalan lama dipangkah.</li>
+          <li><b>Penutup:</b> animasi benang logo MUST, kemudian kad Penolong Amil Bertauliah, 2.5%, hubungi Ustaz Abdul Baith, Ustaz Firas dan e-mel (sama seperti Riqab).</li>
+        </ul>
+      </section>
+
+      <p class="note">Preview guna fail ringan supaya cepat dimuat; render akhir pada 1080×1920 penuh. Audio: suara asal LZS (dengan muzik latarnya) + SFX. Logo LZS di hujung video asal dibuang, diganti penutup MUST.</p>
+    </div>
+  </div>
+</div>
+
+<script src="player.js"></script>
+<script>
+  const CHAPTERS = [
+    [0.0, "Soalan", "Kalau zakat berkesan, kenapa masih ada orang miskin?"],
+    [4.75, "Logik", "Bantu → keluar → berkurang"],
+    [11.27, "Realiti", "Kemiskinan tidak bekerja begitu"],
+    [14.33, "Data 2025", "2,800+ keluar · 14,000+ asnaf baharu"],
+    [28.15, "Ditemui", "Lama susah, baru ditemui"],
+    [34.51, "Pintu masuk", "Hilang kerja · perniagaan gagal · kematian"],
+    [43.77, "Kos hidup", "Gaji sama, kos naik"],
+    [51.77, "Tidak semua", "Warga emas · pesakit kronik · OKU"],
+    [60.23, "Tangga & jaring", "Zakat bukan sekadar tangga"],
+    [66.13, "Soalan baharu", "Berapa ramai jatuh, kembali, belum ditemui"],
+    [82.87, "Cepat · tepat", "Sejauh mana kita mengubah hidupnya"],
+    [93.6, "Logo MUST", "Penolong Amil Bertauliah"],
+    [99.6, "Penutup", "Dilantik rasmi LZS · hubungi kami"]
+  ];
+  const player = document.getElementById("player");
+  const status = document.getElementById("status");
+  const list = document.getElementById("chapters");
+  const fmt = (t) => `${Math.floor(t / 60)}:${String(Math.floor(t % 60)).padStart(2, "0")}`;
+
+  const buttons = CHAPTERS.map(([t, name, desc], i) => {
+    const li = document.createElement("li");
+    const b = document.createElement("button");
+    b.type = "button"; b.className = "chap"; b.id = `chap-${i}`;
+    b.innerHTML = `<span class="t">${fmt(t)}</span><span><span class="n"></span><span class="d"></span></span>`;
+    b.querySelector(".n").textContent = name;
+    b.querySelector(".d").textContent = desc;
+    b.addEventListener("click", () => {
+      try { player.currentTime = t + 0.05; player.play(); } catch (e) { status.textContent = "Filem belum siap dimuat, cuba sekejap lagi."; }
+    });
+    li.appendChild(b); list.appendChild(li);
+    return b;
+  });
+
+  player.addEventListener("ready", () => {
+    const d = player.duration;
+    status.innerHTML = `Sedia · <b>${Number.isFinite(d) ? d.toFixed(1) : "107.6"}s</b> · tekan main untuk tonton dengan bunyi`;
+  });
+  player.addEventListener("error", () => {
+    status.textContent = "Filem gagal dimuat. Muat semula halaman untuk cuba lagi.";
+  });
+
+  let last = -1;
+  (function tick() {
+    let t = 0;
+    try { t = player.currentTime || 0; } catch (e) {}
+    let idx = 0;
+    for (let i = 0; i < CHAPTERS.length; i++) if (t + 0.01 >= CHAPTERS[i][0]) idx = i;
+    if (idx !== last) {
+      buttons.forEach((b, i) => b.setAttribute("aria-current", i === idx ? "true" : "false"));
+      last = idx;
+    }
+    requestAnimationFrame(tick);
+  })();
+</script>

@@ -1,0 +1,226 @@
+SEG 0.05 4.21  Kalau zakat benar-benar berkesan, kenapa masih ada orang miskin?
+  0.05 0.47  Kalau
+  0.47 1.03  zakat
+  1.03 1.35  benar
+  1.35 1.61 -benar
+  1.61 2.25  berkesan,
+  2.29 3.19  kenapa
+  3.19 3.45  masih
+  3.45 3.63  ada
+  3.63 3.81  orang
+  3.81 4.21  miskin?
+SEG 4.75 7.73  Logiknya mudah. Kita bantu, dia keluar.
+  4.75 5.55  Logiknya
+  5.55 5.99  mudah.
+  6.05 6.45  Kita
+  6.45 6.93  bantu,
+  7.05 7.45  dia
+  7.45 7.73  keluar.
+SEG 7.97 11.21  Lama-kelamaan, orang miskin sepatutnya semakin berkurang.
+  7.97 8.43  Lama
+  8.43 8.75 -kelamaan,
+  8.97 9.21  orang
+  9.21 9.67  miskin
+  9.67 10.29  sepatutnya
+  10.29 10.69  semakin
+  10.69 11.21  berkurang.
+SEG 11.27 13.95  Tetapi kemiskinan tidak bekerja begitu.
+  11.27 11.93  Tetapi
+  11.93 12.61  kemiskinan
+  12.61 13.27  tidak
+  13.27 13.79  bekerja
+  13.79 13.95  begitu.
+SEG 14.33 21.55  Pada tahun 2025, lebih 2,800 keluarga asnaf di Selangor berjaya keluar daripada kategori miskin.
+  14.33 14.85  Pada
+  14.85 15.11  tahun
+  15.11 15.77  2025,
+  16.33 16.61  lebih
+  16.61 16.91  2
+  16.91 17.63 ,800
+  17.63 18.25  keluarga
+  18.25 18.65  asnaf
+  18.65 18.77  di
+  18.77 19.17  Selangor
+  19.17 19.97  berjaya
+  19.97 20.21  keluar
+  20.21 20.67  daripada
+  20.67 21.21  kategori
+  21.21 21.55  miskin.
+SEG 21.71 28.15  Dalam tempoh yang sama, lebih 14,000 keluarga fakir dan miskin dikenal pasti sebagai asnaf baharu.
+  21.71 22.27  Dalam
+  22.27 22.59  tempoh
+  22.59 22.71  yang
+  22.71 22.93  sama,
+  23.17 23.57  lebih
+  23.57 24.11  14
+  24.11 24.69 ,000
+  24.69 25.11  keluarga
+  25.11 25.47  fakir
+  25.47 25.57  dan
+  25.57 25.99  miskin
+  25.99 26.57  dikenal
+  26.57 26.85  pasti
+  26.85 27.25  sebagai
+  27.25 27.79  asnaf
+  27.79 28.15  baharu.
+SEG 28.15 30.57  Bukan semuanya baru jatuh miskin.
+  28.15 28.95  Bukan
+  28.95 29.45  semuanya
+  29.45 29.73  baru
+  29.73 30.15  jatuh
+  30.15 30.57  miskin.
+SEG 30.63 34.19  Ada yang sudah lama susah, tetapi baru ditemui.
+  30.63 31.17  Ada
+  31.17 31.35  yang
+  31.35 31.55  sudah
+  31.55 31.87  lama
+  31.87 32.47  susah,
+  32.47 33.15  tetapi
+  33.15 33.71  baru
+  33.71 34.19  ditemui.
+SEG 34.51 38.91  Kemiskinan ada pintu keluar, tetapi ia juga ada pintu masuk.
+  34.51 35.29  Kemiskinan
+  35.29 35.63  ada
+  35.63 36.09  pintu
+  36.09 36.31  keluar,
+  36.45 37.15  tetapi
+  37.15 37.57  ia
+  37.57 37.77  juga
+  37.77 38.21  ada
+  38.21 38.67  pintu
+  38.67 38.91  masuk.
+SEG 39.11 43.65  Hilang pekerjaan, perniagaan gagal, ketua keluarga meninggal dunia.
+  39.11 39.67  Hilang
+  39.67 40.33  pekerjaan,
+  40.35 41.23  perniagaan
+  41.23 41.69  gagal,
+  41.73 42.29  ketua
+  42.29 42.81  keluarga
+  42.81 43.27  meninggal
+  43.27 43.65  dunia.
+SEG 43.77 47.45  Atau gaji masih sama, tetapi kos hidup terus naik.
+  43.77 44.47  Atau
+  44.47 44.97  gaji
+  44.97 45.11  masih
+  45.11 45.43  sama,
+  45.59 46.13  tetapi
+  46.13 46.35  kos
+  46.35 46.75  hidup
+  46.75 47.05  terus
+  47.05 47.45  naik.
+SEG 47.55 51.59  Semalam dia bukan asnaf, hari ini mungkin dia asnaf.
+  47.55 48.29  Semalam
+  48.29 48.47  dia
+  48.47 48.75  bukan
+  48.75 49.23  asnaf,
+  49.37 49.85  hari
+  49.85 50.15  ini
+  50.15 50.83  mungkin
+  50.83 51.21  dia
+  51.21 51.59  asnaf.
+SEG 51.77 53.95  Dan tidak semua akan graduasi.
+  51.77 52.11  Dan
+  52.11 52.39  tidak
+  52.39 52.71  semua
+  52.71 53.03  akan
+  53.03 53.95  graduasi.
+SEG 54.11 57.45  Warga emas, pesakit kronik, orang kurang upaya.
+  54.11 54.75  Warga
+  54.75 55.21  emas,
+  55.33 55.81  pesakit
+  55.81 56.25  kronik,
+  56.31 56.71  orang
+  56.71 57.11  kurang
+  57.11 57.45  upaya.
+SEG 57.45 60.01  Adakah itu bermakna zakat gagal?
+  57.45 58.15  Adakah
+  58.15 58.43  itu
+  58.43 59.05  bermakna
+  59.05 59.55  zakat
+  59.55 60.01  gagal?
+SEG 60.23 62.83  Zakat bukan sekadar tangga untuk naik.
+  60.23 61.03  Zakat
+  61.03 61.25  bukan
+  61.25 61.83  sekadar
+  61.83 62.23  tangga
+  62.23 62.39  untuk
+  62.39 62.83  naik.
+SEG 62.85 66.07  Ia juga jaring supaya tidak jatuh lebih jauh.
+  62.85 63.31  Ia
+  63.31 63.49  juga
+  63.49 64.03  jaring
+  64.03 64.59  supaya
+  64.59 64.91  tidak
+  64.91 65.47  jatuh
+  65.47 65.59  lebih
+  65.59 66.07  jauh.
+SEG 66.13 69.85  Jadi soalannya bukan lagi kenapa masih ada orang miskin.
+  66.13 66.63  Jadi
+  66.63 67.15  soalannya
+  67.15 67.33  bukan
+  67.33 67.71  lagi
+  67.71 68.47  kenapa
+  68.47 68.87  masih
+  68.87 69.09  ada
+  69.09 69.35  orang
+  69.35 69.85  miskin.
+SEG 69.89 72.95  Tetapi berapa ramai yang jatuh setiap tahun.
+  69.89 70.67  Tetapi
+  70.67 71.31  berapa
+  71.31 71.81  ramai
+  71.81 71.95  yang
+  71.95 72.43  jatuh
+  72.43 72.71  setiap
+  72.71 72.95  tahun.
+SEG 73.13 75.83  Berapa ramai yang keluar dan kembali semula.
+  73.13 73.65  Berapa
+  73.65 74.09  ramai
+  74.09 74.19  yang
+  74.19 74.51  keluar
+  74.51 74.91  dan
+  74.91 75.45  kembali
+  75.45 75.83  semula.
+SEG 75.93 82.39  Dan soalan yang paling tidak selesa, berapa ramai yang sedang susah tetapi belum kita temui.
+  75.93 76.35  Dan
+  76.35 76.81  soalan
+  76.81 77.03  yang
+  77.03 77.49  paling
+  77.49 77.81  tidak
+  77.81 78.25  selesa,
+  78.45 79.21  berapa
+  79.21 79.71  ramai
+  79.71 79.83  yang
+  79.83 80.15  sedang
+  80.15 80.67  susah
+  80.67 81.29  tetapi
+  81.29 81.69  belum
+  81.69 81.99  kita
+  81.99 82.39  temui.
+SEG 82.87 86.67  Apabila seseorang jatuh miskin, berapa cepat kita menemuinya?
+  82.87 83.67  Apabila
+  83.67 84.05  seseorang
+  84.05 84.45  jatuh
+  84.45 84.85  miskin,
+  84.93 85.53  berapa
+  85.53 86.11  cepat
+  86.11 86.27  kita
+  86.27 86.67  menemuinya?
+SEG 87.45 89.03  Berapa tepat kita membantunya?
+  87.45 87.65  Berapa
+  87.65 88.13  tepat
+  88.13 88.31  kita
+  88.31 89.03  membantunya?
+SEG 89.15 92.81  Dan sejauh mana kita mampu mengubah perjalanan hidupnya?
+  89.15 89.61  Dan
+  89.61 90.05  sejauh
+  90.05 90.25  mana
+  90.25 90.63  kita
+  90.63 91.25  mampu
+  91.25 91.83  mengubah
+  91.83 92.39  perjalanan
+  92.39 92.81  hidupnya?
+SEG 92.93 93.33  Terima kasih kerana menonton!
+  92.93 93.33  Terima
+  93.33 93.33  kasih
+  93.33 93.33  kerana
+  93.33 93.33  menonton!
