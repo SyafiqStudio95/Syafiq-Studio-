@@ -140,6 +140,13 @@ CSS = r"""
       #hdr .who b { color:var(--green); }
       #chap { margin-left:auto; position:relative; height:34px; width:300px; text-align:right; font-size:20px; line-height:1.15; color:#59606f; }
       #chap span { position:absolute; right:0; top:-8px; white-space:normal; width:240px; opacity:0; }
+      #top { position:absolute; left:0; right:0; top:0; height:262px; background:var(--navy); z-index:29; overflow:hidden; }
+      #top .in { position:absolute; left:120px; right:180px; bottom:40px; }
+      #top .in small { display:block; font-size:24px; color:#aab3c8; margin-bottom:10px; }
+      #top .in h1 { font:800 68px/1 "Poppins",sans-serif; color:#fff; white-space:nowrap; }
+      #top .in h1 span { color:var(--gold); }
+      #prog { position:absolute; left:0; right:0; bottom:0; height:12px; background:#33416a; }
+      #prog i { display:block; height:100%; background:var(--gold); transform-origin:0 50%; }
       #rule { position:absolute; left:120px; right:180px; top:384px; height:4px; background:var(--line); z-index:30; transform-origin:0 50%; }
       .scene { position:absolute; left:120px; right:180px; top:412px; height:700px; opacity:0; z-index:10; }
       .lbl { display:inline-block; border:4px solid var(--line); background:#fff; padding:16px 26px 18px; }
@@ -520,6 +527,10 @@ def build():
   <body>
     <div id="root" data-composition-id="main" data-start="0" data-duration="{TOTAL}" data-fps="30" data-width="1080" data-height="1920">
       <div class="paper"></div>
+      <div id="top">
+        <div class="in" id="topin"><small class="mono">Siri Zakat · Agihan asnaf</small><h1>Kemiskinan <span>Tidak Selesai</span></h1></div>
+        <div id="prog"><i id="progf"></i></div>
+      </div>
 
       <div id="hdr">
         <img src="assets/images/logo.png" alt="" />
@@ -566,6 +577,9 @@ def build():
       const IN = (sel, t, from, d) => {{ const f = Object.assign({{opacity:0, y:40}}, from || {{}}); const kr = f.keepRot; delete f.keepRot; return tl.fromTo(sel, f, {{opacity:1, x:0, y:0, scale:1, rotation: kr ? f.rotation : 0, duration:d||0.45, ease:E, immediateRender:false}}, t); }};
       tl.set("#wipe", {{x:-1100}}, 0);
       tl.fromTo("#hdr", {{opacity:0, y:-20}}, {{opacity:1, y:0, duration:0.5, ease:E, immediateRender:false}}, 0.05);
+      tl.fromTo("#top", {{y:-262}}, {{y:0, duration:0.5, ease:E, immediateRender:false}}, 0);
+      tl.fromTo("#topin", {{opacity:0, y:30}}, {{opacity:1, y:0, duration:0.5, ease:E, immediateRender:false}}, 0.2);
+      tl.fromTo("#progf", {{scaleX:0}}, {{scaleX:1, duration:{VO_END}, ease:"none", immediateRender:false}}, 0);
       tl.fromTo("#rule", {{scaleX:0}}, {{scaleX:1, duration:0.7, ease:E, immediateRender:false}}, 0.1);
 {chr(10).join(js)}
       window.__timelines["main"] = tl;
