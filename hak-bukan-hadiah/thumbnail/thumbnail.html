@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ms"><head><meta charset="utf-8">
+<style>
+  @font-face { font-family:"Poppins"; src:url("../assets/fonts/Poppins-800.woff2") format("woff2"); font-weight:800; }
+  @font-face { font-family:"Poppins"; src:url("../assets/fonts/Poppins-600.woff2") format("woff2"); font-weight:600; }
+  @font-face { font-family:"Mono"; src:url("../assets/fonts/JetBrainsMono.woff2") format("woff2"); font-weight:400 800; }
+  :root { --cream:#f4f1ea; --ink:#1b2236; --navy:#1f2b4a; --green:#1f8a5b; --red:#d4553a; --gold:#d9a531; --line:#2a2f3d; --grey:#59606f; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1920px; overflow:hidden; background:radial-gradient(1200px 900px at 50% 40%, rgba(255,255,255,.6), rgba(255,255,255,0) 70%), var(--cream); color:var(--ink); font-family:"Poppins",sans-serif; position:relative; }
+  .mono { font-family:"Mono",monospace; font-weight:700; letter-spacing:.08em; text-transform:uppercase; }
+  #hdr { position:absolute; left:80px; right:120px; top:150px; display:flex; align-items:center; gap:20px; }
+  #hdr img { width:110px; }
+  #hdr .who { font-size:29px; line-height:1.25; } #hdr .who b { color:var(--green); }
+  #rule { position:absolute; left:80px; right:120px; top:290px; height:5px; background:var(--line); }
+  .lbl { position:absolute; left:80px; top:335px; background:var(--navy); color:#fff; padding:18px 28px 22px; }
+  .lbl small { display:block; font-size:30px; color:#aab3c8; margin-bottom:6px; }
+  .lbl strong { font:800 60px/1.05 "Poppins"; }
+  #hak { position:absolute; left:0; right:40px; top:470px; text-align:center; font:800 420px/1 "Poppins"; color:var(--red); letter-spacing:.02em; }
+  .nots { position:absolute; left:80px; right:120px; top:930px; display:flex; gap:24px; justify-content:center; }
+  .box { flex:1; border:5px solid var(--line); background:#fff; text-align:center; padding:18px 10px 22px; }
+  .box small { display:block; font-size:28px; color:var(--grey); margin-bottom:6px; }
+  .box b { position:relative; display:inline-block; font:800 58px/1.1 "Poppins"; color:var(--grey); }
+  .box b i { position:absolute; left:-6%; right:-6%; top:50%; height:11px; margin-top:-5px; background:var(--red); }
+  .ayat { position:absolute; left:80px; right:120px; top:1145px; text-align:center; }
+  .ayat span { display:inline-block; background:var(--green); color:#fff; padding:16px 30px; font-size:34px; transform:rotate(-3deg); }
+  #host { position:absolute; left:50%; bottom:-6px; width:700px; margin-left:-350px; }
+  #host img { width:100%; display:block; }
+  #tag { position:absolute; left:690px; top:1460px; background:var(--navy); color:#fff; padding:14px 24px; font-size:28px; }
+  #tag b { display:block; font:800 42px/1.1 "Poppins"; letter-spacing:0; text-transform:none; margin-top:4px; }
+</style></head><body>
+  <div id="hdr"><img src="../assets/images/logo.png" alt=""><div class="who mono"><b>MUST</b> · Penolong Amil<br>Bertauliah Zakat Selangor</div></div>
+  <div id="rule"></div>
+  <div class="lbl"><small class="mono">Tadabbur Zakat</small><strong>Zakat itu…</strong></div>
+  <div id="hak">HAK</div>
+  <div class="nots">
+    <div class="box"><small class="mono">Bukan</small><b>Hadiah<i></i></b></div>
+    <div class="box"><small class="mono">Bukan</small><b>Belas ihsan<i></i></b></div>
+  </div>
+  <div class="ayat"><span class="mono">Surah Az-Zariyat : 19</span></div>
+  <div id="host"><img src="../assets/images/pengetua.png" alt=""></div>
+  <div id="tag" class="mono">Pengetua<b>MUST</b></div>
+</body></html>
