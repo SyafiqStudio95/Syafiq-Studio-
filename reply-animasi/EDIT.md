@@ -1,6 +1,6 @@
 # Reply komen: prompt ke video — edit sheet
 
-Film length: 47.77s (11 cuts)
+Film length: 51.03s (11 cuts)
 
 | # | film in | dur | source | src in | src out | note |
 |---|---|---|---|---|---|---|

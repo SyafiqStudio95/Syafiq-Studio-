@@ -286,14 +286,31 @@ def trilogy_scene(cid, c):
     scenes[cid] = (a, d, scene(cid, css, body, "\n".join(js), d))
 
 
+ICONS = {
+    "follow": '<path d="M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM2 21c0-3.9 3.1-7 7-7s7 3.1 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M19 8v6M16 11h6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>',
+    "like": '<path d="M12 21s-7.5-4.6-9.5-9.2C1 8.2 3.3 4.5 7 4.5c2.1 0 3.6 1.2 5 3 1.4-1.8 2.9-3 5-3 3.7 0 6 3.7 4.5 7.3C19.5 16.4 12 21 12 21z" fill="currentColor"/>',
+    "comment": '<path d="M4 5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1h-9l-5 4v-4H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z" fill="currentColor"/><circle cx="8" cy="11" r="1.3" fill="#1d1400"/><circle cx="12" cy="11" r="1.3" fill="#1d1400"/><circle cx="16" cy="11" r="1.3" fill="#1d1400"/>',
+    "share": '<path d="M14 4l8 7.5-8 7.5v-4.5c-5.5 0-9 1.8-12 6 .8-6 4-11 12-12V4z" fill="currentColor"/>',
+    "save": '<path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4.5L5 21V4a1 1 0 0 1 1-1z" fill="currentColor"/>',
+}
+
+
 def cta_scene(cid, c):
     a = T(c["in"])
     d = fr(TOTAL - a)
-    body = f"""    <div id="{cid}-scrim" class="scrim"></div>
+    acts = c.get("actions", [])
+    actions_html = ""
+    if acts:
+        actions_html = f'<div id="{cid}-acts" class="acts">' + "".join(
+            f'<div id="{cid}-act{i}" class="act"><div class="ico"><svg viewBox="0 0 24 24" width="62" height="62">{ICONS[k]}</svg></div><div class="albl">{esc(lbl)}</div></div>'
+            for i, (k, lbl) in enumerate(acts)) + "</div>"
+    scrim_style = f' style="background:{c["scrim"]}"' if c.get("scrim") else ""
+    body = f"""    <div id="{cid}-scrim" class="scrim"{scrim_style}></div>
     <div id="{cid}-wrap" class="cta">
       <div id="{cid}-kick" class="kick">{esc(c["kicker"])}</div>
       <div id="{cid}-title" class="ttl">{esc(c["title"])}</div>
       <div id="{cid}-by" class="by">{esc(c["by"])}</div>
+      {actions_html}
       <div id="{cid}-btn" class="btn"><span>{esc(c["button"])}</span><svg viewBox="0 0 24 24" width="46" height="46"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
     </div>"""
     bt = fr(T(c["buttonAt"]) - a)
@@ -302,7 +319,7 @@ def cta_scene(cid, c):
     tl.fromTo("#{cid}-kick", {{opacity: 0, y: 16, filter: "blur(6px)"}}, {{opacity: 1, y: 0, filter: "blur(0px)", duration: 0.45, ease: "expo.out"}}, 0.1);
     tl.fromTo("#{cid}-title", {{opacity: 0, scale: 1.12, filter: "blur(12px)"}}, {{opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.5, ease: "expo.out"}}, 0.2);
     tl.fromTo("#{cid}-by", {{opacity: 0}}, {{opacity: 0.9, duration: 0.4, ease: "power2.out"}}, 0.55);
-    tl.fromTo("#{cid}-btn", {{opacity: 0, y: 40, scale: 0.85}}, {{opacity: 1, y: 0, scale: 1, duration: 0.55, ease: "back.out(1.8)"}}, {bt});
+{"".join(f"""    tl.fromTo("#{cid}-act{i}", {{opacity: 0, y: 30, scale: 0.5}}, {{opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "back.out(2.2)"}}, {fr(c.get("actionsAt", 0.6) + 0.22 * i)});\n""" for i in range(len(acts)))}    tl.fromTo("#{cid}-btn", {{opacity: 0, y: 40, scale: 0.85}}, {{opacity: 1, y: 0, scale: 1, duration: 0.55, ease: "back.out(1.8)"}}, {bt});
     tl.to("#{cid}-btn", {{scale: 1.12, duration: 0.16, ease: "power2.out"}}, {pt});
     tl.to("#{cid}-btn", {{scale: 1, duration: 0.4, ease: "power2.inOut"}}, {fr(pt + 0.16)});"""
     css = """
@@ -311,6 +328,12 @@ def cta_scene(cid, c):
     .kick { font: 700 34px/1 var(--sans); letter-spacing: .4em; color: var(--gold); text-transform: uppercase; }
     .ttl { font: 700 var(--cta-size, 150px)/0.95 var(--serif); color: var(--paper); margin-top: 22px; text-shadow: 0 10px 44px rgba(0,0,0,.6); }
     .by { font: var(--em-style, italic) 400 50px/1.1 var(--serif); color: var(--paper); margin-top: 14px; }
+    .acts { display: flex; justify-content: center; gap: 14px; margin-top: 70px; }
+    .act { width: 132px; display: flex; flex-direction: column; align-items: center; gap: 12px; }
+    .ico { width: 116px; height: 116px; border-radius: 50%; display: grid; place-items: center; color: var(--btn-ink, #1d1400);
+           background: linear-gradient(180deg, var(--gold-hi, #f0c470), var(--gold-deep)); box-shadow: 0 14px 34px rgba(0,0,0,.45); }
+    .albl { font: 700 28px/1 var(--sans); white-space: nowrap; color: var(--paper); text-shadow: 0 3px 14px rgba(0,0,0,.7); }
+    .acts + .btn { margin-top: 70px; }
     .btn { display: inline-flex; align-items: center; gap: 18px; white-space: nowrap; margin-top: 110px; padding: 30px 56px; border-radius: 999px;
            background: linear-gradient(180deg, var(--gold-hi, #f0c470), var(--gold-deep)); color: var(--btn-ink, var(--ink));
            font: 700 var(--btn-size, 46px)/1 var(--sans); letter-spacing: .1em; text-transform: uppercase;
