@@ -1,0 +1,1434 @@
+{
+ "segments": [
+  [
+   24.4,
+   26.12
+  ],
+  [
+   26.5,
+   27.64
+  ],
+  [
+   28.0,
+   50.34
+  ],
+  [
+   50.72,
+   62.86
+  ],
+  [
+   67.54,
+   69.12
+  ],
+  [
+   69.84,
+   75.0
+  ],
+  [
+   75.42,
+   87.3
+  ],
+  [
+   87.86,
+   92.04
+  ],
+  [
+   92.42,
+   93.54
+  ],
+  [
+   93.96,
+   95.16
+  ],
+  [
+   95.56,
+   98.86
+  ],
+  [
+   100.62,
+   108.44
+  ],
+  [
+   108.82,
+   134.26
+  ]
+ ],
+ "tail": 4.2,
+ "captions": [
+  {
+   "w": [
+    [
+     "Saya",
+     28.06,
+     false
+    ],
+    [
+     "ibu",
+     28.42,
+     true
+    ],
+    [
+     "kepada",
+     29.0,
+     false
+    ]
+   ],
+   "end": 29.22
+  },
+  {
+   "w": [
+    [
+     "dua",
+     29.22,
+     false
+    ],
+    [
+     "orang",
+     29.58,
+     false
+    ]
+   ],
+   "end": 29.78
+  },
+  {
+   "w": [
+    [
+     "anak",
+     29.78,
+     false
+    ],
+    [
+     "saya",
+     30.02,
+     false
+    ],
+    [
+     "yang",
+     30.24,
+     false
+    ],
+    [
+     "akan",
+     31.08,
+     false
+    ]
+   ],
+   "end": 31.44
+  },
+  {
+   "w": [
+    [
+     "menyambung",
+     31.44,
+     false
+    ],
+    [
+     "pelajaran",
+     32.8,
+     false
+    ]
+   ],
+   "end": 34.04
+  },
+  {
+   "w": [
+    [
+     "ke",
+     34.04,
+     false
+    ],
+    [
+     "Isparta.",
+     34.2,
+     true
+    ]
+   ],
+   "end": 35.66
+  },
+  {
+   "w": [
+    [
+     "Alhamdulillah.",
+     36.0,
+     true
+    ]
+   ],
+   "end": 36.92
+  },
+  {
+   "w": [
+    [
+     "Pertama-tama",
+     37.24,
+     false
+    ],
+    [
+     "sekali",
+     37.44,
+     false
+    ]
+   ],
+   "end": 37.56
+  },
+  {
+   "w": [
+    [
+     "saya",
+     37.56,
+     false
+    ],
+    [
+     "ucapkan",
+     37.65,
+     false
+    ]
+   ],
+   "end": 37.79
+  },
+  {
+   "w": [
+    [
+     "terima",
+     37.79,
+     true
+    ],
+    [
+     "kasih",
+     37.91,
+     true
+    ]
+   ],
+   "end": 41.06
+  },
+  {
+   "w": [
+    [
+     "kepada",
+     41.28,
+     false
+    ],
+    [
+     "pihak",
+     41.36,
+     false
+    ],
+    [
+     "EMAS",
+     41.68,
+     true
+    ]
+   ],
+   "end": 42.1
+  },
+  {
+   "w": [
+    [
+     "dengan",
+     42.52,
+     false
+    ],
+    [
+     "pihak",
+     43.06,
+     false
+    ],
+    [
+     "Turki,",
+     43.54,
+     false
+    ],
+    [
+     "Isparta,",
+     44.01,
+     true
+    ]
+   ],
+   "end": 44.62
+  },
+  {
+   "w": [
+    [
+     "Mekke",
+     44.62,
+     false
+    ],
+    [
+     "Kur'an",
+     45.09,
+     false
+    ],
+    [
+     "Kursu",
+     45.57,
+     false
+    ]
+   ],
+   "end": 46.26
+  },
+  {
+   "w": [
+    [
+     "yang",
+     46.64,
+     false
+    ],
+    [
+     "memberi",
+     46.76,
+     false
+    ],
+    [
+     "peluang",
+     47.1,
+     true
+    ]
+   ],
+   "end": 47.44
+  },
+  {
+   "w": [
+    [
+     "kepada",
+     47.44,
+     false
+    ],
+    [
+     "dua",
+     47.62,
+     false
+    ],
+    [
+     "orang",
+     48.24,
+     false
+    ]
+   ],
+   "end": 48.48
+  },
+  {
+   "w": [
+    [
+     "anak",
+     48.48,
+     false
+    ],
+    [
+     "saya",
+     48.72,
+     false
+    ]
+   ],
+   "end": 48.96
+  },
+  {
+   "w": [
+    [
+     "untuk",
+     48.96,
+     false
+    ],
+    [
+     "sambung",
+     49.34,
+     false
+    ],
+    [
+     "belajar.",
+     49.54,
+     false
+    ]
+   ],
+   "end": 50.28
+  },
+  {
+   "w": [
+    [
+     "So,",
+     50.78,
+     false
+    ],
+    [
+     "kat",
+     50.88,
+     false
+    ],
+    [
+     "sini",
+     51.0,
+     false
+    ],
+    [
+     "saya",
+     51.28,
+     false
+    ]
+   ],
+   "end": 52.94
+  },
+  {
+   "w": [
+    [
+     "selaku",
+     53.16,
+     false
+    ],
+    [
+     "ibu",
+     53.42,
+     true
+    ]
+   ],
+   "end": 53.84
+  },
+  {
+   "w": [
+    [
+     "ingin",
+     53.84,
+     false
+    ],
+    [
+     "memberikan",
+     54.22,
+     false
+    ],
+    [
+     "nasihat",
+     54.68,
+     true
+    ]
+   ],
+   "end": 55.4
+  },
+  {
+   "w": [
+    [
+     "kepada",
+     55.62,
+     false
+    ],
+    [
+     "kesemua",
+     56.35,
+     false
+    ],
+    [
+     "anak-anak",
+     57.18,
+     false
+    ]
+   ],
+   "end": 58.09
+  },
+  {
+   "w": [
+    [
+     "yang",
+     58.09,
+     false
+    ],
+    [
+     "bakal",
+     58.64,
+     false
+    ]
+   ],
+   "end": 59.86
+  },
+  {
+   "w": [
+    [
+     "memulakan",
+     60.22,
+     false
+    ],
+    [
+     "perjalanan",
+     60.68,
+     true
+    ]
+   ],
+   "end": 61.32
+  },
+  {
+   "w": [
+    [
+     "dalam",
+     61.32,
+     false
+    ],
+    [
+     "petang",
+     61.84,
+     false
+    ],
+    [
+     "ni.",
+     62.46,
+     false
+    ]
+   ],
+   "end": 62.8
+  },
+  {
+   "w": [
+    [
+     "Untuk",
+     67.6,
+     false
+    ],
+    [
+     "anak-anak",
+     67.89,
+     false
+    ],
+    [
+     "semua,",
+     68.31,
+     false
+    ]
+   ],
+   "end": 69.06
+  },
+  {
+   "w": [
+    [
+     "nanti",
+     69.9,
+     false
+    ],
+    [
+     "doakan",
+     70.42,
+     true
+    ],
+    [
+     "semoga",
+     71.24,
+     false
+    ]
+   ],
+   "end": 72.52
+  },
+  {
+   "w": [
+    [
+     "perjalanan",
+     72.82,
+     false
+    ],
+    [
+     "ini",
+     73.44,
+     false
+    ],
+    [
+     "dipermudahkan",
+     73.62,
+     true
+    ]
+   ],
+   "end": 74.94
+  },
+  {
+   "w": [
+    [
+     "and",
+     75.48,
+     false
+    ],
+    [
+     "then",
+     75.83,
+     false
+    ],
+    [
+     "diberkati",
+     76.24,
+     true
+    ],
+    [
+     "Allah.",
+     77.0,
+     true
+    ]
+   ],
+   "end": 77.48
+  },
+  {
+   "w": [
+    [
+     "Jangan",
+     77.48,
+     false
+    ],
+    [
+     "lupa",
+     78.04,
+     false
+    ],
+    [
+     "tujuan,",
+     78.45,
+     true
+    ]
+   ],
+   "end": 79.0
+  },
+  {
+   "w": [
+    [
+     "apa",
+     79.0,
+     false
+    ],
+    [
+     "tujuan?",
+     79.35,
+     false
+    ]
+   ],
+   "end": 80.14
+  },
+  {
+   "w": [
+    [
+     "Untuk",
+     80.48,
+     false
+    ],
+    [
+     "sambung",
+     80.9,
+     false
+    ],
+    [
+     "belajar",
+     81.76,
+     false
+    ]
+   ],
+   "end": 82.04
+  },
+  {
+   "w": [
+    [
+     "kat",
+     82.04,
+     false
+    ],
+    [
+     "sana.",
+     82.16,
+     false
+    ]
+   ],
+   "end": 82.7
+  },
+  {
+   "w": [
+    [
+     "Jangan",
+     83.08,
+     false
+    ],
+    [
+     "lupa",
+     83.28,
+     false
+    ],
+    [
+     "amanat",
+     83.72,
+     true
+    ]
+   ],
+   "end": 84.76
+  },
+  {
+   "w": [
+    [
+     "yang",
+     84.76,
+     false
+    ],
+    [
+     "diberikan",
+     84.94,
+     false
+    ],
+    [
+     "oleh",
+     85.6,
+     false
+    ]
+   ],
+   "end": 85.94
+  },
+  {
+   "w": [
+    [
+     "ibu",
+     85.94,
+     true
+    ],
+    [
+     "bapa,",
+     86.52,
+     true
+    ]
+   ],
+   "end": 87.24
+  },
+  {
+   "w": [
+    [
+     "oleh",
+     87.92,
+     false
+    ]
+   ],
+   "end": 88.46
+  },
+  {
+   "w": [
+    [
+     "pihak",
+     88.72,
+     false
+    ],
+    [
+     "asatizah",
+     89.28,
+     true
+    ],
+    [
+     "sekolah.",
+     89.98,
+     false
+    ]
+   ],
+   "end": 90.68
+  },
+  {
+   "w": [
+    [
+     "Tolong",
+     91.08,
+     false
+    ],
+    [
+     "jangan",
+     91.28,
+     false
+    ],
+    [
+     "lupa,",
+     91.36,
+     false
+    ]
+   ],
+   "end": 91.98
+  },
+  {
+   "w": [
+    [
+     "jaga",
+     92.48,
+     false
+    ],
+    [
+     "adab",
+     92.94,
+     true
+    ]
+   ],
+   "end": 93.48
+  },
+  {
+   "w": [
+    [
+     "and",
+     94.02,
+     false
+    ],
+    [
+     "then",
+     94.2,
+     false
+    ],
+    [
+     "jangan",
+     94.42,
+     false
+    ]
+   ],
+   "end": 94.71
+  },
+  {
+   "w": [
+    [
+     "give",
+     94.71,
+     true
+    ],
+    [
+     "up.",
+     94.93,
+     true
+    ]
+   ],
+   "end": 95.1
+  },
+  {
+   "w": [
+    [
+     "Kalau",
+     95.62,
+     false
+    ],
+    [
+     "rasa",
+     95.74,
+     false
+    ],
+    [
+     "down",
+     95.96,
+     false
+    ]
+   ],
+   "end": 96.84
+  },
+  {
+   "w": [
+    [
+     "dan",
+     97.22,
+     false
+    ],
+    [
+     "sebagainya,",
+     97.46,
+     false
+    ]
+   ],
+   "end": 98.22
+  },
+  {
+   "w": [
+    [
+     "ingat",
+     98.22,
+     false
+    ],
+    [
+     "Allah.",
+     98.46,
+     true
+    ]
+   ],
+   "end": 98.8
+  },
+  {
+   "w": [
+    [
+     "Jangan",
+     100.68,
+     false
+    ],
+    [
+     "menyerahlah.",
+     101.52,
+     true
+    ]
+   ],
+   "end": 102.38
+  },
+  {
+   "w": [
+    [
+     "Teruskan",
+     102.68,
+     false
+    ],
+    [
+     "perjuangan",
+     103.14,
+     true
+    ],
+    [
+     "ini.",
+     103.54,
+     false
+    ]
+   ],
+   "end": 104.04
+  },
+  {
+   "w": [
+    [
+     "Ada",
+     104.46,
+     false
+    ],
+    [
+     "dugaan",
+     104.62,
+     true
+    ]
+   ],
+   "end": 105.32
+  },
+  {
+   "w": [
+    [
+     "here",
+     105.32,
+     false
+    ],
+    [
+     "and",
+     106.14,
+     false
+    ],
+    [
+     "there,",
+     106.36,
+     false
+    ]
+   ],
+   "end": 106.56
+  },
+  {
+   "w": [
+    [
+     "itu",
+     106.56,
+     false
+    ],
+    [
+     "bagi",
+     106.88,
+     false
+    ]
+   ],
+   "end": 108.38
+  },
+  {
+   "w": [
+    [
+     "mungkin",
+     108.88,
+     false
+    ],
+    [
+     "itu",
+     109.16,
+     false
+    ],
+    [
+     "adalah",
+     109.36,
+     false
+    ],
+    [
+     "dianggap",
+     109.6,
+     false
+    ]
+   ],
+   "end": 110.66
+  },
+  {
+   "w": [
+    [
+     "sebagai",
+     110.66,
+     false
+    ],
+    [
+     "asam",
+     110.92,
+     true
+    ],
+    [
+     "garam.",
+     111.3,
+     true
+    ]
+   ],
+   "end": 111.76
+  },
+  {
+   "w": [
+    [
+     "Okey,",
+     112.08,
+     false
+    ],
+    [
+     "jadikan",
+     112.54,
+     false
+    ],
+    [
+     "ini",
+     113.12,
+     false
+    ]
+   ],
+   "end": 113.4
+  },
+  {
+   "w": [
+    [
+     "sebagai",
+     113.4,
+     false
+    ],
+    [
+     "peluang.",
+     113.82,
+     true
+    ]
+   ],
+   "end": 114.5
+  },
+  {
+   "w": [
+    [
+     "Tak",
+     114.5,
+     false
+    ],
+    [
+     "semua",
+     114.64,
+     false
+    ],
+    [
+     "orang",
+     114.92,
+     false
+    ],
+    [
+     "ada",
+     115.28,
+     false
+    ]
+   ],
+   "end": 115.62
+  },
+  {
+   "w": [
+    [
+     "this",
+     115.62,
+     false
+    ],
+    [
+     "chance,",
+     115.88,
+     true
+    ]
+   ],
+   "end": 116.44
+  },
+  {
+   "w": [
+    [
+     "golden",
+     116.66,
+     true
+    ],
+    [
+     "chance",
+     116.9,
+     true
+    ]
+   ],
+   "end": 117.28
+  },
+  {
+   "w": [
+    [
+     "untuk",
+     117.28,
+     false
+    ],
+    [
+     "sambung",
+     117.62,
+     false
+    ],
+    [
+     "belajar.",
+     117.8,
+     false
+    ]
+   ],
+   "end": 118.5
+  },
+  {
+   "w": [
+    [
+     "So",
+     118.84,
+     false
+    ],
+    [
+     "take",
+     119.0,
+     false
+    ],
+    [
+     "this",
+     119.24,
+     false
+    ]
+   ],
+   "end": 119.48
+  },
+  {
+   "w": [
+    [
+     "very",
+     119.48,
+     false
+    ],
+    [
+     "seriously",
+     119.72,
+     true
+    ]
+   ],
+   "end": 120.5
+  },
+  {
+   "w": [
+    [
+     "and",
+     120.8,
+     false
+    ],
+    [
+     "then",
+     121.12,
+     false
+    ],
+    [
+     "sambung",
+     121.26,
+     false
+    ],
+    [
+     "belajar",
+     121.64,
+     false
+    ]
+   ],
+   "end": 122.04
+  },
+  {
+   "w": [
+    [
+     "sehingga",
+     122.04,
+     false
+    ],
+    [
+     "exam",
+     122.6,
+     false
+    ],
+    [
+     "nanti,",
+     123.02,
+     false
+    ]
+   ],
+   "end": 123.52
+  },
+  {
+   "w": [
+    [
+     "buat,",
+     123.52,
+     false
+    ],
+    [
+     "do",
+     123.84,
+     true
+    ],
+    [
+     "your",
+     124.08,
+     true
+    ],
+    [
+     "best",
+     124.28,
+     true
+    ]
+   ],
+   "end": 124.7
+  },
+  {
+   "w": [
+    [
+     "and",
+     124.96,
+     false
+    ],
+    [
+     "then",
+     125.04,
+     false
+    ],
+    [
+     "cemerlang,",
+     125.72,
+     true
+    ],
+    [
+     "insya-Allah.",
+     126.12,
+     false
+    ]
+   ],
+   "end": 126.34
+  },
+  {
+   "w": [
+    [
+     "Nanti",
+     126.34,
+     false
+    ],
+    [
+     "doakan",
+     127.04,
+     false
+    ],
+    [
+     "semua",
+     127.3,
+     false
+    ],
+    [
+     "cemerlang",
+     127.56,
+     false
+    ]
+   ],
+   "end": 128.26
+  },
+  {
+   "w": [
+    [
+     "dunia",
+     128.26,
+     true
+    ],
+    [
+     "dan",
+     128.94,
+     false
+    ],
+    [
+     "akhirat.",
+     129.08,
+     true
+    ]
+   ],
+   "end": 130.3
+  },
+  {
+   "w": [
+    [
+     "Okey,",
+     130.74,
+     false
+    ],
+    [
+     "itu",
+     130.78,
+     false
+    ],
+    [
+     "sahaja,",
+     131.0,
+     false
+    ]
+   ],
+   "end": 131.36
+  },
+  {
+   "w": [
+    [
+     "pesan",
+     131.36,
+     false
+    ],
+    [
+     "daripada",
+     131.72,
+     false
+    ],
+    [
+     "ibu.",
+     131.9,
+     false
+    ]
+   ],
+   "end": 132.18
+  },
+  {
+   "w": [
+    [
+     "Assalamualaikum",
+     132.18,
+     false
+    ]
+   ],
+   "end": 132.92
+  },
+  {
+   "w": [
+    [
+     "warahmatullahi",
+     132.92,
+     false
+    ],
+    [
+     "wabarakatuh.",
+     133.46,
+     false
+    ]
+   ],
+   "end": 134.2
+  }
+ ],
+ "cards": [
+  {
+   "id": "title",
+   "kind": "title",
+   "film": true,
+   "t0": 0.0,
+   "t1src": 28.06,
+   "top": 820,
+   "chip": "Pesanan Ibu untuk",
+   "line1": "Muhammad",
+   "line2": "Ahnaf Nufail",
+   "line3": "Muhammad",
+   "line4": "Atmam Najjad"
+  },
+  {
+   "id": "ibu",
+   "kind": "plate",
+   "t0": 28.1,
+   "t1": 36.92,
+   "k": "Ibu",
+   "t": "Puan Nasriah bt Ali",
+   "s": "Ibu kepada Muhammad Ahnaf Nufail<br>&amp; Muhammad Atmam Najjad"
+  },
+  {
+   "id": "c1",
+   "kind": "chip",
+   "t0": 39.8,
+   "t1": 46.26,
+   "text": "Terima kasih <i>EMAS</i> &amp; Isparta"
+  },
+  {
+   "id": "c2",
+   "kind": "chip",
+   "t0": 53.9,
+   "t1": 59.86,
+   "text": "Nasihat seorang <i>ibu</i>"
+  },
+  {
+   "id": "c3",
+   "kind": "chip",
+   "t0": 73.4,
+   "t1": 77.1,
+   "text": "Dipermudahkan &amp; <i>diberkati</i>"
+  },
+  {
+   "id": "c4",
+   "kind": "chip",
+   "t0": 77.3,
+   "t1": 80.14,
+   "text": "Jangan lupa <i>tujuan</i>"
+  },
+  {
+   "id": "list",
+   "kind": "list",
+   "t0": 83.08,
+   "t1": 98.8,
+   "items": [
+    {
+     "t": 83.6,
+     "text": "Ingat amanat"
+    },
+    {
+     "t": 92.6,
+     "text": "Jaga adab"
+    },
+    {
+     "t": 94.4,
+     "text": "Jangan give up"
+    },
+    {
+     "t": 98.1,
+     "text": "Ingat Allah"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "kind": "chip",
+   "t0": 102.7,
+   "t1": 104.04,
+   "text": "Teruskan <i>perjuangan</i>"
+  },
+  {
+   "id": "c6",
+   "kind": "chip",
+   "t0": 109.6,
+   "t1": 111.76,
+   "text": "Dugaan itu <i>asam garam</i>"
+  },
+  {
+   "id": "c7",
+   "kind": "chip",
+   "t0": 116.66,
+   "t1": 118.5,
+   "text": "<i>Golden chance</i>"
+  },
+  {
+   "id": "c8",
+   "kind": "chip",
+   "t0": 123.4,
+   "t1": 124.7,
+   "text": "<i>Do your best</i>"
+  },
+  {
+   "id": "c9",
+   "kind": "chip",
+   "t0": 127.3,
+   "t1": 130.3,
+   "text": "Cemerlang <i>dunia &amp; akhirat</i>"
+  },
+  {
+   "id": "end",
+   "kind": "end",
+   "chip": "Pesanan Ibu",
+   "pre": "Selamat berjuang,",
+   "big": "Ahnaf &amp; Atmam!",
+   "sub": "Semoga cemerlang<br>dunia dan akhirat",
+   "from": "Puan Nasriah bt Ali"
+  }
+ ]
+}

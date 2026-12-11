@@ -1,0 +1,172 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Pesanan Ibu untuk Ahnaf & Atmam</title>
+<meta name="claude:search" content="A video preview page for a mother's farewell message to her two sons leaving to study abroad. A vertical 9:16 film plays in a phone-shaped player with word-by-word captions, title and keyword cards, beside a clickable chapter list and editor notes. Dark plum and gold screening-room look.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;0,700;1,500&family=Inter:wght@400;600;700&display=swap">
+<style>
+  /* Layout: a screening room. The 9:16 film sits on the left like a phone on a desk,
+     the editor's notes and chapter list beside it; one column on phones. */
+  :root {
+    --ink: #140b0e;        /* page ground: deep plum-black, the film's shadow tone */
+    --panel: #22141a;      /* raised surfaces */
+    --line: #3a2730;       /* hairlines */
+    --paper: #f6ebe4;      /* text */
+    --muted: #b39fa6;      /* secondary text */
+    --gold: #e9b95e;       /* accent: the card gilt */
+    --serif: "EB Garamond", Georgia, "Times New Roman", serif;
+    --sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+    color-scheme: dark;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--ink); color: var(--paper); font: 400 15px/1.55 var(--sans);
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+    padding-top: calc(env(safe-area-inset-top, 0px) + 28px);
+    padding-bottom: calc(env(safe-area-inset-bottom, 0px) + 48px);
+  }
+  .wrap { max-width: 1120px; margin: 0 auto; display: grid; gap: 28px; }
+  header { display: grid; gap: 6px; }
+  .eyebrow { font: 700 12px/1 var(--sans); letter-spacing: .22em; text-transform: uppercase; color: var(--gold); }
+  h1 { margin: 0; font: 700 clamp(32px, 5.6vw, 54px)/1.05 var(--serif); text-wrap: balance; }
+  .lede { margin: 4px 0 0; color: var(--muted); max-width: 62ch; }
+  .stage { display: grid; grid-template-columns: minmax(0, 400px) minmax(0, 1fr); gap: 32px; align-items: start; }
+  @media (max-width: 820px) { .stage { grid-template-columns: minmax(0, 1fr); } }
+  .film { position: sticky; top: calc(env(safe-area-inset-top, 0px) + 12px); display: grid; gap: 12px; justify-items: center; }
+  @media (max-width: 820px) { .film { position: static; } }
+  .phone {
+    width: 100%; max-width: 400px; aspect-ratio: 9 / 16; border-radius: 22px; overflow: hidden;
+    background: #000; border: 1px solid var(--line); box-shadow: 0 30px 80px rgba(0,0,0,.45);
+  }
+  hyperframes-player { display: block; width: 100%; height: 100%; }
+  .status { font: 400 13px/1.4 var(--sans); color: var(--muted); text-align: center; min-height: 1.4em; }
+  .status b { color: var(--paper); font-weight: 600; }
+  .notes { display: grid; gap: 22px; min-width: 0; }
+  section { display: grid; gap: 10px; }
+  h2 { margin: 0; font: 700 22px/1.2 var(--serif); }
+  .stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+  .stat { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; }
+  .stat .v { font: 700 28px/1 var(--serif); color: var(--gold); font-variant-numeric: tabular-nums; }
+  .stat .k { font-size: 12px; color: var(--muted); margin-top: 6px; }
+  ol.chapters { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+  .chap {
+    width: 100%; display: grid; grid-template-columns: 58px minmax(0, 1fr); gap: 12px; align-items: baseline;
+    text-align: left; background: transparent; color: var(--paper); border: 0; border-radius: 10px;
+    padding: 9px 12px; font: inherit; cursor: pointer;
+  }
+  .chap:hover { background: var(--panel); }
+  .chap:focus-visible { outline: 2px solid var(--gold); outline-offset: 1px; }
+  .chap[aria-current="true"] { background: var(--panel); box-shadow: inset 3px 0 0 var(--gold); }
+  .chap .t { font: 600 13px/1 var(--sans); color: var(--gold); font-variant-numeric: tabular-nums; }
+  .chap .n { font-weight: 600; }
+  .chap .d { display: block; color: var(--muted); font-size: 13px; margin-top: 2px; }
+  ul.list { margin: 0; padding-left: 18px; display: grid; gap: 6px; }
+  ul.list li::marker { color: var(--gold); }
+  q { font-family: var(--serif); font-style: italic; font-size: 1.06em; }
+  .note { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 14px; margin: 0; }
+</style>
+
+<div class="wrap">
+  <header>
+    <div class="eyebrow">Preview · belum dirender</div>
+    <h1>Pesanan Ibu untuk Muhammad Ahnaf Nufail &amp; Muhammad Atmam Najjad</h1>
+    <p class="lede">Ucapan Puan Nasriah bt Ali kepada dua anakanda sebelum berangkat menyambung pelajaran ke Isparta, Turki. Tekan main untuk tonton dengan bunyi.</p>
+  </header>
+
+  <div class="stage">
+    <div class="film">
+      <div class="phone">
+        <hyperframes-player id="player" src="film/index.html" runtime-src="runtime.js" controls></hyperframes-player>
+      </div>
+      <div class="status" id="status" aria-live="polite">Memuatkan filem…</div>
+    </div>
+
+    <div class="notes">
+      <section>
+        <h2>Ringkasan</h2>
+        <div class="stats">
+          <div class="stat"><div class="v">103s</div><div class="k">daripada rakaman 135s</div></div>
+          <div class="stat"><div class="v">68</div><div class="k">baris kapsyen, perkataan menyala ikut suara</div></div>
+          <div class="stat"><div class="v">9:16</div><div class="k">1080×1920, 30 fps</div></div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Bab</h2>
+        <ol class="chapters" id="chapters"></ol>
+      </section>
+
+      <section>
+        <h2>Suntingan</h2>
+        <ul class="list">
+          <li><b>Dibuang:</b> pengenalan jurucakap di awal (0:00–0:24), <q>um</q>, sebutan masa penerbangan (<q>around 6.20 rasanya, eh Ustaz</q>) dan ulangan <q>jangan lupa tu, jangan lupa</q>. Video bermula terus dengan salam Puan Nasriah.</li>
+          <li><b>Tajuk:</b> <q>Pesanan Ibu untuk Muhammad Ahnaf Nufail &amp; Muhammad Atmam Najjad</q>, huruf nama muncul satu demi satu, dengan whoosh dan bass impact.</li>
+          <li><b>Kad:</b> nama ibu, <q>Terima kasih EMAS &amp; Isparta</q>, <q>Nasihat seorang ibu</q>, <q>Dipermudahkan &amp; diberkati</q>, <q>Jangan lupa tujuan</q>, senarai semak Ingat amanat · Jaga adab · Jangan give up · Ingat Allah, <q>Teruskan perjuangan</q>, <q>Dugaan itu asam garam</q>, <q>Golden chance</q>, <q>Do your best</q>, <q>Cemerlang dunia &amp; akhirat</q>, setiap satu dengan bunyi pop.</li>
+          <li><b>Kapsyen:</b> perkataan menyala ikut suara, kata kunci dalam emas, diletak di bawah muka. Ejaan dibetulkan (insya-Allah, asatizah, Isparta).</li>
+          <li><b>Penutup:</b> <q>Selamat berjuang, Ahnaf &amp; Atmam!</q> atas gambar kabur, muzik naik.</li>
+          <li><b>Bunyi:</b> suara dibersihkan (bunyi lapangan terbang dikurangkan), muzik piano lembut dijana sendiri (bebas hak cipta) di bawah suara.</li>
+        </ul>
+      </section>
+
+      <p class="note">Preview guna video proxy 540p supaya ringan dimuat; render akhir pada 1080×1920 penuh.</p>
+    </div>
+  </div>
+</div>
+
+<script src="player.js"></script>
+<script>
+  const CHAPTERS = [
+    [0.0, "Tajuk", "Pesanan Ibu untuk Ahnaf & Atmam"],
+    [2.92, "Salam & pengenalan", "Puan Nasriah bt Ali, ibu kepada dua anak ke Isparta"],
+    [12.1, "Terima kasih", "Kepada pihak EMAS dan pihak Turki, Isparta"],
+    [25.26, "Nasihat seorang ibu", "Doa perjalanan dipermudahkan dan diberkati"],
+    [51.74, "Amanat & adab", "Ingat amanat, jaga adab, jangan give up, ingat Allah"],
+    [65.82, "Teruskan perjuangan", "Dugaan itu asam garam"],
+    [76.84, "Golden chance", "Ambil peluang ini dengan serius, do your best"],
+    [89.72, "Doa ibu", "Cemerlang dunia dan akhirat"],
+    [98.82, "Penutup", "Selamat berjuang, Ahnaf & Atmam!"]
+  ];
+  const player = document.getElementById("player");
+  const status = document.getElementById("status");
+  const list = document.getElementById("chapters");
+  const fmt = (t) => `${Math.floor(t / 60)}:${String(Math.floor(t % 60)).padStart(2, "0")}`;
+
+  const buttons = CHAPTERS.map(([t, name, desc], i) => {
+    const li = document.createElement("li");
+    const b = document.createElement("button");
+    b.type = "button"; b.className = "chap"; b.id = `chap-${i}`;
+    b.innerHTML = `<span class="t">${fmt(t)}</span><span><span class="n"></span><span class="d"></span></span>`;
+    b.querySelector(".n").textContent = name;
+    b.querySelector(".d").textContent = desc;
+    b.addEventListener("click", () => {
+      try { player.currentTime = t + 0.05; player.play(); } catch (e) { status.textContent = "Filem belum siap dimuat, cuba sekejap lagi."; }
+    });
+    li.appendChild(b); list.appendChild(li);
+    return b;
+  });
+
+  player.addEventListener("ready", () => {
+    const d = player.duration;
+    status.innerHTML = `Sedia · <b>${Number.isFinite(d) ? d.toFixed(1) : "103.2"}s</b> · tekan main untuk tonton dengan bunyi`;
+  });
+  player.addEventListener("error", () => {
+    status.textContent = "Filem gagal dimuat. Muat semula halaman untuk cuba lagi.";
+  });
+
+  let last = -1;
+  (function tick() {
+    let t = 0;
+    try { t = player.currentTime || 0; } catch (e) {}
+    let idx = 0;
+    for (let i = 0; i < CHAPTERS.length; i++) if (t + 0.01 >= CHAPTERS[i][0]) idx = i;
+    if (idx !== last) {
+      buttons.forEach((b, i) => b.setAttribute("aria-current", i === idx ? "true" : "false"));
+      last = idx;
+    }
+    requestAnimationFrame(tick);
+  })();
+</script>
