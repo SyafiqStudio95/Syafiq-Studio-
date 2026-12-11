@@ -1,0 +1,692 @@
+{
+ "sources": {
+  "c1": "assets/video/c1.mp4",
+  "c2": "assets/video/c2.mp4",
+  "c3": "assets/video/c3.mp4",
+  "c4": "assets/video/c4.mp4"
+ },
+ "theme": {
+  "fonts": [
+   [
+    "Poppins",
+    "assets/fonts/Poppins-600.woff2",
+    600
+   ],
+   [
+    "Poppins",
+    "assets/fonts/Poppins-800.woff2",
+    800
+   ],
+   [
+    "Inter",
+    "assets/fonts/Inter-400.woff2",
+    400
+   ],
+   [
+    "Inter",
+    "assets/fonts/Inter-700.woff2",
+    700
+   ]
+  ],
+  "tokens": {
+   "--ink": "#071417",
+   "--paper": "#ffffff",
+   "--gold": "#ffd23f",
+   "--gold-deep": "#ffb400",
+   "--gold-hi": "#ffe45c",
+   "--btn-ink": "#1d1400",
+   "--ember": "#00a3b4",
+   "--serif": "\"Poppins\", Arial, sans-serif",
+   "--sans": "\"Inter\", Arial, sans-serif",
+   "--em-style": "normal",
+   "--cap-right": "300px",
+   "--cta-size": "112px",
+   "--title-size": "112px",
+   "--slam-size": "140px",
+   "--hook-scrim": ".45",
+   "--panel": "440px"
+  }
+ },
+ "grade": {
+  "note": "Teal Dagmara vacuum in a dark car interior: soft teal-amber, lift shadows a touch.",
+  "base": {
+   "intensity": 1,
+   "adjust": {
+    "contrast": 0.1,
+    "highlights": -0.14,
+    "shadows": 0.12,
+    "whites": 0.02,
+    "blacks": -0.03,
+    "temperature": 0.02,
+    "vibrance": 0.12,
+    "saturation": 0.03
+   },
+   "wheels": {
+    "highlights": {
+     "hue": 45,
+     "amount": 0.04,
+     "level": 0
+    }
+   },
+   "details": {
+    "vignette": 0.08,
+    "vignetteFeather": 0.75
+   }
+  },
+  "exposure": {
+   "c1": 0.0,
+   "c2": 0.03,
+   "c3": 0.12,
+   "c4": 0.0
+  },
+  "bakedLut": "grading/teal-amber.cube"
+ },
+ "edl": [
+  {
+   "src": "c1",
+   "in": 0.0,
+   "out": 5.54,
+   "a": 0.0,
+   "b": 5.38,
+   "z": 1.0,
+   "note": "Orang review barang baru, tapi saya review barang lama, dah pakai setahun Alhamdulillah.",
+   "cap": "Orang review barang baru,|tapi saya review barang *lama*,|dah pakai *setahun* Alhamdulillah."
+  },
+  {
+   "src": "c1",
+   "in": 6.33,
+   "out": 8.2,
+   "a": 6.38,
+   "b": 8.04,
+   "z": 1.08,
+   "note": "Tengok kotak ni, betul-betul habis dah.",
+   "cap": "Tengok kotak ni,|betul-betul *habis* dah."
+  },
+  {
+   "src": "c1",
+   "in": 8.69,
+   "out": 11.64,
+   "a": 8.74,
+   "b": 11.48,
+   "z": 1.0,
+   "note": "Yang saya boleh puji, vacuum ni memang kuat.",
+   "cap": "Yang saya boleh puji,|vacuum ni memang *kuat*."
+  },
+  {
+   "src": "c1",
+   "in": 14.27,
+   "out": 15.38,
+   "a": 14.32,
+   "b": 15.3,
+   "z": 1.14,
+   "note": "Ni bahagian blower,",
+   "cap": "Ni bahagian *blower*,"
+  },
+  {
+   "src": "c1",
+   "in": 15.57,
+   "out": 16.76,
+   "a": 15.62,
+   "b": 16.6,
+   "z": 1.0,
+   "note": "angin keluar ikut sini.",
+   "cap": "angin keluar ikut sini."
+  },
+  {
+   "src": "c1",
+   "in": 17.19,
+   "out": 18.06,
+   "a": 17.24,
+   "b": 17.98,
+   "z": 1.08,
+   "note": "Ni bahagian suction,",
+   "cap": "Ni bahagian *suction*,"
+  },
+  {
+   "src": "c1",
+   "in": 18.15,
+   "out": 19.32,
+   "a": 18.2,
+   "b": 19.16,
+   "z": 1.0,
+   "note": "dia sedut kat sini.",
+   "cap": "dia *sedut* kat sini."
+  },
+  {
+   "src": "c2",
+   "in": 0.25,
+   "out": 2.8,
+   "a": 0.3,
+   "b": 2.64,
+   "z": 1.0,
+   "note": "Apa yang best pasal vacuum ni?",
+   "cap": "Apa yang best|pasal vacuum ni?"
+  },
+  {
+   "src": "c2",
+   "in": 3.15,
+   "out": 5.42,
+   "a": 3.2,
+   "b": 5.26,
+   "z": 1.08,
+   "note": "Kuat suction ni, boleh tahan kuat juga.",
+   "cap": "*Kuat* suction ni,|boleh tahan kuat juga."
+  },
+  {
+   "src": "c2",
+   "in": 6.29,
+   "out": 7.18,
+   "a": 6.34,
+   "b": 7.1,
+   "z": 1.0,
+   "note": "Dan bateri dia,",
+   "cap": "Dan *bateri* dia,"
+  },
+  {
+   "src": "c2",
+   "in": 7.73,
+   "out": 9.28,
+   "a": 7.78,
+   "b": 9.2,
+   "z": 1.14,
+   "note": "tengok sini ada tiga bar,",
+   "cap": "tengok sini ada *tiga* *bar*,"
+  },
+  {
+   "src": "c2",
+   "in": 9.83,
+   "out": 11.06,
+   "a": 9.88,
+   "b": 10.9,
+   "z": 1.0,
+   "note": "ada lampu macam tu.",
+   "cap": "ada lampu macam tu."
+  },
+  {
+   "src": "c2",
+   "in": 11.63,
+   "out": 13.82,
+   "a": 11.68,
+   "b": 13.66,
+   "z": 1.08,
+   "note": "Angin untuk blower dia pun kuat.",
+   "cap": "Angin untuk *blower* dia|pun kuat."
+  },
+  {
+   "src": "c2",
+   "in": 15.85,
+   "out": 19.0,
+   "a": 15.9,
+   "b": 18.84,
+   "z": 1.0,
+   "note": "Bagi saya, bateri dia standard 20 minit.",
+   "cap": "Bagi saya,|bateri dia standard *20* *minit*."
+  },
+  {
+   "src": "c2",
+   "in": 20.21,
+   "out": 22.32,
+   "a": 20.26,
+   "b": 22.24,
+   "z": 1.14,
+   "note": "Tapi masih puas hati",
+   "cap": "Tapi masih *puas* *hati*"
+  },
+  {
+   "src": "c2",
+   "in": 22.55,
+   "out": 25.68,
+   "a": 22.6,
+   "b": 25.52,
+   "z": 1.0,
+   "note": "berbanding vacuum lain. Yang lain tak kuat, yang ni kuat.",
+   "cap": "berbanding vacuum lain.|Yang lain tak kuat,|yang ni *kuat*."
+  },
+  {
+   "src": "c2",
+   "in": 26.17,
+   "out": 30.96,
+   "a": 26.22,
+   "b": 30.8,
+   "z": 1.08,
+   "note": "Paling penting, nak pakai lama. Boleh pakai setahun lebih, kira berkualiti.",
+   "cap": "Paling penting, nak pakai *lama*.|Boleh pakai *setahun* *lebih*,|kira *berkualiti*."
+  },
+  {
+   "src": "c2",
+   "in": 32.01,
+   "out": 45.56,
+   "a": 32.06,
+   "b": 45.4,
+   "z": 1.0,
+   "note": "Siapa berminat, dapatkan Dagmara. Datang sekali dengan kepala nozzle macam ni, filter dia, charger dia, dalam kotak macam ni.",
+   "cap": "Siapa berminat, dapatkan *Dagmara*.|Datang sekali dengan|*kepala* *nozzle* macam ni,|*filter* dia,|*charger* dia,|dalam *kotak* macam ni."
+  }
+ ],
+ "hook": {
+  "overVoice": true,
+  "clips": [
+   {
+    "src": "c2",
+    "in": 17.6,
+    "out": 18.3
+   },
+   {
+    "src": "c3",
+    "in": 3.0,
+    "out": 3.7
+   },
+   {
+    "src": "c1",
+    "in": 12.0,
+    "out": 12.7
+   }
+  ],
+  "lines": [
+   {
+    "text": "REVIEW JUJUR",
+    "style": "kicker",
+    "y": 560,
+    "in": 0.05,
+    "out": 2.1
+   },
+   {
+    "text": "dah pakai",
+    "style": "question",
+    "y": 640,
+    "in": 0.1,
+    "out": 2.1
+   },
+   {
+    "text": "SETAHUN!",
+    "style": "slam",
+    "y": 760,
+    "in": 1.0,
+    "out": 2.1
+   }
+  ]
+ },
+ "overlays": [
+  {
+   "mode": "full",
+   "src": "c3",
+   "in": 4.0,
+   "dur": 0.96,
+   "at": [
+    "c1",
+    18.2
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c3",
+   "in": 6.0,
+   "dur": 2.06,
+   "at": [
+    "c2",
+    3.2
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c4",
+   "in": 0.5,
+   "dur": 1.98,
+   "at": [
+    "c2",
+    11.68
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c3",
+   "in": 9.0,
+   "dur": 2.0,
+   "at": [
+    "c2",
+    22.6
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c4",
+   "in": 4.0,
+   "dur": 2.0,
+   "at": [
+    "c2",
+    26.22
+   ]
+  }
+ ],
+ "tail": {
+  "src": "c3",
+  "in": 12.0,
+  "dur": 2.2
+ },
+ "cards": [
+  {
+   "id": "title-main",
+   "kind": "title",
+   "in": [
+    "c1",
+    8.79
+   ],
+   "out": [
+    "c1",
+    11.6
+   ],
+   "kicker": "Review 1 tahun",
+   "title": "DAGMARA",
+   "sub": "Car Vacuum DHVC01",
+   "y": 330
+  },
+  {
+   "id": "f-blower",
+   "kind": "feature",
+   "in": [
+    "c1",
+    14.37
+   ],
+   "out": [
+    "c1",
+    16.7
+   ],
+   "image": "assets/images/p-nozzle.jpg",
+   "pos": "50% 50%",
+   "stat": "Blower",
+   "label": "tiup habuk dari celah"
+  },
+  {
+   "id": "f-suction",
+   "kind": "feature",
+   "in": [
+    "c1",
+    17.29
+   ],
+   "out": [
+    "c1",
+    19.3
+   ],
+   "image": "assets/images/p-sedut.jpg",
+   "pos": "50% 50%",
+   "stat": "Suction",
+   "label": "sedut habuk & pasir"
+  },
+  {
+   "id": "f-200w",
+   "kind": "feature",
+   "in": [
+    "c2",
+    3.25
+   ],
+   "out": [
+    "c2",
+    5.4
+   ],
+   "image": "assets/images/p-hero.jpg",
+   "pos": "50% 45%",
+   "stat": "200W",
+   "label": "motor kuat, sedutan padu"
+  },
+  {
+   "id": "f-20v",
+   "kind": "feature",
+   "in": [
+    "c2",
+    7.83
+   ],
+   "out": [
+    "c2",
+    11.0
+   ],
+   "image": "assets/images/p-20v.jpg",
+   "pos": "50% 70%",
+   "stat": "20V 4.0Ah",
+   "statSize": 96,
+   "label": "3 bar lampu bateri"
+  },
+  {
+   "id": "t-20min",
+   "kind": "title",
+   "in": [
+    "c2",
+    15.95
+   ],
+   "out": [
+    "c2",
+    19.0
+   ],
+   "kicker": "Jujur",
+   "title": "±20 minit",
+   "sub": "sekali cas penuh",
+   "y": 330
+  },
+  {
+   "id": "t-setahun",
+   "kind": "title",
+   "in": [
+    "c2",
+    26.27
+   ],
+   "out": [
+    "c2",
+    30.95
+   ],
+   "kicker": "Paling penting",
+   "title": "Setahun+",
+   "sub": "masih kuat · berkualiti",
+   "y": 330
+  },
+  {
+   "id": "f-set",
+   "kind": "feature",
+   "in": [
+    "c2",
+    36.0
+   ],
+   "out": [
+    "c2",
+    40.0
+   ],
+   "image": "assets/images/p-unbox.jpg",
+   "pos": "50% 50%",
+   "stat": "Set lengkap",
+   "statSize": 96,
+   "label": "nozzle · filter · charger"
+  },
+  {
+   "id": "cta",
+   "kind": "cta",
+   "in": [
+    "c2",
+    40.2
+   ],
+   "buttonAt": [
+    "c2",
+    43.0
+   ],
+   "pulseAt": [
+    "c2",
+    45.0
+   ],
+   "kicker": "Review 1 tahun",
+   "title": "DAGMARA",
+   "by": "Cordless Vacuum 20V · 200W",
+   "button": "Tekan beg kuning"
+  }
+ ],
+ "sfx": [
+  {
+   "file": "whoosh.mp3",
+   "at": 0.0,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": 1.0,
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.3
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    6.38
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": [
+    "c1",
+    8.79
+   ],
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.3
+  },
+  {
+   "file": "sparkle.mp3",
+   "at": [
+    "c1",
+    8.95
+   ],
+   "dur": 1.8,
+   "vol": 0.25
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    14.37
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    17.29
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c2",
+    0.3
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c2",
+    3.25
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c2",
+    7.83
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c2",
+    11.68
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c2",
+    15.95
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c2",
+    22.6
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": [
+    "c2",
+    26.27
+   ],
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c2",
+    36.0
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c2",
+    40.2
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c2",
+    43.0
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.35
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": [
+    "c2",
+    45.0
+   ],
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.35
+  }
+ ]
+}

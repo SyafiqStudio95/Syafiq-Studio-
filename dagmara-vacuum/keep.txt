@@ -1,0 +1,19 @@
+# src start end [. = sentence end] | caption groups (*word* = emphasis)
+c1 0.00 5.38 . | Orang review barang baru,|tapi saya review barang *lama*,|dah pakai *setahun* Alhamdulillah.
+c1 6.38 8.04 . | Tengok kotak ni,|betul-betul *habis* dah.
+c1 8.74 11.48 . | Yang saya boleh puji,|vacuum ni memang *kuat*.
+c1 14.32 15.30 | Ni bahagian *blower*,
+c1 15.62 16.60 . | angin keluar ikut sini.
+c1 17.24 17.98 | Ni bahagian *suction*,
+c1 18.20 19.16 . | dia *sedut* kat sini.
+c2 0.30 2.64 . | Apa yang best|pasal vacuum ni?
+c2 3.20 5.26 . | *Kuat* suction ni,|boleh tahan kuat juga.
+c2 6.34 7.10 | Dan *bateri* dia,
+c2 7.78 9.20 | tengok sini ada *tiga* *bar*,
+c2 9.88 10.90 . | ada lampu macam tu.
+c2 11.68 13.66 . | Angin untuk *blower* dia|pun kuat.
+c2 15.90 18.84 . | Bagi saya,|bateri dia standard *20* *minit*.
+c2 20.26 22.24 | Tapi masih *puas* *hati*
+c2 22.60 25.52 . | berbanding vacuum lain.|Yang lain tak kuat,|yang ni *kuat*.
+c2 26.22 30.80 . | Paling penting, nak pakai *lama*.|Boleh pakai *setahun* *lebih*,|kira *berkualiti*.
+c2 32.06 45.40 . | Siapa berminat, dapatkan *Dagmara*.|Datang sekali dengan|*kepala* *nozzle* macam ni,|*filter* dia,|*charger* dia,|dalam *kotak* macam ni.
