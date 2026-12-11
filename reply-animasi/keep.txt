@@ -1,0 +1,12 @@
+# src start end [. = sentence end] | caption groups (*word* = emphasis)
+c3 0.00 6.74 . | Boleh ke *prompt*|ke *video*?|Prompt hasilkan video|tanpa kita upload|video *raw*?|Boleh *sebenarnya*.
+c3 7.00 9.90 . | Sebab *Claude* ni|boleh buat *macam-macam*.|Boleh tengok kat sini.
+c3 10.02 14.84 . | Saya bagi contoh|video ringkas tentang|*kempen* datang awal|solat *Jumaat*.
+c2 2.26 11.70 . | Cuba tengok, saya buka|dekat *Claude* ni.|Saya tulis sahaja:|"Claude boleh ke|dari *prompt* ke video|tanpa upload video?"|*Boleh*, tak perlu|upload apa-apa.|Saya boleh buat|*animasi* ringkas.
+c2 12.46 16.68 . | *Kempen* datang awal|solat ke *masjid*.|Okey, kita dah *siap*!
+c2 16.92 19.28 . | Sekarang kita tengok|*hasil* dia macam mana.
+c1 0.00 3.90 . |
+c1 7.30 9.80 . |
+c1 15.00 17.40 . |
+c1 42.20 44.80 . |
+c1 45.20 48.80 . |

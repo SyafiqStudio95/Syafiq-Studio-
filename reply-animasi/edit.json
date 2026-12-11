@@ -1,0 +1,418 @@
+{
+ "sources": {
+  "c1": "assets/video/c1.mp4",
+  "c2": "assets/video/c2.mp4",
+  "c3": "assets/video/c3.mp4"
+ },
+ "theme": {
+  "fonts": [
+   [
+    "Poppins",
+    "assets/fonts/Poppins-600.woff2",
+    600
+   ],
+   [
+    "Poppins",
+    "assets/fonts/Poppins-800.woff2",
+    800
+   ],
+   [
+    "Inter",
+    "assets/fonts/Inter-400.woff2",
+    400
+   ],
+   [
+    "Inter",
+    "assets/fonts/Inter-700.woff2",
+    700
+   ]
+  ],
+  "tokens": {
+   "--ink": "#08201c",
+   "--paper": "#ffffff",
+   "--gold": "#ffc94d",
+   "--gold-deep": "#f0a020",
+   "--gold-hi": "#ffe17a",
+   "--btn-ink": "#1d1400",
+   "--ember": "#ff5a5f",
+   "--serif": "\"Poppins\", Arial, sans-serif",
+   "--sans": "\"Inter\", Arial, sans-serif",
+   "--em-style": "normal",
+   "--cap-right": "200px",
+   "--cta-size": "112px",
+   "--title-size": "124px",
+   "--slam-size": "150px",
+   "--hook-scrim": ".82"
+  }
+ },
+ "grade": {
+  "note": "Only the car selfie is graded: tame the bright window, a touch of warmth. Animation and screen recording stay untouched.",
+  "base": {
+   "intensity": 1,
+   "adjust": {
+    "contrast": 0.06,
+    "highlights": -0.18,
+    "shadows": 0.06,
+    "whites": -0.02,
+    "blacks": -0.02,
+    "temperature": 0.03,
+    "vibrance": 0.1,
+    "saturation": 0.0
+   },
+   "details": {
+    "vignette": 0.08,
+    "vignetteFeather": 0.75
+   }
+  },
+  "exposure": {
+   "c3": -0.05
+  },
+  "skip": [
+   "c1",
+   "c2"
+  ],
+  "bakedLut": null
+ },
+ "hook": {
+  "overVoice": true,
+  "clips": [
+   {
+    "src": "c1",
+    "in": 1.2,
+    "out": 2.0
+   },
+   {
+    "src": "c1",
+    "in": 16.0,
+    "out": 16.8
+   },
+   {
+    "src": "c1",
+    "in": 46.2,
+    "out": 47.0
+   }
+  ],
+  "lines": [
+   {
+    "text": "BOLEH KE",
+    "style": "kicker",
+    "y": 760,
+    "in": 0.05,
+    "out": 1.8
+   },
+   {
+    "text": "dari prompt…",
+    "style": "question",
+    "y": 840,
+    "in": 0.15,
+    "out": 1.8
+   },
+   {
+    "text": "KE VIDEO?",
+    "style": "slam",
+    "y": 800,
+    "in": 1.8,
+    "out": 2.4
+   }
+  ]
+ },
+ "edl": [
+  {
+   "src": "c3",
+   "in": 0.0,
+   "out": 6.9,
+   "a": 0.0,
+   "b": 6.74,
+   "z": 1.0,
+   "note": "Boleh ke prompt ke video? Prompt hasilkan video tanpa kita upload video raw? Boleh sebenarnya.",
+   "cap": "Boleh ke *prompt*|ke *video*?|Prompt hasilkan video|tanpa kita upload|video *raw*?|Boleh *sebenarnya*."
+  },
+  {
+   "src": "c3",
+   "in": 6.95,
+   "out": 9.97,
+   "a": 7.0,
+   "b": 9.9,
+   "z": 1.08,
+   "note": "Sebab Claude ni boleh buat macam-macam. Boleh tengok kat sini.",
+   "cap": "Sebab *Claude* ni|boleh buat *macam-macam*.|Boleh tengok kat sini."
+  },
+  {
+   "src": "c3",
+   "in": 9.97,
+   "out": 15.0,
+   "a": 10.02,
+   "b": 14.84,
+   "z": 1.0,
+   "note": "Saya bagi contoh video ringkas tentang kempen datang awal solat Jumaat.",
+   "cap": "Saya bagi contoh|video ringkas tentang|*kempen* datang awal|solat *Jumaat*."
+  },
+  {
+   "src": "c2",
+   "in": 2.21,
+   "out": 11.86,
+   "a": 2.26,
+   "b": 11.7,
+   "z": 1.0,
+   "note": "Cuba tengok, saya buka dekat Claude ni. Saya tulis sahaja: \"Claude boleh ke dari prompt ke video tanpa upload video?\" Boleh, tak perlu upload apa-apa. Saya boleh buat animasi ringkas.",
+   "cap": "Cuba tengok, saya buka|dekat *Claude* ni.|Saya tulis sahaja:|\"Claude boleh ke|dari *prompt* ke video|tanpa upload video?\"|*Boleh*, tak perlu|upload apa-apa.|Saya boleh buat|*animasi* ringkas."
+  },
+  {
+   "src": "c2",
+   "in": 12.41,
+   "out": 16.84,
+   "a": 12.46,
+   "b": 16.68,
+   "z": 1.0,
+   "note": "Kempen datang awal solat ke masjid. Okey, kita dah siap!",
+   "cap": "*Kempen* datang awal|solat ke *masjid*.|Okey, kita dah *siap*!"
+  },
+  {
+   "src": "c2",
+   "in": 16.87,
+   "out": 19.44,
+   "a": 16.92,
+   "b": 19.28,
+   "z": 1.0,
+   "note": "Sekarang kita tengok hasil dia macam mana.",
+   "cap": "Sekarang kita tengok|*hasil* dia macam mana."
+  },
+  {
+   "src": "c1",
+   "in": 0.0,
+   "out": 3.9,
+   "a": 0.0,
+   "b": 3.9,
+   "z": 1.0,
+   "note": "",
+   "cap": ""
+  },
+  {
+   "src": "c1",
+   "in": 7.3,
+   "out": 9.8,
+   "a": 7.3,
+   "b": 9.8,
+   "z": 1.0,
+   "note": "",
+   "cap": ""
+  },
+  {
+   "src": "c1",
+   "in": 15.0,
+   "out": 17.4,
+   "a": 15.0,
+   "b": 17.4,
+   "z": 1.0,
+   "note": "",
+   "cap": ""
+  },
+  {
+   "src": "c1",
+   "in": 42.2,
+   "out": 44.8,
+   "a": 42.2,
+   "b": 44.8,
+   "z": 1.0,
+   "note": "",
+   "cap": ""
+  },
+  {
+   "src": "c1",
+   "in": 45.2,
+   "out": 48.8,
+   "a": 45.2,
+   "b": 48.8,
+   "z": 1.0,
+   "note": "",
+   "cap": ""
+  }
+ ],
+ "tail": {
+  "src": "c3",
+  "in": 14.9,
+  "dur": 1.15
+ },
+ "overlays": [
+  {
+   "mode": "pip",
+   "src": "c1",
+   "in": 0.3,
+   "dur": 4.7,
+   "side": "right",
+   "tag": "Contoh hasil",
+   "at": [
+    "c3",
+    10.05
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "komen",
+   "kind": "comment",
+   "in": 0,
+   "out": [
+    "c3",
+    5.5
+   ],
+   "initial": "?",
+   "label": "Membalas komen",
+   "text": "Claude boleh ke dari prompt ke video tanpa upload video?",
+   "y": 300
+  },
+  {
+   "id": "t-boleh",
+   "kind": "title",
+   "in": [
+    "c3",
+    5.55
+   ],
+   "out": [
+    "c3",
+    8.0
+   ],
+   "kicker": "Prompt → video",
+   "title": "BOLEH!",
+   "sub": "tanpa upload video raw",
+   "y": 330
+  },
+  {
+   "id": "t-hasil",
+   "kind": "title",
+   "in": [
+    "c2",
+    16.9
+   ],
+   "out": [
+    "c2",
+    19.4
+   ],
+   "kicker": "Sekarang",
+   "title": "Hasilnya…",
+   "sub": "100% dari prompt",
+   "y": 330
+  },
+  {
+   "id": "t-akhir",
+   "kind": "title",
+   "in": "aend",
+   "out": "end",
+   "kicker": "Dari prompt ke video",
+   "title": "Cuba sendiri!",
+   "sub": "ada soalan? komen di bawah",
+   "y": 330
+  }
+ ],
+ "sfx": [
+  {
+   "file": "pop.mp3",
+   "at": 0.0,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": 1.8,
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c3",
+    5.55
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c3",
+    10.05
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c2",
+    2.26
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "sparkle.mp3",
+   "at": [
+    "c2",
+    16.95
+   ],
+   "dur": 1.8,
+   "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    0.0
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    7.3
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    15.0
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    42.2
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    45.2
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": "aend",
+   "lead": 0.04,
+   "dur": 1.1,
+   "vol": 0.3
+  }
+ ]
+}

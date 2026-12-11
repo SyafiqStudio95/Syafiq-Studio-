@@ -1,0 +1,56 @@
+<template>
+  <style>
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-600.woff2") format("woff2"); font-weight: 600; }
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-800.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-400.woff2") format("woff2"); font-weight: 400; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-700.woff2") format("woff2"); font-weight: 700; }
+      :root {
+        --ink: #08201c;
+        --paper: #ffffff;
+        --gold: #ffc94d;
+        --gold-deep: #f0a020;
+        --gold-hi: #ffe17a;
+        --btn-ink: #1d1400;
+        --ember: #ff5a5f;
+        --serif: "Poppins", Arial, sans-serif;
+        --sans: "Inter", Arial, sans-serif;
+        --em-style: normal;
+        --cap-right: 200px;
+        --cta-size: 112px;
+        --title-size: 124px;
+        --slam-size: 150px;
+        --hook-scrim: .82;
+      }
+    #root { position: absolute; inset: 0; overflow: visible; pointer-events: none; }
+
+    .cmt { position: absolute; left: 130px; right: 192px; top: 300px; display: flex; gap: 24px; align-items: flex-start;
+            padding: 28px 34px 32px; border-radius: 34px; background: #ffffff; transform-origin: 20% 0%;
+            box-shadow: 0 24px 60px rgba(0,0,0,.45); }
+    .cmt::after { content: ""; position: absolute; left: 70px; bottom: -22px; width: 44px; height: 44px; background: #fff;
+                   transform: rotate(45deg); border-radius: 6px; }
+    .cav { flex: none; width: 84px; height: 84px; border-radius: 50%; background: linear-gradient(135deg, var(--gold-hi), var(--gold-deep));
+            color: var(--btn-ink); font: 800 42px/84px var(--serif); text-align: center; }
+    .cbody { flex: 1; min-width: 0; }
+    .clbl { font: 700 28px/1.2 var(--sans); color: #8a8f98; letter-spacing: .02em; }
+    .ctxt { margin-top: 8px; font: 800 46px/1.2 var(--serif); color: #111418; }
+    .cw { display: inline-block; }
+
+  </style>
+  <div id="root" data-composition-id="komen" data-start="0" data-duration="5.5" data-width="1080" data-height="1920">
+    <div id="komen-card" class="cmt">
+      <div class="cav">?</div>
+      <div class="cbody">
+        <div class="clbl">Membalas komen</div>
+        <div id="komen-txt" class="ctxt"><span class="cw">Claude</span> <span class="cw">boleh</span> <span class="cw">ke</span> <span class="cw">dari</span> <span class="cw">prompt</span> <span class="cw">ke</span> <span class="cw">video</span> <span class="cw">tanpa</span> <span class="cw">upload</span> <span class="cw">video?</span></div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#komen-card", {opacity: 0, y: -40, scale: 0.7, rotation: -3}, {opacity: 1, y: 0, scale: 1, rotation: -1.5, duration: 0.5, ease: "back.out(1.7)"}, 0.02);
+    tl.fromTo("#komen-txt .cw", {opacity: 0, y: 10}, {opacity: 1, y: 0, duration: 0.14, ease: "power3.out", stagger: 0.035}, 0.22);
+    tl.to("#komen-card", {rotation: 0, duration: 4.70, ease: "sine.inOut"}, 0.55);
+    tl.to("#komen-card", {opacity: 0, y: -30, scale: 0.9, filter: "blur(8px)", duration: 0.22, ease: "power2.in"}, 5.2667);
+    window.__timelines["komen"] = tl;
+  </script>
+</template>
