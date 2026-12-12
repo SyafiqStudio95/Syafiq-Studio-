@@ -1,0 +1,21 @@
+# src start end [. = sentence end] | caption groups (*word* = emphasis)
+# voice over: Drive folder "Video 5" (Recorder - 20261212-0904.m4a) -> assets/video/v1.mp4 (Skrip 1 "Persediaan Ramadan Bermula")
+# dropped: 7.20-8.10 false start "Tapi rupanya," (re-read as "tapi lupa ruang makan" at 8.58)
+# dropped: 16.68-19.08 first read "LAVIN STOCK Set Meja Makan Rattan" (cut short; full read kept at 19.38)
+# captions follow the script where Whisper misheard: Rejab, juadah, "Kualiti dia terjamin", design, moden, "ruang makan"
+v1 0.00 3.32 . | Dah masuk *Rejab*,|rumah awak dah bersedia|untuk *Ramadan*?
+v1 3.80 6.82 | Ramai fokus pada beli|*juadah* dan *ibadah*,
+v1 8.58 9.94 . | tapi lupa *ruang* *makan*.
+v1 10.44 11.52 | Bila *Ramadan* tiba,
+v1 11.88 14.24 | di meja makanlah|satu *family* berkumpul,
+v1 14.58 16.38 . | *bersahur* dan *berbuka*|setiap hari.
+v1 19.38 24.22 . | *LAVIN* *STOCK* Set Meja Makan|Rattan *6* *Seater*,|muat 6 orang dengan *selesa*.
+v1 24.66 27.66 | Kualiti dia *terjamin*,|meja *kukuh*, kerusi *stabil*,
+v1 27.94 31.88 . | tahan untuk kegunaan harian|sepanjang bulan *puasa*|dan seterusnya.
+v1 32.10 36.94 . | Design rattan minimalis *moden*|buat ruang makan nampak|*kemas* dan *mewah*.
+v1 37.16 39.12 . | Hari ni *12.12*,
+v1 39.62 41.64 . | harga *istimewa*|cuma hari ni je.
+v1 42.44 45.98 . | Tunggu dekat Ramadan,|harga dah *naik*|dan stok pun mungkin dah *habis*.
+v1 46.64 47.84 . | *Rugi* kalau terlepas!
+v1 48.24 49.34 | Klik *Beli* *Sekarang*
+v1 50.34 52.28 . | sebelum promo *12.12* tamat!

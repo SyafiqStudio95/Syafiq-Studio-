@@ -1,0 +1,909 @@
+{
+ "sources": {
+  "v1": "assets/video/v1.mp4",
+  "c1": "assets/video/c1.mp4",
+  "c2": "assets/video/c2.mp4",
+  "c3": "assets/video/c3.mp4",
+  "c4": "assets/video/c4.mp4",
+  "c5": "assets/video/c5.mp4",
+  "c6": "assets/video/c6.mp4",
+  "c7": "assets/video/c7.mp4",
+  "c8": "assets/video/c8.mp4",
+  "c9": "assets/video/c9.mp4",
+  "c10": "assets/video/c10.mp4",
+  "c11": "assets/video/c11.mp4",
+  "c12": "assets/video/c12.mp4",
+  "c13": "assets/video/c13.mp4",
+  "c14": "assets/video/c14.mp4",
+  "c15": "assets/video/c15.mp4",
+  "c16": "assets/video/c16.mp4"
+ },
+ "theme": {
+  "fonts": [
+   [
+    "Poppins",
+    "assets/fonts/Poppins-600.woff2",
+    600
+   ],
+   [
+    "Poppins",
+    "assets/fonts/Poppins-800.woff2",
+    800
+   ],
+   [
+    "Inter",
+    "assets/fonts/Inter-400.woff2",
+    400
+   ],
+   [
+    "Inter",
+    "assets/fonts/Inter-700.woff2",
+    700
+   ]
+  ],
+  "tokens": {
+   "--ink": "#0b1a12",
+   "--paper": "#ffffff",
+   "--gold": "#ffc65c",
+   "--gold-deep": "#ffb400",
+   "--gold-hi": "#ffe45c",
+   "--btn-ink": "#1d1400",
+   "--ember": "#ff5a5f",
+   "--serif": "\"Poppins\", Arial, sans-serif",
+   "--sans": "\"Inter\", Arial, sans-serif",
+   "--em-style": "normal",
+   "--cap-right": "300px",
+   "--cta-size": "96px",
+   "--title-size": "112px",
+   "--slam-size": "140px",
+   "--hook-scrim": ".45",
+   "--panel": "440px"
+  }
+ },
+ "grade": {
+  "note": "Warm indoor footage: soft teal-amber LUT, slightly lifted darker clips; rattan kept golden.",
+  "base": {
+   "intensity": 1,
+   "adjust": {
+    "contrast": 0.1,
+    "highlights": -0.14,
+    "shadows": 0.08,
+    "whites": 0.02,
+    "blacks": -0.03,
+    "temperature": 0.02,
+    "vibrance": 0.12,
+    "saturation": 0.03
+   },
+   "wheels": {
+    "highlights": {
+     "hue": 45,
+     "amount": 0.04,
+     "level": 0
+    }
+   },
+   "details": {
+    "vignette": 0.08,
+    "vignetteFeather": 0.75
+   }
+  },
+  "exposure": {
+   "v1": 0,
+   "c1": 0,
+   "c2": 0,
+   "c3": 0,
+   "c4": 0.1,
+   "c5": 0,
+   "c6": 0,
+   "c7": 0,
+   "c8": 0,
+   "c9": 0,
+   "c10": 0.1,
+   "c11": 0.15,
+   "c12": 0,
+   "c13": 0,
+   "c14": 0,
+   "c15": 0.1,
+   "c16": 0.1
+  },
+  "bakedLut": "grading/teal-amber.cube"
+ },
+ "hook": {
+  "overVoice": true,
+  "clips": [
+   {
+    "src": "c13",
+    "in": 0.0,
+    "out": 1.1
+   },
+   {
+    "src": "c15",
+    "in": 0.0,
+    "out": 1.1
+   },
+   {
+    "src": "c16",
+    "in": 3.0,
+    "out": 4.12
+   }
+  ],
+  "lines": [
+   {
+    "text": "DAH MASUK REJAB",
+    "style": "kicker",
+    "y": 600,
+    "in": 0.05,
+    "out": 3.32
+   },
+   {
+    "text": "Rumah awak",
+    "style": "question",
+    "y": 680,
+    "in": 0.9,
+    "out": 3.32
+   },
+   {
+    "text": "dah bersedia untuk Ramadan?",
+    "style": "sub",
+    "y": 820,
+    "in": 1.6,
+    "out": 3.32
+   }
+  ]
+ },
+ "edl": [
+  {
+   "src": "v1",
+   "in": 0.0,
+   "out": 3.48,
+   "a": 0.0,
+   "b": 3.32,
+   "z": 1.0,
+   "note": "Dah masuk Rejab, rumah awak dah bersedia untuk Ramadan?",
+   "cap": "Dah masuk *Rejab*,|rumah awak dah bersedia|untuk *Ramadan*?"
+  },
+  {
+   "src": "v1",
+   "in": 3.75,
+   "out": 6.9,
+   "a": 3.8,
+   "b": 6.82,
+   "z": 1.08,
+   "note": "Ramai fokus pada beli juadah dan ibadah,",
+   "cap": "Ramai fokus pada beli|*juadah* dan *ibadah*,"
+  },
+  {
+   "src": "v1",
+   "in": 8.53,
+   "out": 10.1,
+   "a": 8.58,
+   "b": 9.94,
+   "z": 1.0,
+   "note": "tapi lupa ruang makan.",
+   "cap": "tapi lupa *ruang* *makan*."
+  },
+  {
+   "src": "v1",
+   "in": 10.39,
+   "out": 11.6,
+   "a": 10.44,
+   "b": 11.52,
+   "z": 1.14,
+   "note": "Bila Ramadan tiba,",
+   "cap": "Bila *Ramadan* tiba,"
+  },
+  {
+   "src": "v1",
+   "in": 11.83,
+   "out": 14.32,
+   "a": 11.88,
+   "b": 14.24,
+   "z": 1.0,
+   "note": "di meja makanlah satu family berkumpul,",
+   "cap": "di meja makanlah|satu *family* berkumpul,"
+  },
+  {
+   "src": "v1",
+   "in": 14.53,
+   "out": 16.54,
+   "a": 14.58,
+   "b": 16.38,
+   "z": 1.08,
+   "note": "bersahur dan berbuka setiap hari.",
+   "cap": "*bersahur* dan *berbuka*|setiap hari."
+  },
+  {
+   "src": "v1",
+   "in": 19.33,
+   "out": 24.38,
+   "a": 19.38,
+   "b": 24.22,
+   "z": 1.0,
+   "note": "LAVIN STOCK Set Meja Makan Rattan 6 Seater, muat 6 orang dengan selesa.",
+   "cap": "*LAVIN* *STOCK* Set Meja Makan|Rattan *6* *Seater*,|muat 6 orang dengan *selesa*."
+  },
+  {
+   "src": "v1",
+   "in": 24.61,
+   "out": 27.74,
+   "a": 24.66,
+   "b": 27.66,
+   "z": 1.14,
+   "note": "Kualiti dia terjamin, meja kukuh, kerusi stabil,",
+   "cap": "Kualiti dia *terjamin*,|meja *kukuh*, kerusi *stabil*,"
+  },
+  {
+   "src": "v1",
+   "in": 27.89,
+   "out": 32.04,
+   "a": 27.94,
+   "b": 31.88,
+   "z": 1.0,
+   "note": "tahan untuk kegunaan harian sepanjang bulan puasa dan seterusnya.",
+   "cap": "tahan untuk kegunaan harian|sepanjang bulan *puasa*|dan seterusnya."
+  },
+  {
+   "src": "v1",
+   "in": 32.05,
+   "out": 37.1,
+   "a": 32.1,
+   "b": 36.94,
+   "z": 1.08,
+   "note": "Design rattan minimalis moden buat ruang makan nampak kemas dan mewah.",
+   "cap": "Design rattan minimalis *moden*|buat ruang makan nampak|*kemas* dan *mewah*."
+  },
+  {
+   "src": "v1",
+   "in": 37.11,
+   "out": 39.28,
+   "a": 37.16,
+   "b": 39.12,
+   "z": 1.0,
+   "note": "Hari ni 12.12,",
+   "cap": "Hari ni *12.12*,"
+  },
+  {
+   "src": "v1",
+   "in": 39.57,
+   "out": 41.8,
+   "a": 39.62,
+   "b": 41.64,
+   "z": 1.14,
+   "note": "harga istimewa cuma hari ni je.",
+   "cap": "harga *istimewa*|cuma hari ni je."
+  },
+  {
+   "src": "v1",
+   "in": 42.39,
+   "out": 46.14,
+   "a": 42.44,
+   "b": 45.98,
+   "z": 1.0,
+   "note": "Tunggu dekat Ramadan, harga dah naik dan stok pun mungkin dah habis.",
+   "cap": "Tunggu dekat Ramadan,|harga dah *naik*|dan stok pun mungkin dah *habis*."
+  },
+  {
+   "src": "v1",
+   "in": 46.59,
+   "out": 48.0,
+   "a": 46.64,
+   "b": 47.84,
+   "z": 1.08,
+   "note": "Rugi kalau terlepas!",
+   "cap": "*Rugi* kalau terlepas!"
+  },
+  {
+   "src": "v1",
+   "in": 48.19,
+   "out": 49.42,
+   "a": 48.24,
+   "b": 49.34,
+   "z": 1.0,
+   "note": "Klik Beli Sekarang",
+   "cap": "Klik *Beli* *Sekarang*"
+  },
+  {
+   "src": "v1",
+   "in": 50.29,
+   "out": 52.44,
+   "a": 50.34,
+   "b": 52.28,
+   "z": 1.14,
+   "note": "sebelum promo 12.12 tamat!",
+   "cap": "sebelum promo *12.12* tamat!"
+  }
+ ],
+ "tail": {
+  "src": "c16",
+  "in": 2.0,
+  "dur": 2.4
+ },
+ "overlays": [
+  {
+   "mode": "full",
+   "src": "c15",
+   "in": 4.0,
+   "dur": 3.36,
+   "at": 3.32
+  },
+  {
+   "mode": "full",
+   "src": "c16",
+   "in": 0.0,
+   "dur": 1.57,
+   "at": 6.68
+  },
+  {
+   "mode": "full",
+   "src": "c13",
+   "in": 6.0,
+   "dur": 3.7,
+   "at": 8.25
+  },
+  {
+   "mode": "full",
+   "src": "c16",
+   "in": 16.0,
+   "dur": 2.01,
+   "at": 11.95
+  },
+  {
+   "mode": "full",
+   "src": "c15",
+   "in": 18.0,
+   "dur": 5.05,
+   "at": 13.96
+  },
+  {
+   "mode": "full",
+   "src": "c16",
+   "in": 10.0,
+   "dur": 3.13,
+   "at": 19.01
+  },
+  {
+   "mode": "full",
+   "src": "c15",
+   "in": 10.0,
+   "dur": 4.15,
+   "at": 22.14
+  },
+  {
+   "mode": "full",
+   "src": "c15",
+   "in": 20.0,
+   "dur": 5.05,
+   "at": 26.29
+  },
+  {
+   "mode": "full",
+   "src": "c16",
+   "in": 8.0,
+   "dur": 4.4,
+   "at": 31.34
+  },
+  {
+   "mode": "full",
+   "src": "c15",
+   "in": 14.0,
+   "dur": 3.75,
+   "at": 35.74
+  },
+  {
+   "mode": "full",
+   "src": "c13",
+   "in": 9.0,
+   "dur": 1.41,
+   "at": 39.49
+  },
+  {
+   "mode": "full",
+   "src": "c15",
+   "in": 0.0,
+   "dur": 3.33,
+   "at": 40.9
+  }
+ ],
+ "cards": [
+  {
+   "id": "p-juadah",
+   "kind": "photo",
+   "in": [
+    "v1",
+    3.85
+   ],
+   "out": [
+    "v1",
+    5.6
+   ],
+   "image": "assets/images/p-juadah.jpg",
+   "pos": "50% 50%",
+   "tag": "Sibuk fikir juadah"
+  },
+  {
+   "id": "p-ibadah",
+   "kind": "photo",
+   "in": [
+    "v1",
+    5.65
+   ],
+   "out": [
+    "v1",
+    6.8
+   ],
+   "image": "assets/images/p-ibadah.jpg",
+   "pos": "50% 50%",
+   "tag": "& ibadah"
+  },
+  {
+   "id": "t-lupa",
+   "kind": "title",
+   "in": [
+    "v1",
+    8.6
+   ],
+   "out": [
+    "v1",
+    9.92
+   ],
+   "kicker": "Tapi lupa",
+   "title": "Ruang Makan!",
+   "sub": "tempat semua berkumpul",
+   "y": 330
+  },
+  {
+   "id": "p-kumpul",
+   "kind": "photo",
+   "in": [
+    "v1",
+    10.5
+   ],
+   "out": [
+    "v1",
+    14.2
+   ],
+   "image": "assets/images/p-kumpul.jpg",
+   "pos": "50% 50%",
+   "tag": "Satu family berkumpul"
+  },
+  {
+   "id": "p-sahur",
+   "kind": "photo",
+   "in": [
+    "v1",
+    14.6
+   ],
+   "out": [
+    "v1",
+    15.45
+   ],
+   "image": "assets/images/p-sahur.jpg",
+   "pos": "50% 50%",
+   "tag": "Bersahur"
+  },
+  {
+   "id": "p-buka",
+   "kind": "photo",
+   "in": [
+    "v1",
+    15.5
+   ],
+   "out": [
+    "v1",
+    16.36
+   ],
+   "image": "assets/images/p-buka.jpg",
+   "pos": "50% 50%",
+   "tag": "& berbuka"
+  },
+  {
+   "id": "title-main",
+   "kind": "title",
+   "in": [
+    "v1",
+    19.45
+   ],
+   "out": [
+    "v1",
+    22.0
+   ],
+   "kicker": "LAVIN STOCK",
+   "title": "Meja Makan",
+   "sub": "rattan · 6 seater",
+   "y": 330
+  },
+  {
+   "id": "f-6seater",
+   "kind": "feature",
+   "in": [
+    "v1",
+    22.05
+   ],
+   "out": [
+    "v1",
+    24.2
+   ],
+   "image": "assets/images/prod-set.jpg",
+   "pos": "50% 55%",
+   "stat": "6 Seater",
+   "label": "muat 6 orang selesa"
+  },
+  {
+   "id": "f-kukuh",
+   "kind": "feature",
+   "in": [
+    "v1",
+    24.7
+   ],
+   "out": [
+    "v1",
+    27.62
+   ],
+   "image": "assets/images/prod-kerusi.jpg",
+   "pos": "28% 55%",
+   "stat": "Kukuh",
+   "label": "kerusi stabil"
+  },
+  {
+   "id": "t-puasa",
+   "kind": "title",
+   "in": [
+    "v1",
+    28.0
+   ],
+   "out": [
+    "v1",
+    31.8
+   ],
+   "kicker": "Tahan harian",
+   "title": "Bulan Puasa",
+   "sub": "& seterusnya",
+   "y": 330
+  },
+  {
+   "id": "t-moden",
+   "kind": "title",
+   "in": [
+    "v1",
+    32.15
+   ],
+   "out": [
+    "v1",
+    36.9
+   ],
+   "kicker": "Rattan minimalis moden",
+   "title": "Kemas & Mewah",
+   "sub": "ruang makan anda",
+   "y": 330
+  },
+  {
+   "id": "poster-1212",
+   "kind": "poster",
+   "in": [
+    "v1",
+    37.18
+   ],
+   "out": [
+    "v1",
+    41.66
+   ],
+   "pill": "JUALAN",
+   "big": "12.12",
+   "head": "[Harga istimewa] meja makan untuk Ramadan!",
+   "sub": "Cuma hari ni je",
+   "image": "assets/images/prod-set.jpg",
+   "pos": "50% 60%",
+   "badgeBig": "6",
+   "badgeSmall": "SEATER",
+   "label": "LAVIN STOCK · RATTAN 6 SEATER",
+   "button": "BELI SEKARANG"
+  },
+  {
+   "id": "t-naik",
+   "kind": "title",
+   "in": [
+    "v1",
+    42.5
+   ],
+   "out": [
+    "v1",
+    45.94
+   ],
+   "kicker": "Tunggu dekat Ramadan?",
+   "title": "Harga Naik!",
+   "sub": "stok mungkin habis",
+   "y": 330
+  },
+  {
+   "id": "t-rugi",
+   "kind": "title",
+   "in": [
+    "v1",
+    46.66
+   ],
+   "out": [
+    "v1",
+    47.82
+   ],
+   "kicker": "Jangan terlepas",
+   "title": "Rugi!",
+   "sub": "promo 12.12",
+   "y": 330
+  },
+  {
+   "id": "cta",
+   "kind": "cta",
+   "in": [
+    "v1",
+    48.26
+   ],
+   "buttonAt": [
+    "v1",
+    48.5
+   ],
+   "pulseAt": [
+    "v1",
+    50.4
+   ],
+   "kicker": "Promo 12.12",
+   "title": "LAVIN STOCK",
+   "by": "sebelum promo tamat",
+   "button": "Beli Sekarang"
+  }
+ ],
+ "sfx": [
+  {
+   "file": "whoosh.mp3",
+   "at": 0.0,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "v1",
+    3.82
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "v1",
+    4.0
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "v1",
+    5.7
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": [
+    "v1",
+    8.6
+   ],
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.3
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "v1",
+    10.46
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "v1",
+    10.7
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "v1",
+    14.65
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "v1",
+    15.55
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "v1",
+    19.4
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "sparkle.mp3",
+   "at": [
+    "v1",
+    19.9
+   ],
+   "dur": 1.8,
+   "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "v1",
+    22.03
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "v1",
+    22.25
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "v1",
+    24.85
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "v1",
+    27.96
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "v1",
+    32.12
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "sparkle.mp3",
+   "at": [
+    "v1",
+    32.7
+   ],
+   "dur": 1.8,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "v1",
+    37.18
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": [
+    "v1",
+    37.4
+   ],
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "v1",
+    42.46
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": [
+    "v1",
+    43.1
+   ],
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "v1",
+    46.65
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "v1",
+    46.9
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "v1",
+    48.25
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "v1",
+    48.5
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.35
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": [
+    "v1",
+    50.4
+   ],
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.35
+  }
+ ]
+}

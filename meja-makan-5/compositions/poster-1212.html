@@ -1,0 +1,80 @@
+<template>
+  <style>
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-600.woff2") format("woff2"); font-weight: 600; }
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-800.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-400.woff2") format("woff2"); font-weight: 400; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-700.woff2") format("woff2"); font-weight: 700; }
+      :root {
+        --ink: #0b1a12;
+        --paper: #ffffff;
+        --gold: #ffc65c;
+        --gold-deep: #ffb400;
+        --gold-hi: #ffe45c;
+        --btn-ink: #1d1400;
+        --ember: #ff5a5f;
+        --serif: "Poppins", Arial, sans-serif;
+        --sans: "Inter", Arial, sans-serif;
+        --em-style: normal;
+        --cap-right: 300px;
+        --cta-size: 96px;
+        --title-size: 112px;
+        --slam-size: 140px;
+        --hook-scrim: .45;
+        --panel: 440px;
+      }
+    #root { position: absolute; inset: 0; overflow: visible; pointer-events: none; }
+
+    .pbg { position: absolute; inset: 0; background: radial-gradient(ellipse 80% 55% at 50% 42%, #ff2d78 0%, #d4155c 55%, #a10c45 100%); }
+    .pall { position: absolute; inset: 0; text-align: center; }
+    .pill { position: absolute; left: 50%; top: 250px; transform: translateX(-50%); background: #fff; color: #c8104f;
+            font: 800 64px/1 var(--serif); padding: 14px 40px 12px; border-radius: 60px; }
+    .big { position: absolute; left: 0; right: 0; top: 318px; font: 800 250px/1 var(--serif); color: #ffd23a; letter-spacing: -.03em;
+           text-shadow: 0 8px 0 #c26a00, 0 14px 30px rgba(80,0,30,.45); }
+    .head { position: absolute; left: 90px; right: 90px; top: 590px; font: 800 62px/1.12 var(--serif); color: #fff; text-wrap: balance;
+            text-shadow: 0 4px 18px rgba(80,0,30,.35); }
+    .head .hl { color: #ffd23a; }
+    .psub { position: absolute; left: 0; right: 0; top: 750px; font: 600 44px/1 var(--serif); color: #ffd1e1; }
+    .photo { position: absolute; left: 190px; top: 840px; width: 700px; height: 440px; border: 10px solid #ffc83a; border-radius: 26px;
+             overflow: hidden; transform: rotate(-3deg); box-shadow: 0 24px 50px rgba(70,0,25,.5); background: #fff; }
+    .photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .badge { position: absolute; left: 740px; top: 770px; width: 220px; height: 220px; border-radius: 50%; background: #06141a; color: #fff;
+             display: flex; flex-direction: column; align-items: center; justify-content: center; transform: rotate(8deg);
+             box-shadow: 0 14px 30px rgba(0,0,0,.35); }
+    .badge b { font: 800 96px/0.9 var(--serif); color: #ffd23a; }
+    .badge span { font: 800 38px/1 var(--serif); letter-spacing: .02em; }
+    .plabel { position: absolute; left: 50%; top: 1318px; transform: translateX(-50%); white-space: nowrap; background: #fff; color: #111;
+              font: 800 50px/1 var(--serif); padding: 16px 32px 14px; border-radius: 14px; box-shadow: 0 10px 24px rgba(70,0,25,.3); }
+    .pbtn { position: absolute; left: 110px; right: 110px; top: 1430px; padding: 30px 0 26px; border-radius: 70px; color: #1d1400;
+            font: 800 60px/1 var(--serif); background: linear-gradient(180deg, #ffe45c, #ffb400); box-shadow: 0 16px 34px rgba(70,0,25,.45); }
+
+  </style>
+  <div id="root" data-composition-id="poster-1212" data-start="0" data-duration="4.2" data-width="1080" data-height="1920">
+    <div id="poster-1212-bg" class="pbg"></div>
+    <div id="poster-1212-all" class="pall">
+      <div id="poster-1212-pill" class="pill">JUALAN</div>
+      <div id="poster-1212-big" class="big">12.12</div>
+      <div id="poster-1212-head" class="head"><span class="hl">Harga istimewa</span> meja makan untuk Ramadan!</div>
+      <div id="poster-1212-sub" class="psub">Cuma hari ni je</div>
+      <div id="poster-1212-photo" class="photo"><img src="assets/images/prod-set.jpg" style="object-position:50% 60%" alt=""></div>
+      <div id="poster-1212-badge" class="badge"><b>6</b><span>SEATER</span></div>
+      <div id="poster-1212-label" class="plabel">LAVIN STOCK · RATTAN 6 SEATER</div>
+      <div id="poster-1212-btn" class="pbtn">BELI SEKARANG</div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#poster-1212-bg", {opacity: 0}, {opacity: 1, duration: 0.2, ease: "power2.out"}, 0.0);
+    tl.fromTo("#poster-1212-pill", {opacity: 0, y: -40}, {opacity: 1, y: 0, duration: 0.4, ease: "back.out(2)"}, 0.08);
+    tl.fromTo("#poster-1212-big", {opacity: 0, scale: 1.5, filter: "blur(12px)"}, {opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.45, ease: "expo.out"}, 0.14);
+    tl.fromTo("#poster-1212-head", {opacity: 0, y: 24, filter: "blur(8px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.4, ease: "expo.out"}, 0.4);
+    tl.fromTo("#poster-1212-sub", {opacity: 0}, {opacity: 1, duration: 0.3, ease: "power2.out"}, 0.6);
+    tl.fromTo("#poster-1212-photo", {opacity: 0, y: 120, rotation: 4}, {opacity: 1, y: 0, rotation: -3, duration: 0.55, ease: "expo.out"}, 0.5);
+    tl.fromTo("#poster-1212-badge", {opacity: 0, scale: 0, rotation: -30}, {opacity: 1, scale: 1, rotation: 8, duration: 0.45, ease: "back.out(2.2)"}, 0.85);
+    tl.fromTo("#poster-1212-label", {opacity: 0, y: 20}, {opacity: 1, y: 0, duration: 0.35, ease: "expo.out"}, 0.95);
+    tl.fromTo("#poster-1212-btn", {opacity: 0, y: 60}, {opacity: 1, y: 0, duration: 0.45, ease: "expo.out"}, 1.1);
+    tl.to("#poster-1212-btn", {scale: 1.05, duration: 0.3, ease: "sine.inOut", yoyo: true, repeat: 3}, 1.8);
+    tl.to("#poster-1212-all", {opacity: 0, scale: 0.96, filter: "blur(10px)", duration: 0.22, ease: "power2.in"}, 3.9667);
+    tl.to("#poster-1212-bg", {opacity: 0, duration: 0.22, ease: "power2.in"}, 3.9667);
+    window.__timelines["poster-1212"] = tl;
+  </script>
+</template>
