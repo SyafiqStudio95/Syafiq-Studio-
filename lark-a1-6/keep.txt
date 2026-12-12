@@ -1,0 +1,24 @@
+# src start end [. = sentence end] | caption groups (*word* = emphasis)
+c1 0.00 2.02 | Nak rakam video|*berjam-jam*,
+c1 2.28 7.50 . | tapi bila dengar semula,|suara *pecah*, *bising*|dan tenggelam dengan|bunyi *angin* dan *trafik*.
+c1 7.96 9.80 | Dah beli mic *murah*,|*rosak*.
+c1 10.10 11.04 . | Beli *lagi*.
+c1 11.24 12.32 | *Sama* juga,
+c1 12.40 17.40 . | habis *duit*,|masa *terbuang*,|dan penonton *scroll*|sebab tak boleh dengar|anda cakap.
+c1 17.70 20.12 | *Content* *creator*,|vlogger dan streamer,
+c1 20.20 22.64 . | anda patut dapat|yang *lebih* *baik*.
+c1 22.82 25.70 . | Pembeli *bijak*|tak beli mic|*berkali-kali*.
+c1 25.84 28.42 . | Pembeli bijak beli mic|*sekali* yang *berkualiti*.
+c1 28.48 31.10 . | Kenalkan|*Hollyland* *Lark* *A1*.
+c1 31.22 34.26 | *Plug* *and* *play*,|terus pasang ke *phone*,
+c1 34.28 36.56 | transmitter sebesar|syiling *20* *sen*,
+c1 36.60 38.62 | case muat dalam|*genggaman* tangan,
+c1 38.68 40.92 | kualiti audio|setaraf *studio*,
+c1 40.98 44.70 | *noise* *cancellation*|*3* *tahap*|untuk tapis|angin dan trafik,
+c1 44.76 48.86 . | bateri sampai *54* *jam*,|jarak sampai *200* *meter*.
+c1 49.62 51.96 . | Suara anda layak|didengar dengan *jelas*.
+c1 52.04 55.96 . | Hari ini *12.12*,|jangan biar|peluang ini *lepas*.
+c1 56.18 57.98 . | Memang *rugi* kalau tak beli|mic berkualiti.
+c1 59.08 61.32 . | Bila beli,|pasti *tak* *menyesal*.
+c1 61.50 63.96 . | Beli waktu *promosi* dan sale,|memang *berbaloi*.
+c1 64.18 66.56 . | Tekan *beg* *kuning* sekarang,|letak dalam *troli* dulu.
