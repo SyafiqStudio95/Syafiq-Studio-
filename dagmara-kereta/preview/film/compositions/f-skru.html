@@ -29,29 +29,29 @@
     .panel { width: var(--panel, 540px); height: var(--panel, 540px); border-radius: 40px; overflow: hidden; background: #eef3f8;
               box-shadow: 0 30px 80px rgba(0,0,0,.45), 0 0 0 3px rgba(255,255,255,.25); }
     .panel img { width: 100%; height: 100%; object-fit: cover; display: block; transform-origin: 50% 50%; }
-    .stat { margin-top: 28px; font: 800 96px/1 var(--serif); color: var(--gold); letter-spacing: -.02em;
+    .stat { margin-top: 28px; font: 800 118px/1 var(--serif); color: var(--gold); letter-spacing: -.02em;
              text-shadow: 0 8px 30px rgba(0,0,0,.45); }
     .stat .ch { display: inline-block; }
     .lbl { margin-top: 14px; max-width: 640px; text-align: center; font: 600 44px/1.2 var(--serif); color: var(--paper);
             text-shadow: 0 4px 20px rgba(0,0,0,.6); }
 
   </style>
-  <div id="root" data-composition-id="f-20v" data-start="0" data-duration="3.4667" data-width="1080" data-height="1920">
-    <div id="f-20v-scrim" class="fscrim"></div>
-    <div id="f-20v-wrap" class="feat">
-      <div id="f-20v-panel" class="panel"><img id="f-20v-img" src="assets/images/k-20v.jpg" alt="" style="object-position: 50% 70%"></div>
-      <div id="f-20v-stat" class="stat"><span class="ch">2</span><span class="ch">0</span><span class="ch">V</span><span class="ch">&nbsp;</span><span class="ch">4</span><span class="ch">.</span><span class="ch">0</span><span class="ch">A</span><span class="ch">h</span></div>
-      <div id="f-20v-lbl" class="lbl">cas semula · tak perlu plug</div>
+  <div id="root" data-composition-id="f-skru" data-start="0" data-duration="3.4667" data-width="1080" data-height="1920">
+    <div id="f-skru-scrim" class="fscrim"></div>
+    <div id="f-skru-wrap" class="feat">
+      <div id="f-skru-panel" class="panel"><img id="f-skru-img" src="assets/images/k-skru.jpg" alt="" style="object-position: 50% 70%"></div>
+      <div id="f-skru-stat" class="stat"><span class="ch">4</span><span class="ch">&nbsp;</span><span class="ch">S</span><span class="ch">k</span><span class="ch">r</span><span class="ch">u</span></div>
+      <div id="f-skru-lbl" class="lbl">buka seat sendiri</div>
     </div>
   </div>
   <script>
     const tl = gsap.timeline({ paused: true });
-    tl.fromTo("#f-20v-scrim", {opacity: 0}, {opacity: 1, duration: 0.3, ease: "power2.out"}, 0);
-    tl.fromTo("#f-20v-panel", {opacity: 0, y: 70, scale: 0.86, filter: "blur(10px)"}, {opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.5, ease: "expo.out"}, 0.02);
-    tl.fromTo("#f-20v-img", {scale: 1.12}, {scale: 1.0, duration: 3.4667, ease: "power1.out"}, 0);
-    tl.fromTo("#f-20v-stat .ch", {opacity: 0, y: 40, filter: "blur(6px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.32, ease: "expo.out", stagger: 0.035}, 0.22);
-    tl.fromTo("#f-20v-lbl", {opacity: 0, filter: "blur(8px)"}, {opacity: 1, filter: "blur(0px)", duration: 0.25, ease: "power4.out"}, 0.45);
-    tl.to(["#f-20v-wrap", "#f-20v-scrim"], {opacity: 0, filter: "blur(10px)", duration: 0.2, ease: "power2.in"}, 3.2333);
-    window.__timelines["f-20v"] = tl;
+    tl.fromTo("#f-skru-scrim", {opacity: 0}, {opacity: 1, duration: 0.3, ease: "power2.out"}, 0);
+    tl.fromTo("#f-skru-panel", {opacity: 0, y: 70, scale: 0.86, filter: "blur(10px)"}, {opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.5, ease: "expo.out"}, 0.02);
+    tl.fromTo("#f-skru-img", {scale: 1.12}, {scale: 1.0, duration: 3.4667, ease: "power1.out"}, 0);
+    tl.fromTo("#f-skru-stat .ch", {opacity: 0, y: 40, filter: "blur(6px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.32, ease: "expo.out", stagger: 0.035}, 0.22);
+    tl.fromTo("#f-skru-lbl", {opacity: 0, filter: "blur(8px)"}, {opacity: 1, filter: "blur(0px)", duration: 0.25, ease: "power4.out"}, 0.45);
+    tl.to(["#f-skru-wrap", "#f-skru-scrim"], {opacity: 0, filter: "blur(10px)", duration: 0.2, ease: "power2.in"}, 3.2333);
+    window.__timelines["f-skru"] = tl;
   </script>
 </template>

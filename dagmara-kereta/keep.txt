@@ -1,15 +1,28 @@
 # src start end [. = sentence end] | caption groups (*word* = emphasis)
-# Deep Clean Kereta: demo-led order (c3 suction, c4 blower first), different lines from dagmara-vacuum
+# v2: buka dengan masalah lipas -> risau anak-anak -> kenapa spray tak cukup -> deep clean (buka seat) -> demo vacuum -> CTA
+n1 13.58 14.74 . | Contoh *lipas* ni,|hidup ni.
+n1 15.68 17.84 . | Ni yang kita *risau* lah,|dalam kereta ada *anak* *lipas*.
+n1 18.16 23.18 . | Sebab yang risaunya waktu *malam*,|anak-anak *tidur*,|ada anak-anak lipas ni.
+n1 23.20 24.72 . | Risau masuk *telinga*|dan sebagainya.
+n6 1.63 4.29 . | Seat belakang ni bila buka,|nampak tu ada *lipas*.
+n6 5.45 7.87 | Lepas tu dia siap *menyelit*|kat celah-celah ni.
+n6 8.23 8.99 . | Nampak tak tu?
+n6 11.33 12.65 | Celah-celah pun ada *banyak*.
+n6 13.53 15.15 . | *Tersorok-sorok* lipas.
+n4 2.70 5.54 | Sebab biasanya *makanan*|jatuh daripada celah ni.
+n4 7.60 10.84 . | Jadi *semut*, *lipas*|akan banyak kawasan-kawasan ni.
+n6 27.85 34.25 . | Kalau anda sekadar letak *spray* kat depan,|spray tu keluar, tutup pintu,|tak *merata* juga.
+n1 0.02 3.76 . | Kalau nak bersihkan kereta,|memang kena buat *deep* *clean*.
+n1 3.90 6.30 | Kita kena *buka* *seat* depan tu,
+n1 6.90 8.42 . | bersihkan *semua*.
+n2 0.72 2.70 . | Macam mana nak buka seat?|*Senang* je.
+n2 3.50 4.70 . | Biasanya seat ada *empat* *skru*.
+n2 26.36 28.44 . | Lepas tu kita boleh *cabut* seat.
 c3 0.38 2.10 | Okey, kita tarik balik ke sini,|tengok mana *habuk* ni.
 c3 2.78 3.30 . | *Tengok* ni!
-c1 20.48 22.14 . | Kita pasang,|lepas tu saya cerita macam mana.
+n7 0.00 3.98 . | Dalam-dalam ni pun ada *lipas* juga.|Kena bersihkan dalam ni.
 c4 0.38 2.06 . | Jadi macam inilah|fungsi *blower* ni.
 c1 11.82 13.68 . | Ni *suction*,|angin dia *kuat*.
-c2 6.34 7.10 | Dan *bateri* dia,
-c2 7.78 9.20 | tengok sini ada *tiga* *bar*,
-c2 9.88 10.90 . | ada lampu macam tu.
-c2 49.20 50.76 | Tapi untuk nak guna tu,
-c2 51.26 52.52 . | standard *20* *minit*.
-c2 52.82 55.50 . | Tapi okey lah, *berbaloi* lah|berbanding vacuum yang lain.
-c2 35.10 44.90 . | Dia datang sekali dengan|*kepala* macam ni,|sekali dengan *filter* dia,|ada *berus* macam ni,|ni *charger* dia,|datang dalam *kotak* macam ni.
+n1 25.24 29.22 . | Paling kurang buat *setahun* sekali|atau *enam* *bulan* sekali.
+c2 35.10 37.95 . | Dia datang sekali dengan|*kepala* *nozzle* macam ni.
 c2 45.80 48.86 . | Siapa berminat|boleh *beli*,|untuk jangka masa *panjang*.

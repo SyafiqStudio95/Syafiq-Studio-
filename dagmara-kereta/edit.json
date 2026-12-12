@@ -3,7 +3,14 @@
   "c1": "assets/video/c1.mp4",
   "c2": "assets/video/c2.mp4",
   "c3": "assets/video/c3.mp4",
-  "c4": "assets/video/c4.mp4"
+  "c4": "assets/video/c4.mp4",
+  "n1": "assets/video/n1.mp4",
+  "n2": "assets/video/n2.mp4",
+  "n3": "assets/video/n3.mp4",
+  "n4": "assets/video/n4.mp4",
+  "n5": "assets/video/n5.mp4",
+  "n6": "assets/video/n6.mp4",
+  "n7": "assets/video/n7.mp4"
  },
  "theme": {
   "fonts": [
@@ -48,7 +55,7 @@
   }
  },
  "grade": {
-  "note": "Teal Dagmara vacuum, dark car carpet and grey asphalt: soft teal-amber, shadows lifted a touch for carpet detail.",
+  "note": "Dark car carpet, black leather and grey asphalt with a teal Dagmara vacuum: soft teal-amber, shadows lifted a touch for carpet detail; web photos left ungraded on cards.",
   "base": {
    "intensity": 1,
    "adjust": {
@@ -77,11 +84,198 @@
    "c1": 0.0,
    "c2": 0.03,
    "c3": 0.12,
-   "c4": 0.0
+   "c4": 0.0,
+   "n1": 0.0,
+   "n2": 0.02,
+   "n3": -0.03,
+   "n4": -0.08,
+   "n5": 0.0,
+   "n6": 0.0,
+   "n7": -0.02
   },
   "bakedLut": "grading/teal-amber.cube"
  },
  "edl": [
+  {
+   "src": "n1",
+   "in": 13.53,
+   "out": 14.9,
+   "a": 13.58,
+   "b": 14.74,
+   "z": 1.0,
+   "note": "Contoh lipas ni, hidup ni.",
+   "cap": "Contoh *lipas* ni,|hidup ni."
+  },
+  {
+   "src": "n1",
+   "in": 15.63,
+   "out": 18.0,
+   "a": 15.68,
+   "b": 17.84,
+   "z": 1.08,
+   "note": "Ni yang kita risau lah, dalam kereta ada anak lipas.",
+   "cap": "Ni yang kita *risau* lah,|dalam kereta ada *anak* *lipas*."
+  },
+  {
+   "src": "n1",
+   "in": 18.11,
+   "out": 23.18,
+   "a": 18.16,
+   "b": 23.18,
+   "z": 1.0,
+   "note": "Sebab yang risaunya waktu malam, anak-anak tidur, ada anak-anak lipas ni.",
+   "cap": "Sebab yang risaunya waktu *malam*,|anak-anak *tidur*,|ada anak-anak lipas ni."
+  },
+  {
+   "src": "n1",
+   "in": 23.18,
+   "out": 24.88,
+   "a": 23.2,
+   "b": 24.72,
+   "z": 1.14,
+   "note": "Risau masuk telinga dan sebagainya.",
+   "cap": "Risau masuk *telinga*|dan sebagainya."
+  },
+  {
+   "src": "n6",
+   "in": 1.58,
+   "out": 4.45,
+   "a": 1.63,
+   "b": 4.29,
+   "z": 1.0,
+   "note": "Seat belakang ni bila buka, nampak tu ada lipas.",
+   "cap": "Seat belakang ni bila buka,|nampak tu ada *lipas*."
+  },
+  {
+   "src": "n6",
+   "in": 5.4,
+   "out": 7.95,
+   "a": 5.45,
+   "b": 7.87,
+   "z": 1.08,
+   "note": "Lepas tu dia siap menyelit kat celah-celah ni.",
+   "cap": "Lepas tu dia siap *menyelit*|kat celah-celah ni."
+  },
+  {
+   "src": "n6",
+   "in": 8.18,
+   "out": 9.15,
+   "a": 8.23,
+   "b": 8.99,
+   "z": 1.0,
+   "note": "Nampak tak tu?",
+   "cap": "Nampak tak tu?"
+  },
+  {
+   "src": "n6",
+   "in": 11.28,
+   "out": 12.73,
+   "a": 11.33,
+   "b": 12.65,
+   "z": 1.14,
+   "note": "Celah-celah pun ada banyak.",
+   "cap": "Celah-celah pun ada *banyak*."
+  },
+  {
+   "src": "n6",
+   "in": 13.48,
+   "out": 15.31,
+   "a": 13.53,
+   "b": 15.15,
+   "z": 1.0,
+   "note": "Tersorok-sorok lipas.",
+   "cap": "*Tersorok-sorok* lipas."
+  },
+  {
+   "src": "n4",
+   "in": 2.65,
+   "out": 5.62,
+   "a": 2.7,
+   "b": 5.54,
+   "z": 1.0,
+   "note": "Sebab biasanya makanan jatuh daripada celah ni.",
+   "cap": "Sebab biasanya *makanan*|jatuh daripada celah ni."
+  },
+  {
+   "src": "n4",
+   "in": 7.55,
+   "out": 11.0,
+   "a": 7.6,
+   "b": 10.84,
+   "z": 1.08,
+   "note": "Jadi semut, lipas akan banyak kawasan-kawasan ni.",
+   "cap": "Jadi *semut*, *lipas*|akan banyak kawasan-kawasan ni."
+  },
+  {
+   "src": "n6",
+   "in": 27.8,
+   "out": 34.41,
+   "a": 27.85,
+   "b": 34.25,
+   "z": 1.0,
+   "note": "Kalau anda sekadar letak spray kat depan, spray tu keluar, tutup pintu, tak merata juga.",
+   "cap": "Kalau anda sekadar letak *spray* kat depan,|spray tu keluar, tutup pintu,|tak *merata* juga."
+  },
+  {
+   "src": "n1",
+   "in": 0.0,
+   "out": 3.85,
+   "a": 0.02,
+   "b": 3.76,
+   "z": 1.0,
+   "note": "Kalau nak bersihkan kereta, memang kena buat deep clean.",
+   "cap": "Kalau nak bersihkan kereta,|memang kena buat *deep* *clean*."
+  },
+  {
+   "src": "n1",
+   "in": 3.85,
+   "out": 6.38,
+   "a": 3.9,
+   "b": 6.3,
+   "z": 1.08,
+   "note": "Kita kena buka seat depan tu,",
+   "cap": "Kita kena *buka* *seat* depan tu,"
+  },
+  {
+   "src": "n1",
+   "in": 6.85,
+   "out": 8.58,
+   "a": 6.9,
+   "b": 8.42,
+   "z": 1.0,
+   "note": "bersihkan semua.",
+   "cap": "bersihkan *semua*."
+  },
+  {
+   "src": "n2",
+   "in": 0.67,
+   "out": 2.86,
+   "a": 0.72,
+   "b": 2.7,
+   "z": 1.0,
+   "note": "Macam mana nak buka seat? Senang je.",
+   "cap": "Macam mana nak buka seat?|*Senang* je."
+  },
+  {
+   "src": "n2",
+   "in": 3.45,
+   "out": 4.86,
+   "a": 3.5,
+   "b": 4.7,
+   "z": 1.08,
+   "note": "Biasanya seat ada empat skru.",
+   "cap": "Biasanya seat ada *empat* *skru*."
+  },
+  {
+   "src": "n2",
+   "in": 26.31,
+   "out": 28.6,
+   "a": 26.36,
+   "b": 28.44,
+   "z": 1.0,
+   "note": "Lepas tu kita boleh cabut seat.",
+   "cap": "Lepas tu kita boleh *cabut* seat."
+  },
   {
    "src": "c3",
    "in": 0.33,
@@ -95,7 +289,7 @@
   {
    "src": "c3",
    "in": 2.73,
-   "out": 8.2,
+   "out": 6.6,
    "a": 2.78,
    "b": 3.3,
    "z": 1.08,
@@ -103,19 +297,19 @@
    "cap": "*Tengok* ni!"
   },
   {
-   "src": "c1",
-   "in": 20.43,
-   "out": 22.3,
-   "a": 20.48,
-   "b": 22.14,
+   "src": "n7",
+   "in": 0.0,
+   "out": 4.14,
+   "a": 0.0,
+   "b": 3.98,
    "z": 1.0,
-   "note": "Kita pasang, lepas tu saya cerita macam mana.",
-   "cap": "Kita pasang,|lepas tu saya cerita macam mana."
+   "note": "Dalam-dalam ni pun ada lipas juga. Kena bersihkan dalam ni.",
+   "cap": "Dalam-dalam ni pun ada *lipas* juga.|Kena bersihkan dalam ni."
   },
   {
    "src": "c4",
    "in": 0.33,
-   "out": 5.6,
+   "out": 4.9,
    "a": 0.38,
    "b": 2.06,
    "z": 1.0,
@@ -133,74 +327,24 @@
    "cap": "Ni *suction*,|angin dia *kuat*."
   },
   {
-   "src": "c2",
-   "in": 6.29,
-   "out": 7.18,
-   "a": 6.34,
-   "b": 7.1,
+   "src": "n1",
+   "in": 25.19,
+   "out": 29.38,
+   "a": 25.24,
+   "b": 29.22,
    "z": 1.0,
-   "note": "Dan bateri dia,",
-   "cap": "Dan *bateri* dia,"
-  },
-  {
-   "src": "c2",
-   "in": 7.73,
-   "out": 9.28,
-   "a": 7.78,
-   "b": 9.2,
-   "z": 1.08,
-   "note": "tengok sini ada tiga bar,",
-   "cap": "tengok sini ada *tiga* *bar*,"
-  },
-  {
-   "src": "c2",
-   "in": 9.83,
-   "out": 11.06,
-   "a": 9.88,
-   "b": 10.9,
-   "z": 1.0,
-   "note": "ada lampu macam tu.",
-   "cap": "ada lampu macam tu."
-  },
-  {
-   "src": "c2",
-   "in": 49.15,
-   "out": 50.84,
-   "a": 49.2,
-   "b": 50.76,
-   "z": 1.14,
-   "note": "Tapi untuk nak guna tu,",
-   "cap": "Tapi untuk nak guna tu,"
-  },
-  {
-   "src": "c2",
-   "in": 51.21,
-   "out": 52.68,
-   "a": 51.26,
-   "b": 52.52,
-   "z": 1.0,
-   "note": "standard 20 minit.",
-   "cap": "standard *20* *minit*."
-  },
-  {
-   "src": "c2",
-   "in": 52.77,
-   "out": 55.62,
-   "a": 52.82,
-   "b": 55.5,
-   "z": 1.08,
-   "note": "Tapi okey lah, berbaloi lah berbanding vacuum yang lain.",
-   "cap": "Tapi okey lah, *berbaloi* lah|berbanding vacuum yang lain."
+   "note": "Paling kurang buat setahun sekali atau enam bulan sekali.",
+   "cap": "Paling kurang buat *setahun* sekali|atau *enam* *bulan* sekali."
   },
   {
    "src": "c2",
    "in": 35.05,
-   "out": 45.06,
+   "out": 38.1,
    "a": 35.1,
-   "b": 44.9,
+   "b": 37.95,
    "z": 1.0,
-   "note": "Dia datang sekali dengan kepala macam ni, sekali dengan filter dia, ada berus macam ni, ni charger dia, datang dalam kotak macam ni.",
-   "cap": "Dia datang sekali dengan|*kepala* macam ni,|sekali dengan *filter* dia,|ada *berus* macam ni,|ni *charger* dia,|datang dalam *kotak* macam ni."
+   "note": "Dia datang sekali dengan kepala macam ni.",
+   "cap": "Dia datang sekali dengan|*kepala* *nozzle* macam ni."
   },
   {
    "src": "c2",
@@ -217,85 +361,218 @@
   "overVoice": true,
   "clips": [
    {
-    "src": "c3",
-    "in": 10.6,
-    "out": 11.3
+    "src": "n6",
+    "in": 25.9,
+    "out": 26.5
    },
    {
-    "src": "c4",
-    "in": 0.9,
-    "out": 1.6
+    "src": "n1",
+    "in": 21.7,
+    "out": 22.3
    },
    {
-    "src": "c2",
-    "in": 17.0,
-    "out": 17.7
+    "src": "n1",
+    "in": 14.0,
+    "out": 14.6
    }
   ],
   "lines": [
    {
-    "text": "CELAH KARPET KERETA",
+    "text": "LIPAS HIDUP",
     "style": "kicker",
     "y": 560,
     "in": 0.05,
-    "out": 2.1
+    "out": 1.8
    },
    {
-    "text": "tengok mana",
+    "text": "dalam kereta",
     "style": "question",
     "y": 640,
     "in": 0.1,
-    "out": 2.1
+    "out": 1.8
    },
    {
-    "text": "HABUK NI!",
+    "text": "ANAK KITA?",
     "style": "slam",
     "y": 760,
-    "in": 1.1,
-    "out": 2.1
+    "in": 0.9,
+    "out": 1.8
    }
   ]
  },
  "overlays": [
   {
    "mode": "full",
-   "src": "c2",
-   "in": 1.0,
-   "dur": 1.8,
+   "src": "n5",
+   "in": 0.0,
+   "dur": 2.5,
    "at": [
-    "c1",
-    20.48
+    "n1",
+    0.1
    ]
   },
   {
    "mode": "full",
-   "src": "c3",
-   "in": 9.0,
-   "dur": 3.3,
+   "src": "n3",
+   "in": 46.0,
+   "dur": 2.4,
    "at": [
-    "c2",
-    49.2
-   ]
-  },
-  {
-   "mode": "full",
-   "src": "c4",
-   "in": 3.0,
-   "dur": 2.7,
-   "at": [
-    "c2",
-    52.82
+    "n1",
+    3.95
    ]
   }
  ],
  "tail": {
   "src": "c3",
   "in": 12.0,
-  "dur": 2.4
+  "dur": 2.0
  },
  "cards": [
   {
+   "id": "p-lipas",
+   "kind": "photo",
+   "image": "assets/photos/lipas-karpet.jpg",
+   "pos": "50% 50%",
+   "in": [
+    "n1",
+    16.1
+   ],
+   "out": [
+    "n1",
+    17.95
+   ],
+   "tag": "Anak lipas dalam kereta"
+  },
+  {
+   "id": "p-tidur",
+   "kind": "photo",
+   "image": "assets/photos/anak-tidur.jpg",
+   "pos": "50% 50%",
+   "in": [
+    "n1",
+    18.2
+   ],
+   "out": [
+    "n1",
+    20.6
+   ],
+   "tag": "Anak tidur waktu malam"
+  },
+  {
+   "id": "p-baby",
+   "kind": "photo",
+   "image": "assets/photos/baby-seat.jpg",
+   "pos": "40% 50%",
+   "in": [
+    "n1",
+    20.7
+   ],
+   "out": [
+    "n1",
+    23.1
+   ],
+   "tag": "Lipas merayap dekat anak"
+  },
+  {
+   "id": "p-telinga",
+   "kind": "photo",
+   "image": "assets/photos/baby-nangis.jpg",
+   "pos": "40% 50%",
+   "in": [
+    "n1",
+    23.25
+   ],
+   "out": [
+    "n1",
+    24.85
+   ],
+   "tag": "Risau masuk telinga!"
+  },
+  {
+   "id": "p-mati",
+   "kind": "photo",
+   "image": "assets/photos/lipas-mati.jpg",
+   "pos": "50% 50%",
+   "in": [
+    "n6",
+    11.33
+   ],
+   "out": [
+    "n6",
+    15.2
+   ],
+   "tag": "Tersorok di celah seat"
+  },
+  {
+   "id": "p-poster",
+   "kind": "photo",
+   "image": "assets/photos/poster-kkm.jpg",
+   "pos": "50% 50%",
+   "in": [
+    "n4",
+    2.75
+   ],
+   "out": [
+    "n4",
+    10.95
+   ],
+   "tag": "Kenali lipas kereta",
+   "aspect": "4 / 5",
+   "fit": "contain",
+   "bg": "#fff",
+   "left": 280,
+   "right": 320
+  },
+  {
+   "id": "t-spray",
+   "kind": "title",
+   "in": [
+    "n6",
+    30.6
+   ],
+   "out": [
+    "n6",
+    34.35
+   ],
+   "kicker": "Spray je?",
+   "title": "Tak Merata!",
+   "sub": "lipas tersorok di celah",
+   "y": 330
+  },
+  {
    "id": "title-main",
+   "kind": "title",
+   "in": [
+    "n1",
+    0.05
+   ],
+   "out": [
+    "n1",
+    3.8
+   ],
+   "kicker": "Deep Clean Kereta",
+   "title": "Perlu Ada Vacuum",
+   "sub": "buka seat · sedut · tiup",
+   "y": 330
+  },
+  {
+   "id": "f-skru",
+   "kind": "feature",
+   "in": [
+    "n2",
+    0.75
+   ],
+   "out": [
+    "n2",
+    4.8
+   ],
+   "image": "assets/images/k-skru.jpg",
+   "pos": "50% 70%",
+   "stat": "4 Skru",
+   "label": "buka seat sendiri"
+  },
+  {
+   "id": "t-dagmara",
    "kind": "title",
    "in": [
     "c3",
@@ -303,75 +580,28 @@
    ],
    "out": [
     "c3",
-    5.6
+    6.5
    ],
-   "kicker": "Deep Clean Kereta",
-   "title": "Perlu Ada Vacuum",
-   "sub": "Dagmara DHVC01 · cordless 20V",
+   "kicker": "Senjata deep clean",
+   "title": "Dagmara Vacuum",
+   "sub": "cordless 20V · 200W",
    "y": 330
-  },
-  {
-   "id": "p-celah",
-   "kind": "photo",
-   "image": "assets/images/k-celah.jpg",
-   "pos": "50% 60%",
-   "in": [
-    "c3",
-    5.7
-   ],
-   "out": [
-    "c3",
-    7.8
-   ],
-   "tag": "Habuk celah karpet, sedut habis"
-  },
-  {
-   "id": "f-cordless",
-   "kind": "feature",
-   "in": [
-    "c3",
-    7.9
-   ],
-   "out": [
-    "c1",
-    22.28
-   ],
-   "image": "assets/images/k-hero.jpg",
-   "pos": "50% 45%",
-   "stat": "Cordless",
-   "statSize": 104,
-   "label": "tanpa wayar · 650g"
-  },
-  {
-   "id": "p-seat",
-   "kind": "photo",
-   "image": "assets/images/k-seat.jpg",
-   "pos": "50% 55%",
-   "in": [
-    "c4",
-    0.42
-   ],
-   "out": [
-    "c4",
-    2.1
-   ],
-   "tag": "Pasir bawah rel seat"
   },
   {
    "id": "f-blower",
    "kind": "feature",
    "in": [
     "c4",
-    3.4
+    2.2
    ],
    "out": [
     "c4",
-    5.5
+    4.85
    ],
    "image": "assets/images/k-ringan.jpg",
    "pos": "50% 40%",
    "stat": "Blower",
-   "label": "tiup keluar habuk tersorok"
+   "label": "tiup habuk tersorok"
   },
   {
    "id": "f-200w",
@@ -390,63 +620,31 @@
    "label": "sedut kuat ruang sempit"
   },
   {
-   "id": "f-20v",
-   "kind": "feature",
-   "in": [
-    "c2",
-    6.38
-   ],
-   "out": [
-    "c2",
-    11.0
-   ],
-   "image": "assets/images/k-20v.jpg",
-   "pos": "50% 70%",
-   "stat": "20V 4.0Ah",
-   "statSize": 96,
-   "label": "cas semula · tak perlu plug"
-  },
-  {
-   "id": "t-kereta",
+   "id": "t-6bulan",
    "kind": "title",
    "in": [
-    "c2",
-    49.3
+    "n1",
+    25.3
    ],
    "out": [
-    "c2",
-    52.7
+    "n1",
+    29.3
    ],
-   "kicker": "Cukup untuk",
-   "title": "1 Kereta",
-   "sub": "±20 minit sekali cas",
+   "kicker": "Deep clean",
+   "title": "6 Bulan Sekali",
+   "sub": "paling kurang setahun sekali",
    "y": 330
-  },
-  {
-   "id": "p-berbaloi",
-   "kind": "photo",
-   "image": "assets/images/k-bar.jpg",
-   "pos": "50% 50%",
-   "in": [
-    "c2",
-    53.0
-   ],
-   "out": [
-    "c2",
-    55.5
-   ],
-   "tag": "Berbaloi vs vacuum lain"
   },
   {
    "id": "f-set",
    "kind": "feature",
    "in": [
     "c2",
-    36.9
+    35.15
    ],
    "out": [
     "c2",
-    44.9
+    38.05
    ],
    "image": "assets/images/k-set.jpg",
    "pos": "50% 30%",
@@ -469,7 +667,7 @@
     "c2",
     48.0
    ],
-   "kicker": "Deep clean kereta",
+   "kicker": "Lindungi anak-anak",
    "title": "DAGMARA",
    "by": "Car Vacuum 20V · 200W",
    "button": "Tekan beg kuning"
@@ -484,59 +682,70 @@
   },
   {
    "file": "impact-bass-1.mp3",
-   "at": 1.1,
+   "at": 0.9,
    "lead": 0.04,
    "dur": 2.1,
    "vol": 0.28
   },
   {
-   "file": "impact-bass-1.mp3",
-   "at": [
-    "c3",
-    2.85
-   ],
-   "lead": 0.04,
-   "dur": 2.1,
-   "vol": 0.3
-  },
-  {
-   "file": "sparkle.mp3",
-   "at": [
-    "c3",
-    3.0
-   ],
-   "dur": 1.8,
-   "vol": 0.22
-  },
-  {
-   "file": "pop.mp3",
-   "at": [
-    "c3",
-    5.7
-   ],
-   "lead": 0.1,
-   "dur": 0.72,
-   "vol": 0.3
-  },
-  {
    "file": "whoosh.mp3",
    "at": [
-    "c1",
-    20.48
+    "n6",
+    1.63
    ],
    "lead": 0.13,
    "dur": 0.57,
    "vol": 0.25
   },
   {
-   "file": "pop.mp3",
+   "file": "whoosh.mp3",
    "at": [
-    "c1",
-    20.5
+    "n4",
+    2.7
    ],
-   "lead": 0.1,
-   "dur": 0.72,
-   "vol": 0.3
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "n6",
+    27.85
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "n2",
+    0.72
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c3",
+    0.38
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "n7",
+    0.0
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
   },
   {
    "file": "whoosh.mp3",
@@ -549,26 +758,6 @@
    "vol": 0.25
   },
   {
-   "file": "pop.mp3",
-   "at": [
-    "c4",
-    0.42
-   ],
-   "lead": 0.1,
-   "dur": 0.72,
-   "vol": 0.3
-  },
-  {
-   "file": "pop.mp3",
-   "at": [
-    "c4",
-    3.4
-   ],
-   "lead": 0.1,
-   "dur": 0.72,
-   "vol": 0.3
-  },
-  {
    "file": "whoosh.mp3",
    "at": [
     "c1",
@@ -579,74 +768,14 @@
    "vol": 0.25
   },
   {
-   "file": "pop.mp3",
-   "at": [
-    "c1",
-    11.86
-   ],
-   "lead": 0.1,
-   "dur": 0.72,
-   "vol": 0.3
-  },
-  {
    "file": "whoosh.mp3",
    "at": [
-    "c2",
-    6.34
+    "n1",
+    25.24
    ],
    "lead": 0.13,
    "dur": 0.57,
    "vol": 0.25
-  },
-  {
-   "file": "pop.mp3",
-   "at": [
-    "c2",
-    6.38
-   ],
-   "lead": 0.1,
-   "dur": 0.72,
-   "vol": 0.3
-  },
-  {
-   "file": "whoosh.mp3",
-   "at": [
-    "c2",
-    49.2
-   ],
-   "lead": 0.13,
-   "dur": 0.57,
-   "vol": 0.25
-  },
-  {
-   "file": "pop.mp3",
-   "at": [
-    "c2",
-    51.3
-   ],
-   "lead": 0.1,
-   "dur": 0.72,
-   "vol": 0.3
-  },
-  {
-   "file": "whoosh.mp3",
-   "at": [
-    "c2",
-    52.82
-   ],
-   "lead": 0.13,
-   "dur": 0.57,
-   "vol": 0.25
-  },
-  {
-   "file": "pop.mp3",
-   "at": [
-    "c2",
-    53.0
-   ],
-   "lead": 0.1,
-   "dur": 0.72,
-   "vol": 0.3
   },
   {
    "file": "whoosh.mp3",
@@ -659,16 +788,6 @@
    "vol": 0.25
   },
   {
-   "file": "pop.mp3",
-   "at": [
-    "c2",
-    36.9
-   ],
-   "lead": 0.1,
-   "dur": 0.72,
-   "vol": 0.3
-  },
-  {
    "file": "whoosh.mp3",
    "at": [
     "c2",
@@ -677,6 +796,165 @@
    "lead": 0.13,
    "dur": 0.57,
    "vol": 0.25
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "n1",
+    16.1
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "n1",
+    18.2
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "n1",
+    20.7
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "n1",
+    23.25
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "n6",
+    11.33
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "n4",
+    2.75
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": [
+    "n6",
+    30.6
+   ],
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.3
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": [
+    "n1",
+    0.05
+   ],
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "n2",
+    0.75
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": [
+    "c3",
+    2.85
+   ],
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c4",
+    2.2
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    11.86
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "n1",
+    25.3
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c2",
+    35.15
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "n1",
+    0.05
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "sparkle.mp3",
+   "at": [
+    "c3",
+    3.0
+   ],
+   "dur": 1.8,
+   "vol": 0.22
   },
   {
    "file": "pop.mp3",

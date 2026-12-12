@@ -32,18 +32,18 @@
             background: var(--ember); color: #fff; font: 800 40px/1 var(--serif); box-shadow: 0 12px 28px rgba(0,0,0,.35); }
 
   </style>
-  <div id="root" data-composition-id="p-celah" data-start="0" data-duration="2.1" data-width="1080" data-height="1920">
-    <div id="p-celah-card" class="pcard">
-      <div class="pframe"><img id="p-celah-img" src="assets/images/k-celah.jpg" alt="" style="object-position:50% 60%"></div>
-      <div id="p-celah-tag" class="ptag">Habuk celah karpet, sedut habis</div>
+  <div id="root" data-composition-id="p-lipas" data-start="0" data-duration="1.8667" data-width="1080" data-height="1920">
+    <div id="p-lipas-card" class="pcard" style="">
+      <div class="pframe" style="aspect-ratio:3 / 2;background:#111"><img id="p-lipas-img" src="assets/photos/lipas-karpet.jpg" alt="" style="object-position:50% 50%;object-fit:cover"></div>
+      <div id="p-lipas-tag" class="ptag">Anak lipas dalam kereta</div>
     </div>
   </div>
   <script>
     const tl = gsap.timeline({ paused: true });
-    tl.fromTo("#p-celah-card", {opacity: 0, y: 60, scale: 0.85, rotation: -2}, {opacity: 1, y: 0, scale: 1, rotation: 0, duration: 0.45, ease: "back.out(1.5)"}, 0);
-    tl.fromTo("#p-celah-img", {scale: 1.12}, {scale: 1.0, duration: 2.1, ease: "power1.out"}, 0);
-    tl.fromTo("#p-celah-tag", {opacity: 0, y: 20}, {opacity: 1, y: 0, duration: 0.3, ease: "expo.out"}, 0.25);
-    tl.to("#p-celah-card", {opacity: 0, scale: 0.9, duration: 0.2, ease: "power2.in"}, 1.8667);
-    window.__timelines["p-celah"] = tl;
+    tl.fromTo("#p-lipas-card", {opacity: 0, y: 60, scale: 0.85, rotation: -2}, {opacity: 1, y: 0, scale: 1, rotation: 0, duration: 0.45, ease: "back.out(1.5)"}, 0);
+    tl.fromTo("#p-lipas-img", {scale: 1.12}, {scale: 1.0, duration: 1.8667, ease: "power1.out"}, 0);
+    tl.fromTo("#p-lipas-tag", {opacity: 0, y: 20}, {opacity: 1, y: 0, duration: 0.3, ease: "expo.out"}, 0.25);
+    tl.to("#p-lipas-card", {opacity: 0, scale: 0.9, duration: 0.2, ease: "power2.in"}, 1.6333);
+    window.__timelines["p-lipas"] = tl;
   </script>
 </template>

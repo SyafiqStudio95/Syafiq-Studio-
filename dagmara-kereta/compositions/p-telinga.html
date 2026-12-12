@@ -32,18 +32,18 @@
             background: var(--ember); color: #fff; font: 800 40px/1 var(--serif); box-shadow: 0 12px 28px rgba(0,0,0,.35); }
 
   </style>
-  <div id="root" data-composition-id="p-seat" data-start="0" data-duration="1.6667" data-width="1080" data-height="1920">
-    <div id="p-seat-card" class="pcard">
-      <div class="pframe"><img id="p-seat-img" src="assets/images/k-seat.jpg" alt="" style="object-position:50% 55%"></div>
-      <div id="p-seat-tag" class="ptag">Pasir bawah rel seat</div>
+  <div id="root" data-composition-id="p-telinga" data-start="0" data-duration="1.6" data-width="1080" data-height="1920">
+    <div id="p-telinga-card" class="pcard" style="">
+      <div class="pframe" style="aspect-ratio:3 / 2;background:#111"><img id="p-telinga-img" src="assets/photos/baby-nangis.jpg" alt="" style="object-position:40% 50%;object-fit:cover"></div>
+      <div id="p-telinga-tag" class="ptag">Risau masuk telinga!</div>
     </div>
   </div>
   <script>
     const tl = gsap.timeline({ paused: true });
-    tl.fromTo("#p-seat-card", {opacity: 0, y: 60, scale: 0.85, rotation: -2}, {opacity: 1, y: 0, scale: 1, rotation: 0, duration: 0.45, ease: "back.out(1.5)"}, 0);
-    tl.fromTo("#p-seat-img", {scale: 1.12}, {scale: 1.0, duration: 1.6667, ease: "power1.out"}, 0);
-    tl.fromTo("#p-seat-tag", {opacity: 0, y: 20}, {opacity: 1, y: 0, duration: 0.3, ease: "expo.out"}, 0.25);
-    tl.to("#p-seat-card", {opacity: 0, scale: 0.9, duration: 0.2, ease: "power2.in"}, 1.4333);
-    window.__timelines["p-seat"] = tl;
+    tl.fromTo("#p-telinga-card", {opacity: 0, y: 60, scale: 0.85, rotation: -2}, {opacity: 1, y: 0, scale: 1, rotation: 0, duration: 0.45, ease: "back.out(1.5)"}, 0);
+    tl.fromTo("#p-telinga-img", {scale: 1.12}, {scale: 1.0, duration: 1.6, ease: "power1.out"}, 0);
+    tl.fromTo("#p-telinga-tag", {opacity: 0, y: 20}, {opacity: 1, y: 0, duration: 0.3, ease: "expo.out"}, 0.25);
+    tl.to("#p-telinga-card", {opacity: 0, scale: 0.9, duration: 0.2, ease: "power2.in"}, 1.3667);
+    window.__timelines["p-telinga"] = tl;
   </script>
 </template>
