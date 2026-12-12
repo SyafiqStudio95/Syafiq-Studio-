@@ -14,3 +14,4 @@ transcript/audio/
 *.log
 assets/photos/
 preview/film/assets/photos/
+thumbnail/*.jpg
