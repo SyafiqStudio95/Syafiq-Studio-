@@ -1,0 +1,702 @@
+{
+ "sources": {
+  "c1": "assets/video/c1.mp4",
+  "c2": "assets/video/c2.mp4",
+  "c3": "assets/video/c3.mp4",
+  "c4": "assets/video/c4.mp4"
+ },
+ "theme": {
+  "fonts": [
+   [
+    "Poppins",
+    "assets/fonts/Poppins-600.woff2",
+    600
+   ],
+   [
+    "Poppins",
+    "assets/fonts/Poppins-800.woff2",
+    800
+   ],
+   [
+    "Inter",
+    "assets/fonts/Inter-400.woff2",
+    400
+   ],
+   [
+    "Inter",
+    "assets/fonts/Inter-700.woff2",
+    700
+   ]
+  ],
+  "tokens": {
+   "--ink": "#071417",
+   "--paper": "#ffffff",
+   "--gold": "#ffd23f",
+   "--gold-deep": "#ffb400",
+   "--gold-hi": "#ffe45c",
+   "--btn-ink": "#1d1400",
+   "--ember": "#00a3b4",
+   "--serif": "\"Poppins\", Arial, sans-serif",
+   "--sans": "\"Inter\", Arial, sans-serif",
+   "--em-style": "normal",
+   "--cap-right": "300px",
+   "--cta-size": "112px",
+   "--title-size": "112px",
+   "--slam-size": "132px",
+   "--hook-scrim": ".45",
+   "--panel": "440px"
+  }
+ },
+ "grade": {
+  "note": "Teal Dagmara vacuum, dark car carpet and grey asphalt: soft teal-amber, shadows lifted a touch for carpet detail.",
+  "base": {
+   "intensity": 1,
+   "adjust": {
+    "contrast": 0.1,
+    "highlights": -0.14,
+    "shadows": 0.12,
+    "whites": 0.02,
+    "blacks": -0.03,
+    "temperature": 0.02,
+    "vibrance": 0.12,
+    "saturation": 0.03
+   },
+   "wheels": {
+    "highlights": {
+     "hue": 45,
+     "amount": 0.04,
+     "level": 0
+    }
+   },
+   "details": {
+    "vignette": 0.08,
+    "vignetteFeather": 0.75
+   }
+  },
+  "exposure": {
+   "c1": 0.0,
+   "c2": 0.03,
+   "c3": 0.12,
+   "c4": 0.0
+  },
+  "bakedLut": "grading/teal-amber.cube"
+ },
+ "edl": [
+  {
+   "src": "c3",
+   "in": 0.33,
+   "out": 2.18,
+   "a": 0.38,
+   "b": 2.1,
+   "z": 1.0,
+   "note": "Okey, kita tarik balik ke sini, tengok mana habuk ni.",
+   "cap": "Okey, kita tarik balik ke sini,|tengok mana *habuk* ni."
+  },
+  {
+   "src": "c3",
+   "in": 2.73,
+   "out": 8.2,
+   "a": 2.78,
+   "b": 3.3,
+   "z": 1.08,
+   "note": "Tengok ni!",
+   "cap": "*Tengok* ni!"
+  },
+  {
+   "src": "c1",
+   "in": 20.43,
+   "out": 22.3,
+   "a": 20.48,
+   "b": 22.14,
+   "z": 1.0,
+   "note": "Kita pasang, lepas tu saya cerita macam mana.",
+   "cap": "Kita pasang,|lepas tu saya cerita macam mana."
+  },
+  {
+   "src": "c4",
+   "in": 0.33,
+   "out": 5.6,
+   "a": 0.38,
+   "b": 2.06,
+   "z": 1.0,
+   "note": "Jadi macam inilah fungsi blower ni.",
+   "cap": "Jadi macam inilah|fungsi *blower* ni."
+  },
+  {
+   "src": "c1",
+   "in": 11.77,
+   "out": 13.84,
+   "a": 11.82,
+   "b": 13.68,
+   "z": 1.0,
+   "note": "Ni suction, angin dia kuat.",
+   "cap": "Ni *suction*,|angin dia *kuat*."
+  },
+  {
+   "src": "c2",
+   "in": 6.29,
+   "out": 7.18,
+   "a": 6.34,
+   "b": 7.1,
+   "z": 1.0,
+   "note": "Dan bateri dia,",
+   "cap": "Dan *bateri* dia,"
+  },
+  {
+   "src": "c2",
+   "in": 7.73,
+   "out": 9.28,
+   "a": 7.78,
+   "b": 9.2,
+   "z": 1.08,
+   "note": "tengok sini ada tiga bar,",
+   "cap": "tengok sini ada *tiga* *bar*,"
+  },
+  {
+   "src": "c2",
+   "in": 9.83,
+   "out": 11.06,
+   "a": 9.88,
+   "b": 10.9,
+   "z": 1.0,
+   "note": "ada lampu macam tu.",
+   "cap": "ada lampu macam tu."
+  },
+  {
+   "src": "c2",
+   "in": 49.15,
+   "out": 50.84,
+   "a": 49.2,
+   "b": 50.76,
+   "z": 1.14,
+   "note": "Tapi untuk nak guna tu,",
+   "cap": "Tapi untuk nak guna tu,"
+  },
+  {
+   "src": "c2",
+   "in": 51.21,
+   "out": 52.68,
+   "a": 51.26,
+   "b": 52.52,
+   "z": 1.0,
+   "note": "standard 20 minit.",
+   "cap": "standard *20* *minit*."
+  },
+  {
+   "src": "c2",
+   "in": 52.77,
+   "out": 55.62,
+   "a": 52.82,
+   "b": 55.5,
+   "z": 1.08,
+   "note": "Tapi okey lah, berbaloi lah berbanding vacuum yang lain.",
+   "cap": "Tapi okey lah, *berbaloi* lah|berbanding vacuum yang lain."
+  },
+  {
+   "src": "c2",
+   "in": 35.05,
+   "out": 45.06,
+   "a": 35.1,
+   "b": 44.9,
+   "z": 1.0,
+   "note": "Dia datang sekali dengan kepala macam ni, sekali dengan filter dia, ada berus macam ni, ni charger dia, datang dalam kotak macam ni.",
+   "cap": "Dia datang sekali dengan|*kepala* macam ni,|sekali dengan *filter* dia,|ada *berus* macam ni,|ni *charger* dia,|datang dalam *kotak* macam ni."
+  },
+  {
+   "src": "c2",
+   "in": 45.75,
+   "out": 49.02,
+   "a": 45.8,
+   "b": 48.86,
+   "z": 1.14,
+   "note": "Siapa berminat boleh beli, untuk jangka masa panjang.",
+   "cap": "Siapa berminat|boleh *beli*,|untuk jangka masa *panjang*."
+  }
+ ],
+ "hook": {
+  "overVoice": true,
+  "clips": [
+   {
+    "src": "c3",
+    "in": 10.6,
+    "out": 11.3
+   },
+   {
+    "src": "c4",
+    "in": 0.9,
+    "out": 1.6
+   },
+   {
+    "src": "c2",
+    "in": 17.0,
+    "out": 17.7
+   }
+  ],
+  "lines": [
+   {
+    "text": "CELAH KARPET KERETA",
+    "style": "kicker",
+    "y": 560,
+    "in": 0.05,
+    "out": 2.1
+   },
+   {
+    "text": "tengok mana",
+    "style": "question",
+    "y": 640,
+    "in": 0.1,
+    "out": 2.1
+   },
+   {
+    "text": "HABUK NI!",
+    "style": "slam",
+    "y": 760,
+    "in": 1.1,
+    "out": 2.1
+   }
+  ]
+ },
+ "overlays": [
+  {
+   "mode": "full",
+   "src": "c2",
+   "in": 1.0,
+   "dur": 1.8,
+   "at": [
+    "c1",
+    20.48
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c3",
+   "in": 9.0,
+   "dur": 3.3,
+   "at": [
+    "c2",
+    49.2
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c4",
+   "in": 3.0,
+   "dur": 2.7,
+   "at": [
+    "c2",
+    52.82
+   ]
+  }
+ ],
+ "tail": {
+  "src": "c3",
+  "in": 12.0,
+  "dur": 2.4
+ },
+ "cards": [
+  {
+   "id": "title-main",
+   "kind": "title",
+   "in": [
+    "c3",
+    2.85
+   ],
+   "out": [
+    "c3",
+    5.6
+   ],
+   "kicker": "Deep Clean Kereta",
+   "title": "Perlu Ada Vacuum",
+   "sub": "Dagmara DHVC01 · cordless 20V",
+   "y": 330
+  },
+  {
+   "id": "p-celah",
+   "kind": "photo",
+   "image": "assets/images/k-celah.jpg",
+   "pos": "50% 60%",
+   "in": [
+    "c3",
+    5.7
+   ],
+   "out": [
+    "c3",
+    7.8
+   ],
+   "tag": "Habuk celah karpet, sedut habis"
+  },
+  {
+   "id": "f-cordless",
+   "kind": "feature",
+   "in": [
+    "c3",
+    7.9
+   ],
+   "out": [
+    "c1",
+    22.28
+   ],
+   "image": "assets/images/k-hero.jpg",
+   "pos": "50% 45%",
+   "stat": "Cordless",
+   "statSize": 104,
+   "label": "tanpa wayar · 650g"
+  },
+  {
+   "id": "p-seat",
+   "kind": "photo",
+   "image": "assets/images/k-seat.jpg",
+   "pos": "50% 55%",
+   "in": [
+    "c4",
+    0.42
+   ],
+   "out": [
+    "c4",
+    2.1
+   ],
+   "tag": "Pasir bawah rel seat"
+  },
+  {
+   "id": "f-blower",
+   "kind": "feature",
+   "in": [
+    "c4",
+    3.4
+   ],
+   "out": [
+    "c4",
+    5.5
+   ],
+   "image": "assets/images/k-ringan.jpg",
+   "pos": "50% 40%",
+   "stat": "Blower",
+   "label": "tiup keluar habuk tersorok"
+  },
+  {
+   "id": "f-200w",
+   "kind": "feature",
+   "in": [
+    "c1",
+    11.86
+   ],
+   "out": [
+    "c1",
+    13.8
+   ],
+   "image": "assets/images/k-sedut.jpg",
+   "pos": "50% 60%",
+   "stat": "200W",
+   "label": "sedut kuat ruang sempit"
+  },
+  {
+   "id": "f-20v",
+   "kind": "feature",
+   "in": [
+    "c2",
+    6.38
+   ],
+   "out": [
+    "c2",
+    11.0
+   ],
+   "image": "assets/images/k-20v.jpg",
+   "pos": "50% 70%",
+   "stat": "20V 4.0Ah",
+   "statSize": 96,
+   "label": "cas semula · tak perlu plug"
+  },
+  {
+   "id": "t-kereta",
+   "kind": "title",
+   "in": [
+    "c2",
+    49.3
+   ],
+   "out": [
+    "c2",
+    52.7
+   ],
+   "kicker": "Cukup untuk",
+   "title": "1 Kereta",
+   "sub": "±20 minit sekali cas",
+   "y": 330
+  },
+  {
+   "id": "p-berbaloi",
+   "kind": "photo",
+   "image": "assets/images/k-bar.jpg",
+   "pos": "50% 50%",
+   "in": [
+    "c2",
+    53.0
+   ],
+   "out": [
+    "c2",
+    55.5
+   ],
+   "tag": "Berbaloi vs vacuum lain"
+  },
+  {
+   "id": "f-set",
+   "kind": "feature",
+   "in": [
+    "c2",
+    36.9
+   ],
+   "out": [
+    "c2",
+    44.9
+   ],
+   "image": "assets/images/k-set.jpg",
+   "pos": "50% 30%",
+   "stat": "Set Lengkap",
+   "statSize": 92,
+   "label": "nozzle · filter · charger"
+  },
+  {
+   "id": "cta",
+   "kind": "cta",
+   "in": [
+    "c2",
+    45.8
+   ],
+   "buttonAt": [
+    "c2",
+    46.6
+   ],
+   "pulseAt": [
+    "c2",
+    48.0
+   ],
+   "kicker": "Deep clean kereta",
+   "title": "DAGMARA",
+   "by": "Car Vacuum 20V · 200W",
+   "button": "Tekan beg kuning"
+  }
+ ],
+ "sfx": [
+  {
+   "file": "whoosh.mp3",
+   "at": 0.0,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": 1.1,
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.28
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": [
+    "c3",
+    2.85
+   ],
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.3
+  },
+  {
+   "file": "sparkle.mp3",
+   "at": [
+    "c3",
+    3.0
+   ],
+   "dur": 1.8,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c3",
+    5.7
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    20.48
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    20.5
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c4",
+    0.38
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c4",
+    0.42
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c4",
+    3.4
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    11.82
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    11.86
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c2",
+    6.34
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c2",
+    6.38
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c2",
+    49.2
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c2",
+    51.3
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c2",
+    52.82
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c2",
+    53.0
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c2",
+    35.1
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c2",
+    36.9
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c2",
+    45.8
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c2",
+    46.6
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.35
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": [
+    "c2",
+    48.0
+   ],
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.35
+  }
+ ]
+}

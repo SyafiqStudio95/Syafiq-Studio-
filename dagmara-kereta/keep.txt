@@ -1,0 +1,15 @@
+# src start end [. = sentence end] | caption groups (*word* = emphasis)
+# Deep Clean Kereta: demo-led order (c3 suction, c4 blower first), different lines from dagmara-vacuum
+c3 0.38 2.10 | Okey, kita tarik balik ke sini,|tengok mana *habuk* ni.
+c3 2.78 3.30 . | *Tengok* ni!
+c1 20.48 22.14 . | Kita pasang,|lepas tu saya cerita macam mana.
+c4 0.38 2.06 . | Jadi macam inilah|fungsi *blower* ni.
+c1 11.82 13.68 . | Ni *suction*,|angin dia *kuat*.
+c2 6.34 7.10 | Dan *bateri* dia,
+c2 7.78 9.20 | tengok sini ada *tiga* *bar*,
+c2 9.88 10.90 . | ada lampu macam tu.
+c2 49.20 50.76 | Tapi untuk nak guna tu,
+c2 51.26 52.52 . | standard *20* *minit*.
+c2 52.82 55.50 . | Tapi okey lah, *berbaloi* lah|berbanding vacuum yang lain.
+c2 35.10 44.90 . | Dia datang sekali dengan|*kepala* macam ni,|sekali dengan *filter* dia,|ada *berus* macam ni,|ni *charger* dia,|datang dalam *kotak* macam ni.
+c2 45.80 48.86 . | Siapa berminat|boleh *beli*,|untuk jangka masa *panjang*.
