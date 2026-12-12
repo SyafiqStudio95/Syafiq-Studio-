@@ -1,0 +1,12 @@
+# src start end [. = sentence end] | caption groups (*word* = emphasis)
+# Dropped: 22.70-24.26 "Pilih bahan. Bahan" (tersasul sebelum "Bahannya tebal").
+c1 0.00 2.14 . | Siapa sapu kelas|hari ini?
+c1 2.92 4.70 . | Siapa padam|papan *hitam*?
+c1 5.46 9.60 . | Dengan *Jadual* *Tugasan*,|semua murid tahu|giliran masing-masing!
+c1 9.88 13.02   | Ia datang dalam|*Set* *Keceriaan* *Kelas* *2027*,
+c1 13.30 22.12 . | bersama Jadual Waktu,|Peraturan Kelas,|Carta Organisasi,|Carta Hari Lahir,|Parking Lot|dan Carta Ganjaran.|Ada *43* design!
+c1 24.66 27.08 . | Bahannya *tebal*,|tahan lasak|dan *kalis* *air*.
+c1 27.82 32.22 . | Kutip yuran keceriaan kelas|*RM2–3* pun boleh,|atau guna duit sendiri|pun boleh.
+c1 32.54 33.74 . | Murid lebih|bertanggung-|*jawab*.
+c1 34.20 38.40 . | Kelas pun lebih *teratur*.|Klik *beg* *kuning* sekarang,|atau letak dulu|dalam troli.
+c1 38.72 42.00 . | *Kelas* *Ceria*,|Anak Murid *Teruja*,|Cikgu *Meroket*!
