@@ -1,6 +1,6 @@
 # Hollyland Lark A1 Video 6 — edit sheet
 
-Film length: 66.63s (23 cuts)
+Film length: 65.47s (23 cuts)
 
 | # | film in | dur | source | src in | src out | note |
 |---|---|---|---|---|---|---|
@@ -24,6 +24,6 @@ Film length: 66.63s (23 cuts)
 | 17 | 48.37 | 2.43 | c1 | 49.57 | 51.99 | Suara anda layak didengar dengan jelas. |
 | 18 | 50.80 | 4.13 | c1 | 51.99 | 56.12 | Hari ini 12.12, jangan biar peluang ini lepas. |
 | 19 | 54.93 | 2.00 | c1 | 56.13 | 58.14 | Memang rugi kalau tak beli mic berkualiti. |
-| 20 | 56.93 | 2.43 | c1 | 59.03 | 61.45 | Bila beli, pasti tak menyesal. |
-| 21 | 59.37 | 2.67 | c1 | 61.45 | 64.12 | Beli waktu promosi dan sale, memang berbaloi. |
-| 22 | 62.03 | 2.60 | c1 | 64.13 | 66.72 | Tekan beg kuning sekarang, letak dalam troli dulu. |
+| 20 | 56.93 | 1.27 | c1 | 60.21 | 61.45 | Pasti tak menyesal. |
+| 21 | 58.20 | 2.67 | c1 | 61.45 | 64.12 | Beli waktu promosi dan sale, memang berbaloi. |
+| 22 | 60.87 | 2.60 | c1 | 64.13 | 66.72 | Tekan beg kuning sekarang, letak dalam troli dulu. |

@@ -458,7 +458,7 @@ def cam(wid, vid, src_path, start, dur, mstart, audio, src_key, z=1.0, oy=46):
 
 for h in hook_clips:
     wid = f"hookcam{h['i']}"
-    cam(wid, f"hook{h['i']}", f"assets/video/hook_{h['i']}.mp4", h["start"], h["dur"], 0, "muted", h["src"], h.get("z", 1.0))
+    cam(wid, f"hook{h['i']}", f"assets/video/hook_{h['i']}.mp4", h["start"], h["dur"], 0, "muted", h["src"], h.get("z", 1.0), h.get("oy", 46))
     if OVER_VOICE:
         vids[-1] = vids[-1].replace('class="cam"', 'class="cam hookcam"', 1)
     wraps_js.append(f'    tl.fromTo("#{wid}", {{scale: {h.get("z", 1.0) * 1.14:.3f}}}, {{scale: {h.get("z", 1.0)}, duration: 0.45, ease: "expo.out", immediateRender: false}}, {h["start"]});')
@@ -495,7 +495,9 @@ for i, o in enumerate(OV):
         vids.append(f'      <div id="{wid}" class="cam ovfull"><video id="ovv{i}" class="clip footage" src="assets/video/ov_{i}.mp4" '
                     f'data-start="{st}" data-duration="{d}" data-media-start="0" data-track-index="1" muted '
                     f'data-color-grading="{grade_attr(o["src"])}" playsinline></video></div>')
-        wraps_js.append(f'    tl.fromTo("#{wid}", {{scale: 1.12}}, {{scale: 1.0, duration: 0.5, ease: "expo.out", immediateRender: false}}, {st});')
+        z, oy = o.get("z", 1.0), o.get("oy", 50)
+        wraps_js.append(f'    tl.set("#{wid}", {{scale: {z}, transformOrigin: "50% {oy}%"}}, 0);')
+        wraps_js.append(f'    tl.fromTo("#{wid}", {{scale: {z * 1.12:.3f}}}, {{scale: {z}, duration: 0.5, ease: "expo.out", immediateRender: false}}, {st});')
     else:
         side = o.get("side", "left")
         x = 120 if side == "left" else 888 - 330 - 24  # TikTok-safe right edge, room for the tilt

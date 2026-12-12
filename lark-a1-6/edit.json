@@ -18,7 +18,8 @@
   "a15": "assets/video/a15.mp4",
   "b1": "assets/video/b1.mp4",
   "b2": "assets/video/b2.mp4",
-  "b3": "assets/video/b3.mp4"
+  "b3": "assets/video/b3.mp4",
+  "r1": "assets/video/r1.mp4"
  },
  "theme": {
   "fonts": [
@@ -107,7 +108,8 @@
    "c1": 0.0,
    "b1": 0.0,
    "b2": 0.0,
-   "b3": 0.0
+   "b3": 0.0,
+   "r1": 0.0
   },
   "bakedLut": "grading/teal-amber.cube"
  },
@@ -115,19 +117,19 @@
   "overVoice": true,
   "clips": [
    {
-    "src": "a1",
-    "in": 4.0,
-    "out": 4.7
-   },
-   {
     "src": "a12",
     "in": 0.3,
     "out": 1.0
    },
    {
-    "src": "a15",
-    "in": 3.0,
-    "out": 3.7
+    "src": "b3",
+    "in": 9.0,
+    "out": 9.7
+   },
+   {
+    "src": "a8",
+    "in": 1.0,
+    "out": 1.7
    }
   ],
   "lines": [
@@ -357,13 +359,13 @@
   },
   {
    "src": "c1",
-   "in": 59.03,
+   "in": 60.21,
    "out": 61.45,
-   "a": 59.08,
+   "a": 60.26,
    "b": 61.32,
    "z": 1.0,
-   "note": "Bila beli, pasti tak menyesal.",
-   "cap": "Bila beli,|pasti *tak* *menyesal*."
+   "note": "Pasti tak menyesal.",
+   "cap": "Pasti *tak* *menyesal*."
   },
   {
    "src": "c1",
@@ -394,25 +396,27 @@
  "overlays": [
   {
    "mode": "full",
-   "src": "a1",
-   "in": 12.4,
+   "src": "b3",
+   "in": 5.0,
    "dur": 1.3,
    "at": [
     "c1",
     2.23
    ],
-   "note": "dengar semula"
+   "note": "dengar semula: kipas bising"
   },
   {
    "mode": "full",
-   "src": "a1",
-   "in": 13.6,
+   "src": "a15",
+   "in": 0.5,
    "dur": 2.5,
    "at": [
     "c1",
     17.65
    ],
-   "note": "content creator"
+   "note": "content creator: klip mic (zoom, tanpa dagu)",
+   "z": 1.6,
+   "oy": 100
   },
   {
    "mode": "full",
@@ -427,14 +431,25 @@
   },
   {
    "mode": "full",
-   "src": "a9",
-   "in": 2.0,
-   "dur": 3.09,
+   "src": "a7",
+   "in": 1.2,
+   "dur": 1.2,
    "at": [
     "c1",
     31.17
    ],
-   "note": "plug and play"
+   "note": "keluarkan receiver"
+  },
+  {
+   "mode": "full",
+   "src": "r1",
+   "in": 0.3,
+   "dur": 1.89,
+   "at": [
+    "c1",
+    32.37
+   ],
+   "note": "receiver tercucuk di phone"
   },
   {
    "mode": "full",
@@ -462,23 +477,14 @@
    "mode": "full",
    "src": "a15",
    "in": 6.0,
-   "dur": 2.3,
-   "at": [
-    "c1",
-    38.63
-   ],
-   "note": "studio"
-  },
-  {
-   "mode": "full",
-   "src": "a2",
-   "in": 13.0,
    "dur": 2.42,
    "at": [
     "c1",
     49.57
    ],
-   "note": "suara jelas"
+   "note": "suara jelas (zoom, tanpa dagu)",
+   "z": 1.6,
+   "oy": 100
   },
   {
    "mode": "full",
@@ -495,10 +501,10 @@
    "mode": "full",
    "src": "a7",
    "in": 1.6,
-   "dur": 2.42,
+   "dur": 1.36,
    "at": [
     "c1",
-    59.03
+    60.21
    ],
    "note": "tak menyesal"
   }
@@ -534,6 +540,12 @@
    "i2": [
     "c1",
     6.48
+   ],
+   "hero": "mic-broken",
+   "icons": [
+    "noise",
+    "mute",
+    "wind"
    ]
   },
   {
@@ -550,7 +562,7 @@
    "kicker": "Mic murah",
    "subA": "murah, rosak",
    "subB": "beli lagi",
-   "result": "Sama juga rosak",
+   "result": "Duit habis, sama juga",
    "resultTone": "bad",
    "label": "",
    "aAt": [
@@ -572,7 +584,12 @@
    "eqAt": [
     "c1",
     11.28
-   ]
+   ],
+   "iconA": "mic-broken",
+   "tagA": "MURAH",
+   "iconB": "mic-plus",
+   "tagB": "LAGI",
+   "resultIcon": "wallet"
   },
   {
    "id": "b-akibat",
@@ -591,7 +608,7 @@
    "items": [
     "Duit habis",
     "Masa terbuang",
-    "Tak dengar anda cakap"
+    "Penonton scroll"
    ],
    "i0": [
     "c1",
@@ -604,6 +621,12 @@
    "i2": [
     "c1",
     16.06
+   ],
+   "hero": "wallet",
+   "icons": [
+    "wallet",
+    "hourglass",
+    "scroll"
    ]
   },
   {
@@ -631,6 +654,11 @@
    "i1": [
     "c1",
     27.48
+   ],
+   "hero": "cart-ok",
+   "icons": [
+    "repeat",
+    "shield"
    ]
   },
   {
@@ -700,19 +728,28 @@
    "y": 300
   },
   {
-   "id": "l-studio",
-   "kind": "lower",
+   "id": "b-app",
+   "kind": "app",
    "in": [
     "c1",
-    38.68
+    38.63
    ],
    "out": [
     "c1",
-    40.9
+    40.93
    ],
-   "kicker": "Kualiti audio",
-   "title": "Setaraf studio",
-   "y": 300
+   "kicker": "App HollyAudio",
+   "title": "Laras ikut <span class=\"bx\">STUDIO</span>",
+   "images": [
+    "assets/images/app-connect.jpg",
+    "assets/images/app-tweak.jpg",
+    "assets/images/app-preset.jpg"
+   ],
+   "chips": [
+    "EQ",
+    "Gain 6 tahap",
+    "Preset"
+   ]
   },
   {
    "id": "b-nc",
@@ -767,6 +804,11 @@
    "i1": [
     "c1",
     47.76
+   ],
+   "hero": "battery",
+   "icons": [
+    "battery",
+    "signal"
    ]
   },
   {
@@ -994,16 +1036,6 @@
    "vol": 0.22
   },
   {
-   "file": "pop.mp3",
-   "at": [
-    "c1",
-    38.68
-   ],
-   "lead": 0.1,
-   "dur": 0.72,
-   "vol": 0.22
-  },
-  {
    "file": "whoosh.mp3",
    "at": [
     "c1",
@@ -1108,16 +1140,6 @@
    "at": [
     "c1",
     56.13
-   ],
-   "lead": 0.13,
-   "dur": 0.57,
-   "vol": 0.16
-  },
-  {
-   "file": "whoosh.mp3",
-   "at": [
-    "c1",
-    59.03
    ],
    "lead": 0.13,
    "dur": 0.57,
@@ -1252,6 +1274,106 @@
    "lead": 0.1,
    "dur": 0.72,
    "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    32.37
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.16
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    38.63
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    38.95
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.2
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    39.17
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.2
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    39.39
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.2
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    60.26
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.16
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    3.4499999999999997
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.2
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    12.4
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.2
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    22.82
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.2
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    44.76
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.2
   }
  ]
 }

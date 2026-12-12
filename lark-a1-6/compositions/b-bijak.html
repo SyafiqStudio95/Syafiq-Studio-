@@ -55,6 +55,13 @@
     .stat { font: 800 104px/1 "Poppins", Arial, sans-serif; color: #f3d98b; letter-spacing: -.02em; text-align: center; text-shadow: 0 10px 40px rgba(0,0,0,.45); }
     .lbl { font: 600 40px/1.25 "Inter", Arial, sans-serif; color: #f3ead7; text-align: center; }
 
+    .hero { width: 170px; height: 170px; border-radius: 50%; display: flex; align-items: center; justify-content: center; flex: none;
+            background: radial-gradient(circle at 35% 30%, #fff3c4 0%, #f3d98b 30%, #d4af37 62%, #8f6f22 100%); color: #141108;
+            box-shadow: 0 0 0 10px rgba(212,175,55,.16), 0 0 0 22px rgba(212,175,55,.07), 0 26px 60px rgba(0,0,0,.5); }
+    .hero.bad { background: radial-gradient(circle at 35% 30%, #ff8a95 0%, #e23a4c 40%, #a3172a 100%); color: #fff;
+                box-shadow: 0 0 0 10px rgba(226,58,76,.18), 0 0 0 22px rgba(226,58,76,.07), 0 26px 60px rgba(0,0,0,.5); }
+    .hero svg { width: 96px; height: 96px; }
+
   </style>
   <div id="root" data-composition-id="b-bijak" data-start="0" data-duration="5.6667" data-width="1080" data-height="1920">
     <div id="b-bijak-bg">
@@ -65,10 +72,11 @@
       <div class="vig"></div>
     </div>
     <div id="b-bijak-st" class="st"><div class="col" style="gap:30px">
+      <div id="b-bijak-h" class="hero  a"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 3.5h2.2l2.4 11h10.4l2.3-7.5H6"/><circle cx="9" cy="19.5" r="1.4"/><circle cx="17" cy="19.5" r="1.4"/><path d="M10.5 10.5l1.8 1.8 3.4-3.4"/></svg></div>
       <div id="b-bijak-k" class="pill  a">Pembeli bijak</div>
       <div id="b-bijak-t" class="big a">Beli<br><span class="bx">SEKALI</span></div>
       
-      <div class="col" style="gap:20px"><div id="b-bijak-i0" class="chip on a"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg>Tak beli berkali-kali</div><div id="b-bijak-i1" class="chip on a"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg>Sekali, terus berkualiti</div></div>
+      <div class="col" style="gap:20px"><div id="b-bijak-i0" class="chip on a"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M17 2l3 3-3 3"/><path d="M4 11v-1a5 5 0 0 1 5-5h11"/><path d="M7 22l-3-3 3-3"/><path d="M20 13v1a5 5 0 0 1-5 5H4"/></svg>Tak beli berkali-kali</div><div id="b-bijak-i1" class="chip on a"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5l8 3v6c0 5-3.4 8.8-8 10.5-4.6-1.7-8-5.5-8-10.5v-6z"/><path d="M12 7.5l1.4 2.9 3.1.4-2.3 2.2.6 3.1-2.8-1.5-2.8 1.5.6-3.1-2.3-2.2 3.1-.4z"/></svg>Sekali, terus berkualiti</div></div>
     </div></div>
   </div>
   <script>
@@ -78,6 +86,8 @@
     tl.fromTo("#b-bijak-b1", {x: 0, y: 0}, {x: 120, y: 90, duration: 5.6667, ease: "sine.inOut"}, 0);
     tl.fromTo("#b-bijak-b2", {x: 0, y: 0}, {x: -140, y: -100, duration: 5.6667, ease: "sine.inOut"}, 0);
     tl.fromTo("#b-bijak-bg .dust", {y: 0}, {y: -120, duration: 5.6667, ease: "none", stagger: 0.0}, 0);
+    tl.fromTo("#b-bijak-h", {opacity: 0, scale: 0.3, rotation: -25}, {opacity: 1, scale: 1, rotation: 0, duration: 0.55, ease: "back.out(2)"}, 0.02);
+    tl.to("#b-bijak-h", {rotation: 6, duration: 0.18, ease: "sine.inOut", yoyo: true, repeat: 3}, 0.6);
     tl.fromTo("#b-bijak-k", {opacity: 0, scale: 0.6, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.45, ease: "back.out(1.7)"}, 0.0667);
     tl.fromTo("#b-bijak-t", {opacity: 0, y: 50, filter: "blur(8px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.45, ease: "expo.out"}, 0.1667);
     tl.fromTo("#b-bijak-i0", {opacity: 0, scale: 0.6, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.45, ease: "back.out(1.7)"}, 1.2);

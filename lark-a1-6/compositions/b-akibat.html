@@ -55,6 +55,13 @@
     .stat { font: 800 104px/1 "Poppins", Arial, sans-serif; color: #f3d98b; letter-spacing: -.02em; text-align: center; text-shadow: 0 10px 40px rgba(0,0,0,.45); }
     .lbl { font: 600 40px/1.25 "Inter", Arial, sans-serif; color: #f3ead7; text-align: center; }
 
+    .hero { width: 170px; height: 170px; border-radius: 50%; display: flex; align-items: center; justify-content: center; flex: none;
+            background: radial-gradient(circle at 35% 30%, #fff3c4 0%, #f3d98b 30%, #d4af37 62%, #8f6f22 100%); color: #141108;
+            box-shadow: 0 0 0 10px rgba(212,175,55,.16), 0 0 0 22px rgba(212,175,55,.07), 0 26px 60px rgba(0,0,0,.5); }
+    .hero.bad { background: radial-gradient(circle at 35% 30%, #ff8a95 0%, #e23a4c 40%, #a3172a 100%); color: #fff;
+                box-shadow: 0 0 0 10px rgba(226,58,76,.18), 0 0 0 22px rgba(226,58,76,.07), 0 26px 60px rgba(0,0,0,.5); }
+    .hero svg { width: 96px; height: 96px; }
+
   </style>
   <div id="root" data-composition-id="b-akibat" data-start="0" data-duration="5.1667" data-width="1080" data-height="1920">
     <div id="b-akibat-bg">
@@ -65,10 +72,11 @@
       <div class="vig"></div>
     </div>
     <div id="b-akibat-st" class="st"><div class="col" style="gap:30px">
+      <div id="b-akibat-h" class="hero bad a"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7.5l11-4 1.5 4"/><rect x="2.5" y="7.5" width="19" height="13" rx="2.5"/><path d="M21.5 11.5h-4a2 2 0 0 0 0 4h4"/><circle cx="17.5" cy="13.5" r=".6" fill="currentColor"/></svg></div>
       <div id="b-akibat-k" class="pill bad a">Akibatnya</div>
       <div id="b-akibat-t" class="big a">Penonton<br><span class="rx">SCROLL</span></div>
       
-      <div class="col" style="gap:20px"><div id="b-akibat-i0" class="chip bad a"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"/></svg>Duit habis</div><div id="b-akibat-i1" class="chip bad a"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"/></svg>Masa terbuang</div><div id="b-akibat-i2" class="chip bad a"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"/></svg>Tak dengar anda cakap</div></div>
+      <div class="col" style="gap:20px"><div id="b-akibat-i0" class="chip bad a"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7.5l11-4 1.5 4"/><rect x="2.5" y="7.5" width="19" height="13" rx="2.5"/><path d="M21.5 11.5h-4a2 2 0 0 0 0 4h4"/><circle cx="17.5" cy="13.5" r=".6" fill="currentColor"/></svg>Duit habis</div><div id="b-akibat-i1" class="chip bad a"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2.5h12M6 21.5h12"/><path d="M7 2.5c0 5 10 6.5 10 9.5s-10 4.5-10 9.5M17 2.5c0 5-10 6.5-10 9.5s10 4.5 10 9.5"/><path d="M9.5 19h5"/></svg>Masa terbuang</div><div id="b-akibat-i2" class="chip bad a"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="6.5" y="2" width="11" height="20" rx="2.5"/><path d="M12 16V7.5M9 10.5l3-3 3 3"/><path d="M10.5 19h3"/></svg>Penonton scroll</div></div>
     </div></div>
   </div>
   <script>
@@ -78,6 +86,8 @@
     tl.fromTo("#b-akibat-b1", {x: 0, y: 0}, {x: 120, y: 90, duration: 5.1667, ease: "sine.inOut"}, 0);
     tl.fromTo("#b-akibat-b2", {x: 0, y: 0}, {x: -140, y: -100, duration: 5.1667, ease: "sine.inOut"}, 0);
     tl.fromTo("#b-akibat-bg .dust", {y: 0}, {y: -120, duration: 5.1667, ease: "none", stagger: 0.0}, 0);
+    tl.fromTo("#b-akibat-h", {opacity: 0, scale: 0.3, rotation: -25}, {opacity: 1, scale: 1, rotation: 0, duration: 0.55, ease: "back.out(2)"}, 0.02);
+    tl.to("#b-akibat-h", {rotation: 6, duration: 0.18, ease: "sine.inOut", yoyo: true, repeat: 3}, 0.6);
     tl.fromTo("#b-akibat-k", {opacity: 0, scale: 0.6, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.45, ease: "back.out(1.7)"}, 0.0667);
     tl.fromTo("#b-akibat-t", {opacity: 0, y: 50, filter: "blur(8px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.45, ease: "expo.out"}, 0.1667);
     tl.fromTo("#b-akibat-i0", {opacity: 0, scale: 0.6, y: 30}, {opacity: 1, scale: 1, y: 0, duration: 0.45, ease: "back.out(1.7)"}, 0.7667);

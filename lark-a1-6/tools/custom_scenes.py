@@ -43,6 +43,45 @@ ICON = {
     "cart": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h2l2.4 11h10.2L20 8H6.2"/><circle cx="9" cy="19.5" r="1.4"/><circle cx="17" cy="19.5" r="1.4"/></svg>',
 }
 
+ICON.update({
+    "mic-broken": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="2.5" width="8" height="12" rx="4"/><path d="M12.6 3.2l-1.8 3.4 2.4 1.9-1.9 3.6"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3M8.5 21h7"/><path d="M20.5 3.5l-1.6 1.6M22 7.5h-2.2"/></svg>',
+    "mic-plus": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.5" width="7" height="11" rx="3.5"/><path d="M3 10.5a6.5 6.5 0 0 0 13 0M9.5 17v3.5M6.5 20.5h6"/><path d="M19 6v6M16 9h6"/></svg>',
+    "repeat": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M17 2l3 3-3 3"/><path d="M4 11v-1a5 5 0 0 1 5-5h11"/><path d="M7 22l-3-3 3-3"/><path d="M20 13v1a5 5 0 0 1-5 5H4"/></svg>',
+    "wallet": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7.5l11-4 1.5 4"/><rect x="2.5" y="7.5" width="19" height="13" rx="2.5"/><path d="M21.5 11.5h-4a2 2 0 0 0 0 4h4"/><circle cx="17.5" cy="13.5" r=".6" fill="currentColor"/></svg>',
+    "hourglass": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2.5h12M6 21.5h12"/><path d="M7 2.5c0 5 10 6.5 10 9.5s-10 4.5-10 9.5M17 2.5c0 5-10 6.5-10 9.5s10 4.5 10 9.5"/><path d="M9.5 19h5"/></svg>',
+    "noise": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5h3.5L11 5.5v13l-4.5-4H3z"/><path d="M15 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/><path d="M21 4l-1 1M21 20l-1-1"/></svg>',
+    "mute": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5h3.5L11 5.5v13l-4.5-4H3z"/><path d="M15.5 9l5.5 6M21 9l-5.5 6"/></svg>',
+    "wind": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h9.5a2.5 2.5 0 1 0-2.5-2.5"/><path d="M3 12h15a3 3 0 1 1-3 3"/><path d="M3 16h6"/></svg>',
+    "scroll": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="6.5" y="2" width="11" height="20" rx="2.5"/><path d="M12 16V7.5M9 10.5l3-3 3 3"/><path d="M10.5 19h3"/></svg>',
+    "cart-ok": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 3.5h2.2l2.4 11h10.4l2.3-7.5H6"/><circle cx="9" cy="19.5" r="1.4"/><circle cx="17" cy="19.5" r="1.4"/><path d="M10.5 10.5l1.8 1.8 3.4-3.4"/></svg>',
+    "shield": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5l8 3v6c0 5-3.4 8.8-8 10.5-4.6-1.7-8-5.5-8-10.5v-6z"/><path d="M12 7.5l1.4 2.9 3.1.4-2.3 2.2.6 3.1-2.8-1.5-2.8 1.5.6-3.1-2.3-2.2 3.1-.4z"/></svg>',
+    "battery": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="17" height="10" rx="2.2"/><path d="M22 10.5v3"/><path d="M11.5 8.8l-2.5 3.6h3.2l-2.5 3.6"/></svg>',
+    "signal": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8.5a15 15 0 0 1 20 0M5 12a10 10 0 0 1 14 0M8.5 15.5a5 5 0 0 1 7 0"/><circle cx="12" cy="19" r="1.2" fill="currentColor"/></svg>',
+    "app": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg>',
+})
+
+HERO_CSS = """
+    .hero { width: 170px; height: 170px; border-radius: 50%; display: flex; align-items: center; justify-content: center; flex: none;
+            background: radial-gradient(circle at 35% 30%, #fff3c4 0%, #f3d98b 30%, #d4af37 62%, #8f6f22 100%); color: #141108;
+            box-shadow: 0 0 0 10px rgba(212,175,55,.16), 0 0 0 22px rgba(212,175,55,.07), 0 26px 60px rgba(0,0,0,.5); }
+    .hero.bad { background: radial-gradient(circle at 35% 30%, #ff8a95 0%, #e23a4c 40%, #a3172a 100%); color: #fff;
+                box-shadow: 0 0 0 10px rgba(226,58,76,.18), 0 0 0 22px rgba(226,58,76,.07), 0 26px 60px rgba(0,0,0,.5); }
+    .hero svg { width: 96px; height: 96px; }
+"""
+
+
+def _hero(cid, c, tone):
+    if not c.get("hero"):
+        return ""
+    return f'<div id="{cid}-h" class="hero {"bad" if tone == "bad" else ""} a">{ICON[c["hero"]]}</div>'
+
+
+def _hero_js(cid, c):
+    if not c.get("hero"):
+        return []
+    return [f'    tl.fromTo("#{cid}-h", {{opacity: 0, scale: 0.3, rotation: -25}}, {{opacity: 1, scale: 1, rotation: 0, duration: 0.55, ease: "back.out(2)"}}, 0.02);',
+            f'    tl.to("#{cid}-h", {{rotation: 6, duration: 0.18, ease: "sine.inOut", yoyo: true, repeat: 3}}, 0.6);']
+
 
 def _bg(cid):
     dust = []
@@ -99,19 +138,22 @@ def b_list(cid, c):
     items = []
     for k, it in enumerate(c["items"]):
         cls = "chip bad" if tone == "bad" else "chip on"
-        items.append(f'<div id="{cid}-i{k}" class="{cls} a">{ICON["x" if tone == "bad" else "ok"]}{esc(it)}</div>')
+        ic = (c.get("icons") or [None] * 99)[k] or ("x" if tone == "bad" else "ok")
+        items.append(f'<div id="{cid}-i{k}" class="{cls} a">{ICON[ic]}{esc(it)}</div>')
     img = ""
     if c.get("image"):
         img = (f'<div id="{cid}-img" class="shot a" style="width:{c.get("imgW", 520)}px; height:{c.get("imgH", 380)}px">'
                f'<img src="{c["image"]}" alt="" style="object-position:{c.get("pos", "50% 50%")}"></div>')
     body = _bg(cid) + f"""
     <div id="{cid}-st" class="st"><div class="col" style="gap:30px">
+      {_hero(cid, c, tone)}
       <div id="{cid}-k" class="pill {"bad" if tone == "bad" else ""} a">{esc(c["kicker"])}</div>
       <div id="{cid}-t" class="big a">{head}</div>
       {img}
       <div class="col" style="gap:20px">{"".join(items)}</div>
     </div></div>"""
     js = _bg_js(cid, d)
+    js += _hero_js(cid, c)
     js.append(_pop(f"#{cid}-k", 0.05))
     js.append(_pop(f"#{cid}-t", 0.18, "rise"))
     if img:
@@ -120,7 +162,7 @@ def b_list(cid, c):
     for k in range(n):
         t = _rel(c, f"i{k}", a, None) if f"i{k}" in c else (0.8 + k * (d - 1.6) / max(1, n))
         js.append(_pop(f"#{cid}-i{k}", t))
-    _register(cid, a, d, body, "", js)
+    _register(cid, a, d, body, HERO_CSS, js)
 
 
 def b_spec(cid, c):
@@ -215,21 +257,25 @@ def b_math(cid, c):
     """Mic A + Mic B = one better mic: two price tiles, an X on A, then the sum."""
     a, b = T(c["in"]), T(c["out"]); d = fr(b - a)
     R = lambda k, dflt: _rel(c, k, a, dflt)
-    tile = lambda tid, name, sub: (f'<div id="{cid}-{tid}" class="mt a"><div class="mi">{ICON["mic"]}</div>'
-                                   f'<div class="mn">{esc(name)}</div><div class="ms">{esc(sub)}</div></div>')
+    tile = lambda tid, name, sub, ic="mic", tag="": (f'<div id="{cid}-{tid}" class="mt a"><div class="mi">{ICON[ic]}</div>'
+                                   f'<div class="mn">{esc(name)}</div><div class="ms">{esc(sub)}</div>'
+                                   + (f'<div class="mtag">{esc(tag)}</div>' if tag else "") + '</div>')
     body = _bg(cid) + f"""
     <div id="{cid}-st" class="st"><div class="col" style="gap:24px">
       <div id="{cid}-k" class="pill a">{esc(c["kicker"])}</div>
       <div class="row" style="gap:26px; align-items:center">
-        <div style="position:relative">{tile("A", "Mic A", c.get("subA", "beli dulu"))}<div id="{cid}-x" class="mx a">{ICON["x"]}</div></div>
+        <div style="position:relative">{tile("A", "Mic A", c.get("subA", "beli dulu"), c.get("iconA", "mic"), c.get("tagA", ""))}<div id="{cid}-x" class="mx a">{ICON["x"]}</div></div>
         <div id="{cid}-plus" class="op a">+</div>
-        {tile("B", "Mic B", c.get("subB", "beli lagi"))}
+        {tile("B", "Mic B", c.get("subB", "beli lagi"), c.get("iconB", "mic"), c.get("tagB", ""))}
       </div>
       <div id="{cid}-eq" class="op a" style="font-size:84px">=</div>
-      <div id="{cid}-res" class="chip {"bad" if c.get("resultTone") == "bad" else "on"} a" style="font-size:44px; padding:24px 40px">{ICON["x" if c.get("resultTone") == "bad" else "ok"]}{esc(c["result"])}</div>
+      <div id="{cid}-res" class="chip {"bad" if c.get("resultTone") == "bad" else "on"} a" style="font-size:44px; padding:24px 40px">{ICON[c.get("resultIcon") or ("x" if c.get("resultTone") == "bad" else "ok")]}{esc(c["result"])}</div>
       <div id="{cid}-l" class="lbl a">{esc(c.get("label", ""))}</div>
     </div></div>"""
     css = """
+    .mt { position: relative; }
+    .mtag { position: absolute; top: -18px; right: -18px; padding: 8px 16px; border-radius: 12px; background: #c8283a; color: #fff;
+            font: 800 26px/1 "Poppins", Arial, sans-serif; letter-spacing: .06em; transform: rotate(8deg); box-shadow: 0 10px 24px rgba(0,0,0,.4); }
     .mt { width: 290px; padding: 26px 20px 24px; border-radius: 34px; text-align: center;
           background: linear-gradient(160deg, #202024 0%, #141417 100%); border: 1.5px solid rgba(212,175,55,.38); box-shadow: 0 30px 80px rgba(0,0,0,.38); }
     .mi { width: 90px; height: 90px; margin: 0 auto; color: #f3d98b; } .mi svg { width: 100%; height: 100%; }
@@ -252,5 +298,35 @@ def b_math(cid, c):
     _register(cid, a, d, body, css, js)
 
 
+def b_app(cid, c):
+    """App screens: kicker, headline, three phone screenshots fanned out, chips."""
+    a, b = T(c["in"]), T(c["out"]); d = fr(b - a)
+    rot = [-9, 0, 9]
+    shots = "".join(
+        f'<div id="{cid}-p{k}" class="ph a" style="transform: rotate({rot[k]}deg) translateY({abs(rot[k]) * 3}px); z-index:{2 if k == 1 else 1}">'
+        f'<img src="{im}" alt="" style="object-position:{c.get("pos", "50% 52%")}"></div>' for k, im in enumerate(c["images"]))
+    chips = "".join(f'<div id="{cid}-c{k}" class="chip on a">{esc(x)}</div>' for k, x in enumerate(c.get("chips", [])))
+    body = _bg(cid) + f"""
+    <div id="{cid}-st" class="st"><div class="col" style="gap:26px">
+      <div id="{cid}-k" class="pill a">{ICON["app"].replace("<svg ", '<svg style="width:30px;height:30px;vertical-align:-6px;margin-right:10px" ', 1)}{esc(c["kicker"])}</div>
+      <div id="{cid}-t" class="big a" style="font-size:78px">{c["title"]}</div>
+      <div class="row" style="gap:0">{shots}</div>
+      <div class="row" style="gap:14px; flex-wrap:wrap">{chips}</div>
+    </div></div>"""
+    css = """
+    .ph { width: 236px; height: 400px; margin: 0 -14px; border-radius: 34px; overflow: hidden; background: #0d0d0f;
+          border: 4px solid rgba(243,217,139,.75); box-shadow: 0 30px 70px rgba(0,0,0,.55); }
+    .ph img { width: 100%; height: 100%; object-fit: cover; display: block; }
+"""
+    js = _bg_js(cid, d)
+    js.append(_pop(f"#{cid}-k", 0.05))
+    js.append(_pop(f"#{cid}-t", 0.15, "rise"))
+    for k in range(len(c["images"])):
+        js.append(f'    tl.fromTo("#{cid}-p{k}", {{opacity: 0, y: 120, scale: 0.7}}, {{opacity: 1, y: {abs(rot[k]) * 3}, scale: 1, duration: 0.5, ease: "back.out(1.6)"}}, {fr(0.3 + k * 0.22)});')
+    for k in range(len(c.get("chips", []))):
+        js.append(_pop(f"#{cid}-c{k}", 1.0 + k * 0.25))
+    _register(cid, a, d, body, css, js)
+
+
 for c in E.get("bcards", []):
-    {"list": b_list, "spec": b_spec, "sale": b_sale, "cta": b_cta, "lower": b_lower, "math": b_math}[c["kind"]](c["id"], c)
+    {"list": b_list, "spec": b_spec, "sale": b_sale, "cta": b_cta, "lower": b_lower, "math": b_math, "app": b_app}[c["kind"]](c["id"], c)
