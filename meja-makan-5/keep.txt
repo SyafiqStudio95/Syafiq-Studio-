@@ -2,6 +2,11 @@
 # voice over: Drive folder "Video 5" (Recorder - 20261212-1146.m4a, re-recorded) -> assets/video/v1.mp4 (Skrip 1 "Persediaan Ramadan Bermula")
 # dropped: 32.62-35.22 first read "Design rattan minimalis moden, w-" (cut short; re-read at 36.22)
 # dropped: 51.38-52.42 first "Klik beli sekarang" (repeated at 53.30)
+# dropped: 16.16-16.64 false start "Lavin-" after "setiap hari"
+# dropped: 16.98-18.10 stutter "LAVIN STOCK Set," restarted at 18.42
+# dropped: 23.52-23.95 stutter "Kualit-" before "Kualiti dia terjamin"
+# dropped: 28.47-28.60 stutter "un-" (repeated "untuk")
+# dropped: 53.30-53.68 false start "Se-" before "Klik beli sekarang"
 # captions follow the script where Whisper misheard: "Kualiti dia terjamin", kerusi, design, moden
 v1 0.00 1.06 . | Dah masuk *Rejab*.
 v1 1.58 3.80 . | Rumah awak dah bersedia|untuk *Ramadan*?
@@ -9,13 +14,14 @@ v1 4.06 6.84 | Ramai fokus pada beli|*juadah* dan *ibadah*,
 v1 7.24 8.96 . | tapi lupa *ruang* *makan*.
 v1 9.46 10.64 | Bila *Ramadan* tiba,
 v1 10.88 13.70 | di meja makanlah|satu *family* berkumpul,
-v1 13.94 16.64 . | *bersahur* dan *berbuka*|setiap hari.
-v1 16.98 21.08 | *LAVIN* *STOCK* Set Meja Makan|Rattan *6* *Seater*,
+v1 13.94 15.80 . | *bersahur* dan *berbuka*|setiap hari.
+v1 18.42 21.08 | *LAVIN* *STOCK* Set Meja Makan|Rattan *6* *Seater*,
 v1 21.32 23.16 . | muat untuk 6 orang|dengan *selesa*.
-v1 23.52 25.60 . | Kualiti dia *terjamin*.
+v1 24.28 25.60 . | Kualiti dia *terjamin*.
 v1 26.02 26.80 | Meja *kukuh*,
 v1 27.02 27.94 | kerusi *stabil*,
-v1 28.20 29.68 | tahan untuk kegunaan harian
+v1 28.20 28.46 | tahan
+v1 28.62 29.68 | untuk kegunaan harian
 v1 30.10 32.24 . | sepanjang bulan *puasa*|dan seterusnya.
 v1 36.22 38.54 | Design rattan minimalis *moden*
 v1 38.74 40.74 . | buat ruang makan nampak|*kemas* dan *mewah*.
@@ -24,5 +30,5 @@ v1 42.72 44.58 . | harga *istimewa*|cuma hari ni je.
 v1 45.16 46.30 | Tunggu dekat Ramadan,
 v1 46.56 49.52 . | harga mesti dah *naik*|dan stok pun mungkin dah *habis*.
 v1 49.78 50.94 . | *Rugi* kalau terlepas!
-v1 53.30 54.90 | Klik *Beli* *Sekarang*.
+v1 53.72 54.90 | Klik *Beli* *Sekarang*.
 v1 55.00 56.46 . | Promo *12.12*!

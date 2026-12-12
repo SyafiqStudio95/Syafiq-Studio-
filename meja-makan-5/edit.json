@@ -214,18 +214,18 @@
   {
    "src": "v1",
    "in": 13.89,
-   "out": 16.8,
+   "out": 15.96,
    "a": 13.94,
-   "b": 16.64,
+   "b": 15.8,
    "z": 1.0,
    "note": "bersahur dan berbuka setiap hari.",
    "cap": "*bersahur* dan *berbuka*|setiap hari."
   },
   {
    "src": "v1",
-   "in": 16.93,
+   "in": 18.37,
    "out": 21.16,
-   "a": 16.98,
+   "a": 18.42,
    "b": 21.08,
    "z": 1.14,
    "note": "LAVIN STOCK Set Meja Makan Rattan 6 Seater,",
@@ -243,9 +243,9 @@
   },
   {
    "src": "v1",
-   "in": 23.47,
+   "in": 24.23,
    "out": 25.76,
-   "a": 23.52,
+   "a": 24.28,
    "b": 25.6,
    "z": 1.08,
    "note": "Kualiti dia terjamin.",
@@ -274,12 +274,22 @@
   {
    "src": "v1",
    "in": 28.15,
-   "out": 29.76,
+   "out": 28.54,
    "a": 28.2,
-   "b": 29.68,
+   "b": 28.46,
    "z": 1.0,
-   "note": "tahan untuk kegunaan harian",
-   "cap": "tahan untuk kegunaan harian"
+   "note": "tahan",
+   "cap": "tahan"
+  },
+  {
+   "src": "v1",
+   "in": 28.57,
+   "out": 29.76,
+   "a": 28.62,
+   "b": 29.68,
+   "z": 1.08,
+   "note": "untuk kegunaan harian",
+   "cap": "untuk kegunaan harian"
   },
   {
    "src": "v1",
@@ -363,11 +373,11 @@
   },
   {
    "src": "v1",
-   "in": 53.25,
+   "in": 53.67,
    "out": 54.95,
-   "a": 53.3,
+   "a": 53.72,
    "b": 54.9,
-   "z": 1.08,
+   "z": 1.0,
    "note": "Klik Beli Sekarang.",
    "cap": "Klik *Beli* *Sekarang*."
   },
@@ -413,64 +423,64 @@
    "mode": "full",
    "src": "c16",
    "in": 15.0,
-   "dur": 2.91,
+   "dur": 2.07,
    "at": 12.8
   },
   {
    "mode": "full",
    "src": "c15",
    "in": 18.0,
-   "dur": 6.28,
-   "at": 15.71
+   "dur": 4.79,
+   "at": 14.87
   },
   {
    "mode": "full",
    "src": "c16",
    "in": 10.0,
-   "dur": 4.25,
-   "at": 21.99
+   "dur": 3.49,
+   "at": 19.71
   },
   {
    "mode": "full",
    "src": "c15",
    "in": 10.0,
-   "dur": 3.96,
-   "at": 26.24
+   "dur": 3.93,
+   "at": 23.2
   },
   {
    "mode": "full",
    "src": "c15",
    "in": 20.0,
    "dur": 4.63,
-   "at": 30.2
+   "at": 27.13
   },
   {
    "mode": "full",
    "src": "c16",
    "in": 8.0,
    "dur": 3.74,
-   "at": 34.83
+   "at": 31.76
   },
   {
    "mode": "full",
    "src": "c15",
    "in": 14.0,
    "dur": 4.44,
-   "at": 38.57
+   "at": 35.5
   },
   {
    "mode": "full",
    "src": "c13",
    "in": 9.0,
    "dur": 1.37,
-   "at": 43.01
+   "at": 39.94
   },
   {
    "mode": "full",
    "src": "c15",
    "in": 0.0,
-   "dur": 3.32,
-   "at": 44.38
+   "dur": 2.9,
+   "at": 41.31
   }
  ],
  "cards": [
@@ -544,7 +554,7 @@
    ],
    "out": [
     "v1",
-    15.2
+    14.95
    ],
    "image": "assets/images/p-sahur.jpg",
    "pos": "50% 50%",
@@ -555,11 +565,11 @@
    "kind": "photo",
    "in": [
     "v1",
-    15.25
+    15.0
    ],
    "out": [
     "v1",
-    16.62
+    15.78
    ],
    "image": "assets/images/p-buka.jpg",
    "pos": "50% 50%",
@@ -570,7 +580,7 @@
    "kind": "title",
    "in": [
     "v1",
-    17.0
+    18.45
    ],
    "out": [
     "v1",
@@ -602,7 +612,7 @@
    "kind": "feature",
    "in": [
     "v1",
-    23.55
+    24.3
    ],
    "out": [
     "v1",
@@ -704,11 +714,11 @@
    "kind": "cta",
    "in": [
     "v1",
-    53.32
+    53.74
    ],
    "buttonAt": [
     "v1",
-    53.55
+    53.95
    ],
    "pulseAt": [
     "v1",
@@ -801,7 +811,7 @@
    "file": "pop.mp3",
    "at": [
     "v1",
-    15.3
+    15.05
    ],
    "lead": 0.1,
    "dur": 0.72,
@@ -811,7 +821,7 @@
    "file": "whoosh.mp3",
    "at": [
     "v1",
-    16.98
+    18.43
    ],
    "lead": 0.13,
    "dur": 0.57,
@@ -821,7 +831,7 @@
    "file": "sparkle.mp3",
    "at": [
     "v1",
-    17.5
+    18.9
    ],
    "dur": 1.8,
    "vol": 0.25
@@ -850,7 +860,7 @@
    "file": "pop.mp3",
    "at": [
     "v1",
-    23.7
+    24.45
    ],
    "lead": 0.1,
    "dur": 0.72,
@@ -949,7 +959,7 @@
    "file": "whoosh.mp3",
    "at": [
     "v1",
-    53.31
+    53.73
    ],
    "lead": 0.13,
    "dur": 0.57,
@@ -959,7 +969,7 @@
    "file": "pop.mp3",
    "at": [
     "v1",
-    53.55
+    53.95
    ],
    "lead": 0.1,
    "dur": 0.72,
