@@ -8,7 +8,8 @@
   "a5": "assets/video/a5.mp4",
   "a6": "assets/video/a6.mp4",
   "a7": "assets/video/a7.mp4",
-  "a8": "assets/video/a8.mp4"
+  "a8": "assets/video/a8.mp4",
+  "g1": "assets/video/g1.mp4"
  },
  "theme": {
   "fonts": [
@@ -87,7 +88,8 @@
    "a5": 0,
    "a6": 0.05,
    "a7": -0.05,
-   "a8": 0
+   "a8": 0,
+   "g1": 0
   },
   "bakedLut": "grading/teal-amber.cube"
  },
@@ -95,19 +97,19 @@
   "overVoice": true,
   "clips": [
    {
-    "src": "a7",
-    "in": 0.4,
-    "out": 1.17
+    "src": "g1",
+    "in": 0.0,
+    "out": 1.1
    },
    {
-    "src": "a8",
-    "in": 1.0,
-    "out": 1.77
+    "src": "a7",
+    "in": 0.4,
+    "out": 1.0
    },
    {
     "src": "a4",
     "in": 0.2,
-    "out": 0.96
+    "out": 0.8
    }
   ],
   "lines": [
@@ -573,6 +575,12 @@
    "file": "whoosh.mp3",
    "at": 0.0,
    "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "impact-bass-2.mp3",
+   "at": 0.0,
+   "dur": 1.5,
    "vol": 0.25
   },
   {
