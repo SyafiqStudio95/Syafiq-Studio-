@@ -351,8 +351,9 @@ def photo_scene(cid, c):
     """A still photo (problem / lifestyle shot) on a rounded card with a bold tag, upper half of frame."""
     a, b = T(c["in"]), T(c["out"])
     d = fr(b - a)
-    body = f"""    <div id="{cid}-card" class="pcard">
-      <div class="pframe"><img id="{cid}-img" src="{c["image"]}" alt="" style="object-position:{c.get("pos", "50% 50%")}"></div>
+    box = f'left:{c["left"]}px;right:{c["right"]}px;' if "left" in c else ""
+    body = f"""    <div id="{cid}-card" class="pcard" style="{box}">
+      <div class="pframe" style="aspect-ratio:{c.get("aspect", "3 / 2")};background:{c.get("bg", "#111")}"><img id="{cid}-img" src="{c["image"]}" alt="" style="object-position:{c.get("pos", "50% 50%")};object-fit:{c.get("fit", "cover")}"></div>
       <div id="{cid}-tag" class="ptag">{esc(c["tag"])}</div>
     </div>"""
     css = """
