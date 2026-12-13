@@ -1,14 +1,14 @@
-Tanpa video raw, apa lagi perlu attach dalam Claude untuk hasilkan animasi? 🤔 Ni senarai semaknya 👇
+Tanpa video raw, apa lagi perlu attach dalam Claude untuk hasilkan animasi? 🤔 Ni 5 perkara yang anda perlu 👇
 
 1️⃣ Skrip & poin utama
-2️⃣ Tujuan video (mesej / promosi)
-3️⃣ Durasi & format (30s / 1 minit, 9:16 / 16:9)
-4️⃣ Bahan rujukan: logo, warna, font, watak/maskot, contoh gaya (screenshot)
-5️⃣ Voiceover / muzik, atau guna sari kata
-➕ Bonus: connector ElevenLabs untuk suara
+2️⃣ Tujuan video — apa mesej nak sampaikan
+3️⃣ Durasi & format (30 saat / 1 minit, 9:16 / 16:9)
+4️⃣ Bahan rujukan: logo, warna, font, watak/maskot, contoh gaya (screenshot pun boleh)
+5️⃣ Voiceover / muzik — atau guna sari kata
+➕ Bonus: sambung connector ElevenLabs untuk suara
 
-Hasilnya? Video kempen solat berjemaah, 100% dari prompt 🕌
+Tengok hasilnya di hujung video: kempen solat berjemaah, 100% dari prompt 🕌
 
-Save dulu, nanti nak guna! Ada soalan lain? Tulis di komen 👇
+Save dulu supaya senang rujuk nanti! Ada soalan lain? Tulis di komen, saya reply dengan video 👇
 
-#claudeai #aitools #animasi #tipsai #fypmalaysia
+#claudeai #animasi #aitools #tipsai #fypmalaysia
