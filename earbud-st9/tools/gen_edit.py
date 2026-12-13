@@ -11,12 +11,12 @@ for s in E["edl"]:
     s["out"] = min(s["out"], 48.9)
 segs, t = [], 0.0
 for s in E["edl"]:
-    d = fr(fr(s["out"]) - fr(s["in"])); segs.append((s["in"], s["out"], t)); t = fr(t + d)
+    d = fr(fr(s["out"]) - fr(s["in"])); segs.append((s["src"], s["in"], s["out"], t)); t = fr(t + d)
 END = t
-def film(st):
-    for a, b, f in segs:
-        if a - 1e-6 <= st <= b + 1e-6: return fr(f + st - a)
-    return min(f for a, b, f in segs if a > st)
+def film(st, src="c1"):
+    for sr, a, b, f in segs:
+        if sr == src and a - 1e-6 <= st <= b + 1e-6: return fr(f + st - a)
+    return min(f for sr, a, b, f in segs if sr == src and a > st)
 
 # hook: three muted product shots over the opening question, ending where "Jom tengok" begins
 H = film(2.99)
@@ -31,13 +31,17 @@ E["hook"] = {"overVoice": True,
 
 # b-roll: (voice-over time it starts on, clip, clip in-point)
 B = [(2.99, "c2", 0.4), (5.55, "c21", 0.6), (7.93, "c19", 5.5), (11.75, "c12", 33.0), (13.45, "c13", 9.0),
-     (15.55, "c4", 15.0), (17.65, "c19", 9.0), (19.49, "c6", 1.0), (21.6, "c10", 0.5), (23.61, "c9", 2.0),
+     (15.55, "c4", 15.0), (17.65, "c19", 9.0), ((31.57, "c8"), None, 0), (19.49, "c6", 1.0), (21.6, "c10", 0.5), (23.61, "c9", 2.0),
      (25.99, "c14", 2.5), (28.77, "c14", 7.5), (31.53, "c19", 2.0), (33.77, "c14", 11.5), (36.27, "c19", 11.0),
      (38.93, "c14", 15.0), (41.27, "c5", 17.0), (43.3, "c12", 12.0), (45.43, "c17", 12.5)]
+# an entry with no clip leaves the A-roll in view: the c8 sound test (phone playing a song beside the buds)
+F = lambda v: film(*v) if isinstance(v, tuple) else film(v)
+K = lambda v: [v[1], v[0]] if isinstance(v, tuple) else ["c1", v]
 E["overlays"] = []
 for i, (v, src, a) in enumerate(B):
-    nxt = film(B[i + 1][0]) if i + 1 < len(B) else END
-    E["overlays"].append({"mode": "full", "src": src, "in": a, "dur": fr(nxt - film(v)), "at": ["c1", v]})
+    nxt = F(B[i + 1][0]) if i + 1 < len(B) else END
+    if src:
+        E["overlays"].append({"mode": "full", "src": src, "in": a, "dur": fr(nxt - F(v)), "at": K(v)})
 E["tail"] = {"src": "c17", "in": 16.4, "dur": 2.2}
 
 A = lambda x: ["c1", x]
@@ -78,7 +82,7 @@ E["cards"] = [
 sfx = [{"file": "whoosh.mp3", "at": 0.0, "dur": 0.57, "vol": 0.22},
        {"file": "impact-bass-1.mp3", "at": 1.55, "lead": 0.04, "dur": 2.1, "vol": 0.3}]
 for v, *_ in B:
-    sfx.append({"file": "whoosh.mp3", "at": A(v), "lead": 0.13, "dur": 0.57, "vol": 0.22})
+    sfx.append({"file": "whoosh.mp3", "at": K(v), "lead": 0.13, "dur": 0.57, "vol": 0.22})
 for c in E["cards"]:
     if c["kind"] in ("feature", "photo"):
         sfx.append({"file": "pop.mp3", "at": c["in"], "lead": 0.1, "dur": 0.72, "vol": 0.3})
@@ -93,6 +97,6 @@ E["sfx"] = sfx
 E["theme"]["tokens"].update({"--gold": "#ffd23f", "--gold-deep": "#ffb400", "--gold-hi": "#ffe45c",
                              "--ember": "#ff6a1a", "--ink": "#0b1418"})
 E["grade"]["note"] = "Black product on a cyan desk: teal-amber LUT, slight lift for the dark case."
-E["grade"]["exposure"] = {**{k: 0.0 for k in E["sources"]}, "c6": 0.08, "c10": 0.05, "c5": 0.03}
+E["grade"]["exposure"] = {**{k: 0.0 for k in E["sources"]}, "c6": 0.08, "c8": 0.05, "c10": 0.05, "c5": 0.03}
 json.dump(E, open("edit.json", "w"), indent=1, ensure_ascii=False)
 print("film", END, "hook", H)

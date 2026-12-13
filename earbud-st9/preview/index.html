@@ -88,7 +88,7 @@
     <div class="notes">
       <section>
         <h2>Ringkasan suntingan</h2>
-        <div class="stats"><div class="stat"><div class="v">48.1s</div><div class="k">daripada 48.9s voice-over</div></div><div class="stat"><div class="v">22</div><div class="k">potongan</div></div><div class="stat"><div class="v">9:16</div><div class="k">1080×1920, 30 fps</div></div></div>
+        <div class="stats"><div class="stat"><div class="v">51.2s</div><div class="k">48.9s voice-over + 3s test bunyi</div></div><div class="stat"><div class="v">23</div><div class="k">potongan</div></div><div class="stat"><div class="v">9:16</div><div class="k">1080×1920, 30 fps</div></div></div>
       </section>
 
       <section>
@@ -100,8 +100,9 @@
         <h2>Cara disunting</h2>
         <ul class="list">
           <li>Voice-over folder Video 1 (ElevenLabs) digunakan penuh, tiada ayat dibuang. Jeda antara frasa dipendekkan sikit supaya laju.</li>
-          <li>Semua visual ialah footage produk dari folder (b-roll penuh skrin). Klip skrin telefon yang memainkan video muzik (c7, c8, c11) <b>tidak digunakan</b>, sebab ada orang dalam skrin dan muzik berhak cipta.</li>
+          <li>Semua visual ialah footage produk dari folder (b-roll penuh skrin). Klip skrin telefon yang memainkan video muzik hanya digunakan untuk test bunyi (atas permintaan); skrin hanya tunjuk penyanyi lelaki.</li>
           <li><b>Gambar IPX4 diedit (tutup aurat):</b> wanita berbaju sukan dibuang sepenuhnya. Latar diganti dengan shot case ST9 dari footage, dan logo, teks <q>Kalis air tahap IPX4</q> serta lencana IPX4 dikekalkan.</li>
+          <li><b>v2 · Test bunyi:</b> selepas <q>Jom kita dengar kualiti audionya</q>, 3 saat klip telefon memainkan lagu (Putra Aiman x Haikal Iman) di sebelah earbud, dengan bunyi asal klip, tanpa caption. Bunyi lagu direndahkan 12 dB supaya setara dengan voice-over.</li>
           <li>Gambar infografik produk untuk kad ciri: saiz kecil (telur), 3.5 g, hitam · putih, pemacu 13mm, BT 6.0 dan kawalan sentuh.</li>
           <li>Caption ikut skrip asal (<q>okay</q>, <q>13mm</q>, <q>low latency</q>).</li>
         </ul>
@@ -111,7 +112,7 @@
         <h2>Rupa &amp; bunyi</h2>
         <ul class="list">
           <li><b>Hook 2.6s, suara dari saat pertama:</b> <q>Anda tengah cari earbud bajet tapi okay?</q> atas 3 shot dekat case + earbud. Teks: <q>TENGAH CARI · earbud bajet</q> → <q>tapi OKAY?</q> dengan bass impact.</li>
-          <li><b>Cerita:</b> Solohour ST9 → Kecil → 3.5 g → Hitam · Putih → 13 mm → Kualiti audio → BT 6.0 → Game &amp; Video → Sentuh saja → Kawal lagu (1× · 2× · 3×) → Panggilan (2× · tahan 2s) → IPX4 → CTA.</li>
+          <li><b>Cerita:</b> Solohour ST9 → Kecil → 3.5 g → Hitam · Putih → 13 mm → Kualiti audio → <b>test bunyi</b> → BT 6.0 → Game &amp; Video → Sentuh saja → Kawal lagu (1× · 2× · 3×) → Panggilan (2× · tahan 2s) → IPX4 → CTA.</li>
           <li><b>Gaya sama macam Mouse Goojodoq:</b> highlight kuning, kad tajuk + kad ciri bergambar, whoosh pada setiap tukar shot, pop pada kad, butang <q>Tekan beg kuning</q>.</li>
           <li><b>Color grade Teal-Amber</b>; klip pairing Bluetooth dicerahkan sedikit.</li>
         </ul>
@@ -126,16 +127,17 @@
 <script>
   const CHAPTERS = [
     [0.0, "Hook", "Earbud bajet tapi okay?"],
-    [2.63, "Produk", "Jom tengok Solohour ST9"],
-    [4.93, "Saiz", "Kecil, masuk poket · 3.5 g"],
-    [10.87, "Warna", "Hitam dan putih"],
-    [12.47, "Bunyi", "Pemacu 13mm · jom dengar"],
-    [18.23, "Bluetooth 6.0", "Stabil, low latency · game & video"],
-    [24.63, "Kawalan sentuh", "Sentuh saja pada earbud"],
-    [27.23, "Kawal lagu", "Tap 1× · 2× · 3×"],
-    [33.93, "Panggilan", "Tap 2× angkat · tahan 2s tolak"],
-    [38.47, "IPX4", "Tahan peluh masa bersukan"],
-    [42.53, "Penutup", "Tekan beg kuning, masuk troli"]
+    [2.6333, "Produk", "Jom tengok Solohour ST9"],
+    [4.9333, "Saiz", "Kecil, masuk poket · 3.5 g"],
+    [10.8667, "Warna", "Hitam dan putih"],
+    [12.4667, "Bunyi", "Pemacu 13mm · jom dengar"],
+    [18.2, "Test bunyi", "Lagu dimainkan melalui earbud"],
+    [21.3667, "Bluetooth 6.0", "Stabil, low latency · game & video"],
+    [27.7333, "Kawalan sentuh", "Sentuh saja pada earbud"],
+    [30.3333, "Kawal lagu", "Tap 1× · 2× · 3×"],
+    [37.0333, "Panggilan", "Tap 2× angkat · tahan 2s tolak"],
+    [41.5667, "IPX4", "Tahan peluh masa bersukan"],
+    [45.6667, "Penutup", "Tekan beg kuning, masuk troli"]
   ];
   const player = document.getElementById("player");
   const status = document.getElementById("status");
@@ -158,7 +160,7 @@
 
   player.addEventListener("ready", () => {
     const d = player.duration;
-    status.innerHTML = `Sedia · <b>${Number.isFinite(d) ? d.toFixed(1) : "48.1"}s</b> · tekan main untuk tonton dengan bunyi`;
+    status.innerHTML = `Sedia · <b>${Number.isFinite(d) ? d.toFixed(1) : "51.2"}s</b> · tekan main untuk tonton dengan bunyi`;
   });
   player.addEventListener("error", (e) => {
     status.textContent = "Filem gagal dimuat. Muat semula halaman untuk cuba lagi.";
