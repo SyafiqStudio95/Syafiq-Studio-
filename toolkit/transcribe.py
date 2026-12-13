@@ -45,9 +45,13 @@ full, pauses, chunks, lines = {}, {}, {}, []
 for k, w in wavs.items():
     x = load(w); dur = len(x) / 16000
     # 1. full pass
-    segs, _ = m.transcribe(x, language=a.lang, word_timestamps=True, beam_size=5, initial_prompt=a.prompt or None)
-    full[k] = [{"start": s.start, "end": s.end, "text": s.text,
-                "words": [{"w": q.word, "s": q.start, "e": q.end} for q in s.words]} for s in segs]
+    try:
+        segs, _ = m.transcribe(x, language=a.lang, word_timestamps=True, beam_size=5, initial_prompt=a.prompt or None)
+        full[k] = [{"start": s.start, "end": s.end, "text": s.text,
+                    "words": [{"w": q.word, "s": q.start, "e": q.end} for q in s.words]} for s in segs]
+    except IndexError:  # faster-whisper alignment bug on music-only stretches: keep segments, drop words
+        segs, _ = m.transcribe(x, language=a.lang, word_timestamps=False, beam_size=5, initial_prompt=a.prompt or None)
+        full[k] = [{"start": s.start, "end": s.end, "text": s.text, "words": []} for s in segs]
     # 2. pauses from the energy envelope
     hop = 320; n = len(x) // hop
     db = 20 * np.log10(np.sqrt(np.mean(x[:n * hop].reshape(n, hop) ** 2, axis=1) + 1e-10))
