@@ -88,7 +88,7 @@
     <div class="notes">
       <section>
         <h2>Ringkasan suntingan</h2>
-        <div class="stats"><div class="stat"><div class="v">51.2s</div><div class="k">48.9s voice-over + 3s test bunyi</div></div><div class="stat"><div class="v">23</div><div class="k">potongan</div></div><div class="stat"><div class="v">9:16</div><div class="k">1080×1920, 30 fps</div></div></div>
+        <div class="stats"><div class="stat"><div class="v">58.2s</div><div class="k">48.9s voice-over + 10s test bunyi</div></div><div class="stat"><div class="v">23</div><div class="k">potongan</div></div><div class="stat"><div class="v">9:16</div><div class="k">1080×1920, 30 fps</div></div></div>
       </section>
 
       <section>
@@ -102,7 +102,7 @@
           <li>Voice-over folder Video 1 (ElevenLabs) digunakan penuh, tiada ayat dibuang. Jeda antara frasa dipendekkan sikit supaya laju.</li>
           <li>Semua visual ialah footage produk dari folder (b-roll penuh skrin). Klip skrin telefon yang memainkan video muzik hanya digunakan untuk test bunyi (atas permintaan); skrin hanya tunjuk penyanyi lelaki.</li>
           <li><b>Gambar IPX4 diedit (tutup aurat):</b> wanita berbaju sukan dibuang sepenuhnya. Latar diganti dengan shot case ST9 dari footage, dan logo, teks <q>Kalis air tahap IPX4</q> serta lencana IPX4 dikekalkan.</li>
-          <li><b>v2 · Test bunyi:</b> selepas <q>Jom kita dengar kualiti audionya</q>, 3 saat klip telefon memainkan lagu (Putra Aiman x Haikal Iman) di sebelah earbud, dengan bunyi asal klip, tanpa caption. Bunyi lagu direndahkan 12 dB supaya setara dengan voice-over.</li>
+          <li><b>v3 · Test bunyi 10 saat:</b> selepas <q>Jom kita dengar kualiti audionya</q>, 10 saat klip telefon memainkan lagu (Putra Aiman x Haikal Iman) di sebelah earbud, dengan bunyi asal klip, tanpa caption, dengan zoom perlahan di tengah. Bunyi lagu direndahkan 12 dB supaya setara dengan voice-over.</li>
           <li>Gambar infografik produk untuk kad ciri: saiz kecil (telur), 3.5 g, hitam · putih, pemacu 13mm, BT 6.0 dan kawalan sentuh.</li>
           <li>Caption ikut skrip asal (<q>okay</q>, <q>13mm</q>, <q>low latency</q>).</li>
         </ul>
@@ -131,13 +131,13 @@
     [4.9333, "Saiz", "Kecil, masuk poket · 3.5 g"],
     [10.8667, "Warna", "Hitam dan putih"],
     [12.4667, "Bunyi", "Pemacu 13mm · jom dengar"],
-    [18.2, "Test bunyi", "Lagu dimainkan melalui earbud"],
-    [21.3667, "Bluetooth 6.0", "Stabil, low latency · game & video"],
-    [27.7333, "Kawalan sentuh", "Sentuh saja pada earbud"],
-    [30.3333, "Kawal lagu", "Tap 1× · 2× · 3×"],
-    [37.0333, "Panggilan", "Tap 2× angkat · tahan 2s tolak"],
-    [41.5667, "IPX4", "Tahan peluh masa bersukan"],
-    [45.6667, "Penutup", "Tekan beg kuning, masuk troli"]
+    [18.2, "Test bunyi (10s)", "Lagu dimainkan melalui earbud"],
+    [28.3667, "Bluetooth 6.0", "Stabil, low latency · game & video"],
+    [34.7333, "Kawalan sentuh", "Sentuh saja pada earbud"],
+    [37.3333, "Kawal lagu", "Tap 1× · 2× · 3×"],
+    [44.0333, "Panggilan", "Tap 2× angkat · tahan 2s tolak"],
+    [48.5667, "IPX4", "Tahan peluh masa bersukan"],
+    [52.6667, "Penutup", "Tekan beg kuning, masuk troli"]
   ];
   const player = document.getElementById("player");
   const status = document.getElementById("status");
@@ -160,7 +160,7 @@
 
   player.addEventListener("ready", () => {
     const d = player.duration;
-    status.innerHTML = `Sedia · <b>${Number.isFinite(d) ? d.toFixed(1) : "51.2"}s</b> · tekan main untuk tonton dengan bunyi`;
+    status.innerHTML = `Sedia · <b>${Number.isFinite(d) ? d.toFixed(1) : "58.2"}s</b> · tekan main untuk tonton dengan bunyi`;
   });
   player.addEventListener("error", (e) => {
     status.textContent = "Filem gagal dimuat. Muat semula halaman untuk cuba lagi.";

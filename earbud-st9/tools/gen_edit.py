@@ -8,7 +8,11 @@ FPS = 30
 fr = lambda t: round(round(t * FPS) / FPS, 4)
 for s in E["edl"]:
     s["z"] = 1.0
-    s["out"] = min(s["out"], 48.9)
+    if s["src"] == "c1":
+        s["out"] = min(s["out"], 48.9)
+    else:  # 10 s sound test: end on the song's own pause, slow push-in halfway so the shot doesn't sit still
+        s["out"] = min(s["out"], 41.66)
+        s["punch"] = [["c8", 36.4]]
 segs, t = [], 0.0
 for s in E["edl"]:
     d = fr(fr(s["out"]) - fr(s["in"])); segs.append((s["src"], s["in"], s["out"], t)); t = fr(t + d)

@@ -6,7 +6,7 @@ c1 7.98 11.46 . | Beratnya hanya *3.5* *gram*,|selesa dipakai *lama*.
 c1 11.80 13.18 . | Ada warna|*hitam* dan *putih*.
 c1 13.50 17.36 . | Bunyi pun *padu*,|sebab guna pemacu besar|*13mm*.
 c1 17.70 19.22 . | Jom kita dengar|kualiti *audio*-nya.
-c8 31.62 34.52 . |
+c8 31.62 41.62 . |
 c1 19.54 23.40 . | *Bluetooth* *6.0*,|sambungan lebih *stabil*|dan *low* *latency*.
 c1 23.66 25.74 . | Sesuai untuk main *game*|atau tonton *video*.
 c1 26.04 28.44 . | Cara gunanya senang,|*sentuh* saja pada earbud.
