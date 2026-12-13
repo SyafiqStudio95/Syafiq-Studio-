@@ -1,0 +1,1210 @@
+{
+ "sources": {
+  "c1": "assets/video/c1.mp4",
+  "c2": "assets/video/c2.mp4",
+  "c3": "assets/video/c3.mp4",
+  "c4": "assets/video/c4.mp4",
+  "c5": "assets/video/c5.mp4",
+  "c6": "assets/video/c6.mp4",
+  "c7": "assets/video/c7.mp4",
+  "c8": "assets/video/c8.mp4",
+  "c9": "assets/video/c9.mp4",
+  "c10": "assets/video/c10.mp4",
+  "c11": "assets/video/c11.mp4",
+  "c12": "assets/video/c12.mp4",
+  "c13": "assets/video/c13.mp4",
+  "c14": "assets/video/c14.mp4",
+  "c15": "assets/video/c15.mp4",
+  "c16": "assets/video/c16.mp4",
+  "c17": "assets/video/c17.mp4",
+  "c18": "assets/video/c18.mp4",
+  "c19": "assets/video/c19.mp4",
+  "c20": "assets/video/c20.mp4",
+  "c21": "assets/video/c21.mp4",
+  "c22": "assets/video/c22.mp4"
+ },
+ "theme": {
+  "fonts": [
+   [
+    "Poppins",
+    "assets/fonts/Poppins-600.woff2",
+    600
+   ],
+   [
+    "Poppins",
+    "assets/fonts/Poppins-800.woff2",
+    800
+   ],
+   [
+    "Inter",
+    "assets/fonts/Inter-400.woff2",
+    400
+   ],
+   [
+    "Inter",
+    "assets/fonts/Inter-700.woff2",
+    700
+   ]
+  ],
+  "tokens": {
+   "--ink": "#0b1418",
+   "--paper": "#ffffff",
+   "--gold": "#ffd23f",
+   "--gold-deep": "#ffb400",
+   "--gold-hi": "#ffe45c",
+   "--btn-ink": "#1d1400",
+   "--ember": "#ff6a1a",
+   "--serif": "\"Poppins\", Arial, sans-serif",
+   "--sans": "\"Inter\", Arial, sans-serif",
+   "--em-style": "normal",
+   "--cap-right": "300px",
+   "--cta-size": "112px",
+   "--title-size": "112px",
+   "--slam-size": "140px",
+   "--hook-scrim": ".45",
+   "--panel": "440px"
+  }
+ },
+ "grade": {
+  "note": "Black product on a cyan desk: teal-amber LUT, slight lift for the dark case.",
+  "base": {
+   "intensity": 1,
+   "adjust": {
+    "contrast": 0.1,
+    "highlights": -0.14,
+    "shadows": 0.08,
+    "whites": 0.02,
+    "blacks": -0.03,
+    "temperature": 0.02,
+    "vibrance": 0.12,
+    "saturation": 0.03
+   },
+   "wheels": {
+    "highlights": {
+     "hue": 45,
+     "amount": 0.04,
+     "level": 0
+    }
+   },
+   "details": {
+    "vignette": 0.08,
+    "vignetteFeather": 0.75
+   }
+  },
+  "exposure": {
+   "c1": 0.0,
+   "c2": 0.0,
+   "c3": 0.0,
+   "c4": 0.0,
+   "c5": 0.03,
+   "c6": 0.08,
+   "c7": 0.0,
+   "c8": 0.0,
+   "c9": 0.0,
+   "c10": 0.05,
+   "c11": 0.0,
+   "c12": 0.0,
+   "c13": 0.0,
+   "c14": 0.0,
+   "c15": 0.0,
+   "c16": 0.0,
+   "c17": 0.0,
+   "c18": 0.0,
+   "c19": 0.0,
+   "c20": 0.0,
+   "c21": 0.0,
+   "c22": 0.0
+  },
+  "bakedLut": "grading/teal-amber.cube"
+ },
+ "hook": {
+  "overVoice": true,
+  "clips": [
+   {
+    "src": "c12",
+    "in": 18.6,
+    "out": 19.4667
+   },
+   {
+    "src": "c13",
+    "in": 2.6,
+    "out": 3.4667
+   },
+   {
+    "src": "c5",
+    "in": 26.6,
+    "out": 27.4333
+   }
+  ],
+  "lines": [
+   {
+    "text": "Tengah cari",
+    "style": "kicker",
+    "y": 560,
+    "in": 0.05,
+    "out": 2.5667
+   },
+   {
+    "text": "earbud bajet",
+    "style": "question",
+    "y": 640,
+    "in": 0.35,
+    "out": 2.5667
+   },
+   {
+    "text": "tapi OKAY?",
+    "style": "slam",
+    "y": 790,
+    "in": 1.55,
+    "out": 2.5667
+   }
+  ]
+ },
+ "edl": [
+  {
+   "src": "c1",
+   "in": 0.0,
+   "out": 2.58,
+   "a": 0.0,
+   "b": 2.42,
+   "z": 1.0,
+   "note": "Anda tengah cari earbud bajet tapi okay?",
+   "cap": "Anda tengah cari|earbud *bajet* tapi *okay*?"
+  },
+  {
+   "src": "c1",
+   "in": 2.99,
+   "out": 5.32,
+   "a": 3.04,
+   "b": 5.16,
+   "z": 1.0,
+   "note": "Jom tengok Solohour ST9.",
+   "cap": "Jom tengok|*Solohour* *ST9*."
+  },
+  {
+   "src": "c1",
+   "in": 5.55,
+   "out": 7.76,
+   "a": 5.6,
+   "b": 7.6,
+   "z": 1.0,
+   "note": "Case-nya kecil, senang masuk poket.",
+   "cap": "Case-nya *kecil*,|senang masuk *poket*."
+  },
+  {
+   "src": "c1",
+   "in": 7.93,
+   "out": 11.62,
+   "a": 7.98,
+   "b": 11.46,
+   "z": 1.0,
+   "note": "Beratnya hanya 3.5 gram, selesa dipakai lama.",
+   "cap": "Beratnya hanya *3.5* *gram*,|selesa dipakai *lama*."
+  },
+  {
+   "src": "c1",
+   "in": 11.75,
+   "out": 13.34,
+   "a": 11.8,
+   "b": 13.18,
+   "z": 1.0,
+   "note": "Ada warna hitam dan putih.",
+   "cap": "Ada warna|*hitam* dan *putih*."
+  },
+  {
+   "src": "c1",
+   "in": 13.45,
+   "out": 17.52,
+   "a": 13.5,
+   "b": 17.36,
+   "z": 1.0,
+   "note": "Bunyi pun padu, sebab guna pemacu besar 13mm.",
+   "cap": "Bunyi pun *padu*,|sebab guna pemacu besar|*13mm*."
+  },
+  {
+   "src": "c1",
+   "in": 17.65,
+   "out": 19.38,
+   "a": 17.7,
+   "b": 19.22,
+   "z": 1.0,
+   "note": "Jom kita dengar kualiti audio-nya.",
+   "cap": "Jom kita dengar|kualiti *audio*-nya."
+  },
+  {
+   "src": "c1",
+   "in": 19.49,
+   "out": 23.56,
+   "a": 19.54,
+   "b": 23.4,
+   "z": 1.0,
+   "note": "Bluetooth 6.0, sambungan lebih stabil dan low latency.",
+   "cap": "*Bluetooth* *6.0*,|sambungan lebih *stabil*|dan *low* *latency*."
+  },
+  {
+   "src": "c1",
+   "in": 23.61,
+   "out": 25.9,
+   "a": 23.66,
+   "b": 25.74,
+   "z": 1.0,
+   "note": "Sesuai untuk main game atau tonton video.",
+   "cap": "Sesuai untuk main *game*|atau tonton *video*."
+  },
+  {
+   "src": "c1",
+   "in": 25.99,
+   "out": 28.6,
+   "a": 26.04,
+   "b": 28.44,
+   "z": 1.0,
+   "note": "Cara gunanya senang, sentuh saja pada earbud.",
+   "cap": "Cara gunanya senang,|*sentuh* saja pada earbud."
+  },
+  {
+   "src": "c1",
+   "in": 28.77,
+   "out": 30.54,
+   "a": 28.82,
+   "b": 30.46,
+   "z": 1.0,
+   "note": "Nak pasang atau berhentikan lagu?",
+   "cap": "Nak pasang atau|berhentikan lagu?"
+  },
+  {
+   "src": "c1",
+   "in": 30.63,
+   "out": 31.4,
+   "a": 30.68,
+   "b": 31.24,
+   "z": 1.0,
+   "note": "Tap sekali.",
+   "cap": "Tap *sekali*."
+  },
+  {
+   "src": "c1",
+   "in": 31.53,
+   "out": 32.64,
+   "a": 31.58,
+   "b": 32.56,
+   "z": 1.0,
+   "note": "Nak tukar lagu depan?",
+   "cap": "Nak tukar lagu depan?"
+  },
+  {
+   "src": "c1",
+   "in": 32.77,
+   "out": 33.64,
+   "a": 32.82,
+   "b": 33.48,
+   "z": 1.0,
+   "note": "Tap dua kali.",
+   "cap": "Tap *dua* *kali*."
+  },
+  {
+   "src": "c1",
+   "in": 33.77,
+   "out": 35.04,
+   "a": 33.82,
+   "b": 34.96,
+   "z": 1.0,
+   "note": "Nak ulang lagu belakang?",
+   "cap": "Nak ulang lagu belakang?"
+  },
+  {
+   "src": "c1",
+   "in": 35.13,
+   "out": 36.1,
+   "a": 35.18,
+   "b": 35.94,
+   "z": 1.0,
+   "note": "Tap tiga kali.",
+   "cap": "Tap *tiga* *kali*."
+  },
+  {
+   "src": "c1",
+   "in": 36.27,
+   "out": 38.76,
+   "a": 36.32,
+   "b": 38.6,
+   "z": 1.0,
+   "note": "Kalau ada orang call, tap dua kali untuk angkat.",
+   "cap": "Kalau ada orang *call*,|tap dua kali untuk *angkat*."
+  },
+  {
+   "src": "c1",
+   "in": 38.93,
+   "out": 39.6,
+   "a": 38.98,
+   "b": 39.52,
+   "z": 1.0,
+   "note": "Tak nak jawab?",
+   "cap": "Tak nak jawab?"
+  },
+  {
+   "src": "c1",
+   "in": 39.71,
+   "out": 41.08,
+   "a": 39.76,
+   "b": 40.92,
+   "z": 1.0,
+   "note": "Tekan tahan dua saat.",
+   "cap": "Tekan tahan *dua* *saat*."
+  },
+  {
+   "src": "c1",
+   "in": 41.27,
+   "out": 45.34,
+   "a": 41.32,
+   "b": 45.18,
+   "z": 1.0,
+   "note": "Ada IPX4, sesuai untuk anda yang berpeluh masa aktif bersukan.",
+   "cap": "Ada *IPX4*,|sesuai untuk anda yang berpeluh|masa aktif *bersukan*."
+  },
+  {
+   "src": "c1",
+   "in": 45.43,
+   "out": 46.2,
+   "a": 45.48,
+   "b": 46.12,
+   "z": 1.0,
+   "note": "Kalau berminat,",
+   "cap": "Kalau berminat,"
+  },
+  {
+   "src": "c1",
+   "in": 46.31,
+   "out": 48.9,
+   "a": 46.36,
+   "b": 48.94,
+   "z": 1.0,
+   "note": "tekan beg kuning, masuk dalam troli dulu!",
+   "cap": "tekan *beg* *kuning*,|masuk dalam *troli* dulu!"
+  }
+ ],
+ "overlays": [
+  {
+   "mode": "full",
+   "src": "c2",
+   "in": 0.4,
+   "dur": 2.3333,
+   "at": [
+    "c1",
+    2.99
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c21",
+   "in": 0.6,
+   "dur": 2.2333,
+   "at": [
+    "c1",
+    5.55
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c19",
+   "in": 5.5,
+   "dur": 3.7,
+   "at": [
+    "c1",
+    7.93
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c12",
+   "in": 33.0,
+   "dur": 1.6,
+   "at": [
+    "c1",
+    11.75
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c13",
+   "in": 9.0,
+   "dur": 2.1,
+   "at": [
+    "c1",
+    13.45
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c4",
+   "in": 15.0,
+   "dur": 1.9667,
+   "at": [
+    "c1",
+    15.55
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c19",
+   "in": 9.0,
+   "dur": 1.7,
+   "at": [
+    "c1",
+    17.65
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c6",
+   "in": 1.0,
+   "dur": 2.1,
+   "at": [
+    "c1",
+    19.49
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c10",
+   "in": 0.5,
+   "dur": 1.9667,
+   "at": [
+    "c1",
+    21.6
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c9",
+   "in": 2.0,
+   "dur": 2.3,
+   "at": [
+    "c1",
+    23.61
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c14",
+   "in": 2.5,
+   "dur": 2.6,
+   "at": [
+    "c1",
+    25.99
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c14",
+   "in": 7.5,
+   "dur": 2.5333,
+   "at": [
+    "c1",
+    28.77
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c19",
+   "in": 2.0,
+   "dur": 1.9667,
+   "at": [
+    "c1",
+    31.53
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c14",
+   "in": 11.5,
+   "dur": 2.2333,
+   "at": [
+    "c1",
+    33.77
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c19",
+   "in": 11.0,
+   "dur": 2.5,
+   "at": [
+    "c1",
+    36.27
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c14",
+   "in": 15.0,
+   "dur": 2.0333,
+   "at": [
+    "c1",
+    38.93
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c5",
+   "in": 17.0,
+   "dur": 2.0333,
+   "at": [
+    "c1",
+    41.27
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c12",
+   "in": 12.0,
+   "dur": 2.0333,
+   "at": [
+    "c1",
+    43.3
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c17",
+   "in": 12.5,
+   "dur": 3.3667,
+   "at": [
+    "c1",
+    45.43
+   ]
+  }
+ ],
+ "tail": {
+  "src": "c17",
+  "in": 16.4,
+  "dur": 2.2
+ },
+ "cards": [
+  {
+   "id": "t-main",
+   "kind": "title",
+   "in": [
+    "c1",
+    3.04
+   ],
+   "out": [
+    "c1",
+    5.3
+   ],
+   "kicker": "Jom tengok",
+   "title": "Solohour ST9",
+   "sub": "true wireless earbuds",
+   "y": 330
+  },
+  {
+   "id": "f-kecil",
+   "kind": "feature",
+   "in": [
+    "c1",
+    5.6
+   ],
+   "out": [
+    "c1",
+    7.7
+   ],
+   "image": "assets/images/small.jpg",
+   "pos": "40% 50%",
+   "stat": "Kecil",
+   "label": "senang masuk poket"
+  },
+  {
+   "id": "f-ringan",
+   "kind": "feature",
+   "in": [
+    "c1",
+    8.0
+   ],
+   "out": [
+    "c1",
+    11.5
+   ],
+   "image": "assets/images/light.jpg",
+   "pos": "35% 45%",
+   "stat": "3.5 g",
+   "label": "selesa dipakai lama"
+  },
+  {
+   "id": "f-warna",
+   "kind": "feature",
+   "in": [
+    "c1",
+    11.8
+   ],
+   "out": [
+    "c1",
+    13.3
+   ],
+   "image": "assets/images/warna.jpg",
+   "pos": "50% 45%",
+   "stat": "Hitam · Putih",
+   "statSize": 84,
+   "label": "dua pilihan warna"
+  },
+  {
+   "id": "f-13mm",
+   "kind": "feature",
+   "in": [
+    "c1",
+    13.5
+   ],
+   "out": [
+    "c1",
+    17.45
+   ],
+   "image": "assets/images/driver.jpg",
+   "pos": "60% 50%",
+   "stat": "13 mm",
+   "label": "pemacu besar, bunyi padu"
+  },
+  {
+   "id": "t-dengar",
+   "kind": "title",
+   "in": [
+    "c1",
+    17.7
+   ],
+   "out": [
+    "c1",
+    19.35
+   ],
+   "kicker": "Jom dengar",
+   "title": "Kualiti Audio",
+   "sub": "bunyi padu, jernih",
+   "y": 330
+  },
+  {
+   "id": "f-bt",
+   "kind": "feature",
+   "in": [
+    "c1",
+    19.55
+   ],
+   "out": [
+    "c1",
+    23.5
+   ],
+   "image": "assets/images/bt6.jpg",
+   "pos": "50% 50%",
+   "stat": "BT 6.0",
+   "label": "stabil & low latency"
+  },
+  {
+   "id": "t-game",
+   "kind": "title",
+   "in": [
+    "c1",
+    23.66
+   ],
+   "out": [
+    "c1",
+    25.85
+   ],
+   "kicker": "Sesuai untuk",
+   "title": "Game & Video",
+   "sub": "tiada lag",
+   "y": 330
+  },
+  {
+   "id": "p-sentuh",
+   "kind": "photo",
+   "in": [
+    "c1",
+    26.04
+   ],
+   "out": [
+    "c1",
+    28.55
+   ],
+   "image": "assets/images/sentuh.jpg",
+   "pos": "50% 40%",
+   "tag": "Sentuh saja!"
+  },
+  {
+   "id": "c-lagu",
+   "kind": "chapter",
+   "in": [
+    "c1",
+    28.82
+   ],
+   "out": [
+    "c1",
+    36.05
+   ],
+   "num": "♪",
+   "name": "Kawal lagu",
+   "tag": "tap pada earbud",
+   "nodes": [
+    {
+     "at": [
+      "c1",
+      30.68
+     ],
+     "label": "1×",
+     "sub": "main / jeda"
+    },
+    {
+     "at": [
+      "c1",
+      32.82
+     ],
+     "label": "2×",
+     "sub": "lagu depan"
+    },
+    {
+     "at": [
+      "c1",
+      35.18
+     ],
+     "label": "3×",
+     "sub": "lagu belakang"
+    }
+   ]
+  },
+  {
+   "id": "c-call",
+   "kind": "chapter",
+   "in": [
+    "c1",
+    36.32
+   ],
+   "out": [
+    "c1",
+    41.05
+   ],
+   "num": "☎",
+   "name": "Panggilan",
+   "tag": "terus dari earbud",
+   "nodes": [
+    {
+     "at": [
+      "c1",
+      37.4
+     ],
+     "label": "2×",
+     "sub": "angkat"
+    },
+    {
+     "at": [
+      "c1",
+      39.76
+     ],
+     "label": "Tahan 2s",
+     "sub": "tolak"
+    }
+   ]
+  },
+  {
+   "id": "f-ipx4",
+   "kind": "feature",
+   "in": [
+    "c1",
+    41.32
+   ],
+   "out": [
+    "c1",
+    45.3
+   ],
+   "image": "assets/images/ipx4.jpg",
+   "pos": "50% 50%",
+   "stat": "IPX4",
+   "label": "tahan peluh masa bersukan"
+  },
+  {
+   "id": "cta",
+   "kind": "cta",
+   "in": [
+    "c1",
+    45.48
+   ],
+   "buttonAt": [
+    "c1",
+    46.36
+   ],
+   "pulseAt": [
+    "c1",
+    47.6
+   ],
+   "kicker": "Solohour ST9",
+   "title": "Earbud Bajet Padu",
+   "by": "hitam · putih",
+   "button": "Tekan beg kuning"
+  }
+ ],
+ "sfx": [
+  {
+   "file": "whoosh.mp3",
+   "at": 0.0,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": 1.55,
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.3
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    2.99
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    5.55
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    7.93
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    11.75
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    13.45
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    15.55
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    17.65
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    19.49
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    21.6
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    23.61
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    25.99
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    28.77
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    31.53
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    33.77
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    36.27
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    38.93
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    41.27
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    43.3
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    45.43
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "sparkle.mp3",
+   "at": [
+    "c1",
+    3.04
+   ],
+   "dur": 1.8,
+   "vol": 0.2
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    5.6
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    8.0
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    11.8
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    13.5
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "sparkle.mp3",
+   "at": [
+    "c1",
+    17.7
+   ],
+   "dur": 1.8,
+   "vol": 0.2
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    19.55
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "sparkle.mp3",
+   "at": [
+    "c1",
+    23.66
+   ],
+   "dur": 1.8,
+   "vol": 0.2
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    26.04
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    30.68
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    32.82
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    35.18
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    37.4
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    39.76
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    41.32
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    46.36
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.35
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": [
+    "c1",
+    47.6
+   ],
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.3
+  }
+ ]
+}
