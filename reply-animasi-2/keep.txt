@@ -1,29 +1,20 @@
 # src start end [. = sentence end] | caption groups (*word* = emphasis)
 c3 2.08 6.20   | Kalau tanpa video *raw*,|apa lagi yang kita|perlu *attach*|dalam *Claude*
 c3 6.42 9.40 . | untuk hasilkan *animasi*?|Okey, saya *kongsikan*|kepada anda.
-c3 10.02 13.10 . | Jangan lupa *save* dulu|dan tonton video ni|sampai *habis*.
-c2 2.36 4.90   | Ini soalan yang|saya minta,
-c2 5.28 6.32 . | *Claude* sendiri yang jawab.
 c2 6.80 8.44   | Sebenarnya tanpa video *raw*,
 c2 9.06 12.12 . | boleh hasilkan|*animasi 2D* secara ringkas.
 c2 13.82 19.06 . | Apa yang perlu ada:|*pertama*, dari sudut *skrip*|dan juga poin utama.|Apa poin yang|kita nak sampaikan?
 c2 19.86 20.60   | Yang *kedua*,
 c2 20.90 22.22   | mesti kita ada *tujuan*,
 c2 22.64 25.54 . | apa yang kita nak sampaikan|kepada *masyarakat*.
-c2 25.90 28.24 . | Kalau nak buat *promosi*,|apa promosi tu?
 c2 34.46 39.82   | Yang *ketiga*, kita kena ada|*durasi* ataupun|kena ada *format*lah.|Biasa nak video|*30 saat* ke,
-c2 40.48 41.36   | *satu minit* ke.
-c2 43.70 46.10   | Nak sizing dia|*9:16* ke,
-c2 46.60 50.86 . | ataupun melintang|*16:9* ke.
-c2 51.48 52.98 . | Dan kena *attach* sekali.
+c2 40.48 41.36 . | *satu minit* ke.
 c2 53.54 57.36 . | Kalau ada *logo*,|masukkan logo.|Pilih *warna* ataupun *font*.
 c2 59.60 63.36 . | Masukkan *gambar*|ataupun *watak*|ataupun *maskot*|yang kita ada sendiri.
 c2 64.18 70.04 . | Dan kena ada|*contoh gaya* yang kita nak.|Paling senang,|anda *screenshot* sahaja|ataupun anda *upload*.
 c2 74.54 80.08 . | Anda kena masukkan sekali|*voiceover*|ataupun *muzik*|yang kita nak.
 c2 80.62 84.46 . | Kalau tak ada voiceover,|kita boleh guna *teks*|dari *sari kata*|pada skrin.
-c2 87.60 93.02 . | Saya tunjukkan|kepada anda *hasil*|yang kita dah buat|bagi video kempen|*solat berjemaah*.
 c2 93.84 97.00   | Dan saya gunakan|video dengan *ElevenLabs*.
-c2 97.06 98.98   | Saya dah sambung|dengan *connector*.
 c2 102.92 104.96 . | *ElevenLabs* hasilkan *audio*.
 c2 105.22 109.60 . | Boleh tengok,|ni adalah *hasil* daripada|kempen *solat berjemaah*.
 c1 0.00 6.30 . |

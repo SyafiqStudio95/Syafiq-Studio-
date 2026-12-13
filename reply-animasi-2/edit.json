@@ -139,36 +139,6 @@
    "cap": "untuk hasilkan *animasi*?|Okey, saya *kongsikan*|kepada anda."
   },
   {
-   "src": "c3",
-   "in": 9.97,
-   "out": 13.26,
-   "a": 10.02,
-   "b": 13.1,
-   "z": 1.0,
-   "note": "Jangan lupa save dulu dan tonton video ni sampai habis.",
-   "cap": "Jangan lupa *save* dulu|dan tonton video ni|sampai *habis*."
-  },
-  {
-   "src": "c2",
-   "in": 2.31,
-   "out": 4.98,
-   "a": 2.36,
-   "b": 4.9,
-   "z": 1.0,
-   "note": "Ini soalan yang saya minta,",
-   "cap": "Ini soalan yang|saya minta,"
-  },
-  {
-   "src": "c2",
-   "in": 5.23,
-   "out": 6.48,
-   "a": 5.28,
-   "b": 6.32,
-   "z": 1.08,
-   "note": "Claude sendiri yang jawab.",
-   "cap": "*Claude* sendiri yang jawab."
-  },
-  {
    "src": "c2",
    "in": 6.75,
    "out": 8.52,
@@ -230,16 +200,6 @@
   },
   {
    "src": "c2",
-   "in": 25.85,
-   "out": 28.4,
-   "a": 25.9,
-   "b": 28.24,
-   "z": 1.0,
-   "note": "Kalau nak buat promosi, apa promosi tu?",
-   "cap": "Kalau nak buat *promosi*,|apa promosi tu?"
-  },
-  {
-   "src": "c2",
    "in": 34.41,
    "out": 39.9,
    "a": 34.46,
@@ -251,42 +211,12 @@
   {
    "src": "c2",
    "in": 40.43,
-   "out": 41.44,
+   "out": 41.52,
    "a": 40.48,
    "b": 41.36,
    "z": 1.0,
    "note": "satu minit ke.",
    "cap": "*satu minit* ke."
-  },
-  {
-   "src": "c2",
-   "in": 43.65,
-   "out": 46.18,
-   "a": 43.7,
-   "b": 46.1,
-   "z": 1.14,
-   "note": "Nak sizing dia 9:16 ke,",
-   "cap": "Nak sizing dia|*9:16* ke,"
-  },
-  {
-   "src": "c2",
-   "in": 46.55,
-   "out": 51.02,
-   "a": 46.6,
-   "b": 50.86,
-   "z": 1.0,
-   "note": "ataupun melintang 16:9 ke.",
-   "cap": "ataupun melintang|*16:9* ke."
-  },
-  {
-   "src": "c2",
-   "in": 51.43,
-   "out": 53.14,
-   "a": 51.48,
-   "b": 52.98,
-   "z": 1.08,
-   "note": "Dan kena attach sekali.",
-   "cap": "Dan kena *attach* sekali."
   },
   {
    "src": "c2",
@@ -340,33 +270,13 @@
   },
   {
    "src": "c2",
-   "in": 87.55,
-   "out": 93.18,
-   "a": 87.6,
-   "b": 93.02,
-   "z": 1.14,
-   "note": "Saya tunjukkan kepada anda hasil yang kita dah buat bagi video kempen solat berjemaah.",
-   "cap": "Saya tunjukkan|kepada anda *hasil*|yang kita dah buat|bagi video kempen|*solat berjemaah*."
-  },
-  {
-   "src": "c2",
    "in": 93.79,
-   "out": 97.01,
+   "out": 97.08,
    "a": 93.84,
    "b": 97.0,
    "z": 1.0,
    "note": "Dan saya gunakan video dengan ElevenLabs.",
    "cap": "Dan saya gunakan|video dengan *ElevenLabs*."
-  },
-  {
-   "src": "c2",
-   "in": 97.01,
-   "out": 99.06,
-   "a": 97.06,
-   "b": 98.98,
-   "z": 1.08,
-   "note": "Saya dah sambung dengan connector.",
-   "cap": "Saya dah sambung|dengan *connector*."
   },
   {
    "src": "c2",
@@ -424,20 +334,7 @@
   "in": 58.98,
   "dur": 1.0
  },
- "overlays": [
-  {
-   "mode": "pip",
-   "src": "c1",
-   "in": 18.5,
-   "dur": 5.0,
-   "side": "right",
-   "tag": "Contoh hasil",
-   "at": [
-    "c2",
-    87.7
-   ]
-  }
- ],
+ "overlays": [],
  "cards": [
   {
    "id": "komen",
@@ -500,22 +397,17 @@
    ],
    "out": [
     "c2",
-    28.35
+    25.6
    ],
    "num": "2",
    "label": "Tujuan video",
    "chips": [
-    "Mesej masyarakat",
-    "Promosi"
+    "Mesej masyarakat"
    ],
    "chipsAt": [
     [
      "c2",
      22.7
-    ],
-    [
-     "c2",
-     25.95
     ]
    ]
   },
@@ -528,32 +420,32 @@
    ],
    "out": [
     "c2",
-    50.95
+    41.4
    ],
    "num": "3",
    "label": "Durasi & format",
    "chips": [
-    "30 saat",
-    "1 minit",
     "9:16 menegak",
-    "16:9 melintang"
+    "16:9 melintang",
+    "30 saat",
+    "1 minit"
    ],
    "chipsAt": [
     [
      "c2",
-     38.6
+     37.5
     ],
     [
      "c2",
-     40.5
+     37.8
     ],
     [
      "c2",
-     45.2
+     38.8
     ],
     [
      "c2",
-     48.5
+     40.4
     ]
    ]
   },
@@ -562,7 +454,7 @@
    "kind": "step",
    "in": [
     "c2",
-    51.48
+    53.54
    ],
    "out": [
     "c2",
@@ -698,7 +590,7 @@
    "file": "whoosh.mp3",
    "at": [
     "c2",
-    2.36
+    6.8
    ],
    "lead": 0.13,
    "dur": 0.57,
@@ -713,16 +605,6 @@
    "lead": 0.1,
    "dur": 0.72,
    "vol": 0.3
-  },
-  {
-   "file": "pop.mp3",
-   "at": [
-    "c2",
-    87.7
-   ],
-   "lead": 0.1,
-   "dur": 0.72,
-   "vol": 0.25
   },
   {
    "file": "sparkle.mp3",
@@ -804,16 +686,6 @@
    "vol": 0.16
   },
   {
-   "file": "pop.mp3",
-   "at": [
-    "c2",
-    25.95
-   ],
-   "lead": 0.1,
-   "dur": 0.72,
-   "vol": 0.16
-  },
-  {
    "file": "whoosh.mp3",
    "at": [
     "c2",
@@ -827,7 +699,7 @@
    "file": "pop.mp3",
    "at": [
     "c2",
-    38.6
+    37.5
    ],
    "lead": 0.1,
    "dur": 0.72,
@@ -837,7 +709,7 @@
    "file": "pop.mp3",
    "at": [
     "c2",
-    40.5
+    37.8
    ],
    "lead": 0.1,
    "dur": 0.72,
@@ -847,7 +719,7 @@
    "file": "pop.mp3",
    "at": [
     "c2",
-    45.2
+    38.8
    ],
    "lead": 0.1,
    "dur": 0.72,
@@ -857,7 +729,7 @@
    "file": "pop.mp3",
    "at": [
     "c2",
-    48.5
+    40.4
    ],
    "lead": 0.1,
    "dur": 0.72,
@@ -867,7 +739,7 @@
    "file": "whoosh.mp3",
    "at": [
     "c2",
-    51.48
+    53.54
    ],
    "lead": 0.13,
    "dur": 0.57,

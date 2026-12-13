@@ -86,8 +86,8 @@
       <section>
         <h2>Ringkasan suntingan</h2>
         <div class="stats">
-          <div class="stat"><div class="v">115.2s</div><div class="k">daripada ~185s rakaman</div></div>
-          <div class="stat"><div class="v">30</div><div class="k">potongan</div></div>
+          <div class="stat"><div class="v">89.2s</div><div class="k">daripada ~185s rakaman</div></div>
+          <div class="stat"><div class="v">21</div><div class="k">potongan</div></div>
           <div class="stat"><div class="v">9:16</div><div class="k">1080×1920, 30 fps</div></div>
         </div>
       </section>
@@ -100,11 +100,9 @@
       <section>
         <h2>Yang dibuang</h2>
         <ul class="list">
-          <li><q>Soalan?</q> di awal selfie: gelembung komen sudah tunjuk soalan, jadi terus mula dengan <q>Kalau tanpa video raw…</q></li>
-          <li><q>Kita boleh tengok</q>, <q>Okey</q>, <q>Mesti</q> dan <q>Yang ketiga</q> yang tersasul (sepatutnya keempat).</li>
-          <li><q>Dia punya macam mana dia punya tu</q> dan ayat <q>kesedaran masyarakat</q> yang berulang.</li>
-          <li><q>ElevenLabs hasilkan video, hasilkan…</q> yang tersangkut: tinggal <q>ElevenLabs hasilkan audio</q>.</li>
-          <li>Skrol panjang rakaman skrin; animasi 60s dipendekkan jadi ~24s: azan, 27 darjat, dan penutup asal animasi.</li>
+          <li><b>Baru (versi 1:29):</b> bahagian <q>Nak sizing dia 9:16 ke, ataupun melintang 16:9 ke</q> yang tergagap dibuang; 9:16 &amp; 16:9 kini hanya sebagai tulisan (chip) dalam kad nombor 3.</li>
+          <li><b>Baru:</b> <q>Jangan lupa save dulu…</q>, <q>Ini soalan yang saya minta, Claude sendiri yang jawab</q>, contoh <q>promosi</q>, <q>Dan kena attach sekali</q> (kad 4 dah tulis "Attach sekali"), <q>Saya tunjukkan kepada anda hasil…</q> (sama dengan <q>Boleh tengok, ni adalah hasil…</q>) dan <q>Saya dah sambung dengan connector</q>. Contoh animasi tidak diusik.</li>
+          <li><q>Soalan?</q> di awal, <q>Kita boleh tengok</q>, <q>Okey</q>, <q>Mesti</q>, <q>Yang ketiga</q> yang tersasul, <q>Dia punya macam mana dia punya tu</q>, ayat kesedaran masyarakat dan <q>ElevenLabs hasilkan video, hasilkan…</q>.</li>
         </ul>
       </section>
 
@@ -114,7 +112,7 @@
           <li><b>Gelembung "Membalas komen"</b> dari frame pertama, suara awak terus kedengaran.</li>
           <li><b>Hook 2.1s:</b> <q>TANPA VIDEO RAW · apa perlu attach… · UNTUK ANIMASI?</q> atas shot pantas animasi, dengan pop dan bass impact.</li>
           <li><b>Senarai semak 1-5 + Bonus:</b> lencana nombor emas di atas rakaman skrin (Skrip & poin utama, Tujuan, Durasi & format, Bahan rujukan, Voiceover/muzik, Connector ElevenLabs) dan chip yang muncul tepat bila disebut (30 saat, 9:16, Logo, Warna, Font…).</li>
-          <li><b>Rakaman skrin</b> dalam bingkai atas latar kabur; kad <q>BOLEH!</q>, PiP <q>Contoh hasil</q>, dan kad <q>Hasilnya…</q>.</li>
+          <li><b>Rakaman skrin</b> dalam bingkai atas latar kabur; kad <q>BOLEH!</q> dan kad <q>Hasilnya…</q>.</li>
           <li><b>Penutup dengan contoh animasi</b> (ikut permintaan): azan → 27 darjat → penutup asal animasi <q>Jangan lupa follow Syafiq Studio · Jumpa di masjid!</q>, tanpa kad CTA tambahan.</li>
           <li><b>Grade</b> hanya pada selfie; animasi & rakaman skrin tak diusik. Tiada caption atas animasi.</li>
         </ul>
@@ -129,15 +127,15 @@
 <script>
   const CHAPTERS = [
     [0.0, "Hook", "Membalas komen · tanpa video raw, apa perlu attach?"],
-    [10.73, "Jawapan Claude", "Tanpa video raw boleh: animasi 2D ringkas"],
-    [19.69, "1 · Skrip", "Skrip & poin utama"],
-    [25.14, "2 · Tujuan", "Mesej masyarakat, promosi"],
-    [33.12, "3 · Format", "30 saat / 1 minit · 9:16 / 16:9"],
-    [46.62, "4 · Bahan rujukan", "Logo, warna, font, watak, contoh gaya"],
-    [62.40, "5 · Audio", "Voiceover, muzik atau sari kata"],
-    [72.20, "Bonus", "Connector ElevenLabs hasilkan audio"],
-    [85.35, "Hasilnya", "Kempen solat berjemaah"],
-    [89.97, "Contoh animasi", "Azan · 27 darjat · penutup Syafiq Studio"]
+    [7.44, "Jawapan Claude", "Tanpa video raw boleh: animasi 2D ringkas"],
+    [12.48, "1 · Skrip", "Skrip & poin utama"],
+    [17.93, "2 · Tujuan", "Mesej kepada masyarakat"],
+    [23.36, "3 · Format", "Durasi 30 saat / 1 minit · 9:16 / 16:9 (tulisan sahaja)"],
+    [29.94, "4 · Bahan rujukan", "Logo, warna, font, watak, contoh gaya"],
+    [44.01, "5 · Audio", "Voiceover, muzik atau sari kata"],
+    [53.81, "Bonus", "Connector ElevenLabs hasilkan audio"],
+    [59.35, "Hasilnya", "Kempen solat berjemaah"],
+    [63.94, "Contoh animasi", "Azan · 27 darjat · penutup Syafiq Studio"]
   ];
   const player = document.getElementById("player");
   const status = document.getElementById("status");
@@ -160,7 +158,7 @@
 
   player.addEventListener("ready", () => {
     const d = player.duration;
-    status.innerHTML = `Sedia · <b>${Number.isFinite(d) ? d.toFixed(1) : "115.2"}s</b> · tekan main untuk tonton dengan bunyi`;
+    status.innerHTML = `Sedia · <b>${Number.isFinite(d) ? d.toFixed(1) : "89.2"}s</b> · tekan main untuk tonton dengan bunyi`;
   });
   player.addEventListener("error", (e) => {
     status.textContent = "Filem gagal dimuat. Muat semula halaman untuk cuba lagi.";
