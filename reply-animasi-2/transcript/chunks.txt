@@ -1,0 +1,62 @@
+===== c1  (60.0s)
+   0.42-   6.20 | Azan sudah berkumandang! Dengar tak tu? Panggilan menuju kejayaan dah sampai! Jom ke masjid!
+   7.90-   8.96 | Sibuk dengan kerja?
+   9.22-   9.66 | Penat!
+   9.92-  11.12 | Telefon tak habis berbunyi.
+  11.36-  12.02 | Letak sekejap.
+  12.26-  13.60 | Allah panggil kita dulu.
+  13.86-  17.10 | Kerja boleh disambung, waktu solat jangan dilengahkan.
+  18.74-  19.92 | Nak tahu satu kelebihan?
+  20.14-  28.68 | Berwuduk di rumah, lalu melangkah ke masjid untuk solat fardu. Satu langkah menghapuskan dosa, satu lagi mengangkat darjat. Riwayat Muslim!
+  30.22-  38.92 | Lagi hebat! Solat berjemaah lebih utama 27 darjat daripada solat bersendirian. Riwayat Bukhari dan Muslim. Rugi kalau terlepas!
+  40.46-  49.04 | Bahu bertemu bahu, saf dirapatkan. Tak kira pangkat, tak kira harta, kita berdiri sama di hadapan Allah. Disitulah eratnya ukhwah.
+  50.62-  58.70 | Dah dapat ilmu baru? Jangan lupa follow Syafiq Studio. Like, komen, share dan save. Sebarkan manfaat pada orang lain. Jumpa di masjid!
+===== c2  (111.4s)
+   2.36-   4.90 | Ini adalah soalan yang saya minta.
+   5.28-   6.32 | Cloud sendiri yang jawab.
+   6.80-   8.44 | Sebenarnya tanpa video raw,
+   9.06-  12.12 | boleh hasilkan animasi 2D secara ringkas.
+  12.74-  13.46 | Kita boleh tengok.
+  13.82-  19.06 | Apa yang perlu ada adalah pertama dari sudut skrip dan juga point utama. Apa point yang kita nak sampaikan?
+  19.86-  20.60 | Yang kedua,
+  20.90-  22.22 | mesti kita ada tujuan
+  22.64-  25.54 | apa yang kita nak sampaikan kepada masyarakat.
+  25.90-  28.24 | Kalau kita nak buat promosi, apa promosi tu?
+  28.72-  30.00 | Kalau kita nak buat video.
+  30.38-  32.76 | Kesedaran masyarakat, apa kesedaran yang kita nak?
+  33.02-  33.88 | Adalah masyarakat.
+  34.46-  39.82 | Yang ketiga kita kena ada durasi ataupun kita kata kena ada format lah. Biasa nak video 30 saat ke.
+  40.48-  41.36 | Satu minit ke.
+  41.86-  46.10 | Dia punya macam mana dia punya tu. Nak sizing dia 9 point.
+  46.60-  50.86 | 16 ke ataupun melintang 16.9 ke.
+  51.48-  52.98 | Dan kena attach sekali.
+  53.54-  57.36 | Kalau kita ada logo, masukkan logo. Pilih warna ataupun font.
+  57.84-  58.62 | Bagi je nama tu.
+  59.16-  59.38 | Okey.
+  59.60-  61.54 | Masukkan gambar ataupun watak.
+  61.78-  63.36 | Ataupun maskot yang kita ada sendiri.
+  64.18-  66.60 | Dan kena ada contoh gaya yang kita nak.
+  66.82-  70.04 | Bahasa yang paling senang sekali anda screenshot sahaja ataupun anda upload.
+  70.44-  71.84 | Ini animasi macam mana nena?
+  72.54-  73.14 | Yang ketiga.
+  73.46-  74.00 | Misti.
+  74.54-  77.22 | Anda kena masukkan sekali voiceover.
+  77.64-  78.44 | Ataupun muzik.
+  79.36-  80.08 | Yang kita nak.
+  80.62-  82.70 | Kalau tak ada voiceover, kita boleh guna text.
+  83.24-  86.98 | Dari sari kata pada skrin. Okey. Saya akan tunjukkan kepada anda apa itu.
+  87.60-  88.92 | Saya tunjukkan kepada anda.
+  89.24-  90.40 | Hasil yang kita dah buat.
+  90.76-  93.02 | Bagi video kampen solat berjemaah.
+  93.84-  95.00 | Dan saya gunakan.
+  95.32-  97.00 | Video dengan ElevenLabs.
+  97.56- 100.42 | Saya dah sambung dengan connector. ElevenLabs hasilkan.
+ 101.04- 102.44 | Video. Hasilkan.
+ 102.92- 104.96 | ElevenLabs hasilkan audio.
+ 105.22- 107.34 | Boleh tengok, ni adalah hasil daripada
+ 108.26- 109.60 | kempen solat berjemaah.
+===== c3  (13.8s)
+   0.46-   1.40 | Soalan?
+   2.08-   6.20 | Kalau tanpa video raw, apa lagi yang kita perlu attach dalam cloud?
+   6.42-   9.40 | Untuk hasilkan animasi. Okay, saya kongsikan kepada anda.
+  10.02-  13.10 | Jangan lupa save dulu dan tonton video ni sampai habis.

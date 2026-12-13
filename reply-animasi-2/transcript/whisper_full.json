@@ -1,0 +1,1669 @@
+{
+ "c1": [
+  {
+   "start": 0.0,
+   "end": 6.2,
+   "text": " Azan sudah berkumandang! Dengar tak tu? Panggilan menuju kejayaan dah sampai! Jom ke masjid!",
+   "words": []
+  },
+  {
+   "start": 7.94,
+   "end": 17.0,
+   "text": " Sebuk dengan kerja? Penat? Telefon tak habis berbunyi? Letak sekejap, Allah panggil kita dulu. Kerja boleh disambung, waktu solat jangan dilengahkan.",
+   "words": []
+  },
+  {
+   "start": 18.18,
+   "end": 28.36,
+   "text": " Nak tahu satu kelebihan? Berwuduk di rumah, lalu melangkah ke masjid untuk solat fardu. Satu langkah menghapuskan dosa, satu lagi mengangkat darjat. Riwayat Muslim!",
+   "words": []
+  },
+  {
+   "start": 30.0,
+   "end": 38.74,
+   "text": " Lagi hebat! Solat berjemaah lebih utama 27 darjat daripada solat bersendirian. Riwayat Bukhari dan Muslim. Rugi kalau terlepas!",
+   "words": []
+  },
+  {
+   "start": 40.519999999999996,
+   "end": 48.92,
+   "text": " Bahu bertemu bahu, saf dirapatkan. Tak kira pangkat, tak kira harta, kita berdiri sama di hadapan Allah. Disitulah eratnya ukhwah.",
+   "words": []
+  },
+  {
+   "start": 50.66,
+   "end": 57.58,
+   "text": " Dah dapat ilmu baru? Jangan lupa follow Syafiq Studio! Like, komen, share dan save. Sebarkan manfaat pada orang lain.",
+   "words": []
+  },
+  {
+   "start": 57.58,
+   "end": 58.66,
+   "text": " Jumpa di masjid!",
+   "words": []
+  },
+  {
+   "start": 60.0,
+   "end": 89.98,
+   "text": " Terima kasih kerana menonton!",
+   "words": []
+  }
+ ],
+ "c2": [
+  {
+   "start": 1.8199999999999985,
+   "end": 6.36,
+   "text": " Ini adalah soalan yang saya minta klub sendiri yang jawab.",
+   "words": [
+    {
+     "w": " Ini",
+     "s": 1.8199999999999985,
+     "e": 2.42
+    },
+    {
+     "w": " adalah",
+     "s": 2.42,
+     "e": 2.74
+    },
+    {
+     "w": " soalan",
+     "s": 2.74,
+     "e": 3.26
+    },
+    {
+     "w": " yang",
+     "s": 3.26,
+     "e": 3.92
+    },
+    {
+     "w": " saya",
+     "s": 3.92,
+     "e": 4.32
+    },
+    {
+     "w": " minta",
+     "s": 4.32,
+     "e": 4.76
+    },
+    {
+     "w": " klub",
+     "s": 4.76,
+     "e": 5.46
+    },
+    {
+     "w": " sendiri",
+     "s": 5.46,
+     "e": 5.68
+    },
+    {
+     "w": " yang",
+     "s": 5.68,
+     "e": 5.98
+    },
+    {
+     "w": " jawab.",
+     "s": 5.98,
+     "e": 6.36
+    }
+   ]
+  },
+  {
+   "start": 6.74,
+   "end": 11.86,
+   "text": " Sebenarnya tanpa video raw, boleh hasilkan animasi 2D secara ringkas.",
+   "words": [
+    {
+     "w": " Sebenarnya",
+     "s": 6.74,
+     "e": 7.34
+    },
+    {
+     "w": " tanpa",
+     "s": 7.34,
+     "e": 7.68
+    },
+    {
+     "w": " video",
+     "s": 7.68,
+     "e": 7.86
+    },
+    {
+     "w": " raw,",
+     "s": 7.86,
+     "e": 8.16
+    },
+    {
+     "w": " boleh",
+     "s": 8.34,
+     "e": 9.12
+    },
+    {
+     "w": " hasilkan",
+     "s": 9.12,
+     "e": 9.62
+    },
+    {
+     "w": " animasi",
+     "s": 9.62,
+     "e": 10.12
+    },
+    {
+     "w": " 2D",
+     "s": 10.12,
+     "e": 11.0
+    },
+    {
+     "w": " secara",
+     "s": 11.0,
+     "e": 11.38
+    },
+    {
+     "w": " ringkas.",
+     "s": 11.38,
+     "e": 11.86
+    }
+   ]
+  },
+  {
+   "start": 12.22,
+   "end": 17.42,
+   "text": " Kita boleh tengok apa yang perlu ada adalah pertama dari sudut skrip dan juga poin utama.",
+   "words": [
+    {
+     "w": " Kita",
+     "s": 12.22,
+     "e": 12.82
+    },
+    {
+     "w": " boleh",
+     "s": 12.82,
+     "e": 12.96
+    },
+    {
+     "w": " tengok",
+     "s": 12.96,
+     "e": 13.32
+    },
+    {
+     "w": " apa",
+     "s": 13.32,
+     "e": 13.88
+    },
+    {
+     "w": " yang",
+     "s": 13.88,
+     "e": 14.08
+    },
+    {
+     "w": " perlu",
+     "s": 14.08,
+     "e": 14.26
+    },
+    {
+     "w": " ada",
+     "s": 14.26,
+     "e": 14.5
+    },
+    {
+     "w": " adalah",
+     "s": 14.5,
+     "e": 14.8
+    },
+    {
+     "w": " pertama",
+     "s": 14.8,
+     "e": 15.12
+    },
+    {
+     "w": " dari",
+     "s": 15.12,
+     "e": 15.4
+    },
+    {
+     "w": " sudut",
+     "s": 15.4,
+     "e": 15.66
+    },
+    {
+     "w": " skrip",
+     "s": 15.66,
+     "e": 15.96
+    },
+    {
+     "w": " dan",
+     "s": 15.96,
+     "e": 16.26
+    },
+    {
+     "w": " juga",
+     "s": 16.26,
+     "e": 16.52
+    },
+    {
+     "w": " poin",
+     "s": 16.52,
+     "e": 16.94
+    },
+    {
+     "w": " utama.",
+     "s": 16.94,
+     "e": 17.42
+    }
+   ]
+  },
+  {
+   "start": 17.46,
+   "end": 18.76,
+   "text": " Apa poin yang kita nak sampaikan.",
+   "words": [
+    {
+     "w": " Apa",
+     "s": 17.46,
+     "e": 17.72
+    },
+    {
+     "w": " poin",
+     "s": 17.72,
+     "e": 18.02
+    },
+    {
+     "w": " yang",
+     "s": 18.02,
+     "e": 18.08
+    },
+    {
+     "w": " kita",
+     "s": 18.08,
+     "e": 18.24
+    },
+    {
+     "w": " nak",
+     "s": 18.24,
+     "e": 18.38
+    },
+    {
+     "w": " sampaikan.",
+     "s": 18.38,
+     "e": 18.76
+    }
+   ]
+  },
+  {
+   "start": 19.42,
+   "end": 21.92,
+   "text": " Yang kedua, mesti kita ada tujuan.",
+   "words": [
+    {
+     "w": " Yang",
+     "s": 19.42,
+     "e": 20.02
+    },
+    {
+     "w": " kedua,",
+     "s": 20.02,
+     "e": 20.54
+    },
+    {
+     "w": " mesti",
+     "s": 20.58,
+     "e": 21.1
+    },
+    {
+     "w": " kita",
+     "s": 21.1,
+     "e": 21.26
+    },
+    {
+     "w": " ada",
+     "s": 21.26,
+     "e": 21.46
+    },
+    {
+     "w": " tujuan.",
+     "s": 21.46,
+     "e": 21.92
+    }
+   ]
+  },
+  {
+   "start": 22.64,
+   "end": 25.06,
+   "text": " Apa yang kita nak sampaikan pada masyarakat.",
+   "words": [
+    {
+     "w": " Apa",
+     "s": 22.419999999999998,
+     "e": 22.72
+    },
+    {
+     "w": " yang",
+     "s": 22.72,
+     "e": 22.88
+    },
+    {
+     "w": " kita",
+     "s": 22.88,
+     "e": 23.04
+    },
+    {
+     "w": " nak",
+     "s": 23.04,
+     "e": 23.18
+    },
+    {
+     "w": " sampaikan",
+     "s": 23.18,
+     "e": 23.76
+    },
+    {
+     "w": " pada",
+     "s": 23.76,
+     "e": 24.14
+    },
+    {
+     "w": " masyarakat.",
+     "s": 24.14,
+     "e": 25.06
+    }
+   ]
+  },
+  {
+   "start": 25.34,
+   "end": 28.06,
+   "text": " Kalau kita nak buat promosi, apa promosi itu.",
+   "words": [
+    {
+     "w": " Kalau",
+     "s": 25.34,
+     "e": 25.94
+    },
+    {
+     "w": " kita",
+     "s": 25.94,
+     "e": 26.16
+    },
+    {
+     "w": " nak",
+     "s": 26.16,
+     "e": 26.34
+    },
+    {
+     "w": " buat",
+     "s": 26.34,
+     "e": 26.56
+    },
+    {
+     "w": " promosi,",
+     "s": 26.56,
+     "e": 27.12
+    },
+    {
+     "w": " apa",
+     "s": 27.16,
+     "e": 27.4
+    },
+    {
+     "w": " promosi",
+     "s": 27.4,
+     "e": 27.92
+    },
+    {
+     "w": " itu.",
+     "s": 27.92,
+     "e": 28.06
+    }
+   ]
+  },
+  {
+   "start": 28.06,
+   "end": 33.78,
+   "text": " Kalau kita nak buat video kesedaran masyarakat, apa kesedaran yang kita nak ada dalam masyarakat.",
+   "words": [
+    {
+     "w": " Kalau",
+     "s": 28.06,
+     "e": 28.3
+    },
+    {
+     "w": " kita",
+     "s": 28.3,
+     "e": 28.9
+    },
+    {
+     "w": " nak",
+     "s": 28.9,
+     "e": 29.06
+    },
+    {
+     "w": " buat",
+     "s": 29.06,
+     "e": 29.26
+    },
+    {
+     "w": " video",
+     "s": 29.26,
+     "e": 29.68
+    },
+    {
+     "w": " kesedaran",
+     "s": 29.68,
+     "e": 31.08
+    },
+    {
+     "w": " masyarakat,",
+     "s": 31.08,
+     "e": 31.5
+    },
+    {
+     "w": " apa",
+     "s": 31.52,
+     "e": 31.62
+    },
+    {
+     "w": " kesedaran",
+     "s": 31.62,
+     "e": 32.16
+    },
+    {
+     "w": " yang",
+     "s": 32.16,
+     "e": 32.34
+    },
+    {
+     "w": " kita",
+     "s": 32.34,
+     "e": 32.5
+    },
+    {
+     "w": " nak",
+     "s": 32.5,
+     "e": 32.68
+    },
+    {
+     "w": " ada",
+     "s": 32.68,
+     "e": 33.1
+    },
+    {
+     "w": " dalam",
+     "s": 33.1,
+     "e": 33.3
+    },
+    {
+     "w": " masyarakat.",
+     "s": 33.3,
+     "e": 33.78
+    }
+   ]
+  },
+  {
+   "start": 33.96,
+   "end": 38.06,
+   "text": " Yang ketiga, kita kena ada durasi ataupun kita kata kena ada format lah.",
+   "words": [
+    {
+     "w": " Yang",
+     "s": 33.96,
+     "e": 34.48
+    },
+    {
+     "w": " ketiga,",
+     "s": 34.48,
+     "e": 34.8
+    },
+    {
+     "w": " kita",
+     "s": 34.82,
+     "e": 34.96
+    },
+    {
+     "w": " kena",
+     "s": 34.96,
+     "e": 35.22
+    },
+    {
+     "w": " ada",
+     "s": 35.22,
+     "e": 35.48
+    },
+    {
+     "w": " durasi",
+     "s": 35.48,
+     "e": 36.12
+    },
+    {
+     "w": " ataupun",
+     "s": 36.12,
+     "e": 36.58
+    },
+    {
+     "w": " kita",
+     "s": 36.58,
+     "e": 36.82
+    },
+    {
+     "w": " kata",
+     "s": 36.82,
+     "e": 37.06
+    },
+    {
+     "w": " kena",
+     "s": 37.06,
+     "e": 37.3
+    },
+    {
+     "w": " ada",
+     "s": 37.3,
+     "e": 37.46
+    },
+    {
+     "w": " format",
+     "s": 37.46,
+     "e": 37.82
+    },
+    {
+     "w": " lah.",
+     "s": 37.82,
+     "e": 38.06
+    }
+   ]
+  },
+  {
+   "start": 38.12,
+   "end": 41.12,
+   "text": " Biasa nak video 30 saat ke, 1 minit ke.",
+   "words": [
+    {
+     "w": " Biasa",
+     "s": 38.12,
+     "e": 38.44
+    },
+    {
+     "w": " nak",
+     "s": 38.44,
+     "e": 38.54
+    },
+    {
+     "w": " video",
+     "s": 38.54,
+     "e": 38.76
+    },
+    {
+     "w": " 30",
+     "s": 38.76,
+     "e": 38.96
+    },
+    {
+     "w": " saat",
+     "s": 38.96,
+     "e": 39.4
+    },
+    {
+     "w": " ke,",
+     "s": 39.4,
+     "e": 39.62
+    },
+    {
+     "w": " 1",
+     "s": 39.7,
+     "e": 40.48
+    },
+    {
+     "w": " minit",
+     "s": 40.48,
+     "e": 40.94
+    },
+    {
+     "w": " ke.",
+     "s": 40.94,
+     "e": 41.12
+    }
+   ]
+  },
+  {
+   "start": 41.68000000000001,
+   "end": 43.64,
+   "text": " Dia punya macam mana, dia punya tu.",
+   "words": [
+    {
+     "w": " Dia",
+     "s": 41.68000000000001,
+     "e": 42.2
+    },
+    {
+     "w": " punya",
+     "s": 42.2,
+     "e": 42.42
+    },
+    {
+     "w": " macam",
+     "s": 42.42,
+     "e": 42.78
+    },
+    {
+     "w": " mana,",
+     "s": 42.78,
+     "e": 43.1
+    },
+    {
+     "w": " dia",
+     "s": 43.16,
+     "e": 43.24
+    },
+    {
+     "w": " punya",
+     "s": 43.24,
+     "e": 43.44
+    },
+    {
+     "w": " tu.",
+     "s": 43.44,
+     "e": 43.64
+    }
+   ]
+  },
+  {
+   "start": 43.7,
+   "end": 50.34,
+   "text": " Nak sizing dia 9.16 ke ataupun melintang 16.9 ke.",
+   "words": [
+    {
+     "w": " Nak",
+     "s": 43.7,
+     "e": 44.14
+    },
+    {
+     "w": " sizing",
+     "s": 44.14,
+     "e": 44.92
+    },
+    {
+     "w": " dia",
+     "s": 44.92,
+     "e": 45.22
+    },
+    {
+     "w": " 9",
+     "s": 45.22,
+     "e": 45.58
+    },
+    {
+     "w": ".16",
+     "s": 45.58,
+     "e": 47.44
+    },
+    {
+     "w": " ke",
+     "s": 47.44,
+     "e": 47.94
+    },
+    {
+     "w": " ataupun",
+     "s": 47.94,
+     "e": 48.46
+    },
+    {
+     "w": " melintang",
+     "s": 48.46,
+     "e": 49.04
+    },
+    {
+     "w": " 16",
+     "s": 49.04,
+     "e": 49.42
+    },
+    {
+     "w": ".9",
+     "s": 49.42,
+     "e": 50.1
+    },
+    {
+     "w": " ke.",
+     "s": 50.1,
+     "e": 50.34
+    }
+   ]
+  },
+  {
+   "start": 50.96,
+   "end": 52.58,
+   "text": " Dan kena attach sekali.",
+   "words": [
+    {
+     "w": " Dan",
+     "s": 50.96,
+     "e": 51.48
+    },
+    {
+     "w": " kena",
+     "s": 51.48,
+     "e": 52.0
+    },
+    {
+     "w": " attach",
+     "s": 52.0,
+     "e": 52.2
+    },
+    {
+     "w": " sekali.",
+     "s": 52.2,
+     "e": 52.58
+    }
+   ]
+  },
+  {
+   "start": 53.260000000000005,
+   "end": 55.04,
+   "text": " Kalau kita ada logo, masukkan logo.",
+   "words": [
+    {
+     "w": " Kalau",
+     "s": 53.260000000000005,
+     "e": 53.78
+    },
+    {
+     "w": " kita",
+     "s": 53.78,
+     "e": 54.1
+    },
+    {
+     "w": " ada",
+     "s": 54.1,
+     "e": 54.22
+    },
+    {
+     "w": " logo,",
+     "s": 54.22,
+     "e": 54.46
+    },
+    {
+     "w": " masukkan",
+     "s": 54.56,
+     "e": 54.88
+    },
+    {
+     "w": " logo.",
+     "s": 54.88,
+     "e": 55.04
+    }
+   ]
+  },
+  {
+   "start": 55.34,
+   "end": 57.18,
+   "text": " Pilih warna ataupun font.",
+   "words": [
+    {
+     "w": " Pilih",
+     "s": 55.34,
+     "e": 55.86
+    },
+    {
+     "w": " warna",
+     "s": 55.86,
+     "e": 56.34
+    },
+    {
+     "w": " ataupun",
+     "s": 56.34,
+     "e": 56.82
+    },
+    {
+     "w": " font.",
+     "s": 56.82,
+     "e": 57.18
+    }
+   ]
+  },
+  {
+   "start": 57.18,
+   "end": 58.5,
+   "text": " Kan, bagi je nama tu.",
+   "words": [
+    {
+     "w": " Kan,",
+     "s": 57.18,
+     "e": 57.26
+    },
+    {
+     "w": " bagi",
+     "s": 57.26,
+     "e": 58.0
+    },
+    {
+     "w": " je",
+     "s": 58.0,
+     "e": 58.08
+    },
+    {
+     "w": " nama",
+     "s": 58.08,
+     "e": 58.36
+    },
+    {
+     "w": " tu.",
+     "s": 58.36,
+     "e": 58.5
+    }
+   ]
+  },
+  {
+   "start": 58.66,
+   "end": 63.0,
+   "text": " Okay, masukkan gambar ataupun watak ataupun maskot yang kita ada sendiri.",
+   "words": [
+    {
+     "w": " Okay,",
+     "s": 58.66,
+     "e": 59.18
+    },
+    {
+     "w": " masukkan",
+     "s": 59.26,
+     "e": 59.9
+    },
+    {
+     "w": " gambar",
+     "s": 59.9,
+     "e": 60.34
+    },
+    {
+     "w": " ataupun",
+     "s": 60.34,
+     "e": 61.0
+    },
+    {
+     "w": " watak",
+     "s": 61.0,
+     "e": 61.48
+    },
+    {
+     "w": " ataupun",
+     "s": 61.48,
+     "e": 62.08
+    },
+    {
+     "w": " maskot",
+     "s": 62.08,
+     "e": 62.4
+    },
+    {
+     "w": " yang",
+     "s": 62.4,
+     "e": 62.48
+    },
+    {
+     "w": " kita",
+     "s": 62.48,
+     "e": 62.66
+    },
+    {
+     "w": " ada",
+     "s": 62.66,
+     "e": 62.8
+    },
+    {
+     "w": " sendiri.",
+     "s": 62.8,
+     "e": 63.0
+    }
+   ]
+  },
+  {
+   "start": 63.74,
+   "end": 66.06,
+   "text": " Dan kena ada contoh gaya yang kita nak.",
+   "words": [
+    {
+     "w": " Dan",
+     "s": 63.74,
+     "e": 64.26
+    },
+    {
+     "w": " kena",
+     "s": 64.26,
+     "e": 64.5
+    },
+    {
+     "w": " ada",
+     "s": 64.5,
+     "e": 64.64
+    },
+    {
+     "w": " contoh",
+     "s": 64.64,
+     "e": 65.14
+    },
+    {
+     "w": " gaya",
+     "s": 65.14,
+     "e": 65.44
+    },
+    {
+     "w": " yang",
+     "s": 65.44,
+     "e": 65.66
+    },
+    {
+     "w": " kita",
+     "s": 65.66,
+     "e": 65.82
+    },
+    {
+     "w": " nak.",
+     "s": 65.82,
+     "e": 66.06
+    }
+   ]
+  },
+  {
+   "start": 66.56,
+   "end": 69.9,
+   "text": " Bahasa yang paling senang sekali, anda screenshot sahaja ataupun anda upload.",
+   "words": [
+    {
+     "w": " Bahasa",
+     "s": 66.56,
+     "e": 67.08
+    },
+    {
+     "w": " yang",
+     "s": 67.08,
+     "e": 67.22
+    },
+    {
+     "w": " paling",
+     "s": 67.22,
+     "e": 67.36
+    },
+    {
+     "w": " senang",
+     "s": 67.36,
+     "e": 67.68
+    },
+    {
+     "w": " sekali,",
+     "s": 67.68,
+     "e": 67.84
+    },
+    {
+     "w": " anda",
+     "s": 67.9,
+     "e": 68.1
+    },
+    {
+     "w": " screenshot",
+     "s": 68.1,
+     "e": 68.38
+    },
+    {
+     "w": " sahaja",
+     "s": 68.38,
+     "e": 68.96
+    },
+    {
+     "w": " ataupun",
+     "s": 68.96,
+     "e": 69.42
+    },
+    {
+     "w": " anda",
+     "s": 69.42,
+     "e": 69.58
+    },
+    {
+     "w": " upload.",
+     "s": 69.58,
+     "e": 69.9
+    }
+   ]
+  },
+  {
+   "start": 70.1,
+   "end": 71.72,
+   "text": " Ini animasi macam mana anda nak.",
+   "words": [
+    {
+     "w": " Ini",
+     "s": 70.1,
+     "e": 70.46
+    },
+    {
+     "w": " animasi",
+     "s": 70.46,
+     "e": 71.02
+    },
+    {
+     "w": " macam",
+     "s": 71.02,
+     "e": 71.2
+    },
+    {
+     "w": " mana",
+     "s": 71.2,
+     "e": 71.38
+    },
+    {
+     "w": " anda",
+     "s": 71.38,
+     "e": 71.56
+    },
+    {
+     "w": " nak.",
+     "s": 71.56,
+     "e": 71.72
+    }
+   ]
+  },
+  {
+   "start": 72.06,
+   "end": 79.8,
+   "text": " Yang ketiga, mesti anda kena masukkan sekali voiceover ataupun muzik yang kita nak.",
+   "words": [
+    {
+     "w": " Yang",
+     "s": 72.06,
+     "e": 72.58
+    },
+    {
+     "w": " ketiga,",
+     "s": 72.58,
+     "e": 73.0
+    },
+    {
+     "w": " mesti",
+     "s": 73.06,
+     "e": 73.7
+    },
+    {
+     "w": " anda",
+     "s": 73.7,
+     "e": 74.62
+    },
+    {
+     "w": " kena",
+     "s": 74.62,
+     "e": 75.16
+    },
+    {
+     "w": " masukkan",
+     "s": 75.16,
+     "e": 75.76
+    },
+    {
+     "w": " sekali",
+     "s": 75.76,
+     "e": 75.98
+    },
+    {
+     "w": " voiceover",
+     "s": 75.98,
+     "e": 76.92
+    },
+    {
+     "w": " ataupun",
+     "s": 76.92,
+     "e": 77.94
+    },
+    {
+     "w": " muzik",
+     "s": 77.94,
+     "e": 78.36
+    },
+    {
+     "w": " yang",
+     "s": 78.36,
+     "e": 79.38
+    },
+    {
+     "w": " kita",
+     "s": 79.38,
+     "e": 79.6
+    },
+    {
+     "w": " nak.",
+     "s": 79.6,
+     "e": 79.8
+    }
+   ]
+  },
+  {
+   "start": 80.14,
+   "end": 84.46,
+   "text": " Kalau tak ada voiceover, kita boleh guna teks dari sari kata pada skrin.",
+   "words": [
+    {
+     "w": " Kalau",
+     "s": 80.14,
+     "e": 80.66
+    },
+    {
+     "w": " tak",
+     "s": 80.66,
+     "e": 80.8
+    },
+    {
+     "w": " ada",
+     "s": 80.8,
+     "e": 80.88
+    },
+    {
+     "w": " voiceover,",
+     "s": 80.88,
+     "e": 81.26
+    },
+    {
+     "w": " kita",
+     "s": 81.4,
+     "e": 81.58
+    },
+    {
+     "w": " boleh",
+     "s": 81.58,
+     "e": 81.84
+    },
+    {
+     "w": " guna",
+     "s": 81.84,
+     "e": 82.18
+    },
+    {
+     "w": " teks",
+     "s": 82.18,
+     "e": 82.62
+    },
+    {
+     "w": " dari",
+     "s": 82.62,
+     "e": 83.3
+    },
+    {
+     "w": " sari",
+     "s": 83.3,
+     "e": 83.6
+    },
+    {
+     "w": " kata",
+     "s": 83.6,
+     "e": 83.92
+    },
+    {
+     "w": " pada",
+     "s": 83.92,
+     "e": 84.12
+    },
+    {
+     "w": " skrin.",
+     "s": 84.12,
+     "e": 84.46
+    }
+   ]
+  },
+  {
+   "start": 84.62,
+   "end": 86.82,
+   "text": " Okay, saya tunjukkan pada anda apa tu.",
+   "words": [
+    {
+     "w": " Okay,",
+     "s": 84.62,
+     "e": 84.86
+    },
+    {
+     "w": " saya",
+     "s": 84.96,
+     "e": 85.18
+    },
+    {
+     "w": " tunjukkan",
+     "s": 85.18,
+     "e": 85.68
+    },
+    {
+     "w": " pada",
+     "s": 85.68,
+     "e": 85.96
+    },
+    {
+     "w": " anda",
+     "s": 85.96,
+     "e": 86.16
+    },
+    {
+     "w": " apa",
+     "s": 86.16,
+     "e": 86.56
+    },
+    {
+     "w": " tu.",
+     "s": 86.56,
+     "e": 86.82
+    }
+   ]
+  },
+  {
+   "start": 87.18,
+   "end": 97.04,
+   "text": " Saya tunjukkan pada anda hasil yang kita dah buat bagi video kempen solat berjemaah dan saya gunakan video dengan 11lap.",
+   "words": [
+    {
+     "w": " Saya",
+     "s": 87.18,
+     "e": 87.64
+    },
+    {
+     "w": " tunjukkan",
+     "s": 87.64,
+     "e": 88.04
+    },
+    {
+     "w": " pada",
+     "s": 88.04,
+     "e": 88.2
+    },
+    {
+     "w": " anda",
+     "s": 88.2,
+     "e": 88.48
+    },
+    {
+     "w": " hasil",
+     "s": 88.48,
+     "e": 89.58
+    },
+    {
+     "w": " yang",
+     "s": 89.58,
+     "e": 89.62
+    },
+    {
+     "w": " kita",
+     "s": 89.62,
+     "e": 89.8
+    },
+    {
+     "w": " dah",
+     "s": 89.8,
+     "e": 89.96
+    },
+    {
+     "w": " buat",
+     "s": 89.96,
+     "e": 90.24
+    },
+    {
+     "w": " bagi",
+     "s": 90.24,
+     "e": 91.08
+    },
+    {
+     "w": " video",
+     "s": 91.08,
+     "e": 91.38
+    },
+    {
+     "w": " kempen",
+     "s": 91.38,
+     "e": 91.94
+    },
+    {
+     "w": " solat",
+     "s": 91.94,
+     "e": 92.36
+    },
+    {
+     "w": " berjemaah",
+     "s": 92.36,
+     "e": 92.9
+    },
+    {
+     "w": " dan",
+     "s": 92.9,
+     "e": 93.2
+    },
+    {
+     "w": " saya",
+     "s": 93.2,
+     "e": 94.18
+    },
+    {
+     "w": " gunakan",
+     "s": 94.18,
+     "e": 94.66
+    },
+    {
+     "w": " video",
+     "s": 94.66,
+     "e": 95.42
+    },
+    {
+     "w": " dengan",
+     "s": 95.42,
+     "e": 96.06
+    },
+    {
+     "w": " 11lap.",
+     "s": 96.06,
+     "e": 97.04
+    }
+   ]
+  },
+  {
+   "start": 97.06,
+   "end": 104.48,
+   "text": " Saya dah sambung dengan connector, 11lap hasilkan video, hasilkan 11lap hasilkan audio.",
+   "words": [
+    {
+     "w": " Saya",
+     "s": 97.06,
+     "e": 97.82
+    },
+    {
+     "w": " dah",
+     "s": 97.82,
+     "e": 97.98
+    },
+    {
+     "w": " sambung",
+     "s": 97.98,
+     "e": 98.58
+    },
+    {
+     "w": " dengan",
+     "s": 98.58,
+     "e": 98.72
+    },
+    {
+     "w": " connector,",
+     "s": 98.72,
+     "e": 98.98
+    },
+    {
+     "w": " 11lap",
+     "s": 99.22,
+     "e": 99.78
+    },
+    {
+     "w": " hasilkan",
+     "s": 99.78,
+     "e": 100.36
+    },
+    {
+     "w": " video,",
+     "s": 100.36,
+     "e": 101.14
+    },
+    {
+     "w": " hasilkan",
+     "s": 101.44,
+     "e": 102.3
+    },
+    {
+     "w": " 11lap",
+     "s": 102.3,
+     "e": 103.86
+    },
+    {
+     "w": " hasilkan",
+     "s": 103.86,
+     "e": 104.28
+    },
+    {
+     "w": " audio.",
+     "s": 104.28,
+     "e": 104.48
+    }
+   ]
+  },
+  {
+   "start": 104.74,
+   "end": 109.42,
+   "text": " Boleh tengok, ni adalah hasil daripada kempen solat berjemaah.",
+   "words": [
+    {
+     "w": " Boleh",
+     "s": 104.74,
+     "e": 105.28
+    },
+    {
+     "w": " tengok,",
+     "s": 105.28,
+     "e": 105.6
+    },
+    {
+     "w": " ni",
+     "s": 105.62,
+     "e": 105.76
+    },
+    {
+     "w": " adalah",
+     "s": 105.76,
+     "e": 106.04
+    },
+    {
+     "w": " hasil",
+     "s": 106.04,
+     "e": 106.66
+    },
+    {
+     "w": " daripada",
+     "s": 106.66,
+     "e": 107.18
+    },
+    {
+     "w": " kempen",
+     "s": 107.18,
+     "e": 108.54
+    },
+    {
+     "w": " solat",
+     "s": 108.54,
+     "e": 108.9
+    },
+    {
+     "w": " berjemaah.",
+     "s": 108.9,
+     "e": 109.42
+    }
+   ]
+  },
+  {
+   "start": 110.5,
+   "end": 111.34,
+   "text": " Terima kasih kerana menonton!",
+   "words": [
+    {
+     "w": " Terima",
+     "s": 110.5,
+     "e": 111.34
+    },
+    {
+     "w": " kasih",
+     "s": 111.34,
+     "e": 111.34
+    },
+    {
+     "w": " kerana",
+     "s": 111.34,
+     "e": 111.34
+    },
+    {
+     "w": " menonton!",
+     "s": 111.34,
+     "e": 111.34
+    }
+   ]
+  }
+ ],
+ "c3": [
+  {
+   "start": 0.0,
+   "end": 7.68,
+   "text": " Soalan, kalau tanpa video RAW, apa lagi yang kita perlu attach dalam cloud untuk hasilkan animasi?",
+   "words": [
+    {
+     "w": " Soalan,",
+     "s": 0.0,
+     "e": 1.12
+    },
+    {
+     "w": " kalau",
+     "s": 1.28,
+     "e": 2.18
+    },
+    {
+     "w": " tanpa",
+     "s": 2.18,
+     "e": 2.56
+    },
+    {
+     "w": " video",
+     "s": 2.56,
+     "e": 2.74
+    },
+    {
+     "w": " RAW,",
+     "s": 2.74,
+     "e": 3.1
+    },
+    {
+     "w": " apa",
+     "s": 3.26,
+     "e": 3.7
+    },
+    {
+     "w": " lagi",
+     "s": 3.7,
+     "e": 4.02
+    },
+    {
+     "w": " yang",
+     "s": 4.02,
+     "e": 4.16
+    },
+    {
+     "w": " kita",
+     "s": 4.16,
+     "e": 4.36
+    },
+    {
+     "w": " perlu",
+     "s": 4.36,
+     "e": 4.56
+    },
+    {
+     "w": " attach",
+     "s": 4.56,
+     "e": 4.84
+    },
+    {
+     "w": " dalam",
+     "s": 4.84,
+     "e": 5.62
+    },
+    {
+     "w": " cloud",
+     "s": 5.62,
+     "e": 6.06
+    },
+    {
+     "w": " untuk",
+     "s": 6.06,
+     "e": 6.48
+    },
+    {
+     "w": " hasilkan",
+     "s": 6.48,
+     "e": 7.1
+    },
+    {
+     "w": " animasi?",
+     "s": 7.1,
+     "e": 7.68
+    }
+   ]
+  },
+  {
+   "start": 7.8,
+   "end": 12.92,
+   "text": " Ok, saya kongsikan kepada anda, jangan lupa save dulu dan tonton video ni sampai habis",
+   "words": [
+    {
+     "w": " Ok,",
+     "s": 7.8,
+     "e": 8.0
+    },
+    {
+     "w": " saya",
+     "s": 8.14,
+     "e": 8.3
+    },
+    {
+     "w": " kongsikan",
+     "s": 8.3,
+     "e": 8.78
+    },
+    {
+     "w": " kepada",
+     "s": 8.78,
+     "e": 8.94
+    },
+    {
+     "w": " anda,",
+     "s": 8.94,
+     "e": 9.16
+    },
+    {
+     "w": " jangan",
+     "s": 9.34,
+     "e": 10.06
+    },
+    {
+     "w": " lupa",
+     "s": 10.06,
+     "e": 10.36
+    },
+    {
+     "w": " save",
+     "s": 10.36,
+     "e": 10.68
+    },
+    {
+     "w": " dulu",
+     "s": 10.68,
+     "e": 10.88
+    },
+    {
+     "w": " dan",
+     "s": 10.88,
+     "e": 11.46
+    },
+    {
+     "w": " tonton",
+     "s": 11.46,
+     "e": 11.92
+    },
+    {
+     "w": " video",
+     "s": 11.92,
+     "e": 12.12
+    },
+    {
+     "w": " ni",
+     "s": 12.12,
+     "e": 12.3
+    },
+    {
+     "w": " sampai",
+     "s": 12.3,
+     "e": 12.46
+    },
+    {
+     "w": " habis",
+     "s": 12.46,
+     "e": 12.92
+    }
+   ]
+  }
+ ]
+}

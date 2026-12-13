@@ -397,6 +397,46 @@ def photo_scene(cid, c):
     scenes[cid] = (a, d, scene(cid, css, body, js, d))
 
 
+def step_scene(cid, c):
+    """Checklist step: a dark pill at the top with a gold number, a kicker and a label; optional chips
+    under it that pop in one by one (at source times in c["chipsAt"], or staggered)."""
+    a, b = T(c["in"]), T(c["out"])
+    d = fr(b - a)
+    chips = c.get("chips", [])
+    chips_html = ""
+    if chips:
+        chips_html = f'<div class="chips">' + "".join(
+            f'<div id="{cid}-chip{i}" class="chip">{esc(t)}</div>' for i, t in enumerate(chips)) + "</div>"
+    body = f"""    <div id="{cid}-wrap" class="stepw">
+      <div id="{cid}-pill" class="pill">
+        <div id="{cid}-num" class="num">{esc(c["num"])}</div>
+        <div class="ptxt"><div class="pk">{esc(c.get("kicker", "Perlu ada"))}</div><div id="{cid}-lbl" class="plbl">{esc(c["label"])}</div></div>
+      </div>
+      {chips_html}
+    </div>"""
+    css = f"""
+    .stepw {{ position: absolute; left: 120px; right: 192px; top: {c.get("y", 300)}px; display: flex; flex-direction: column; align-items: flex-start; gap: 18px; }}
+    .pill {{ display: flex; align-items: center; gap: 22px; padding: 16px 34px 16px 16px; border-radius: 80px;
+             background: rgba(8,20,24,.88); box-shadow: 0 18px 50px rgba(0,0,0,.5), inset 0 0 0 2px rgba(255,201,77,.35); transform-origin: 10% 50%; }}
+    .num {{ flex: none; width: 104px; height: 104px; border-radius: 50%; display: grid; place-items: center;
+            background: linear-gradient(180deg, var(--gold-hi), var(--gold-deep)); color: var(--btn-ink); font: 800 60px/1 var(--serif); }}
+    .pk {{ font: 700 30px/1 var(--sans); letter-spacing: .28em; text-transform: uppercase; color: var(--gold); }}
+    .plbl {{ margin-top: 8px; font: 800 54px/1.05 var(--serif); color: var(--paper); }}
+    .chips {{ display: flex; flex-wrap: wrap; gap: 12px; padding-left: 10px; }}
+    .chip {{ padding: 12px 24px; border-radius: 40px; background: var(--paper); color: #111418; font: 700 34px/1 var(--serif);
+             box-shadow: 0 10px 28px rgba(0,0,0,.4); }}
+"""
+    at_list = c.get("chipsAt", [])
+    chip_js = "".join(
+        f'    tl.fromTo("#{cid}-chip{i}", {{opacity: 0, y: 20, scale: 0.6}}, {{opacity: 1, y: 0, scale: 1, duration: 0.35, ease: "back.out(2.2)"}}, '
+        f'{fr(max(0.4, T(at_list[i]) - a)) if i < len(at_list) else fr(0.6 + 0.18 * i)});\n' for i in range(len(chips)))
+    js = f"""    tl.fromTo("#{cid}-pill", {{opacity: 0, x: -60, scale: 0.8, filter: "blur(8px)"}}, {{opacity: 1, x: 0, scale: 1, filter: "blur(0px)", duration: 0.45, ease: "expo.out"}}, 0.0);
+    tl.fromTo("#{cid}-num", {{scale: 0, rotation: -90}}, {{scale: 1, rotation: 0, duration: 0.5, ease: "back.out(2)"}}, 0.1);
+    tl.fromTo("#{cid}-lbl", {{opacity: 0, y: 14}}, {{opacity: 1, y: 0, duration: 0.3, ease: "power3.out"}}, 0.2);
+{chip_js}    tl.to("#{cid}-wrap", {{opacity: 0, y: -20, filter: "blur(8px)", duration: 0.22, ease: "power2.in"}}, {fr(d - 0.24)});"""
+    scenes[cid] = (a, d, scene(cid, css, body, js, d))
+
+
 def comment_scene(cid, c):
     """Reply-to-comment sticker: a white bubble with an avatar, a small label and the viewer's question."""
     a, b = T(c["in"]), T(c["out"])
@@ -431,7 +471,7 @@ def comment_scene(cid, c):
 
 for c in E["cards"]:
     {"title": title_scene, "chapter": chapter_scene, "trilogy": trilogy_scene, "cta": cta_scene,
-     "feature": feature_scene, "photo": photo_scene, "comment": comment_scene}[c["kind"]](c["id"], c)
+     "feature": feature_scene, "photo": photo_scene, "comment": comment_scene, "step": step_scene}[c["kind"]](c["id"], c)
 
 # ---------------------------------------------------------------- captions
 cap_start = hook_dur
