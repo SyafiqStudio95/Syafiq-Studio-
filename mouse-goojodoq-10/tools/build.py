@@ -425,9 +425,9 @@ css = """
     .grp { position: absolute; left: 120px; right: var(--cap-right, 200px); bottom: 690px; text-align: center; opacity: 0; }
     .line { display: inline-flex; flex-wrap: wrap; justify-content: center; align-items: baseline; column-gap: 17px;
             padding: 14px 26px 18px; border-radius: 18px; background: rgba(6,12,14,.38); }
-    .w { display: inline-block; font: 700 58px/1.18 var(--sans); color: #fffaf0; letter-spacing: -.01em;
+    .w { display: inline-block; font: 700 64px/1.16 var(--sans); color: #fffaf0; letter-spacing: -.01em;
          text-shadow: 0 3px 18px rgba(0,0,0,.55); }
-    .w.em { font: var(--em-style, italic) 700 70px/1.0 var(--serif); color: var(--gold); letter-spacing: 0; }
+    .w.em { font: var(--em-style, italic) 700 76px/1.0 var(--serif); color: var(--gold); letter-spacing: 0; }
 """
 scenes["captions"] = (cap_start, cap_dur, scene("captions", css, "\n".join(groups), "\n".join(cjs), cap_dur))
 
@@ -582,7 +582,7 @@ open(os.path.join(ROOT, "index.html"), "w", encoding="utf8").write(index)
 
 # a readable cut sheet
 with open(os.path.join(ROOT, "EDIT.md"), "w", encoding="utf8") as f:
-    f.write(f"# Hollyland Lark A1 Video 6 — edit sheet\n\nFilm length: {TOTAL:.2f}s ({len(segs)} cuts)\n\n")
+    f.write(f"# Mouse Goojodoq Video 10 — edit sheet\n\nFilm length: {TOTAL:.2f}s ({len(segs)} cuts)\n\n")
     f.write("| # | film in | dur | source | src in | src out | note |\n|---|---|---|---|---|---|---|\n")
     for s in segs:
         f.write(f"| {s['i']} | {s['start']:.2f} | {s['dur']:.2f} | {s['src']} | {s['in']:.2f} | {s['out']:.2f} | {s.get('note','')} |\n")

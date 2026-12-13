@@ -10,30 +10,30 @@ BG_CSS = """
     .blob { position: absolute; border-radius: 50%; background: radial-gradient(circle, rgba(212,175,55,.26) 0%, rgba(168,132,44,.10) 40%, rgba(0,0,0,0) 70%); }
     .dust { position: absolute; border-radius: 50%; background: #f3d98b; box-shadow: 0 0 10px rgba(243,217,139,.9); }
     .vig { position: absolute; inset: 0; background: radial-gradient(120% 75% at 50% 45%, rgba(0,0,0,0) 55%, rgba(0,0,0,.65) 100%); }
-    .st { position: absolute; left: 120px; width: 768px; top: 300px; height: 740px; }
+    .st { position: absolute; left: 120px; width: 768px; top: 330px; height: 740px; }
     .a { opacity: 0; }
     .row { display: flex; justify-content: center; align-items: center; gap: 22px; }
     .col { display: flex; flex-direction: column; align-items: center; gap: 22px; }
     .pill { display: inline-block; padding: 12px 28px; border-radius: 999px; background: linear-gradient(135deg, #f3d98b 0%, #d4af37 45%, #a8842c 100%); color: #141108;
-            font: 800 30px/1 "Poppins", Arial, sans-serif; letter-spacing: .12em; text-transform: uppercase; box-shadow: 0 12px 30px rgba(0,0,0,.30); white-space: nowrap; }
+            font: 800 40px/1 "Poppins", Arial, sans-serif; letter-spacing: .1em; text-transform: uppercase; box-shadow: 0 12px 30px rgba(0,0,0,.30); white-space: nowrap; }
     .pill.bad { background: #c8283a; color: #fff; }
-    .big { font: 800 92px/1.0 "Poppins", Arial, sans-serif; color: #fff; text-transform: uppercase; text-align: center;
+    .big { font: 800 104px/1.04 "Poppins", Arial, sans-serif; color: #fff; text-transform: uppercase; text-align: center;
            letter-spacing: -.01em; text-shadow: 0 10px 40px rgba(0,0,0,.35); }
     .big .bx { display: inline-block; background: linear-gradient(135deg, #f3d98b 0%, #d4af37 45%, #a8842c 100%); color: #141108; border-radius: 16px; padding: 0 16px 4px; }
     .big .rx { display: inline-block; background: #c8283a; color: #fff; border-radius: 16px; padding: 0 16px 4px; }
     .chip { display: inline-flex; align-items: center; gap: 14px; padding: 16px 28px; border-radius: 999px;
             background: rgba(255,255,255,.12); border: 2px solid rgba(212,175,55,.5); color: #f3ead7;
-            font: 700 36px/1 "Poppins", Arial, sans-serif; white-space: nowrap; box-shadow: 0 14px 36px rgba(0,0,0,.25); }
+            font: 700 46px/1 "Poppins", Arial, sans-serif; white-space: nowrap; box-shadow: 0 14px 36px rgba(0,0,0,.25); }
     .chip.on { background: linear-gradient(135deg, #f3d98b 0%, #d4af37 45%, #a8842c 100%); color: #141108; border-color: #fff; }
     .chip.bad { background: #8e1f2a; border-color: #d04a57; color: #fff; }
-    .chip svg { width: 38px; height: 38px; flex: none; }
+    .chip svg { width: 48px; height: 48px; flex: none; }
     .shot { border-radius: 30px; overflow: hidden; border: 5px solid rgba(255,255,255,.9); box-shadow: 0 30px 80px rgba(0,0,0,.45); background: #fff; }
     .shot img { width: 100%; height: 100%; object-fit: cover; display: block; transform-origin: 50% 50%; }
     .num { display: inline-flex; align-items: center; justify-content: center; width: 120px; height: 120px; border-radius: 30px; flex: none;
            background: linear-gradient(135deg, #f3d98b 0%, #d4af37 45%, #a8842c 100%); color: #141108; font: 800 84px/1 "Poppins", Arial, sans-serif; box-shadow: 0 20px 50px rgba(0,0,0,.35); }
-    .ttl { font: 800 62px/1.02 "Poppins", Arial, sans-serif; color: #fff; text-transform: uppercase; text-shadow: 0 8px 30px rgba(0,0,0,.35); }
-    .stat { font: 800 104px/1 "Poppins", Arial, sans-serif; color: #f3d98b; letter-spacing: -.02em; text-align: center; text-shadow: 0 10px 40px rgba(0,0,0,.45); }
-    .lbl { font: 600 40px/1.25 "Inter", Arial, sans-serif; color: #f3ead7; text-align: center; }
+    .ttl { font: 800 76px/1.02 "Poppins", Arial, sans-serif; color: #fff; text-transform: uppercase; text-shadow: 0 8px 30px rgba(0,0,0,.35); }
+    .stat { font: 800 124px/1 "Poppins", Arial, sans-serif; color: #f3d98b; letter-spacing: -.02em; text-align: center; text-shadow: 0 10px 40px rgba(0,0,0,.45); }
+    .lbl { font: 600 50px/1.25 "Inter", Arial, sans-serif; color: #f3ead7; text-align: center; }
 """
 
 ICON = {
@@ -58,6 +58,21 @@ ICON.update({
     "battery": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="17" height="10" rx="2.2"/><path d="M22 10.5v3"/><path d="M11.5 8.8l-2.5 3.6h3.2l-2.5 3.6"/></svg>',
     "signal": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8.5a15 15 0 0 1 20 0M5 12a10 10 0 0 1 14 0M8.5 15.5a5 5 0 0 1 7 0"/><circle cx="12" cy="19" r="1.2" fill="currentColor"/></svg>',
     "app": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg>',
+})
+
+
+ICON.update({
+    "mouse": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.5" width="12" height="19" rx="6"/><path d="M12 2.5v6.5M6 9h12"/></svg>',
+    "fast": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h3M2 8h5M3 16h4"/><path d="M13 3l-3 9h5l-3 9 8-12h-5l3-6z"/></svg>',
+    "slow": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9.5 2.5h5"/></svg>',
+    "brush": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 3.5L10.5 13"/><path d="M14.5 5.5l4 4"/><path d="M9.5 12.5c-2.5 0-4 1.6-4 4 0 1.5-1 2.6-2.5 3 4.5 1.5 9 .5 9-3.5z"/></svg>',
+    "game": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 7h11a4.5 4.5 0 0 1 4.3 5.8l-1.2 4a2.6 2.6 0 0 1-4.4 1L14.5 16h-5l-1.7 1.8a2.6 2.6 0 0 1-4.4-1l-1.2-4A4.5 4.5 0 0 1 6.5 7z"/><path d="M8 10v4M6 12h4"/><circle cx="16" cy="11" r=".9" fill="currentColor"/><circle cx="18" cy="13" r=".9" fill="currentColor"/></svg>',
+    "doc": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2.5H6.5a2 2 0 0 0-2 2v15a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V8z"/><path d="M14 2.5V8h5.5M8.5 13h7M8.5 17h5"/></svg>',
+    "dial": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 17a9 9 0 1 1 17 0"/><path d="M12 14l4.5-5"/><circle cx="12" cy="14" r="1.6"/></svg>',
+    "hand": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 13V5.5a1.5 1.5 0 0 1 3 0V11M11 10.5V4a1.5 1.5 0 0 1 3 0v6.5M14 10.5V5.5a1.5 1.5 0 0 1 3 0V14c0 4-2.5 7.5-7 7.5-3 0-4.5-2-6-4.5L2.5 14a1.5 1.5 0 0 1 2.5-1.5L8 15"/></svg>',
+    "feather": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 4a6 6 0 0 0-8.5 0L5 10.7V19h8.3l6.9-6.7a6 6 0 0 0 0-8.3z"/><path d="M16 8L2 22M17.5 15H9"/></svg>',
+    "bt": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7l10 10-5 5V2l5 5L7 17"/></svg>',
+    "usb": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="9" width="10" height="13" rx="2"/><path d="M8.5 9V3h7v6M10.5 5.5h0M13.5 5.5h0"/></svg>',
 })
 
 HERO_CSS = """
@@ -189,7 +204,7 @@ def b_spec(cid, c):
     js.append(_pop(f"#{cid}-s", st, "slam"))
     js.append(_pop(f"#{cid}-l", st + 0.25, "rise"))
     for k in range(len(c.get("chips", []))):
-        js.append(_pop(f"#{cid}-c{k}", st + 0.6 + 0.35 * k))
+        js.append(_pop(f"#{cid}-c{k}", _rel(c, f"c{k}", a, st + 0.6 + 0.35 * k)))
     _register(cid, a, d, body, "", js)
 
 
@@ -221,12 +236,12 @@ def b_cta(cid, c):
     """Closing call to action to the end of the film: product shot, name, yellow-basket button pulsing."""
     a = T(c["in"]); d = fr(TOTAL - a)
     body = _bg(cid) + f"""
-    <div id="{cid}-st" class="st"><div class="col" style="gap:22px">
+    <div id="{cid}-st" class="st" style="width:660px"><div class="col" style="gap:22px">
       <div id="{cid}-k" class="pill a">{esc(c["kicker"])}</div>
       <div id="{cid}-img" class="shot a" style="width:340px; height:340px"><img src="{c["image"]}" alt="" style="object-position:{c.get("pos", "50% 50%")}"></div>
-      <div id="{cid}-t" class="big a" style="font-size:96px">{c["title"]}</div>
+      <div id="{cid}-t" class="big a" style="font-size:92px">{c["title"]}</div>
       <div id="{cid}-l" class="lbl a">{esc(c["label"])}</div>
-      <div id="{cid}-btn" class="chip on a" style="font-size:42px; padding:24px 44px">{ICON["cart"]}{esc(c["button"])}</div>
+      <div id="{cid}-btn" class="chip on a" style="font-size:54px; padding:30px 38px; gap:14px; border-width:4px">{ICON["cart"]}{esc(c["button"])}</div>
     </div></div>"""
     js = _bg_js(cid, d)
     js[1] = "    // cta holds to the end"
@@ -246,7 +261,7 @@ def b_lower(cid, c):
     a, b = T(c["in"]), T(c["out"]); d = fr(b - a)
     body = f"""    <div id="{cid}-st" style="position:absolute; left:120px; top:{c.get("y", 300)}px" class="col">
       <div id="{cid}-k" class="pill a">{esc(c["kicker"])}</div>
-      <div id="{cid}-t" class="ttl a" style="font-size:58px; text-align:center">{c["title"]}</div>
+      <div id="{cid}-t" class="ttl a" style="font-size:80px; line-height:1.05; text-align:left">{c["title"]}</div>
     </div>"""
     js = [_pop(f"#{cid}-k", 0.0), _pop(f"#{cid}-t", 0.12, "rise")]
     css = BG_CSS

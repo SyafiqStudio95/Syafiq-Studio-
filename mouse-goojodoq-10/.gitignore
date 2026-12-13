@@ -12,3 +12,6 @@ grading/teal-amber.cube
 grading/*.jpg
 transcript/audio/
 *.log
+# product photos from the shop listing: kept out of the repo, they are in the Drive folder
+assets/images/
+preview/film/assets/images/

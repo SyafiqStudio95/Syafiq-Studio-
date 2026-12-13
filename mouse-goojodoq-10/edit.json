@@ -1,0 +1,1245 @@
+{
+ "sources": {
+  "c1": "assets/video/c1.mp4",
+  "a1": "assets/video/a1.mp4",
+  "a2": "assets/video/a2.mp4",
+  "a3": "assets/video/a3.mp4",
+  "a4": "assets/video/a4.mp4",
+  "a5": "assets/video/a5.mp4",
+  "a6": "assets/video/a6.mp4",
+  "a7": "assets/video/a7.mp4",
+  "a8": "assets/video/a8.mp4",
+  "a9": "assets/video/a9.mp4",
+  "a10": "assets/video/a10.mp4",
+  "a11": "assets/video/a11.mp4",
+  "a12": "assets/video/a12.mp4",
+  "a13": "assets/video/a13.mp4",
+  "a14": "assets/video/a14.mp4",
+  "a15": "assets/video/a15.mp4",
+  "a16": "assets/video/a16.mp4",
+  "a17": "assets/video/a17.mp4",
+  "a18": "assets/video/a18.mp4"
+ },
+ "edl": [
+  {
+   "src": "c1",
+   "in": 0.0,
+   "out": 3.18,
+   "a": 0.0,
+   "b": 3.02,
+   "z": 1.0,
+   "note": "Mouse lama terlalu laju untuk kerja halus.",
+   "cap": "Mouse lama terlalu *laju*|untuk kerja halus."
+  },
+  {
+   "src": "c1",
+   "in": 3.25,
+   "out": 5.72,
+   "a": 3.3,
+   "b": 5.56,
+   "z": 1.08,
+   "note": "Tapi terlalu perlahan untuk main game.",
+   "cap": "Tapi terlalu *perlahan*|untuk main game."
+  },
+  {
+   "src": "c1",
+   "in": 5.97,
+   "out": 6.96,
+   "a": 6.02,
+   "b": 6.8,
+   "z": 1.0,
+   "note": "Tak boleh laras?",
+   "cap": "Tak boleh *laras*?"
+  },
+  {
+   "src": "c1",
+   "in": 7.39,
+   "out": 9.88,
+   "a": 7.44,
+   "b": 9.72,
+   "z": 1.14,
+   "note": "Setiap kerja ada kelajuan sendiri.",
+   "cap": "Setiap kerja ada|*kelajuan* sendiri."
+  },
+  {
+   "src": "c1",
+   "in": 10.07,
+   "out": 14.4,
+   "a": 10.12,
+   "b": 14.24,
+   "z": 1.0,
+   "note": "Edit gambar perlukan pergerakan yang perlahan dan teliti.",
+   "cap": "*Edit* *gambar* perlukan|pergerakan yang *perlahan*|dan teliti."
+  },
+  {
+   "src": "c1",
+   "in": 14.75,
+   "out": 17.08,
+   "a": 14.8,
+   "b": 16.92,
+   "z": 1.08,
+   "note": "Main game pula perlukan yang lebih laju.",
+   "cap": "*Main* *game* pula|perlukan yang lebih *laju*."
+  },
+  {
+   "src": "c1",
+   "in": 17.21,
+   "out": 19.72,
+   "a": 17.26,
+   "b": 19.56,
+   "z": 1.0,
+   "note": "Mouse ini ada 3 tahap DPI.",
+   "cap": "Mouse ini ada|*3* *tahap* *DPI*."
+  },
+  {
+   "src": "c1",
+   "in": 19.83,
+   "out": 23.46,
+   "a": 19.88,
+   "b": 23.3,
+   "z": 1.14,
+   "note": "800, 1200, dan 1600.",
+   "cap": "*800*, *1200*,|dan *1600*."
+  },
+  {
+   "src": "c1",
+   "in": 23.55,
+   "out": 26.14,
+   "a": 23.6,
+   "b": 25.98,
+   "z": 1.0,
+   "note": "DPI ialah kelajuan pergerakan mouse.",
+   "cap": "DPI ialah *kelajuan*|pergerakan mouse."
+  },
+  {
+   "src": "c1",
+   "in": 26.21,
+   "out": 29.68,
+   "a": 26.26,
+   "b": 29.6,
+   "z": 1.08,
+   "note": "Tukar sahaja ikut keperluan anda, sama ada untuk kerja biasa,",
+   "cap": "Tukar sahaja ikut keperluan anda,|sama ada untuk *kerja* *biasa*,"
+  },
+  {
+   "src": "c1",
+   "in": 29.77,
+   "out": 31.7,
+   "a": 29.82,
+   "b": 31.54,
+   "z": 1.0,
+   "note": "lukisan, atau main game.",
+   "cap": "*lukisan*, atau *main* *game*."
+  },
+  {
+   "src": "c1",
+   "in": 31.77,
+   "out": 37.06,
+   "a": 31.82,
+   "b": 36.9,
+   "z": 1.14,
+   "note": "Reka bentuknya ergonomik, selesa di tangan, dengan berat hanya 92 gram.",
+   "cap": "Reka bentuknya *ergonomik*,|selesa di tangan,|dengan berat hanya *92* *gram*."
+  },
+  {
+   "src": "c1",
+   "in": 37.13,
+   "out": 39.84,
+   "a": 37.18,
+   "b": 39.68,
+   "z": 1.0,
+   "note": "Klik tak berbunyi dan boleh dicas semula.",
+   "cap": "Klik *tak* *berbunyi*|dan boleh *dicas* semula."
+  },
+  {
+   "src": "c1",
+   "in": 39.91,
+   "out": 41.22,
+   "a": 39.96,
+   "b": 41.06,
+   "z": 1.08,
+   "note": "Dua cara sambungan.",
+   "cap": "*Dua* cara sambungan."
+  },
+  {
+   "src": "c1",
+   "in": 41.27,
+   "out": 44.84,
+   "a": 41.32,
+   "b": 44.68,
+   "z": 1.0,
+   "note": "Bluetooth atau Receiver yang tersimpan di bahagian bawah mouse.",
+   "cap": "*Bluetooth* atau *Receiver*|yang tersimpan|di bahagian|bawah mouse."
+  },
+  {
+   "src": "c1",
+   "in": 44.91,
+   "out": 46.96,
+   "a": 44.96,
+   "b": 46.8,
+   "z": 1.14,
+   "note": "Kabel pengecasan ada dalam kotak.",
+   "cap": "Kabel pengecasan|ada dalam *kotak*."
+  },
+  {
+   "src": "c1",
+   "in": 47.07,
+   "out": 49.26,
+   "a": 47.12,
+   "b": 49.1,
+   "z": 1.0,
+   "note": "Satu mouse, banyak kelajuan.",
+   "cap": "Satu mouse,|banyak *kelajuan*."
+  },
+  {
+   "src": "c1",
+   "in": 49.27,
+   "out": 51.23,
+   "a": 49.32,
+   "b": 51.07,
+   "z": 1.08,
+   "note": "Tekan beg kuning di bawah sekarang!",
+   "cap": "Tekan *beg* *kuning*|di bawah|sekarang!"
+  }
+ ],
+ "theme": {
+  "fonts": [
+   [
+    "Poppins",
+    "assets/fonts/Poppins-600.woff2",
+    600
+   ],
+   [
+    "Poppins",
+    "assets/fonts/Poppins-800.woff2",
+    800
+   ],
+   [
+    "Inter",
+    "assets/fonts/Inter-400.woff2",
+    400
+   ],
+   [
+    "Inter",
+    "assets/fonts/Inter-700.woff2",
+    700
+   ]
+  ],
+  "tokens": {
+   "--ink": "#0b0b0d",
+   "--paper": "#f6efe0",
+   "--gold": "#e2bf5a",
+   "--gold-deep": "#a8842c",
+   "--gold-hi": "#f3d98b",
+   "--btn-ink": "#141108",
+   "--ember": "#c8283a",
+   "--serif": "\"Poppins\", Arial, sans-serif",
+   "--sans": "\"Inter\", Arial, sans-serif",
+   "--em-style": "normal",
+   "--cap-right": "240px",
+   "--title-size": "104px",
+   "--cta-size": "104px",
+   "--slam-size": "150px",
+   "--hook-scrim": ".5",
+   "--btn-size": "38px"
+  }
+ },
+ "grade": {
+  "note": "Silver mouse on a cyan desk: teal-amber LUT calms the cyan and keeps the RGB glow; darker laptop/LED clips lifted.",
+  "base": {
+   "intensity": 1,
+   "adjust": {
+    "contrast": 0.1,
+    "highlights": -0.14,
+    "shadows": 0.08,
+    "whites": 0.02,
+    "blacks": -0.03,
+    "temperature": 0.02,
+    "vibrance": 0.12,
+    "saturation": 0.03
+   },
+   "wheels": {
+    "highlights": {
+     "hue": 45,
+     "amount": 0.04,
+     "level": 0
+    }
+   },
+   "details": {
+    "vignette": 0.08,
+    "vignetteFeather": 0.75
+   }
+  },
+  "exposure": {
+   "a1": 0.0,
+   "a2": 0.0,
+   "a3": 0.0,
+   "a4": 0.0,
+   "a5": 0.0,
+   "a6": 0.0,
+   "a7": 0.0,
+   "a8": 0.0,
+   "a9": 0.0,
+   "a10": 0.06,
+   "a11": 0.06,
+   "a12": 0.12,
+   "a13": 0.0,
+   "a14": 0.12,
+   "a15": 0.0,
+   "a16": 0.0,
+   "a17": 0.0,
+   "a18": 0.0,
+   "c1": 0.0
+  },
+  "bakedLut": "grading/teal-amber.cube"
+ },
+ "hook": {
+  "overVoice": true,
+  "clips": [
+   {
+    "src": "a11",
+    "in": 0.5,
+    "out": 1.2
+   },
+   {
+    "src": "a13",
+    "in": 3.0,
+    "out": 3.7
+   },
+   {
+    "src": "a9",
+    "in": 0.4,
+    "out": 1.1
+   }
+  ],
+  "lines": [
+   {
+    "text": "MOUSE LAMA",
+    "style": "kicker",
+    "y": 440,
+    "in": 0.05,
+    "out": 2.1
+   },
+   {
+    "text": "terlalu laju,",
+    "style": "question",
+    "y": 580,
+    "in": 0.9,
+    "out": 2.1
+   },
+   {
+    "text": "KERJA HALUS?",
+    "style": "slam",
+    "y": 830,
+    "in": 1.55,
+    "out": 2.1
+   }
+  ]
+ },
+ "overlays": [
+  {
+   "mode": "full",
+   "src": "a10",
+   "in": 24.0,
+   "dur": 1.1333,
+   "at": [
+    "c1",
+    2.1
+   ],
+   "note": "kerja halus: mouse di sebelah laptop"
+  },
+  {
+   "mode": "full",
+   "src": "a9",
+   "in": 10.0,
+   "dur": 3.4333,
+   "at": [
+    "c1",
+    3.3
+   ],
+   "note": "(bawah kad masalah)"
+  },
+  {
+   "mode": "full",
+   "src": "a11",
+   "in": 8.0,
+   "dur": 2.4667,
+   "at": [
+    "c1",
+    7.44
+   ],
+   "note": "setiap kerja ada kelajuan sendiri: kerja di laptop"
+  },
+  {
+   "mode": "full",
+   "src": "a12",
+   "in": 0.0,
+   "dur": 6.7,
+   "at": [
+    "c1",
+    10.12
+   ],
+   "note": "(bawah kad kerja)"
+  },
+  {
+   "mode": "full",
+   "src": "a16",
+   "in": 30.0,
+   "dur": 6.1333,
+   "at": [
+    "c1",
+    17.26
+   ],
+   "note": "(bawah kad DPI)"
+  },
+  {
+   "mode": "full",
+   "src": "a16",
+   "in": 32.0,
+   "dur": 2.6,
+   "at": [
+    "c1",
+    23.6
+   ],
+   "note": "DPI: ibu jari pada butang DPI"
+  },
+  {
+   "mode": "full",
+   "src": "a11",
+   "in": 18.0,
+   "dur": 5.4,
+   "at": [
+    "c1",
+    26.26
+   ],
+   "note": "(bawah kad guna)"
+  },
+  {
+   "mode": "full",
+   "src": "a16",
+   "in": 24.0,
+   "dur": 2.7,
+   "at": [
+    "c1",
+    31.82
+   ],
+   "note": "ergonomik: tangan atas mouse"
+  },
+  {
+   "mode": "full",
+   "src": "a16",
+   "in": 47.0,
+   "dur": 2.6,
+   "at": [
+    "c1",
+    34.5
+   ],
+   "note": "92 gram: mouse di tapak tangan"
+  },
+  {
+   "mode": "full",
+   "src": "a11",
+   "in": 7.6,
+   "dur": 1.3,
+   "at": [
+    "c1",
+    37.18
+   ],
+   "note": "klik tak berbunyi"
+  },
+  {
+   "mode": "full",
+   "src": "a16",
+   "in": 4.0,
+   "dur": 1.4,
+   "at": [
+    "c1",
+    38.48
+   ],
+   "note": "dicas semula: kabel dicucuk"
+  },
+  {
+   "mode": "full",
+   "src": "a5",
+   "in": 8.0,
+   "dur": 3.2333,
+   "at": [
+    "c1",
+    39.96
+   ],
+   "note": "(bawah kad dua cara)"
+  },
+  {
+   "mode": "full",
+   "src": "a10",
+   "in": 0.0,
+   "dur": 1.6667,
+   "at": [
+    "c1",
+    43.2
+   ],
+   "note": "receiver dikeluarkan dari bawah mouse"
+  },
+  {
+   "mode": "full",
+   "src": "a2",
+   "in": 10.0,
+   "dur": 2.0667,
+   "at": [
+    "c1",
+    44.96
+   ],
+   "note": "kabel dalam kotak"
+  },
+  {
+   "mode": "full",
+   "src": "a13",
+   "in": 4.0,
+   "dur": 2.2,
+   "at": [
+    "c1",
+    47.12
+   ],
+   "note": "satu mouse, banyak kelajuan: lampu LED"
+  },
+  {
+   "mode": "full",
+   "src": "a18",
+   "in": 4.3,
+   "dur": 1.9333,
+   "at": [
+    "c1",
+    49.32
+   ],
+   "note": "(bawah CTA)"
+  }
+ ],
+ "tail": {
+  "src": "a9",
+  "in": 10.0,
+  "dur": 2.0
+ },
+ "bcards": [
+  {
+   "id": "b-masalah",
+   "kind": "list",
+   "tone": "bad",
+   "in": [
+    "c1",
+    3.3
+   ],
+   "out": [
+    "c1",
+    7.3
+   ],
+   "kicker": "Mouse lama",
+   "title": "Tak boleh<br><span class=\"rx\">LARAS</span>",
+   "items": [
+    "Kerja halus: laju",
+    "Main game: perlahan"
+   ],
+   "i0": [
+    "c1",
+    3.45
+   ],
+   "i1": [
+    "c1",
+    4.35
+   ],
+   "hero": "mouse",
+   "icons": [
+    "fast",
+    "slow"
+   ]
+  },
+  {
+   "id": "b-kerja",
+   "kind": "list",
+   "tone": "good",
+   "in": [
+    "c1",
+    10.12
+   ],
+   "out": [
+    "c1",
+    16.95
+   ],
+   "kicker": "Setiap kerja",
+   "title": "Kelajuan<br><span class=\"bx\">SENDIRI</span>",
+   "items": [
+    "Edit gambar: teliti",
+    "Main game: laju"
+   ],
+   "i0": [
+    "c1",
+    10.5
+   ],
+   "i1": [
+    "c1",
+    14.85
+   ],
+   "hero": "dial",
+   "icons": [
+    "brush",
+    "game"
+   ]
+  },
+  {
+   "id": "b-dpi",
+   "kind": "spec",
+   "in": [
+    "c1",
+    17.26
+   ],
+   "out": [
+    "c1",
+    23.55
+   ],
+   "n": "3",
+   "title": "Tahap<br>DPI",
+   "image": "assets/images/p-dpi.jpg",
+   "pos": "50% 78%",
+   "imgW": 520,
+   "imgH": 270,
+   "stat": "3 TAHAP",
+   "statAt": [
+    "c1",
+    18.3
+   ],
+   "label": "ikut kerja anda",
+   "chips": [
+    "800",
+    "1200",
+    "1600"
+   ],
+   "onChip": 2,
+   "c0": [
+    "c1",
+    19.75
+   ],
+   "c1": [
+    "c1",
+    20.8
+   ],
+   "c2": [
+    "c1",
+    22.1
+   ]
+  },
+  {
+   "id": "l-dpi",
+   "kind": "lower",
+   "in": [
+    "c1",
+    23.6
+   ],
+   "out": [
+    "c1",
+    26.0
+   ],
+   "kicker": "DPI",
+   "title": "= kelajuan mouse",
+   "y": 300
+  },
+  {
+   "id": "b-guna",
+   "kind": "list",
+   "tone": "good",
+   "in": [
+    "c1",
+    26.26
+   ],
+   "out": [
+    "c1",
+    31.7
+   ],
+   "kicker": "Ikut keperluan anda",
+   "title": "Tukar<br><span class=\"bx\">SAHAJA</span>",
+   "items": [
+    "Kerja biasa",
+    "Lukisan",
+    "Main game"
+   ],
+   "i0": [
+    "c1",
+    28.85
+   ],
+   "i1": [
+    "c1",
+    29.8
+   ],
+   "i2": [
+    "c1",
+    30.85
+   ],
+   "icons": [
+    "doc",
+    "brush",
+    "game"
+   ]
+  },
+  {
+   "id": "l-ergo",
+   "kind": "lower",
+   "in": [
+    "c1",
+    31.82
+   ],
+   "out": [
+    "c1",
+    34.45
+   ],
+   "kicker": "Ergonomik",
+   "title": "Selesa di tangan",
+   "y": 300
+  },
+  {
+   "id": "l-berat",
+   "kind": "lower",
+   "in": [
+    "c1",
+    34.5
+   ],
+   "out": [
+    "c1",
+    36.95
+   ],
+   "kicker": "Ringan",
+   "title": "Hanya 92 gram",
+   "y": 300
+  },
+  {
+   "id": "l-klik",
+   "kind": "lower",
+   "in": [
+    "c1",
+    37.18
+   ],
+   "out": [
+    "c1",
+    38.45
+   ],
+   "kicker": "Klik senyap",
+   "title": "Tak berbunyi",
+   "y": 300
+  },
+  {
+   "id": "l-cas",
+   "kind": "lower",
+   "in": [
+    "c1",
+    38.5
+   ],
+   "out": [
+    "c1",
+    39.8
+   ],
+   "kicker": "Bateri",
+   "title": "Boleh dicas",
+   "y": 300
+  },
+  {
+   "id": "b-dua",
+   "kind": "spec",
+   "in": [
+    "c1",
+    39.96
+   ],
+   "out": [
+    "c1",
+    43.2
+   ],
+   "n": "2",
+   "title": "Cara<br>sambungan",
+   "image": "assets/images/p-duamod.jpg",
+   "pos": "50% 45%",
+   "imgW": 520,
+   "imgH": 270,
+   "stat": "2 MOD",
+   "statAt": [
+    "c1",
+    40.3
+   ],
+   "label": "",
+   "chips": [
+    "Bluetooth",
+    "Receiver"
+   ],
+   "c0": [
+    "c1",
+    41.35
+   ],
+   "c1": [
+    "c1",
+    42.35
+   ]
+  },
+  {
+   "id": "l-simpan",
+   "kind": "lower",
+   "in": [
+    "c1",
+    43.25
+   ],
+   "out": [
+    "c1",
+    44.92
+   ],
+   "kicker": "Receiver",
+   "title": "Simpan di bawah",
+   "y": 300
+  },
+  {
+   "id": "l-kabel",
+   "kind": "lower",
+   "in": [
+    "c1",
+    44.96
+   ],
+   "out": [
+    "c1",
+    46.85
+   ],
+   "kicker": "Dalam kotak",
+   "title": "Ada kabel cas",
+   "y": 300
+  },
+  {
+   "id": "l-satu",
+   "kind": "lower",
+   "in": [
+    "c1",
+    47.12
+   ],
+   "out": [
+    "c1",
+    49.2
+   ],
+   "kicker": "Satu mouse",
+   "title": "Banyak kelajuan",
+   "y": 300
+  },
+  {
+   "id": "b-cta",
+   "kind": "cta",
+   "in": [
+    "c1",
+    49.32
+   ],
+   "kicker": "Wireless Mouse",
+   "image": "assets/images/p-hero.jpg",
+   "pos": "50% 55%",
+   "title": "GOOJODOQ",
+   "label": "3 tahap DPI · 2 mod",
+   "button": "Tekan beg kuning",
+   "buttonAt": [
+    "c1",
+    49.45
+   ]
+  }
+ ],
+ "cards": [],
+ "sfx": [
+  {
+   "file": "whoosh.mp3",
+   "at": 0.0,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": 1.55,
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.3
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    2.1
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    3.3
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    7.44
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    10.12
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    17.26
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    23.6
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    26.26
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    31.82
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    34.5
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    37.18
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    38.48
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    39.96
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    43.2
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    44.96
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    47.12
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    49.32
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    3.45
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.28
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    4.35
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.28
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    10.5
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.28
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    14.85
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.28
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    19.75
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.28
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    20.8
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.28
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    22.1
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.28
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    23.6
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    28.85
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.28
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    29.8
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.28
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    30.85
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.28
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    31.82
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    34.5
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    37.18
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    38.5
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    41.35
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.28
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    42.35
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.28
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    43.25
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    44.96
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    47.12
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.22
+  },
+  {
+   "file": "sparkle.mp3",
+   "at": [
+    "c1",
+    18.3
+   ],
+   "dur": 1.8,
+   "vol": 0.22
+  },
+  {
+   "file": "sparkle.mp3",
+   "at": [
+    "c1",
+    47.2
+   ],
+   "dur": 1.8,
+   "vol": 0.2
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": [
+    "c1",
+    49.45
+   ],
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.32
+  }
+ ]
+}
