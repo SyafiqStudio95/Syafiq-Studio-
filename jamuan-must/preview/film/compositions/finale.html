@@ -17,7 +17,7 @@
       .rule { height: 3px; background: linear-gradient(90deg, transparent, var(--gold), transparent); }
 
   </style>
-  <div id="root" data-composition-id="finale" data-start="0" data-duration="10.5" data-width="1080" data-height="1920">
+  <div id="root" data-composition-id="finale" data-start="0" data-duration="9.5" data-width="1080" data-height="1920">
     <div id="fin-scrim" class="topscrim" style="height:760px;background:linear-gradient(180deg,rgba(4,6,7,.8),rgba(4,6,7,.55) 70%,rgba(4,6,7,0))"></div>
     <div id="fin-row" class="row" style="top:330px"><span class="w fin-w">Satu</span><span class="w fin-w">keluarga</span></div>
     <div id="fin-big" class="big" style="position:absolute;left:0;right:0;top:395px;text-align:center;font-size:190px;letter-spacing:.06em">MUST</div>
@@ -29,7 +29,7 @@
     tl.fromTo("#fin-row .fin-w", {opacity: 0, y: 14, filter: "blur(8px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.45, ease: "expo.out", stagger: 0.3}, 0.2);
     tl.fromTo("#fin-big", {opacity: 0, scale: 1.2, filter: "blur(16px)"}, {opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.7, ease: "expo.out"}, 0.8);
     tl.fromTo("#fin-rule", {scaleX: 0}, {scaleX: 1, duration: 0.7, ease: "expo.out"}, 1.1);
-    tl.to(["#fin-row", "#fin-big", "#fin-rule"], {opacity: 0, filter: "blur(10px)", duration: 0.35, ease: "power2.in"}, 10.1);
+    tl.to(["#fin-row", "#fin-big", "#fin-rule"], {opacity: 0, filter: "blur(10px)", duration: 0.35, ease: "power2.in"}, 9.1);
     window.__timelines["finale"] = tl;
   </script>
 </template>
