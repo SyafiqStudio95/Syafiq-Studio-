@@ -88,7 +88,7 @@
         <h2>Ringkasan suntingan</h2>
         <div class="stats">
           <div class="stat"><div class="v">1:30</div><div class="k">tepat 90 saat</div></div>
-          <div class="stat"><div class="v">54</div><div class="k">shot · 25 dari majlis hadiah</div></div>
+          <div class="stat"><div class="v">41</div><div class="k">shot · semua video kecuali gambar hadiah</div></div>
           <div class="stat"><div class="v">9:16</div><div class="k">1080×1920, 30 fps</div></div>
         </div>
       </section>
@@ -101,7 +101,7 @@
       <section>
         <h2>Bahan</h2>
         <ul class="list">
-          <li>Daripada 102 fail Drive: ~45 gambar dan 16 klip video dipilih, susunan ikut aliran majlis (tiba → nasihat → makan → candid → hadiah → gambar berkumpulan).</li>
+          <li>Footage <b>video sahaja</b>: 19 klip (luar restoran, pelajar di meja, ucapan, sorotan meja makan, salam &amp; terima hadiah, gambar berkumpulan). Gambar pegun hanya untuk <b>penerima hadiah</b> (20 gambar).</li>
           <li><b>Suara ustaz</b> jadi tulang cerita: <q>tahniah kepada pelajar-pelajar…</q> di pembuka, <q>…sedikit hadiah</q> + <q>Ujian syafawi akhir tahun</q> di bab hadiah (nama pelajar dibuang), dan pesanan cuti <q>banyakkan menghafal al-Quran, lazimi masjid, bantu mak ayah</q> di penutup.</li>
         </ul>
       </section>
@@ -110,7 +110,7 @@
         <h2>Rupa &amp; bunyi</h2>
         <ul class="list">
           <li><b>Hook:</b> suara ustaz dari saat pertama + <q>SATU · MALAM · PENUH · KENANGAN</q>.</li>
-          <li><b>Bab hadiah 30 saat:</b> 7 klip salam &amp; terima hadiah + 18 gambar (tunggal, split 3 panel, grid 4), kad <q>TAHNIAH! Keputusan cemerlang Peperiksaan Akhir Tahun 2026</q> dan <q>USAHA · DOA · TAWAKAL</q>.</li>
+          <li><b>Bab hadiah 35 saat:</b> 8 klip (pengumuman + salam &amp; terima hadiah) + 20 gambar (tunggal, split 3 panel, grid 4), kad <q>TAHNIAH! Keputusan cemerlang Peperiksaan Akhir Tahun 2026</q> dan <q>USAHA · DOA · TAWAKAL</q>.</li>
           <li><b>Kad:</b> tajuk Jamuan Akhir Tahun 2026, 5 label bab bernombor, <q>Satu keluarga · MUST</q>, dan kad akhir dengan kredit <q>Video dihasilkan oleh Panitia Media MUST 2026</q>.</li>
           <li><b>Color grade hangat sinematik:</b> hijau neon baju dilembutkan, bayang sedikit teal, highlight amber, hitam diangkat sedikit + vignette.</li>
           <li><b>Gerak:</b> Ken Burns pada setiap gambar, split 3 panel &amp; grid 4, kilatan cahaya + punch-in setiap bab.</li>
@@ -129,13 +129,12 @@
   const CHAPTERS = [
     [0.0, "Hook", "Satu malam penuh kenangan · \"tahniah kepada pelajar-pelajar\""],
     [4.3, "Tajuk", "Jamuan Akhir Tahun 2026"],
-    [8.5, "01 Berkumpul bersama", "Pelajar tiba & duduk di meja"],
-    [18.5, "02 Nasihat & tahniah", "Ucapan ustaz"],
-    [27.5, "03 Nikmat hidangan", "Bufet & makan bersama"],
-    [38.5, "04 Senyum & ukhuwah", "Candid pelajar & ibu bapa"],
-    [46.5, "05 Anugerah pelajar cemerlang", "Salam & terima hadiah keputusan cemerlang"],
-    [56.5, "Tahniah!", "Keputusan cemerlang Peperiksaan Akhir Tahun 2026"],
-    [76.5, "Satu keluarga MUST", "Gambar berkumpulan + pesanan cuti"],
+    [8.5, "01 Berkumpul bersama", "Pelajar di meja"],
+    [17.5, "02 Nasihat & tahniah", "Ucapan ustaz"],
+    [26.5, "03 Makan bersama", "Sorotan meja makan"],
+    [38.5, "04 Anugerah pelajar cemerlang", "Salam & terima hadiah keputusan cemerlang"],
+    [51.0, "Tahniah!", "Keputusan cemerlang Peperiksaan Akhir Tahun 2026"],
+    [73.5, "Satu keluarga MUST", "Gambar berkumpulan + pesanan cuti"],
     [86.0, "Kad akhir", "Kredit Panitia Media MUST 2026"]
   ];
   const player = document.getElementById("player");
