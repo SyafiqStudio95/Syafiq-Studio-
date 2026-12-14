@@ -112,7 +112,7 @@ cards.append(("finale", 78.7, 8.3, comp("finale", 8.3, fin_body, fin_tl)))
 tah_body = """    <div id="tah-scrim" class="topscrim" style="height:1000px"></div>
     <div id="tah-wrap" style="position:absolute;left:120px;right:150px;top:330px;text-align:center">
       <div id="tah-kick" class="w" style="font-size:30px;letter-spacing:.2em;color:var(--gold)">Anugerah pelajar cemerlang</div>
-      <div id="tah-big" class="big" style="font-size:170px;margin-top:18px">TAHNIAH!</div>
+      <div id="tah-big" class="big" style="font-size:138px;margin-top:18px">TAHNIAH!</div>
       <div id="tah-rule" class="rule" style="width:480px;margin:26px auto 22px"></div>
       <div id="tah-sub" style="font:600 44px/1.2 'Poppins',Arial,sans-serif;color:#fff;text-shadow:0 4px 24px rgba(0,0,0,.6)">Keputusan cemerlang<br>Peperiksaan Akhir Tahun 2026</div>
     </div>"""
