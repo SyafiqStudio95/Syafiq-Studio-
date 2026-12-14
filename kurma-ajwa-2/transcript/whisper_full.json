@@ -1,0 +1,849 @@
+{
+ "c1": [
+  {
+   "start": 0.0,
+   "end": 7.82,
+   "text": " Jam sudah pukul tujuh. Anak belum siap, beg belum dikemas dan sarapan entah ke mana.",
+   "words": [
+    {
+     "w": " Jam",
+     "s": 0.0,
+     "e": 0.82
+    },
+    {
+     "w": " sudah",
+     "s": 0.82,
+     "e": 1.5
+    },
+    {
+     "w": " pukul",
+     "s": 1.5,
+     "e": 1.84
+    },
+    {
+     "w": " tujuh.",
+     "s": 1.84,
+     "e": 2.3
+    },
+    {
+     "w": " Anak",
+     "s": 2.6,
+     "e": 3.32
+    },
+    {
+     "w": " belum",
+     "s": 3.32,
+     "e": 3.44
+    },
+    {
+     "w": " siap,",
+     "s": 3.44,
+     "e": 4.0
+    },
+    {
+     "w": " beg",
+     "s": 4.12,
+     "e": 4.54
+    },
+    {
+     "w": " belum",
+     "s": 4.54,
+     "e": 4.78
+    },
+    {
+     "w": " dikemas",
+     "s": 4.78,
+     "e": 5.44
+    },
+    {
+     "w": " dan",
+     "s": 5.44,
+     "e": 5.76
+    },
+    {
+     "w": " sarapan",
+     "s": 5.76,
+     "e": 6.62
+    },
+    {
+     "w": " entah",
+     "s": 6.62,
+     "e": 7.5
+    },
+    {
+     "w": " ke",
+     "s": 7.5,
+     "e": 7.62
+    },
+    {
+     "w": " mana.",
+     "s": 7.62,
+     "e": 7.82
+    }
+   ]
+  },
+  {
+   "start": 8.48,
+   "end": 14.78,
+   "text": " Biasa dengan cerita ini. Bila pagi terlalu kelam-kabut, ramai antara kita memilih jalan mudah.",
+   "words": [
+    {
+     "w": " Biasa",
+     "s": 8.48,
+     "e": 9.2
+    },
+    {
+     "w": " dengan",
+     "s": 9.2,
+     "e": 9.28
+    },
+    {
+     "w": " cerita",
+     "s": 9.28,
+     "e": 9.72
+    },
+    {
+     "w": " ini.",
+     "s": 9.72,
+     "e": 9.84
+    },
+    {
+     "w": " Bila",
+     "s": 10.16,
+     "e": 10.74
+    },
+    {
+     "w": " pagi",
+     "s": 10.74,
+     "e": 11.14
+    },
+    {
+     "w": " terlalu",
+     "s": 11.14,
+     "e": 11.5
+    },
+    {
+     "w": " kelam",
+     "s": 11.5,
+     "e": 11.68
+    },
+    {
+     "w": "-kabut,",
+     "s": 11.68,
+     "e": 12.16
+    },
+    {
+     "w": " ramai",
+     "s": 12.28,
+     "e": 13.02
+    },
+    {
+     "w": " antara",
+     "s": 13.02,
+     "e": 13.28
+    },
+    {
+     "w": " kita",
+     "s": 13.28,
+     "e": 13.54
+    },
+    {
+     "w": " memilih",
+     "s": 13.54,
+     "e": 14.14
+    },
+    {
+     "w": " jalan",
+     "s": 14.14,
+     "e": 14.36
+    },
+    {
+     "w": " mudah.",
+     "s": 14.36,
+     "e": 14.78
+    }
+   ]
+  },
+  {
+   "start": 14.9,
+   "end": 19.64,
+   "text": " Roti bersalut gula, minuman manis atau terus tidak bersarapan.",
+   "words": [
+    {
+     "w": " Roti",
+     "s": 14.9,
+     "e": 15.62
+    },
+    {
+     "w": " bersalut",
+     "s": 15.62,
+     "e": 16.04
+    },
+    {
+     "w": " gula,",
+     "s": 16.04,
+     "e": 16.44
+    },
+    {
+     "w": " minuman",
+     "s": 16.62,
+     "e": 17.16
+    },
+    {
+     "w": " manis",
+     "s": 17.16,
+     "e": 17.74
+    },
+    {
+     "w": " atau",
+     "s": 17.74,
+     "e": 18.18
+    },
+    {
+     "w": " terus",
+     "s": 18.18,
+     "e": 18.88
+    },
+    {
+     "w": " tidak",
+     "s": 18.88,
+     "e": 19.14
+    },
+    {
+     "w": " bersarapan.",
+     "s": 19.14,
+     "e": 19.64
+    }
+   ]
+  },
+  {
+   "start": 20.28,
+   "end": 23.46,
+   "text": " Sebenarnya, pilihan yang lebih baik tidak perlu rumit.",
+   "words": [
+    {
+     "w": " Sebenarnya,",
+     "s": 20.28,
+     "e": 21.0
+    },
+    {
+     "w": " pilihan",
+     "s": 21.08,
+     "e": 21.82
+    },
+    {
+     "w": " yang",
+     "s": 21.82,
+     "e": 21.92
+    },
+    {
+     "w": " lebih",
+     "s": 21.92,
+     "e": 22.1
+    },
+    {
+     "w": " baik",
+     "s": 22.1,
+     "e": 22.42
+    },
+    {
+     "w": " tidak",
+     "s": 22.42,
+     "e": 22.7
+    },
+    {
+     "w": " perlu",
+     "s": 22.7,
+     "e": 23.06
+    },
+    {
+     "w": " rumit.",
+     "s": 23.06,
+     "e": 23.46
+    }
+   ]
+  },
+  {
+   "start": 23.64,
+   "end": 28.78,
+   "text": " Ambil beberapa biji kurma ajwa. Padankan dengan segelas susu dan sepotong buah.",
+   "words": [
+    {
+     "w": " Ambil",
+     "s": 23.64,
+     "e": 24.22
+    },
+    {
+     "w": " beberapa",
+     "s": 24.22,
+     "e": 24.7
+    },
+    {
+     "w": " biji",
+     "s": 24.7,
+     "e": 25.02
+    },
+    {
+     "w": " kurma",
+     "s": 25.02,
+     "e": 25.3
+    },
+    {
+     "w": " ajwa.",
+     "s": 25.3,
+     "e": 25.64
+    },
+    {
+     "w": " Padankan",
+     "s": 26.0,
+     "e": 26.72
+    },
+    {
+     "w": " dengan",
+     "s": 26.72,
+     "e": 26.88
+    },
+    {
+     "w": " segelas",
+     "s": 26.88,
+     "e": 27.3
+    },
+    {
+     "w": " susu",
+     "s": 27.3,
+     "e": 27.76
+    },
+    {
+     "w": " dan",
+     "s": 27.76,
+     "e": 27.98
+    },
+    {
+     "w": " sepotong",
+     "s": 27.98,
+     "e": 28.46
+    },
+    {
+     "w": " buah.",
+     "s": 28.46,
+     "e": 28.78
+    }
+   ]
+  },
+  {
+   "start": 28.78,
+   "end": 31.02,
+   "text": " Siap dalam beberapa minit sahaja.",
+   "words": [
+    {
+     "w": " Siap",
+     "s": 28.78,
+     "e": 29.54
+    },
+    {
+     "w": " dalam",
+     "s": 29.54,
+     "e": 29.74
+    },
+    {
+     "w": " beberapa",
+     "s": 29.74,
+     "e": 30.18
+    },
+    {
+     "w": " minit",
+     "s": 30.18,
+     "e": 30.6
+    },
+    {
+     "w": " sahaja.",
+     "s": 30.6,
+     "e": 31.02
+    }
+   ]
+  },
+  {
+   "start": 31.24,
+   "end": 37.04,
+   "text": " Kurma mengandungi gula semula jadi sebagai sumber tenaga serta serat yang membantu penghadaman.",
+   "words": [
+    {
+     "w": " Kurma",
+     "s": 31.24,
+     "e": 31.82
+    },
+    {
+     "w": " mengandungi",
+     "s": 31.82,
+     "e": 32.52
+    },
+    {
+     "w": " gula",
+     "s": 32.52,
+     "e": 32.84
+    },
+    {
+     "w": " semula",
+     "s": 32.84,
+     "e": 33.12
+    },
+    {
+     "w": " jadi",
+     "s": 33.12,
+     "e": 33.36
+    },
+    {
+     "w": " sebagai",
+     "s": 33.36,
+     "e": 33.8
+    },
+    {
+     "w": " sumber",
+     "s": 33.8,
+     "e": 34.32
+    },
+    {
+     "w": " tenaga",
+     "s": 34.32,
+     "e": 34.68
+    },
+    {
+     "w": " serta",
+     "s": 34.68,
+     "e": 35.42
+    },
+    {
+     "w": " serat",
+     "s": 35.42,
+     "e": 35.86
+    },
+    {
+     "w": " yang",
+     "s": 35.86,
+     "e": 36.02
+    },
+    {
+     "w": " membantu",
+     "s": 36.02,
+     "e": 36.58
+    },
+    {
+     "w": " penghadaman.",
+     "s": 36.58,
+     "e": 37.04
+    }
+   ]
+  },
+  {
+   "start": 37.3,
+   "end": 41.1,
+   "text": " Anak boleh makan di meja atau bawa sebagai bekal ke sekolah.",
+   "words": [
+    {
+     "w": " Anak",
+     "s": 37.3,
+     "e": 37.9
+    },
+    {
+     "w": " boleh",
+     "s": 37.9,
+     "e": 38.06
+    },
+    {
+     "w": " makan",
+     "s": 38.06,
+     "e": 38.38
+    },
+    {
+     "w": " di",
+     "s": 38.38,
+     "e": 38.54
+    },
+    {
+     "w": " meja",
+     "s": 38.54,
+     "e": 38.88
+    },
+    {
+     "w": " atau",
+     "s": 38.88,
+     "e": 39.4
+    },
+    {
+     "w": " bawa",
+     "s": 39.4,
+     "e": 39.74
+    },
+    {
+     "w": " sebagai",
+     "s": 39.74,
+     "e": 39.94
+    },
+    {
+     "w": " bekal",
+     "s": 39.94,
+     "e": 40.6
+    },
+    {
+     "w": " ke",
+     "s": 40.6,
+     "e": 40.66
+    },
+    {
+     "w": " sekolah.",
+     "s": 40.66,
+     "e": 41.1
+    }
+   ]
+  },
+  {
+   "start": 41.46,
+   "end": 44.14,
+   "text": " Jangan lupa buang bijinya untuk si kecil.",
+   "words": [
+    {
+     "w": " Jangan",
+     "s": 41.46,
+     "e": 42.18
+    },
+    {
+     "w": " lupa",
+     "s": 42.18,
+     "e": 42.44
+    },
+    {
+     "w": " buang",
+     "s": 42.44,
+     "e": 42.92
+    },
+    {
+     "w": " bijinya",
+     "s": 42.92,
+     "e": 43.28
+    },
+    {
+     "w": " untuk",
+     "s": 43.28,
+     "e": 43.6
+    },
+    {
+     "w": " si",
+     "s": 43.6,
+     "e": 43.76
+    },
+    {
+     "w": " kecil.",
+     "s": 43.76,
+     "e": 44.14
+    }
+   ]
+  },
+  {
+   "start": 44.42,
+   "end": 47.08,
+   "text": " Pemakanan sehat bermula dengan tabiat kecil.",
+   "words": [
+    {
+     "w": " Pemakanan",
+     "s": 44.42,
+     "e": 45.14
+    },
+    {
+     "w": " sehat",
+     "s": 45.14,
+     "e": 45.5
+    },
+    {
+     "w": " bermula",
+     "s": 45.5,
+     "e": 46.08
+    },
+    {
+     "w": " dengan",
+     "s": 46.08,
+     "e": 46.3
+    },
+    {
+     "w": " tabiat",
+     "s": 46.3,
+     "e": 46.68
+    },
+    {
+     "w": " kecil.",
+     "s": 46.68,
+     "e": 47.08
+    }
+   ]
+  },
+  {
+   "start": 47.18,
+   "end": 53.12,
+   "text": " Tidak perlu berubah sekaligus. Cukup mulakan esok pagi dan teruskan sedikit demi sedikit.",
+   "words": [
+    {
+     "w": " Tidak",
+     "s": 47.18,
+     "e": 47.74
+    },
+    {
+     "w": " perlu",
+     "s": 47.74,
+     "e": 48.0
+    },
+    {
+     "w": " berubah",
+     "s": 48.0,
+     "e": 48.46
+    },
+    {
+     "w": " sekaligus.",
+     "s": 48.46,
+     "e": 49.1
+    },
+    {
+     "w": " Cukup",
+     "s": 49.16,
+     "e": 49.86
+    },
+    {
+     "w": " mulakan",
+     "s": 49.86,
+     "e": 50.18
+    },
+    {
+     "w": " esok",
+     "s": 50.18,
+     "e": 50.52
+    },
+    {
+     "w": " pagi",
+     "s": 50.52,
+     "e": 50.94
+    },
+    {
+     "w": " dan",
+     "s": 50.94,
+     "e": 51.3
+    },
+    {
+     "w": " teruskan",
+     "s": 51.3,
+     "e": 51.9
+    },
+    {
+     "w": " sedikit",
+     "s": 51.9,
+     "e": 52.48
+    },
+    {
+     "w": " demi",
+     "s": 52.48,
+     "e": 52.74
+    },
+    {
+     "w": " sedikit.",
+     "s": 52.74,
+     "e": 53.12
+    }
+   ]
+  },
+  {
+   "start": 53.36,
+   "end": 56.66,
+   "text": " Kurma ajwa mix 1kg daripada Uhud Food.",
+   "words": [
+    {
+     "w": " Kurma",
+     "s": 53.36,
+     "e": 53.98
+    },
+    {
+     "w": " ajwa",
+     "s": 53.98,
+     "e": 54.28
+    },
+    {
+     "w": " mix",
+     "s": 54.28,
+     "e": 54.5
+    },
+    {
+     "w": " 1kg",
+     "s": 54.5,
+     "e": 55.14
+    },
+    {
+     "w": " daripada",
+     "s": 55.14,
+     "e": 56.08
+    },
+    {
+     "w": " Uhud",
+     "s": 56.08,
+     "e": 56.42
+    },
+    {
+     "w": " Food.",
+     "s": 56.42,
+     "e": 56.66
+    }
+   ]
+  },
+  {
+   "start": 56.66,
+   "end": 61.1,
+   "text": " Sediakan di rumah supaya pagi anda sentiasa ada pilihan yang mudah.",
+   "words": [
+    {
+     "w": " Sediakan",
+     "s": 56.66,
+     "e": 57.44
+    },
+    {
+     "w": " di",
+     "s": 57.44,
+     "e": 57.62
+    },
+    {
+     "w": " rumah",
+     "s": 57.62,
+     "e": 57.86
+    },
+    {
+     "w": " supaya",
+     "s": 57.86,
+     "e": 58.56
+    },
+    {
+     "w": " pagi",
+     "s": 58.56,
+     "e": 58.9
+    },
+    {
+     "w": " anda",
+     "s": 58.9,
+     "e": 59.06
+    },
+    {
+     "w": " sentiasa",
+     "s": 59.06,
+     "e": 59.98
+    },
+    {
+     "w": " ada",
+     "s": 59.98,
+     "e": 60.14
+    },
+    {
+     "w": " pilihan",
+     "s": 60.14,
+     "e": 60.6
+    },
+    {
+     "w": " yang",
+     "s": 60.6,
+     "e": 60.7
+    },
+    {
+     "w": " mudah.",
+     "s": 60.7,
+     "e": 61.1
+    }
+   ]
+  },
+  {
+   "start": 61.16,
+   "end": 65.58,
+   "text": " Untuk keluarga yang anda sayang, tekan beg kuning sekarang, letak dalam troli.",
+   "words": [
+    {
+     "w": " Untuk",
+     "s": 61.16,
+     "e": 61.7
+    },
+    {
+     "w": " keluarga",
+     "s": 61.7,
+     "e": 62.14
+    },
+    {
+     "w": " yang",
+     "s": 62.14,
+     "e": 62.24
+    },
+    {
+     "w": " anda",
+     "s": 62.24,
+     "e": 62.42
+    },
+    {
+     "w": " sayang,",
+     "s": 62.42,
+     "e": 62.92
+    },
+    {
+     "w": " tekan",
+     "s": 62.94,
+     "e": 63.58
+    },
+    {
+     "w": " beg",
+     "s": 63.58,
+     "e": 63.68
+    },
+    {
+     "w": " kuning",
+     "s": 63.68,
+     "e": 64.02
+    },
+    {
+     "w": " sekarang,",
+     "s": 64.02,
+     "e": 64.2
+    },
+    {
+     "w": " letak",
+     "s": 64.46,
+     "e": 65.04
+    },
+    {
+     "w": " dalam",
+     "s": 65.04,
+     "e": 65.2
+    },
+    {
+     "w": " troli.",
+     "s": 65.2,
+     "e": 65.58
+    }
+   ]
+  },
+  {
+   "start": 65.66,
+   "end": 65.94,
+   "text": " Terima kasih kerana menonton!",
+   "words": [
+    {
+     "w": " Terima",
+     "s": 65.66,
+     "e": 65.94
+    },
+    {
+     "w": " kasih",
+     "s": 65.94,
+     "e": 65.94
+    },
+    {
+     "w": " kerana",
+     "s": 65.94,
+     "e": 65.94
+    },
+    {
+     "w": " menonton!",
+     "s": 65.94,
+     "e": 65.94
+    }
+   ]
+  }
+ ]
+}
