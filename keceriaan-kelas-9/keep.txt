@@ -1,0 +1,16 @@
+# src start end [. = sentence end] | caption groups (*word* = emphasis)
+# Dropped: 24.35-25.20 "bahan te-" (tersasul, diulang terus "Bahan tebal").
+c1 0.00 2.42   | Setiap murid|akan rasa *dihargai*
+c1 2.74 4.10   | apabila guru ingat
+c1 4.42 5.48 . | hari *lahir* mereka.
+c1 5.70 7.34   | Dengan *Carta* *Hari* *Lahir*
+c1 7.76 10.42  | murid dalam|*Set* *Keceriaan* *Kelas* *2027*,
+c1 10.80 13.06 . | tiada lagi hari lahir|yang *terlepas*.
+c1 13.40 21.50 . | Dalam set juga ada|Selamat Datang,|Peraturan Kelas,|Jadual Waktu,|Jadual Tugasan,|Carta Organisasi,|Parking Lot|dan Carta Ganjaran.
+c1 21.66 24.30   | Pilih daripada|*43* design!
+c1 25.26 26.08   | Bahan *tebal*,
+c1 26.30 29.66   | tahan lasak|dan *kalis* *air*.|Guna duit sendiri|pun boleh,
+c1 29.90 31.68 . | nak kutip yuran|*RM2–3* pun boleh.
+c1 32.16 33.78 . | Murid jadi lebih|bertanggung-|*jawab*.
+c1 34.24 36.88 . | Klik *beg* *kuning*,|atau simpan dulu|dalam troli.
+c1 37.38 40.88 . | *Kelas* *Ceria*,|Anak Murid *Teruja*,|Cikgu *Meroket*!

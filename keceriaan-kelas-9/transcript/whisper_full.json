@@ -1,0 +1,387 @@
+{
+ "c1": [
+  {
+   "start": 0.0,
+   "end": 5.08,
+   "text": " Setiap murid akan rasa dihargai apabila guru ingat hari lahir mereka.",
+   "words": [
+    {
+     "w": " Setiap",
+     "s": 0.0,
+     "e": 0.62
+    },
+    {
+     "w": " murid",
+     "s": 0.62,
+     "e": 0.9
+    },
+    {
+     "w": " akan",
+     "s": 0.9,
+     "e": 1.02
+    },
+    {
+     "w": " rasa",
+     "s": 1.02,
+     "e": 1.4
+    },
+    {
+     "w": " dihargai",
+     "s": 1.4,
+     "e": 2.04
+    },
+    {
+     "w": " apabila",
+     "s": 2.04,
+     "e": 3.24
+    },
+    {
+     "w": " guru",
+     "s": 3.24,
+     "e": 3.56
+    },
+    {
+     "w": " ingat",
+     "s": 3.56,
+     "e": 4.12
+    },
+    {
+     "w": " hari",
+     "s": 4.12,
+     "e": 4.5
+    },
+    {
+     "w": " lahir",
+     "s": 4.5,
+     "e": 4.86
+    },
+    {
+     "w": " mereka.",
+     "s": 4.86,
+     "e": 5.08
+    }
+   ]
+  },
+  {
+   "start": 5.94,
+   "end": 12.86,
+   "text": " Dengan Carta Hari Lahir, murid dalam set keceriaan kelas 2027, tiada lagi hari lahir yang terlepas.",
+   "words": [
+    {
+     "w": " Dengan",
+     "s": 5.74,
+     "e": 6.08
+    },
+    {
+     "w": " Carta",
+     "s": 6.08,
+     "e": 6.42
+    },
+    {
+     "w": " Hari",
+     "s": 6.42,
+     "e": 6.7
+    },
+    {
+     "w": " Lahir,",
+     "s": 6.7,
+     "e": 7.16
+    },
+    {
+     "w": " murid",
+     "s": 7.26,
+     "e": 7.96
+    },
+    {
+     "w": " dalam",
+     "s": 7.96,
+     "e": 8.14
+    },
+    {
+     "w": " set",
+     "s": 8.14,
+     "e": 8.38
+    },
+    {
+     "w": " keceriaan",
+     "s": 8.38,
+     "e": 8.76
+    },
+    {
+     "w": " kelas",
+     "s": 8.76,
+     "e": 9.1
+    },
+    {
+     "w": " 2027,",
+     "s": 9.1,
+     "e": 9.88
+    },
+    {
+     "w": " tiada",
+     "s": 10.34,
+     "e": 11.18
+    },
+    {
+     "w": " lagi",
+     "s": 11.18,
+     "e": 11.58
+    },
+    {
+     "w": " hari",
+     "s": 11.58,
+     "e": 11.84
+    },
+    {
+     "w": " lahir",
+     "s": 11.84,
+     "e": 12.18
+    },
+    {
+     "w": " yang",
+     "s": 12.18,
+     "e": 12.3
+    },
+    {
+     "w": " terlepas.",
+     "s": 12.3,
+     "e": 12.86
+    }
+   ]
+  },
+  {
+   "start": 13.04,
+   "end": 21.46,
+   "text": " Dalam set juga ada Selamat Datang, Peraturan Kelas, Jadual Waktu, Jadual Tugasan, Carta Organisasi, Parking Lot dan Carta Ganjaran.",
+   "words": [
+    {
+     "w": " Dalam",
+     "s": 13.04,
+     "e": 13.62
+    },
+    {
+     "w": " set",
+     "s": 13.62,
+     "e": 13.82
+    },
+    {
+     "w": " juga",
+     "s": 13.82,
+     "e": 14.02
+    },
+    {
+     "w": " ada",
+     "s": 14.02,
+     "e": 14.52
+    },
+    {
+     "w": " Selamat",
+     "s": 14.52,
+     "e": 15.02
+    },
+    {
+     "w": " Datang,",
+     "s": 15.02,
+     "e": 15.52
+    },
+    {
+     "w": " Peraturan",
+     "s": 15.56,
+     "e": 15.98
+    },
+    {
+     "w": " Kelas,",
+     "s": 15.98,
+     "e": 16.54
+    },
+    {
+     "w": " Jadual",
+     "s": 16.58,
+     "e": 16.82
+    },
+    {
+     "w": " Waktu,",
+     "s": 16.82,
+     "e": 17.28
+    },
+    {
+     "w": " Jadual",
+     "s": 17.46,
+     "e": 17.78
+    },
+    {
+     "w": " Tugasan,",
+     "s": 17.78,
+     "e": 18.28
+    },
+    {
+     "w": " Carta",
+     "s": 18.54,
+     "e": 18.8
+    },
+    {
+     "w": " Organisasi,",
+     "s": 18.8,
+     "e": 19.62
+    },
+    {
+     "w": " Parking",
+     "s": 19.78,
+     "e": 20.2
+    },
+    {
+     "w": " Lot",
+     "s": 20.2,
+     "e": 20.38
+    },
+    {
+     "w": " dan",
+     "s": 20.38,
+     "e": 20.58
+    },
+    {
+     "w": " Carta",
+     "s": 20.58,
+     "e": 20.86
+    },
+    {
+     "w": " Ganjaran.",
+     "s": 20.86,
+     "e": 21.46
+    }
+   ]
+  },
+  {
+   "start": 21.46,
+   "end": 40.7,
+   "text": " Dengan Carta Hari Lahir, murid dalam set keceriaan kelas 2027, Carta Organisasi, Peraturan Kelas, Jadual Tugasan, Carta Ganjaran, Kelas Ceria, Anak Murid Teruja, Cikgu Meroket",
+   "words": [
+    {
+     "w": " Dengan",
+     "s": 21.46,
+     "e": 22.5
+    },
+    {
+     "w": " Carta",
+     "s": 22.5,
+     "e": 22.88
+    },
+    {
+     "w": " Hari",
+     "s": 22.88,
+     "e": 23.6
+    },
+    {
+     "w": " Lahir,",
+     "s": 23.6,
+     "e": 26.9
+    },
+    {
+     "w": " murid",
+     "s": 28.1,
+     "e": 32.32
+    },
+    {
+     "w": " dalam",
+     "s": 32.32,
+     "e": 32.52
+    },
+    {
+     "w": " set",
+     "s": 32.52,
+     "e": 32.88
+    },
+    {
+     "w": " keceriaan",
+     "s": 32.88,
+     "e": 34.8
+    },
+    {
+     "w": " kelas",
+     "s": 34.8,
+     "e": 34.84
+    },
+    {
+     "w": " 2027,",
+     "s": 34.84,
+     "e": 35.0
+    },
+    {
+     "w": " Carta",
+     "s": 35.1,
+     "e": 35.9
+    },
+    {
+     "w": " Organisasi,",
+     "s": 35.9,
+     "e": 35.96
+    },
+    {
+     "w": " Peraturan",
+     "s": 35.96,
+     "e": 35.96
+    },
+    {
+     "w": " Kelas,",
+     "s": 35.96,
+     "e": 36.88
+    },
+    {
+     "w": " Jadual",
+     "s": 36.88,
+     "e": 37.34
+    },
+    {
+     "w": " Tugasan,",
+     "s": 37.34,
+     "e": 37.34
+    },
+    {
+     "w": " Carta",
+     "s": 37.34,
+     "e": 37.34
+    },
+    {
+     "w": " Ganjaran,",
+     "s": 37.34,
+     "e": 37.34
+    },
+    {
+     "w": " Kelas",
+     "s": 37.34,
+     "e": 37.42
+    },
+    {
+     "w": " Ceria,",
+     "s": 37.42,
+     "e": 38.02
+    },
+    {
+     "w": " Anak",
+     "s": 38.08,
+     "e": 38.46
+    },
+    {
+     "w": " Murid",
+     "s": 38.46,
+     "e": 38.84
+    },
+    {
+     "w": " Teruja,",
+     "s": 38.84,
+     "e": 39.28
+    },
+    {
+     "w": " Cikgu",
+     "s": 39.34,
+     "e": 39.88
+    },
+    {
+     "w": " Meroket",
+     "s": 39.88,
+     "e": 40.7
+    }
+   ]
+  }
+ ]
+}
