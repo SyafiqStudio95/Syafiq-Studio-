@@ -1,0 +1,681 @@
+[
+{
+"start": 0.0,
+"end": 4.16,
+"text": " Tengah rehat, nak layan lagu tapi malas bawa barang besar.",
+"words": [
+[
+0.0,
+0.3,
+" Tengah"
+],
+[
+0.3,
+0.8,
+" rehat,"
+],
+[
+0.94,
+1.3,
+" nak"
+],
+[
+1.3,
+1.66,
+" layan"
+],
+[
+1.66,
+2.16,
+" lagu"
+],
+[
+2.16,
+2.52,
+" tapi"
+],
+[
+2.52,
+3.48,
+" malas"
+],
+[
+3.48,
+3.66,
+" bawa"
+],
+[
+3.66,
+3.88,
+" barang"
+],
+[
+3.88,
+4.16,
+" besar."
+]
+]
+},
+{
+"start": 5.12,
+"end": 7.3,
+"text": " Solohour ST9 ni ngam sangat.",
+"words": [
+[
+5.12,
+5.8,
+" Solohour"
+],
+[
+5.8,
+6.42,
+" ST9"
+],
+[
+6.42,
+6.72,
+" ni"
+],
+[
+6.72,
+7.06,
+" ngam"
+],
+[
+7.06,
+7.3,
+" sangat."
+]
+]
+},
+{
+"start": 7.72,
+"end": 10.28,
+"text": " Kesnya kecil, selit dalam poket pun boleh.",
+"words": [
+[
+7.72,
+8.3,
+" Kesnya"
+],
+[
+8.3,
+8.8,
+" kecil,"
+],
+[
+8.86,
+9.2,
+" selit"
+],
+[
+9.2,
+9.4,
+" dalam"
+],
+[
+9.4,
+9.9,
+" poket"
+],
+[
+9.9,
+10.02,
+" pun"
+],
+[
+10.02,
+10.28,
+" boleh."
+]
+]
+},
+{
+"start": 10.5,
+"end": 14.24,
+"text": " Beratnya hanya 3.5 gram, selesa dipakai lama.",
+"words": [
+[
+10.5,
+11.18,
+" Beratnya"
+],
+[
+11.18,
+11.36,
+" hanya"
+],
+[
+11.36,
+11.76,
+" 3"
+],
+[
+11.76,
+12.38,
+".5"
+],
+[
+12.38,
+12.76,
+" gram,"
+],
+[
+12.96,
+13.7,
+" selesa"
+],
+[
+13.7,
+14.08,
+" dipakai"
+],
+[
+14.08,
+14.24,
+" lama."
+]
+]
+},
+{
+"start": 14.5,
+"end": 16.2,
+"text": " Ada warna hitam dan putih.",
+"words": [
+[
+14.5,
+14.96,
+" Ada"
+],
+[
+14.96,
+15.2,
+" warna"
+],
+[
+15.2,
+15.68,
+" hitam"
+],
+[
+15.68,
+15.78,
+" dan"
+],
+[
+15.78,
+16.2,
+" putih."
+]
+]
+},
+{
+"start": 16.32,
+"end": 19.88,
+"text": " Guna pemacu besar 13mm, bunyi pun padu.",
+"words": [
+[
+16.32,
+16.88,
+" Guna"
+],
+[
+16.88,
+17.2,
+" pemacu"
+],
+[
+17.2,
+17.38,
+" besar"
+],
+[
+17.38,
+18.24,
+" 13mm,"
+],
+[
+18.64,
+19.18,
+" bunyi"
+],
+[
+19.18,
+19.38,
+" pun"
+],
+[
+19.38,
+19.88,
+" padu."
+]
+]
+},
+{
+"start": 20.18,
+"end": 21.9,
+"text": " Jom kita dengar kualiti audionya.",
+"words": [
+[
+20.18,
+20.64,
+" Jom"
+],
+[
+20.64,
+20.78,
+" kita"
+],
+[
+20.78,
+21.08,
+" dengar"
+],
+[
+21.08,
+21.38,
+" kualiti"
+],
+[
+21.38,
+21.9,
+" audionya."
+]
+]
+},
+{
+"start": 22.1,
+"end": 26.12,
+"text": " Bluetooth 6.0, sambungan lebih stabil dan low latency.",
+"words": [
+[
+22.1,
+22.6,
+" Bluetooth"
+],
+[
+22.6,
+22.98,
+" 6"
+],
+[
+22.98,
+23.56,
+".0,"
+],
+[
+23.92,
+24.62,
+" sambungan"
+],
+[
+24.62,
+24.78,
+" lebih"
+],
+[
+24.78,
+25.2,
+" stabil"
+],
+[
+25.2,
+25.5,
+" dan"
+],
+[
+25.5,
+25.78,
+" low"
+],
+[
+25.78,
+26.12,
+" latency."
+]
+]
+},
+{
+"start": 26.5,
+"end": 28.56,
+"text": " Sesuai untuk tonton video masa rehat.",
+"words": [
+[
+26.5,
+27.18,
+" Sesuai"
+],
+[
+27.18,
+27.34,
+" untuk"
+],
+[
+27.34,
+27.7,
+" tonton"
+],
+[
+27.7,
+27.94,
+" video"
+],
+[
+27.94,
+28.18,
+" masa"
+],
+[
+28.18,
+28.56,
+" rehat."
+]
+]
+},
+{
+"start": 28.56,
+"end": 30.16,
+"text": " Tengah rehat, sentuh je pada earbud.",
+"words": [
+[
+28.56,
+28.56,
+" Tengah"
+],
+[
+28.56,
+28.56,
+" rehat,"
+],
+[
+28.66,
+29.46,
+" sentuh"
+],
+[
+29.46,
+29.56,
+" je"
+],
+[
+29.56,
+29.74,
+" pada"
+],
+[
+29.74,
+30.16,
+" earbud."
+]
+]
+},
+{
+"start": 30.3,
+"end": 32.96,
+"text": " Tap sekali, pasang atau berhentikan lagu.",
+"words": [
+[
+30.3,
+30.7,
+" Tap"
+],
+[
+30.7,
+30.94,
+" sekali,"
+],
+[
+31.22,
+31.84,
+" pasang"
+],
+[
+31.84,
+31.98,
+" atau"
+],
+[
+31.98,
+32.56,
+" berhentikan"
+],
+[
+32.56,
+32.96,
+" lagu."
+]
+]
+},
+{
+"start": 32.98,
+"end": 34.68,
+"text": " Dua kali, lagu depan.",
+"words": [
+[
+32.98,
+33.52,
+" Dua"
+],
+[
+33.52,
+33.74,
+" kali,"
+],
+[
+33.88,
+34.32,
+" lagu"
+],
+[
+34.32,
+34.68,
+" depan."
+]
+]
+},
+{
+"start": 34.72,
+"end": 36.48,
+"text": " Tiga kali, lagu belakang.",
+"words": [
+[
+34.72,
+35.24,
+" Tiga"
+],
+[
+35.24,
+35.56,
+" kali,"
+],
+[
+35.64,
+36.08,
+" lagu"
+],
+[
+36.08,
+36.48,
+" belakang."
+]
+]
+},
+{
+"start": 36.56,
+"end": 39.1,
+"text": " Customer call, tap dua kali untuk angkat.",
+"words": [
+[
+36.56,
+37.14,
+" Customer"
+],
+[
+37.14,
+37.44,
+" call,"
+],
+[
+37.62,
+37.98,
+" tap"
+],
+[
+37.98,
+38.16,
+" dua"
+],
+[
+38.16,
+38.4,
+" kali"
+],
+[
+38.4,
+38.72,
+" untuk"
+],
+[
+38.72,
+39.1,
+" angkat."
+]
+]
+},
+{
+"start": 39.2,
+"end": 41.38,
+"text": " Tak nak jawab, tekan tahan dua saat.",
+"words": [
+[
+39.2,
+39.6,
+" Tak"
+],
+[
+39.6,
+39.72,
+" nak"
+],
+[
+39.72,
+40.14,
+" jawab,"
+],
+[
+40.16,
+40.58,
+" tekan"
+],
+[
+40.58,
+40.9,
+" tahan"
+],
+[
+40.9,
+41.12,
+" dua"
+],
+[
+41.12,
+41.38,
+" saat."
+]
+]
+},
+{
+"start": 41.96,
+"end": 45.68,
+"text": " IPX4, sesuai untuk anda yang berpeluh masa aktif bersukan.",
+"words": [
+[
+41.96,
+42.58,
+" IPX4,"
+],
+[
+42.9,
+43.56,
+" sesuai"
+],
+[
+43.56,
+43.68,
+" untuk"
+],
+[
+43.68,
+43.98,
+" anda"
+],
+[
+43.98,
+44.18,
+" yang"
+],
+[
+44.18,
+44.74,
+" berpeluh"
+],
+[
+44.74,
+44.86,
+" masa"
+],
+[
+44.86,
+45.34,
+" aktif"
+],
+[
+45.34,
+45.68,
+" bersukan."
+]
+]
+},
+{
+"start": 45.94,
+"end": 48.24,
+"text": " Tekan beg kuning, masuk dalam troli dulu.",
+"words": [
+[
+45.94,
+46.56,
+" Tekan"
+],
+[
+46.56,
+46.64,
+" beg"
+],
+[
+46.64,
+47.08,
+" kuning,"
+],
+[
+47.1,
+47.52,
+" masuk"
+],
+[
+47.52,
+47.8,
+" dalam"
+],
+[
+47.8,
+48.18,
+" troli"
+],
+[
+48.18,
+48.24,
+" dulu."
+]
+]
+}
+]

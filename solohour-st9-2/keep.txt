@@ -1,0 +1,19 @@
+# Voice-over Video 2 (skrip Rider), penuh. c7 = test bunyi 10 s (lagu dari telefon), gain -12 dB.
+v1 0.02 4.41 . | Tengah rehat,|nak layan *lagu*|tapi malas bawa|barang *besar*?
+v1 4.90 7.60 . | *Solohour* *ST9*|ni ngam sangat.
+v1 8.05 10.44 . | Case nya *kecil*,|selit dalam *poket* pun boleh.
+v1 10.83 14.50 . | Beratnya hanya *3.5* *gram*,|selesa dipakai lama.
+v1 14.89 16.30 . | Ada warna *hitam*|dan *putih*.
+v1 16.65 20.13 . | Guna pemacu besar *13mm*,|bunyi pun *padu*.
+v1 20.46 22.02 . | Jom kita dengar|kualiti *audio* nya.
+c7 1.05 11.05 . |
+v1 22.41 26.52 . | *Bluetooth* *6.0*,|sambungan lebih *stabil*|dan *low* *latency*,
+v1 26.80 28.68 . | sesuai untuk tonton *video*|masa *rehat*.
+v1 29.04 30.29 . | *Sentuh* je pada earbud.
+v1 30.67 33.02 . | Tap *sekali*,|pasang atau berhentikan lagu.
+v1 33.39 34.78 . | *Dua* kali,|lagu depan.
+v1 35.13 36.53 . | *Tiga* kali,|lagu belakang.
+v1 36.92 39.19 . | Customer *call*,|tap *dua* kali untuk angkat.
+v1 39.58 41.56 . | Tak nak jawab,|tekan *tahan* dua saat.
+v1 41.96 45.92 . | *IPX4*, sesuai untuk anda|yang *berpeluh*|masa aktif bersukan.
+v1 46.33 48.59 . | Tekan *beg* *kuning*,|masuk dalam *troli* dulu!
