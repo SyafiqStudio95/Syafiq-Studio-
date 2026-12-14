@@ -1,0 +1,35 @@
+<template>
+  <style>
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-600.woff2") format("woff2"); font-weight: 600; }
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-800.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-400.woff2") format("woff2"); font-weight: 400; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-700.woff2") format("woff2"); font-weight: 700; }
+      :root { --gold: #f4c25b; --paper: #ffffff; --ink: #07090a; }
+      #root { position: absolute; inset: 0; overflow: visible; pointer-events: none; }
+      .topscrim { position: absolute; left: 0; right: 0; top: 0; height: 900px;
+                  background: linear-gradient(180deg, rgba(4,6,7,.70) 0%, rgba(4,6,7,.40) 45%, rgba(4,6,7,0) 100%); }
+      .row { position: absolute; left: 120px; right: 190px; display: flex; justify-content: space-between; align-items: baseline; column-gap: 26px; }
+      .w { font: 700 38px/1 "Inter", Arial, sans-serif; letter-spacing: .22em; color: var(--paper); text-transform: uppercase;
+           text-shadow: 0 2px 18px rgba(0,0,0,.55); white-space: nowrap; }
+      .num { font: 700 30px/1 "Inter", Arial, sans-serif; letter-spacing: .3em; color: var(--gold); text-shadow: 0 2px 14px rgba(0,0,0,.6); }
+      .big { font: 800 150px/0.95 "Poppins", Arial, sans-serif; color: var(--paper); letter-spacing: -.01em;
+             text-shadow: 0 10px 50px rgba(0,0,0,.55); }
+      .rule { height: 3px; background: linear-gradient(90deg, transparent, var(--gold), transparent); }
+
+  </style>
+  <div id="root" data-composition-id="finale" data-start="0" data-duration="10.5" data-width="1080" data-height="1920">
+    <div id="fin-scrim" class="topscrim" style="height:760px;background:linear-gradient(180deg,rgba(4,6,7,.8),rgba(4,6,7,.55) 70%,rgba(4,6,7,0))"></div>
+    <div id="fin-row" class="row" style="top:330px"><span class="w fin-w">Satu</span><span class="w fin-w">keluarga</span></div>
+    <div id="fin-big" class="big" style="position:absolute;left:0;right:0;top:395px;text-align:center;font-size:190px;letter-spacing:.06em">MUST</div>
+    <div id="fin-rule" class="rule" style="position:absolute;left:300px;right:300px;top:600px"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#fin-scrim", {opacity: 0}, {opacity: 1, duration: 0.4}, 0);
+    tl.fromTo("#fin-row .fin-w", {opacity: 0, y: 14, filter: "blur(8px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.45, ease: "expo.out", stagger: 0.3}, 0.2);
+    tl.fromTo("#fin-big", {opacity: 0, scale: 1.2, filter: "blur(16px)"}, {opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.7, ease: "expo.out"}, 0.8);
+    tl.fromTo("#fin-rule", {scaleX: 0}, {scaleX: 1, duration: 0.7, ease: "expo.out"}, 1.1);
+    tl.to(["#fin-row", "#fin-big", "#fin-rule"], {opacity: 0, filter: "blur(10px)", duration: 0.35, ease: "power2.in"}, 10.1);
+    window.__timelines["finale"] = tl;
+  </script>
+</template>

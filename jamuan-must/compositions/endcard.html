@@ -8,7 +8,7 @@
       #root { position: absolute; inset: 0; overflow: visible; pointer-events: none; }
       .topscrim { position: absolute; left: 0; right: 0; top: 0; height: 900px;
                   background: linear-gradient(180deg, rgba(4,6,7,.70) 0%, rgba(4,6,7,.40) 45%, rgba(4,6,7,0) 100%); }
-      .row { position: absolute; left: 120px; right: 120px; display: flex; justify-content: space-between; align-items: baseline; }
+      .row { position: absolute; left: 120px; right: 190px; display: flex; justify-content: space-between; align-items: baseline; column-gap: 26px; }
       .w { font: 700 38px/1 "Inter", Arial, sans-serif; letter-spacing: .22em; color: var(--paper); text-transform: uppercase;
            text-shadow: 0 2px 18px rgba(0,0,0,.55); white-space: nowrap; }
       .num { font: 700 30px/1 "Inter", Arial, sans-serif; letter-spacing: .3em; color: var(--gold); text-shadow: 0 2px 14px rgba(0,0,0,.6); }
@@ -20,7 +20,7 @@
   <div id="root" data-composition-id="endcard" data-start="0" data-duration="4.0" data-width="1080" data-height="1920">
     <div id="end-wrap" style="position:absolute;left:0;right:0;top:560px;text-align:center">
       <div id="end-logo" class="big" style="font-size:200px;letter-spacing:.08em">MUST</div>
-      <div id="end-name" class="w" style="font-size:30px;letter-spacing:.26em;margin-top:22px">Madrasah Uthmaniyah Smart Tahfiz</div>
+      <div id="end-name" class="w" style="font-size:26px;letter-spacing:.16em;margin-top:22px">Madrasah Uthmaniyah Smart Tahfiz</div>
       <div id="end-rule" class="rule" style="width:560px;margin:44px auto"></div>
       <div id="end-event" style="font:600 56px/1.1 'Poppins',Arial,sans-serif;color:var(--gold)">Jamuan Akhir Tahun 2026</div>
       <div id="end-credit" style="font:400 30px/1.4 'Inter',Arial,sans-serif;color:rgba(255,255,255,.78);margin-top:120px;letter-spacing:.04em">Video dihasilkan oleh<br><b style="font-weight:700;color:#fff">Panitia Media MUST 2026</b></div>
@@ -31,9 +31,8 @@
     tl.fromTo("#end-logo", {opacity: 0, scale: 1.15, filter: "blur(14px)"}, {opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.8, ease: "expo.out"}, 0.1);
     tl.fromTo("#end-name", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.5, ease: "expo.out"}, 0.5);
     tl.fromTo("#end-rule", {scaleX: 0}, {scaleX: 1, duration: 0.7, ease: "expo.out"}, 0.7);
-    tl.fromTo("#end-event", {opacity: 0, y: 20}, {opacity: 1, y: 0, duration: 0.5, ease: "expo.out"}, 0.9);
-    tl.fromTo("#end-credit", {opacity: 0}, {opacity: 1, duration: 0.6, ease: "power2.out"}, 1.5);
-    tl.to("#end-wrap", {opacity: 0, duration: 0.6, ease: "power2.in"}, 3.4);
+    tl.fromTo("#end-event", {opacity: 0, y: 20}, {opacity: 1, y: 0, duration: 0.5, ease: "expo.out"}, 0.6);
+    tl.fromTo("#end-credit", {opacity: 0}, {opacity: 1, duration: 0.6, ease: "power2.out"}, 0.9);
     window.__timelines["endcard"] = tl;
   </script>
 </template>

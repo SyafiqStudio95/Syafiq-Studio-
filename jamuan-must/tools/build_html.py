@@ -15,7 +15,7 @@ FONTS = """
       #root { position: absolute; inset: 0; overflow: visible; pointer-events: none; }
       .topscrim { position: absolute; left: 0; right: 0; top: 0; height: 900px;
                   background: linear-gradient(180deg, rgba(4,6,7,.70) 0%, rgba(4,6,7,.40) 45%, rgba(4,6,7,0) 100%); }
-      .row { position: absolute; left: 120px; right: 120px; display: flex; justify-content: space-between; align-items: baseline; }
+      .row { position: absolute; left: 120px; right: 190px; display: flex; justify-content: space-between; align-items: baseline; column-gap: 26px; }
       .w { font: 700 38px/1 "Inter", Arial, sans-serif; letter-spacing: .22em; color: var(--paper); text-transform: uppercase;
            text-shadow: 0 2px 18px rgba(0,0,0,.55); white-space: nowrap; }
       .num { font: 700 30px/1 "Inter", Arial, sans-serif; letter-spacing: .3em; color: var(--gold); text-shadow: 0 2px 14px rgba(0,0,0,.6); }
@@ -55,14 +55,15 @@ cards = []  # (id, start, dur, html)
 
 # --- hook: "SATU MALAM PENUH KENANGAN"
 b, t = words_row("hook", ["Satu", "malam", "penuh", "kenangan"], 330, 0.42, 0.15)
+b = b.replace('class="w hook-w"', 'class="w hook-w" style="font-size:31px;letter-spacing:.12em"')
 t.append('tl.to("#hook-row", {opacity: 0, filter: "blur(10px)", duration: 0.25, ease: "power2.in"}, 3.95);')
 cards.append(("hook", 0.0, 4.3, comp("hook", 4.3, '    <div id="hook-scrim" class="topscrim" style="height:700px"></div>\n' + b,
                                      ['tl.fromTo("#hook-scrim", {opacity: 0}, {opacity: 1, duration: 0.4}, 0);'] + t)))
 
 # --- title
 title_body = """    <div id="title-scrim" class="topscrim" style="height:1150px"></div>
-    <div id="title-wrap" style="position:absolute;left:0;right:0;top:320px;text-align:center">
-      <div id="title-kick" class="w" style="font-size:28px;letter-spacing:.34em;color:var(--gold)">Madrasah Uthmaniyah Smart Tahfiz</div>
+    <div id="title-wrap" style="position:absolute;left:120px;right:150px;top:320px;text-align:center">
+      <div id="title-kick" class="w" style="font-size:24px;letter-spacing:.16em;color:var(--gold)">Madrasah Uthmaniyah Smart Tahfiz</div>
       <div id="title-rule" class="rule" style="width:520px;margin:30px auto 26px"></div>
       <div id="title-l1" class="big">JAMUAN</div>
       <div id="title-l2" class="big" style="font-size:92px;font-weight:600;margin-top:10px;letter-spacing:.04em">AKHIR TAHUN</div>
@@ -99,10 +100,10 @@ for cid, st, num, ws in CH:
 
 # --- finale over the group shot: "SATU KELUARGA" + big MUST (sits in the blurred band above the frame)
 b, t = words_row("fin", ["Satu", "keluarga"], 330, 0.3, 0.2)
-fin_body = b + """
+fin_body = '    <div id="fin-scrim" class="topscrim" style="height:760px;background:linear-gradient(180deg,rgba(4,6,7,.8),rgba(4,6,7,.55) 70%,rgba(4,6,7,0))"></div>\n' + b + """
     <div id="fin-big" class="big" style="position:absolute;left:0;right:0;top:395px;text-align:center;font-size:190px;letter-spacing:.06em">MUST</div>
     <div id="fin-rule" class="rule" style="position:absolute;left:300px;right:300px;top:600px"></div>"""
-fin_tl = t + ['tl.fromTo("#fin-big", {opacity: 0, scale: 1.2, filter: "blur(16px)"}, {opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.7, ease: "expo.out"}, 0.8);',
+fin_tl = ['tl.fromTo("#fin-scrim", {opacity: 0}, {opacity: 1, duration: 0.4}, 0);'] + t + ['tl.fromTo("#fin-big", {opacity: 0, scale: 1.2, filter: "blur(16px)"}, {opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.7, ease: "expo.out"}, 0.8);',
               'tl.fromTo("#fin-rule", {scaleX: 0}, {scaleX: 1, duration: 0.7, ease: "expo.out"}, 1.1);',
               'tl.to(["#fin-row", "#fin-big", "#fin-rule"], {opacity: 0, filter: "blur(10px)", duration: 0.35, ease: "power2.in"}, 10.1);']
 cards.append(("finale", 75.5, 10.5, comp("finale", 10.5, fin_body, fin_tl)))
@@ -110,7 +111,7 @@ cards.append(("finale", 75.5, 10.5, comp("finale", 10.5, fin_body, fin_tl)))
 # --- end card on black
 end_body = """    <div id="end-wrap" style="position:absolute;left:0;right:0;top:560px;text-align:center">
       <div id="end-logo" class="big" style="font-size:200px;letter-spacing:.08em">MUST</div>
-      <div id="end-name" class="w" style="font-size:30px;letter-spacing:.26em;margin-top:22px">Madrasah Uthmaniyah Smart Tahfiz</div>
+      <div id="end-name" class="w" style="font-size:26px;letter-spacing:.16em;margin-top:22px">Madrasah Uthmaniyah Smart Tahfiz</div>
       <div id="end-rule" class="rule" style="width:560px;margin:44px auto"></div>
       <div id="end-event" style="font:600 56px/1.1 'Poppins',Arial,sans-serif;color:var(--gold)">Jamuan Akhir Tahun 2026</div>
       <div id="end-credit" style="font:400 30px/1.4 'Inter',Arial,sans-serif;color:rgba(255,255,255,.78);margin-top:120px;letter-spacing:.04em">Video dihasilkan oleh<br><b style="font-weight:700;color:#fff">Panitia Media MUST 2026</b></div>
@@ -118,9 +119,8 @@ end_body = """    <div id="end-wrap" style="position:absolute;left:0;right:0;top
 end_tl = ['tl.fromTo("#end-logo", {opacity: 0, scale: 1.15, filter: "blur(14px)"}, {opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.8, ease: "expo.out"}, 0.1);',
           'tl.fromTo("#end-name", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.5, ease: "expo.out"}, 0.5);',
           'tl.fromTo("#end-rule", {scaleX: 0}, {scaleX: 1, duration: 0.7, ease: "expo.out"}, 0.7);',
-          'tl.fromTo("#end-event", {opacity: 0, y: 20}, {opacity: 1, y: 0, duration: 0.5, ease: "expo.out"}, 0.9);',
-          'tl.fromTo("#end-credit", {opacity: 0}, {opacity: 1, duration: 0.6, ease: "power2.out"}, 1.5);',
-          'tl.to("#end-wrap", {opacity: 0, duration: 0.6, ease: "power2.in"}, 3.4);']
+          'tl.fromTo("#end-event", {opacity: 0, y: 20}, {opacity: 1, y: 0, duration: 0.5, ease: "expo.out"}, 0.6);',
+          'tl.fromTo("#end-credit", {opacity: 0}, {opacity: 1, duration: 0.6, ease: "power2.out"}, 0.9);']
 cards.append(("endcard", 86.0, 4.0, comp("endcard", 4.0, end_body, end_tl)))
 
 # --- captions for the voice lines (film time)
@@ -136,9 +136,9 @@ cap_lines, cap_tl = [], []
 for i, (a, b2, txt) in enumerate(CAP):
     out, on = [], False
     for w in txt.split():
-        s = w.startswith("*"); e = w.endswith("*")
+        s = w.startswith("*"); e = "*" in w[1:]
         if s: on = True
-        out.append(f'<span class="cw{" hl" if on else ""}">{html.escape(w.strip("*"))}</span>')
+        out.append(f'<span class="cw{" hl" if on else ""}">{html.escape(w.replace("*", ""))}</span>')
         if e: on = False
     cap_lines.append(f'    <div id="cap{i}" class="cap">{"".join(out)}</div>')
     n = len(out); st = min(0.08, (b2 - a) * 0.4 / max(1, n))
@@ -146,7 +146,7 @@ for i, (a, b2, txt) in enumerate(CAP):
                f'tl.fromTo("#cap{i} .cw", {{opacity: 0, y: 18, filter: "blur(6px)"}}, {{opacity: 1, y: 0, filter: "blur(0px)", duration: 0.3, ease: "expo.out", stagger: {st:.3f}}}, {a:.2f});',
                f'tl.to("#cap{i}", {{opacity: 0, duration: 0.12}}, {b2 - 0.1:.2f});']
 cap_css = """
-      .cap { position: absolute; left: 120px; right: 120px; bottom: 690px; display: flex; flex-wrap: wrap; justify-content: center;
+      .cap { position: absolute; left: 130px; right: 190px; bottom: 690px; display: flex; flex-wrap: wrap; justify-content: center;
              column-gap: 14px; row-gap: 6px; opacity: 0; }
       .cw { font: 700 50px/1.12 "Poppins", Arial, sans-serif; color: #fff; text-shadow: 0 3px 4px rgba(0,0,0,.55), 0 0 26px rgba(0,0,0,.6); }
       .cw.hl { color: var(--gold); }

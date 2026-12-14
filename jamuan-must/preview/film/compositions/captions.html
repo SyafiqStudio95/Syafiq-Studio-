@@ -1,0 +1,100 @@
+<template>
+  <style>
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-600.woff2") format("woff2"); font-weight: 600; }
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-800.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-400.woff2") format("woff2"); font-weight: 400; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-700.woff2") format("woff2"); font-weight: 700; }
+      :root { --gold: #f4c25b; --paper: #ffffff; --ink: #07090a; }
+      #root { position: absolute; inset: 0; overflow: visible; pointer-events: none; }
+      .topscrim { position: absolute; left: 0; right: 0; top: 0; height: 900px;
+                  background: linear-gradient(180deg, rgba(4,6,7,.70) 0%, rgba(4,6,7,.40) 45%, rgba(4,6,7,0) 100%); }
+      .row { position: absolute; left: 120px; right: 190px; display: flex; justify-content: space-between; align-items: baseline; column-gap: 26px; }
+      .w { font: 700 38px/1 "Inter", Arial, sans-serif; letter-spacing: .22em; color: var(--paper); text-transform: uppercase;
+           text-shadow: 0 2px 18px rgba(0,0,0,.55); white-space: nowrap; }
+      .num { font: 700 30px/1 "Inter", Arial, sans-serif; letter-spacing: .3em; color: var(--gold); text-shadow: 0 2px 14px rgba(0,0,0,.6); }
+      .big { font: 800 150px/0.95 "Poppins", Arial, sans-serif; color: var(--paper); letter-spacing: -.01em;
+             text-shadow: 0 10px 50px rgba(0,0,0,.55); }
+      .rule { height: 3px; background: linear-gradient(90deg, transparent, var(--gold), transparent); }
+
+      .cap { position: absolute; left: 130px; right: 190px; bottom: 690px; display: flex; flex-wrap: wrap; justify-content: center;
+             column-gap: 14px; row-gap: 6px; opacity: 0; }
+      .cw { font: 700 50px/1.12 "Poppins", Arial, sans-serif; color: #fff; text-shadow: 0 3px 4px rgba(0,0,0,.55), 0 0 26px rgba(0,0,0,.6); }
+      .cw.hl { color: var(--gold); }
+      .capscrim { position: absolute; left: 0; right: 0; top: 1000px; height: 420px;
+                  background: linear-gradient(180deg, rgba(4,6,7,0), rgba(4,6,7,.35) 50%, rgba(4,6,7,0)); }
+  </style>
+  <div id="root" data-composition-id="captions" data-start="0" data-duration="90.0" data-width="1080" data-height="1920">
+    <div id="cap0" class="cap"><span class="cw">Ustaz</span><span class="cw">hanya</span><span class="cw">nak</span><span class="cw">ucapkan</span></div>
+    <div id="cap1" class="cap"><span class="cw">tahniah</span><span class="cw">kepada</span><span class="cw hl">pelajar-pelajar</span></div>
+    <div id="cap2" class="cap"><span class="cw">yang</span><span class="cw">telah</span><span class="cw">memperoleh</span></div>
+    <div id="cap3" class="cap"><span class="cw">keputusan</span><span class="cw">yang</span><span class="cw hl">cemerlang</span></div>
+    <div id="cap4" class="cap"><span class="cw">dalam</span><span class="cw">peperiksaan</span><span class="cw">akhir</span><span class="cw">tahun</span></div>
+    <div id="cap5" class="cap"><span class="cw">baru-baru</span><span class="cw">ni.</span></div>
+    <div id="cap6" class="cap"><span class="cw">InsyaAllah</span><span class="cw">kita</span><span class="cw">ada</span><span class="cw">sedikit</span><span class="cw hl">hadiah</span></div>
+    <div id="cap7" class="cap"><span class="cw">kepada</span><span class="cw">pelajar-pelajar</span><span class="cw">tersebut</span></div>
+    <div id="cap8" class="cap"><span class="cw">Ujian</span><span class="cw hl">syafawi</span><span class="cw">akhir</span><span class="cw">tahun</span></div>
+    <div id="cap9" class="cap"><span class="cw">Saikel</span><span class="cw">5</span></div>
+    <div id="cap10" class="cap"><span class="cw hl">Muhammad</span><span class="cw hl">Rafiq</span><span class="cw hl">Salahuddin</span></div>
+    <div id="cap11" class="cap"><span class="cw">Masa</span><span class="cw">cuti</span><span class="cw">nanti,</span></div>
+    <div id="cap12" class="cap"><span class="cw">sila</span><span class="cw">manfaatkan</span><span class="cw">cuti</span><span class="cw">baik-baik.</span></div>
+    <div id="cap13" class="cap"><span class="cw">Banyakkan</span><span class="cw">menghafal</span><span class="cw hl">al-Quran,</span></div>
+    <div id="cap14" class="cap"><span class="cw">sentiasa</span><span class="cw">lazimi</span><span class="cw hl">masjid,</span></div>
+    <div id="cap15" class="cap"><span class="cw">dan</span><span class="cw">bantu</span><span class="cw hl">mak</span><span class="cw hl">ayah</span><span class="cw">di</span><span class="cw">rumah,</span></div>
+    <div id="cap16" class="cap"><span class="cw">insyaAllah.</span></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.set("#cap0", {opacity: 1}, 0.42);
+    tl.fromTo("#cap0 .cw", {opacity: 0, y: 18, filter: "blur(6px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.3, ease: "expo.out", stagger: 0.080}, 0.42);
+    tl.to("#cap0", {opacity: 0, duration: 0.12}, 1.62);
+    tl.set("#cap1", {opacity: 1}, 1.72);
+    tl.fromTo("#cap1 .cw", {opacity: 0, y: 18, filter: "blur(6px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.3, ease: "expo.out", stagger: 0.080}, 1.72);
+    tl.to("#cap1", {opacity: 0, duration: 0.12}, 3.75);
+    tl.set("#cap2", {opacity: 1}, 20.53);
+    tl.fromTo("#cap2 .cw", {opacity: 0, y: 18, filter: "blur(6px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.3, ease: "expo.out", stagger: 0.080}, 20.53);
+    tl.to("#cap2", {opacity: 0, duration: 0.12}, 22.95);
+    tl.set("#cap3", {opacity: 1}, 23.05);
+    tl.fromTo("#cap3 .cw", {opacity: 0, y: 18, filter: "blur(6px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.3, ease: "expo.out", stagger: 0.080}, 23.05);
+    tl.to("#cap3", {opacity: 0, duration: 0.12}, 23.97);
+    tl.set("#cap4", {opacity: 1}, 24.07);
+    tl.fromTo("#cap4 .cw", {opacity: 0, y: 18, filter: "blur(6px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.3, ease: "expo.out", stagger: 0.080}, 24.07);
+    tl.to("#cap4", {opacity: 0, duration: 0.12}, 25.57);
+    tl.set("#cap5", {opacity: 1}, 25.67);
+    tl.fromTo("#cap5 .cw", {opacity: 0, y: 18, filter: "blur(6px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.3, ease: "expo.out", stagger: 0.080}, 25.67);
+    tl.to("#cap5", {opacity: 0, duration: 0.12}, 26.50);
+    tl.set("#cap6", {opacity: 1}, 57.68);
+    tl.fromTo("#cap6 .cw", {opacity: 0, y: 18, filter: "blur(6px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.3, ease: "expo.out", stagger: 0.080}, 57.68);
+    tl.to("#cap6", {opacity: 0, duration: 0.12}, 60.16);
+    tl.set("#cap7", {opacity: 1}, 60.26);
+    tl.fromTo("#cap7 .cw", {opacity: 0, y: 18, filter: "blur(6px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.3, ease: "expo.out", stagger: 0.080}, 60.26);
+    tl.to("#cap7", {opacity: 0, duration: 0.12}, 61.80);
+    tl.set("#cap8", {opacity: 1}, 62.05);
+    tl.fromTo("#cap8 .cw", {opacity: 0, y: 18, filter: "blur(6px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.3, ease: "expo.out", stagger: 0.080}, 62.05);
+    tl.to("#cap8", {opacity: 0, duration: 0.12}, 65.50);
+    tl.set("#cap9", {opacity: 1}, 65.73);
+    tl.fromTo("#cap9 .cw", {opacity: 0, y: 18, filter: "blur(6px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.3, ease: "expo.out", stagger: 0.080}, 65.73);
+    tl.to("#cap9", {opacity: 0, duration: 0.12}, 67.30);
+    tl.set("#cap10", {opacity: 1}, 67.53);
+    tl.fromTo("#cap10 .cw", {opacity: 0, y: 18, filter: "blur(6px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.3, ease: "expo.out", stagger: 0.080}, 67.53);
+    tl.to("#cap10", {opacity: 0, duration: 0.12}, 70.50);
+    tl.set("#cap11", {opacity: 1}, 75.67);
+    tl.fromTo("#cap11 .cw", {opacity: 0, y: 18, filter: "blur(6px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.3, ease: "expo.out", stagger: 0.080}, 75.67);
+    tl.to("#cap11", {opacity: 0, duration: 0.12}, 76.41);
+    tl.set("#cap12", {opacity: 1}, 76.51);
+    tl.fromTo("#cap12 .cw", {opacity: 0, y: 18, filter: "blur(6px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.3, ease: "expo.out", stagger: 0.080}, 76.51);
+    tl.to("#cap12", {opacity: 0, duration: 0.12}, 78.50);
+    tl.set("#cap13", {opacity: 1}, 78.89);
+    tl.fromTo("#cap13 .cw", {opacity: 0, y: 18, filter: "blur(6px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.3, ease: "expo.out", stagger: 0.080}, 78.89);
+    tl.to("#cap13", {opacity: 0, duration: 0.12}, 80.75);
+    tl.set("#cap14", {opacity: 1}, 80.93);
+    tl.fromTo("#cap14 .cw", {opacity: 0, y: 18, filter: "blur(6px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.3, ease: "expo.out", stagger: 0.080}, 80.93);
+    tl.to("#cap14", {opacity: 0, duration: 0.12}, 83.27);
+    tl.set("#cap15", {opacity: 1}, 83.37);
+    tl.fromTo("#cap15 .cw", {opacity: 0, y: 18, filter: "blur(6px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.3, ease: "expo.out", stagger: 0.080}, 83.37);
+    tl.to("#cap15", {opacity: 0, duration: 0.12}, 86.11);
+    tl.set("#cap16", {opacity: 1}, 86.21);
+    tl.fromTo("#cap16 .cw", {opacity: 0, y: 18, filter: "blur(6px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.3, ease: "expo.out", stagger: 0.080}, 86.21);
+    tl.to("#cap16", {opacity: 0, duration: 0.12}, 87.10);
+    window.__timelines["captions"] = tl;
+  </script>
+</template>
