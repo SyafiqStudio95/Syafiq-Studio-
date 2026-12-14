@@ -1,0 +1,344 @@
+{
+ "shots": [
+  {
+   "type": "clip",
+   "src": "6811",
+   "dur": 1.4,
+   "in": 0.5,
+   "vol": 0.15
+  },
+  {
+   "type": "clip",
+   "src": "6812",
+   "dur": 1.4,
+   "in": 0.4,
+   "vol": 0.15
+  },
+  {
+   "type": "clip",
+   "src": "6816",
+   "dur": 1.5,
+   "in": 0.6,
+   "vol": 0.15
+  },
+  {
+   "type": "photo",
+   "src": "6817",
+   "dur": 4.2,
+   "move": "in"
+  },
+  {
+   "type": "clip",
+   "src": "6813",
+   "dur": 2.0,
+   "in": 0.5,
+   "vol": 0.15
+  },
+  {
+   "type": "photo",
+   "src": "6819",
+   "dur": 1.0,
+   "move": "up"
+  },
+  {
+   "type": "photo",
+   "src": "6827",
+   "dur": 1.0,
+   "move": "in"
+  },
+  {
+   "type": "clip",
+   "src": "6815",
+   "dur": 2.0,
+   "in": 0.8,
+   "vol": 0.15
+  },
+  {
+   "type": "split",
+   "srcs": [
+    "6821",
+    "6825",
+    "6843"
+   ],
+   "dur": 2.0
+  },
+  {
+   "type": "photo",
+   "src": "6818",
+   "dur": 2.0,
+   "move": "left"
+  },
+  {
+   "type": "photo",
+   "src": "6844",
+   "dur": 1.0,
+   "move": "in"
+  },
+  {
+   "type": "photo",
+   "src": "6845",
+   "dur": 1.0,
+   "move": "out"
+  },
+  {
+   "type": "clip",
+   "src": "6926",
+   "dur": 3.0,
+   "in": 6.45,
+   "vol": 0.0
+  },
+  {
+   "type": "photo",
+   "src": "6830",
+   "dur": 1.5,
+   "move": "right"
+  },
+  {
+   "type": "photo",
+   "src": "6833",
+   "dur": 1.5,
+   "move": "in"
+  },
+  {
+   "type": "clip",
+   "src": "6957",
+   "dur": 2.0,
+   "in": 1.0,
+   "vol": 0.0
+  },
+  {
+   "type": "photo",
+   "src": "6831",
+   "dur": 2.0,
+   "move": "out"
+  },
+  {
+   "type": "photo",
+   "src": "6857",
+   "dur": 1.0,
+   "move": "in"
+  },
+  {
+   "type": "photo",
+   "src": "6858",
+   "dur": 1.0,
+   "move": "out"
+  },
+  {
+   "type": "photo",
+   "src": "6854",
+   "dur": 1.5,
+   "move": "up"
+  },
+  {
+   "type": "photo",
+   "src": "6860",
+   "dur": 1.5,
+   "move": "in"
+  },
+  {
+   "type": "photo",
+   "src": "6861",
+   "dur": 1.0,
+   "move": "in"
+  },
+  {
+   "type": "photo",
+   "src": "6863",
+   "dur": 1.0,
+   "move": "out"
+  },
+  {
+   "type": "photo",
+   "src": "6862",
+   "dur": 1.0,
+   "move": "in"
+  },
+  {
+   "type": "split",
+   "srcs": [
+    "6866",
+    "6867",
+    "6869"
+   ],
+   "dur": 2.0
+  },
+  {
+   "type": "photo",
+   "src": "6870",
+   "dur": 1.0,
+   "move": "in"
+  },
+  {
+   "type": "photo",
+   "src": "6882",
+   "dur": 1.5,
+   "move": "right"
+  },
+  {
+   "type": "photo",
+   "src": "6883",
+   "dur": 1.0,
+   "move": "in"
+  },
+  {
+   "type": "photo",
+   "src": "6884",
+   "dur": 1.5,
+   "move": "out"
+  },
+  {
+   "type": "widephoto",
+   "src": "6895",
+   "dur": 2.0,
+   "move": "in"
+  },
+  {
+   "type": "photo",
+   "src": "6898",
+   "dur": 1.0,
+   "move": "in"
+  },
+  {
+   "type": "photo",
+   "src": "6900",
+   "dur": 1.0,
+   "move": "out"
+  },
+  {
+   "type": "photo",
+   "src": "6903",
+   "dur": 1.0,
+   "move": "in"
+  },
+  {
+   "type": "photo",
+   "src": "6905",
+   "dur": 1.0,
+   "move": "out"
+  },
+  {
+   "type": "photo",
+   "src": "6906",
+   "dur": 1.0,
+   "move": "in"
+  },
+  {
+   "type": "photo",
+   "src": "6909",
+   "dur": 1.5,
+   "move": "in"
+  },
+  {
+   "type": "photo",
+   "src": "6889",
+   "dur": 1.5,
+   "move": "up"
+  },
+  {
+   "type": "photo",
+   "src": "6912",
+   "dur": 1.0,
+   "move": "in"
+  },
+  {
+   "type": "photo",
+   "src": "6918",
+   "dur": 1.0,
+   "move": "out"
+  },
+  {
+   "type": "clip",
+   "src": "6928",
+   "dur": 2.5,
+   "in": 0.6,
+   "vol": 0.15
+  },
+  {
+   "type": "photo",
+   "src": "6929",
+   "dur": 1.0,
+   "move": "in"
+  },
+  {
+   "type": "photo",
+   "src": "6932",
+   "dur": 1.0,
+   "move": "out"
+  },
+  {
+   "type": "clip",
+   "src": "6927",
+   "dur": 3.0,
+   "in": 0.55,
+   "vol": 0.0
+  },
+  {
+   "type": "clip",
+   "src": "6934",
+   "dur": 2.0,
+   "in": 1.0,
+   "vol": 0.15
+  },
+  {
+   "type": "grid",
+   "srcs": [
+    "6935",
+    "6939",
+    "6943",
+    "6947"
+   ],
+   "dur": 2.0
+  },
+  {
+   "type": "clip",
+   "src": "6938",
+   "dur": 2.0,
+   "in": 1.5,
+   "vol": 0.15
+  },
+  {
+   "type": "clip",
+   "src": "6941",
+   "dur": 2.0,
+   "in": 1.0,
+   "vol": 0.15
+  },
+  {
+   "type": "clip",
+   "src": "6953",
+   "dur": 2.5,
+   "in": 1.0,
+   "vol": 0.15
+  },
+  {
+   "type": "wide",
+   "src": "6959",
+   "dur": 4.5,
+   "in": 0.5,
+   "vol": 0.15,
+   "frameh": 720
+  },
+  {
+   "type": "wide",
+   "src": "6958",
+   "dur": 3.0,
+   "in": 0.6,
+   "vol": 0.15,
+   "frameh": 720,
+   "zoom": 1.25
+  },
+  {
+   "type": "wide",
+   "src": "6960",
+   "dur": 3.0,
+   "in": 7.6,
+   "vol": 0.15,
+   "frameh": 720
+  },
+  {
+   "type": "black",
+   "dur": 4.0
+  }
+ ]
+}
