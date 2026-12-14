@@ -1,0 +1,17 @@
+# Voice-over Video 3 (skrip Gaming), penuh. c7 = test bunyi 10 s (lagu dari telefon), gain -12 dB.
+v1 0.00 2.10 . | Tembak dulu,|bunyi baru *sampai*?
+v1 3.02 4.85 | Cuba *Solohour* *ST9*,
+v1 5.20 9.18 | *Bluetooth* *6.0*,|sambungan lebih *stabil*|dan *low* *latency*,
+v1 9.30 10.68 . | sesuai untuk|main *game*.
+v1 10.98 14.20 . | Pemacu besar *13mm*,|bunyi pun *padu*.
+v1 14.42 16.50 . | Jom kita dengar|kualiti *audio* nya.
+c7 1.05 11.05 . |
+v1 16.88 20.62 . | Beratnya hanya *3.5* *gram*,|selesa masa *push* *rank*.
+v1 20.92 22.66 . | Case nya *kecil*,|senang dibawa.
+v1 22.88 24.32 . | Ada warna *hitam*|dan *putih*.
+v1 24.70 26.98 . | Tap *sekali*,|pasang atau berhentikan lagu.
+v1 27.17 29.90 . | *Dua* kali,|lagu depan.|*Tiga* kali,|lagu belakang.
+v1 30.05 31.80 . | Ada *call*?|Tap *dua* kali untuk angkat.
+v1 31.96 33.68 . | Tak nak jawab?|Tekan *tahan* dua saat.
+v1 34.05 38.14 . | *IPX4*, sesuai untuk anda|yang *berpeluh*|masa aktif bersukan.
+v1 38.34 40.80 . | Tekan *beg* *kuning*,|masuk dalam *troli* dulu!
