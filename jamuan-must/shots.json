@@ -69,18 +69,6 @@
    "move": "left"
   },
   {
-   "type": "photo",
-   "src": "6844",
-   "dur": 1.0,
-   "move": "in"
-  },
-  {
-   "type": "photo",
-   "src": "6845",
-   "dur": 1.0,
-   "move": "out"
-  },
-  {
    "type": "clip",
    "src": "6926",
    "dur": 3.0,
@@ -102,14 +90,14 @@
   {
    "type": "clip",
    "src": "6957",
-   "dur": 2.0,
+   "dur": 1.5,
    "in": 1.0,
    "vol": 0.0
   },
   {
    "type": "photo",
    "src": "6831",
-   "dur": 2.0,
+   "dur": 1.5,
    "move": "out"
   },
   {
@@ -120,37 +108,25 @@
   },
   {
    "type": "photo",
-   "src": "6858",
-   "dur": 1.0,
-   "move": "out"
-  },
-  {
-   "type": "photo",
    "src": "6854",
-   "dur": 1.5,
+   "dur": 1.0,
    "move": "up"
   },
   {
    "type": "photo",
    "src": "6860",
-   "dur": 1.5,
+   "dur": 1.0,
    "move": "in"
   },
   {
    "type": "photo",
    "src": "6861",
    "dur": 1.0,
-   "move": "in"
-  },
-  {
-   "type": "photo",
-   "src": "6863",
-   "dur": 1.0,
    "move": "out"
   },
   {
    "type": "photo",
-   "src": "6862",
+   "src": "6863",
    "dur": 1.0,
    "move": "in"
   },
@@ -165,14 +141,8 @@
   },
   {
    "type": "photo",
-   "src": "6870",
-   "dur": 1.0,
-   "move": "in"
-  },
-  {
-   "type": "photo",
    "src": "6882",
-   "dur": 1.5,
+   "dur": 1.0,
    "move": "right"
   },
   {
@@ -184,13 +154,19 @@
   {
    "type": "photo",
    "src": "6884",
-   "dur": 1.5,
+   "dur": 1.0,
    "move": "out"
+  },
+  {
+   "type": "photo",
+   "src": "6870",
+   "dur": 1.0,
+   "move": "in"
   },
   {
    "type": "widephoto",
    "src": "6895",
-   "dur": 2.0,
+   "dur": 1.5,
    "move": "in"
   },
   {
@@ -201,19 +177,7 @@
   },
   {
    "type": "photo",
-   "src": "6900",
-   "dur": 1.0,
-   "move": "out"
-  },
-  {
-   "type": "photo",
    "src": "6903",
-   "dur": 1.0,
-   "move": "in"
-  },
-  {
-   "type": "photo",
-   "src": "6905",
    "dur": 1.0,
    "move": "out"
   },
@@ -226,7 +190,7 @@
   {
    "type": "photo",
    "src": "6909",
-   "dur": 1.5,
+   "dur": 1.0,
    "move": "in"
   },
   {
@@ -242,15 +206,9 @@
    "move": "in"
   },
   {
-   "type": "photo",
-   "src": "6918",
-   "dur": 1.0,
-   "move": "out"
-  },
-  {
    "type": "clip",
    "src": "6928",
-   "dur": 2.5,
+   "dur": 2.0,
    "in": 0.6,
    "vol": 0.15
   },
@@ -265,6 +223,12 @@
    "src": "6932",
    "dur": 1.0,
    "move": "out"
+  },
+  {
+   "type": "photo",
+   "src": "6935",
+   "dur": 1.0,
+   "move": "in"
   },
   {
    "type": "clip",
@@ -283,12 +247,31 @@
   {
    "type": "grid",
    "srcs": [
-    "6935",
+    "6937",
     "6939",
-    "6943",
-    "6947"
+    "6940",
+    "6942"
    ],
    "dur": 2.0
+  },
+  {
+   "type": "clip",
+   "src": "6936",
+   "dur": 2.0,
+   "in": 0.4,
+   "vol": 0.15
+  },
+  {
+   "type": "photo",
+   "src": "6943",
+   "dur": 1.0,
+   "move": "in"
+  },
+  {
+   "type": "photo",
+   "src": "6944",
+   "dur": 1.0,
+   "move": "out"
   },
   {
    "type": "clip",
@@ -298,6 +281,15 @@
    "vol": 0.15
   },
   {
+   "type": "split",
+   "srcs": [
+    "6945",
+    "6947",
+    "6948"
+   ],
+   "dur": 2.0
+  },
+  {
    "type": "clip",
    "src": "6941",
    "dur": 2.0,
@@ -305,16 +297,45 @@
    "vol": 0.15
   },
   {
+   "type": "photo",
+   "src": "6949",
+   "dur": 1.0,
+   "move": "in"
+  },
+  {
+   "type": "photo",
+   "src": "6950",
+   "dur": 1.0,
+   "move": "out"
+  },
+  {
+   "type": "clip",
+   "src": "6946",
+   "dur": 2.0,
+   "in": 1.0,
+   "vol": 0.15
+  },
+  {
+   "type": "grid",
+   "srcs": [
+    "6930",
+    "6933",
+    "6951",
+    "6952"
+   ],
+   "dur": 2.0
+  },
+  {
    "type": "clip",
    "src": "6953",
-   "dur": 2.5,
-   "in": 1.0,
+   "dur": 2.0,
+   "in": 1.2,
    "vol": 0.15
   },
   {
    "type": "wide",
    "src": "6959",
-   "dur": 4.5,
+   "dur": 4.0,
    "in": 0.5,
    "vol": 0.15,
    "frameh": 720
@@ -322,7 +343,7 @@
   {
    "type": "wide",
    "src": "6958",
-   "dur": 3.0,
+   "dur": 2.5,
    "in": 0.6,
    "vol": 0.15,
    "frameh": 720,
@@ -333,7 +354,7 @@
    "src": "6960",
    "dur": 3.0,
    "in": 7.6,
-   "vol": 0.15,
+   "vol": 0.3,
    "frameh": 720
   },
   {
