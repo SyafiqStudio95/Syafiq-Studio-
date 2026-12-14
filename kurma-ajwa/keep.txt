@@ -1,0 +1,34 @@
+# src start end [. = sentence end] | caption groups (*word* = emphasis)
+c1 0.00 3.24 | *Pagi* *ini*,|sebelum anda bergegas|memulakan hari,
+c1 3.82 4.78 . | *berhenti* *sebentar*.
+c1 5.22 6.94 . | Apa yang anda pilih|untuk *sarapan?*
+c1 7.30 9.74 . | Bayangkan sebuah|meja makan|yang *ringkas*.
+c1 10.08 11.36 . | Segelas *air* *suam*.
+c1 11.58 12.76 | Sedikit *buah-buahan*,
+c1 13.06 15.02 . | dan beberapa biji|kurma *Ajwa*.
+c1 15.46 16.60 . | *Mudah* disediakan.
+c1 16.88 18.34 . | Namun, penuh *makna*.
+c1 18.74 21.18 . | Kurma bukan sekadar|juadah bulan *Ramadan*.
+c1 21.46 23.18 . | Ia disebut di dalam|*Al-Quran*.
+c1 23.50 25.96 | Ketika *Maryam* lemah|melahirkan *Nabi* *Isa*,
+c1 26.28 28.48 . | Allah mengurniakannya|buah *kurma*.
+c1 28.80 33.08 . | *Rasulullah* S.A.W.|turut bersabda|kepada *Aisyah*:
+c1 33.38 34.82 | "Rumah yang|*tiada* *kurma*,
+c1 35.12 37.02 . | penghuninya akan|*kelaparan*."
+c1 37.32 42.06 . | *Sains* pula menunjukkan|kurma mengandungi|*gula* *semula* *jadi*|sebagai sumber *tenaga*.
+c1 42.36 44.22 . | *Serat* untuk membantu|penghadaman.
+c1 44.46 47.56 . | Serta *kalium* dan *magnesium*|yang diperlukan|oleh badan.
+c1 47.88 48.32 | Jadi,
+c1 48.56 50.44 . | jom *ubah* cara kita|bersarapan.
+c1 50.72 53.20 . | *Kurangkan* makanan|bergula dan *berproses*.
+c1 53.44 55.10 . | Pilih yang lebih|*semula* *jadi*.
+c1 55.34 56.80 . | Makan secara *sederhana*.
+c1 57.06 60.82 . | Dan jadikan kurma|sebahagian daripada|pemakanan *seimbang* anda.
+c1 61.10 64.42 . | *Kurma* *Ajwa* *Mix* 1 kg|daripada *Uhud* *Food*.
+c1 64.66 67.04 . | Manisnya *asli*,|isinya *lembut*.
+c1 67.26 69.82 . | Sesuai dinikmati|*seisi* *keluarga*.
+c1 70.04 71.08 . | *Mulakan* hari ini.
+c1 71.32 74.64 . | Amalkan pemakanan *sihat*|bermula dengan|*sarapan* anda.
+c1 74.82 75.88 . | Apa *tunggu* lagi?
+c1 76.14 77.38 . | Tekan *beg* *kuning*|sekarang.
+c1 77.56 78.85 . | Letak dalam *troli!*
