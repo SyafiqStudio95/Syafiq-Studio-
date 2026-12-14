@@ -1,6 +1,6 @@
 Jamuan Akhir Tahun 2026 🍽️✨
 
-Alhamdulillah, satu malam penuh kenangan bersama keluarga besar Madrasah Uthmaniyah Smart Tahfiz (MUST). Makan bersama, bergelak ketawa, dan meraikan usaha sepanjang tahun.
+Alhamdulillah, satu malam penuh kenangan bersama keluarga besar Madrasah Uthmaniyah Smart Tahfiz (MUST). Menjamu selera bersama, mengeratkan ukhuwah, dan meraikan usaha sepanjang tahun.
 
 Tahniah kepada semua pelajar yang berjaya memperoleh keputusan cemerlang dalam Peperiksaan Akhir Tahun 2026 🏆 Semoga terus istiqamah menghafal dan mencintai al-Quran.
 
