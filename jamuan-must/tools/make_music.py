@@ -19,8 +19,9 @@ BAR = 4 * BEAT
 T0 = 0.3             # first downbeat (cuts sit on x.0 / x.5, chapters on x.3/x.5)
 
 # timeline (film seconds)
-DROP1, CH2, CH5, FIN, END = 4.3, 17.5, 38.5, 73.5, 86.0
-VO = [(0.15, 3.75), (17.5, 23.5), (38.55, 42.75), (43.5, 47.1), (73.6, 76.57), (76.65, 84.65)]
+DROP1, CH2, CH5, FIN, END = 4.3, 14.5, 33.5, 78.7, 87.0
+VO = [(0.1, 3.0), (14.6, 24.1), (33.6, 38.8), (61.05, 78.75)]
+CHANT = (78.7, 86.0)
 
 
 def hz(m): return 440.0 * 2 ** ((m - 69) / 12)
@@ -212,6 +213,8 @@ mixL = L * 0.82 + wetL * 0.32; mixR = R * 0.82 + wetR * 0.32
 g = np.ones(N); tt = np.arange(N) / SR
 for a, b in VO:
     g = np.minimum(g, np.clip(1 - 0.55 * np.clip(np.minimum((tt - (a - 0.25)) / 0.25, ((b + 0.35) - tt) / 0.35), 0, 1), 0, 1))
+a, b = CHANT
+g = np.minimum(g, np.clip(1 - 0.8 * np.clip(np.minimum((tt - (a - 0.3)) / 0.3, ((b + 0.5) - tt) / 0.5), 0, 1), 0, 1))
 g *= np.clip(tt / 0.4, 0, 1) * np.clip((DUR - tt) / 2.5, 0, 1)
 mixL *= g; mixR *= g
 mixL, mixR = hp(mixL, 30), hp(mixR, 30)

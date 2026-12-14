@@ -83,9 +83,10 @@ cards.append(("title", 4.3, 4.2, comp("title", 4.2, title_body, title_tl)))
 
 # --- chapter labels
 CH = [("ch1", 8.5, "01", ["Berkumpul", "bersama"]),
-      ("ch2", 17.5, "02", ["Nasihat", "&", "tahniah"]),
-      ("ch3", 26.5, "03", ["Makan", "bersama"]),
-      ("ch4", 38.5, "04", ["Anugerah", "pelajar", "cemerlang"])]
+      ("ch2", 14.5, "02", ["Nasihat", "&", "tahniah"]),
+      ("ch3", 25.0, "03", ["Makan", "bersama"]),
+      ("ch4", 33.5, "04", ["Anugerah", "pelajar", "cemerlang"]),
+      ("ch5", 61.0, "05", ["Pesanan", "untuk", "cuti"])]
 for cid, st, num, ws in CH:
     d = 2.6
     b, t = words_row(cid, ws, 372, 0.22, 0.25)
@@ -104,8 +105,8 @@ fin_body = '    <div id="fin-scrim" class="topscrim" style="height:760px;backgro
     <div id="fin-rule" class="rule" style="position:absolute;left:300px;right:300px;top:600px"></div>"""
 fin_tl = ['tl.fromTo("#fin-scrim", {opacity: 0}, {opacity: 1, duration: 0.4}, 0);'] + t + ['tl.fromTo("#fin-big", {opacity: 0, scale: 1.2, filter: "blur(16px)"}, {opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.7, ease: "expo.out"}, 0.8);',
               'tl.fromTo("#fin-rule", {scaleX: 0}, {scaleX: 1, duration: 0.7, ease: "expo.out"}, 1.1);',
-              'tl.to(["#fin-row", "#fin-big", "#fin-rule"], {opacity: 0, filter: "blur(10px)", duration: 0.35, ease: "power2.in"}, 12.1);']
-cards.append(("finale", 73.5, 12.5, comp("finale", 12.5, fin_body, fin_tl)))
+              'tl.to(["#fin-row", "#fin-big", "#fin-rule"], {opacity: 0, filter: "blur(10px)", duration: 0.35, ease: "power2.in"}, 7.9);']
+cards.append(("finale", 78.7, 8.3, comp("finale", 8.3, fin_body, fin_tl)))
 
 # --- TAHNIAH card inside the awards chapter
 tah_body = """    <div id="tah-scrim" class="topscrim" style="height:1000px"></div>
@@ -122,10 +123,10 @@ tah_tl = ['tl.fromTo("#tah-scrim", {opacity: 0}, {opacity: 1, duration: 0.3}, 0)
           'tl.fromTo("#tah-sub", {opacity: 0, y: 24}, {opacity: 1, y: 0, duration: 0.5, ease: "expo.out"}, 0.5);',
           'tl.to("#tah-wrap", {opacity: 0, filter: "blur(10px)", duration: 0.3, ease: "power2.in"}, 3.2);',
           'tl.to("#tah-scrim", {opacity: 0, duration: 0.3}, 3.25);']
-cards.append(("tahniah", 51.0, 3.6, comp("tahniah", 3.6, tah_body, tah_tl)))
+cards.append(("tahniah", 42.5, 3.6, comp("tahniah", 3.6, tah_body, tah_tl)))
 
 b, t = words_row("usaha", ["Usaha", "·", "doa", "·", "tawakal"], 360, 0.3, 0.1)
-cards.append(("usaha", 63.5, 3.0, comp("usaha", 3.0, '    <div id="usaha-scrim" class="topscrim" style="height:620px"></div>\n' + b,
+cards.append(("usaha", 55.0, 3.0, comp("usaha", 3.0, '    <div id="usaha-scrim" class="topscrim" style="height:620px"></div>\n' + b,
              ['tl.fromTo("#usaha-scrim", {opacity: 0}, {opacity: 1, duration: 0.3}, 0);'] + t +
              ['tl.to("#usaha-row", {opacity: 0, filter: "blur(10px)", duration: 0.25, ease: "power2.in"}, 2.7);',
               'tl.to("#usaha-scrim", {opacity: 0, duration: 0.3}, 2.7);'])))
@@ -143,17 +144,21 @@ end_tl = ['tl.fromTo("#end-logo", {opacity: 0, scale: 1.15, filter: "blur(14px)"
           'tl.fromTo("#end-rule", {scaleX: 0}, {scaleX: 1, duration: 0.7, ease: "expo.out"}, 0.7);',
           'tl.fromTo("#end-event", {opacity: 0, y: 20}, {opacity: 1, y: 0, duration: 0.5, ease: "expo.out"}, 0.6);',
           'tl.fromTo("#end-credit", {opacity: 0}, {opacity: 1, duration: 0.6, ease: "power2.out"}, 0.9);']
-cards.append(("endcard", 86.0, 4.0, comp("endcard", 4.0, end_body, end_tl)))
+cards.append(("endcard", 87.0, 3.0, comp("endcard", 3.0, end_body, end_tl)))
 
 # --- captions for the voice lines (film time)
-CAP = [(0.42, 1.72, "Ustaz hanya nak ucapkan"), (1.72, 3.85, "tahniah kepada *pelajar-pelajar*"),
-       (17.53, 20.05, "yang telah memperoleh"), (20.05, 21.07, "keputusan yang *cemerlang*"),
-       (21.07, 22.67, "dalam peperiksaan akhir tahun"), (22.67, 23.6, "baru-baru ni."),
-       (38.63, 41.21, "InsyaAllah kita ada sedikit *hadiah*"), (41.21, 42.8, "kepada pelajar-pelajar tersebut"),
-       (43.55, 47.05, "Ujian *syafawi* akhir tahun"),
-       (73.67, 74.51, "Masa cuti nanti,"), (74.51, 76.55, "sila manfaatkan cuti baik-baik."),
-       (76.74, 78.7, "Banyakkan menghafal *al-Quran*,"), (78.78, 81.22, "sentiasa lazimi *masjid*,"),
-       (81.22, 84.06, "dan bantu *mak ayah* di rumah,"), (84.06, 84.85, "insyaAllah.")]
+CAP = [(0.55, 3.0, "Jamuan akhir tahun *2026*!"),
+       (14.72, 16.02, "Ustaz hanya nak ucapkan"), (16.02, 18.18, "tahniah kepada *pelajar-pelajar*"),
+       (18.18, 20.7, "yang telah memperoleh"), (20.7, 21.72, "keputusan yang *cemerlang*"),
+       (21.72, 23.32, "dalam peperiksaan akhir tahun"), (23.32, 24.1, "baru-baru ni."),
+       (33.73, 35.77, "Jadi insyaAllah kita ada"), (35.77, 37.79, "sedikit *hadiah* kepada pelajar-pelajar"),
+       (37.79, 38.75, "tersebut, sekejap lagi."),
+       (61.08, 62.5, "Dan kemudian yang terakhir sekali,"), (62.5, 63.5, "masa cuti nanti,"),
+       (63.5, 65.55, "sila manfaatkan cuti baik-baik."), (65.7, 67.3, "Jangan sekadar main game,"),
+       (67.5, 68.7, "jangan sekadar tidur,"), (68.7, 69.75, "jangan sekadar makan."),
+       (70.05, 72.85, "Tapi, banyakkan menghafal *al-Quran*,"), (72.95, 75.4, "sentiasa lazimi *masjid*,"),
+       (75.4, 78.2, "dan bantu *mak ayah* di rumah,"), (78.2, 78.72, "insyaAllah."),
+       (78.85, 81.65, "Jamuan akhir tahun *2026*!"), (81.85, 82.95, "Kenyang,"), (83.05, 84.4, "*alhamdulillah!*")]
 cap_lines, cap_tl = [], []
 for i, (a, b2, txt) in enumerate(CAP):
     out, on = [], False
@@ -197,11 +202,10 @@ for cid, st, d, h in cards:
 open(os.path.join(P, "compositions", "captions.html"), "w").write(cap_html)
 
 # --- main
-CHAPTERS = [4.3, 8.5, 17.5, 26.5, 38.5, 73.5]
-VO = [("vo_hook", 0.15, 3.6), ("vo_tahniah", 17.5, 6.0), ("vo_hadiah", 38.55, 4.2), ("vo_syafawi", 43.5, 3.6),
-      ("vo_cuti", 73.6, 2.97), ("vo_pesan", 76.65, 8.0)]
+CHAPTERS = [4.3, 8.5, 14.5, 25.0, 33.5, 61.0, 78.7]
+VO = [("vo_chant", 0.1, 2.9), ("vo_tahniah", 14.6, 9.5), ("vo_hadiah", 33.6, 5.2), ("vo_pesan", 61.05, 17.7)]
 SFX = [("whoosh", t - 0.13, 0.57, 0.3) for t in CHAPTERS[1:]] + [("whoosh", 4.17, 0.57, 0.3), ("impact-bass-1", 4.26, 2.1, 0.35),
-       ("whoosh", 85.87, 0.57, 0.25), ("sparkle", 86.1, 1.8, 0.3), ("impact-bass-2", 73.46, 2.1, 0.3), ("sparkle", 51.0, 1.8, 0.3), ("whoosh", 63.37, 0.57, 0.22)] + \
+       ("whoosh", 86.87, 0.57, 0.25), ("sparkle", 87.1, 1.8, 0.3), ("impact-bass-2", 78.66, 2.1, 0.15), ("sparkle", 42.5, 1.8, 0.3), ("whoosh", 54.87, 0.57, 0.22)] + \
       [("pop", 0.15 + 0.42 * k + 0.05, 0.72, 0.18) for k in range(4)]
 layers = "\n".join(
     f'      <div id="{cid}" class="layer" data-composition-id="{cid}" data-composition-src="compositions/{cid}.html" data-start="{st}" '
