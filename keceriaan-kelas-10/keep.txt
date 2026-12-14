@@ -1,0 +1,19 @@
+# src start end [. = sentence end] | caption groups (*word* = emphasis)
+# Dropped: 0.00-0.16 Whisper hallucination over silence ("Terima kasih kerana menonton").
+# Spelling fixed in captions: "tampan" -> tampal, "dan troli" -> dalam troli.
+c1 0.32 1.62   | Murid yang *rajin*?
+c1 2.02 3.64   | Atau murid|yang *berusaha*?
+c1 4.22 5.36 . | Berikan *ganjaran*!
+c1 5.94 7.26   | Dengan *Carta* *Ganjaran*,
+c1 7.52 9.34 . | murid akan rasa|lebih *bersemangat*.
+c1 9.84 11.44  | Jadi, cikgu boleh|tampal *sticker*,
+c1 11.74 14.32 . | tulis dengan|*marker* *pen* ke,|*mudah* sahaja!
+c1 14.68 22.34 | Ia ada dalam|*Set* *Keceriaan* *Kelas* *2027*,|bersama dengan|Selamat Datang,|Peraturan Kelas,|Jadual Waktu,|Jadual Tugasan,
+c1 22.58 25.62 . | Carta Organisasi,|Carta Hari Lahir|dan Parking Lot.
+c1 25.88 27.98 . | Ada *43* design!
+c1 28.26 29.04   | Bahan *tebal*,
+c1 29.54 31.06 . | tahan lasak|dan *kalis* *air*.
+c1 31.58 34.88 . | Guna duit sendiri|pun boleh,|nak kutip yuran|*RM2–3* pun boleh.
+c1 35.12 37.30 . | Murid akan rasa lebih|bertanggung-|*jawab*.
+c1 37.46 40.25 . | Klik *beg* *kuning*,|atau letak dulu|dalam troli.
+c1 40.64 44.38 . | *Kelas* *Ceria*,|Anak Murid *Teruja*,|Cikgu *Meroket*!
