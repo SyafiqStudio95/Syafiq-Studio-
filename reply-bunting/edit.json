@@ -1,0 +1,827 @@
+{
+ "sources": {
+  "c1": "assets/video/c1.mp4",
+  "c2": "assets/video/c2.mp4",
+  "c3": "assets/video/c3.mp4"
+ },
+ "theme": {
+  "fonts": [
+   [
+    "Poppins",
+    "assets/fonts/Poppins-600.woff2",
+    600
+   ],
+   [
+    "Poppins",
+    "assets/fonts/Poppins-800.woff2",
+    800
+   ],
+   [
+    "Inter",
+    "assets/fonts/Inter-400.woff2",
+    400
+   ],
+   [
+    "Inter",
+    "assets/fonts/Inter-700.woff2",
+    700
+   ]
+  ],
+  "tokens": {
+   "--ink": "#08201c",
+   "--paper": "#ffffff",
+   "--gold": "#ffc94d",
+   "--gold-deep": "#f0a020",
+   "--gold-hi": "#ffe17a",
+   "--btn-ink": "#1d1400",
+   "--ember": "#ff5a5f",
+   "--serif": "\"Poppins\", Arial, sans-serif",
+   "--sans": "\"Inter\", Arial, sans-serif",
+   "--em-style": "normal",
+   "--cap-right": "200px",
+   "--cta-size": "92px",
+   "--title-size": "124px",
+   "--slam-size": "150px",
+   "--hook-scrim": ".82",
+   "--btn-size": "40px"
+  }
+ },
+ "grade": {
+  "note": "Only the selfie (c1) is graded: soft contrast, slight warmth. Screen recording untouched.",
+  "base": {
+   "intensity": 1,
+   "adjust": {
+    "contrast": 0.06,
+    "highlights": -0.12,
+    "shadows": 0.05,
+    "whites": -0.02,
+    "blacks": -0.02,
+    "temperature": 0.03,
+    "vibrance": 0.08,
+    "saturation": 0.0
+   },
+   "details": {
+    "vignette": 0.08,
+    "vignetteFeather": 0.75
+   }
+  },
+  "exposure": {
+   "c1": 0.0
+  },
+  "skip": [
+   "c2",
+   "c3"
+  ],
+  "bakedLut": null
+ },
+ "hook": {
+  "overVoice": true,
+  "clips": [
+   {
+    "src": "c2",
+    "in": 79.3,
+    "out": 80.0
+   },
+   {
+    "src": "c2",
+    "in": 84.0,
+    "out": 84.7
+   },
+   {
+    "src": "c2",
+    "in": 88.0,
+    "out": 88.7
+   }
+  ],
+  "lines": [
+   {
+    "text": "BUNTING KELAS",
+    "style": "kicker",
+    "y": 760,
+    "in": 0.05,
+    "out": 1.4
+   },
+   {
+    "text": "siap dalam beberapa minit…",
+    "style": "question",
+    "y": 840,
+    "in": 0.15,
+    "out": 1.4
+   },
+   {
+    "text": "CHATGPT + CANVA",
+    "style": "slam",
+    "y": 800,
+    "in": 1.4,
+    "out": 2.1
+   }
+  ]
+ },
+ "edl": [
+  {
+   "src": "c1",
+   "in": 0.33,
+   "out": 2.52,
+   "a": 0.38,
+   "b": 2.36,
+   "z": 1.0,
+   "note": "Ajarkan saya cara nak buat bunting.",
+   "cap": "*Ajarkan* saya|cara nak buat *bunting*."
+  },
+  {
+   "src": "c1",
+   "in": 3.37,
+   "out": 6.72,
+   "a": 3.42,
+   "b": 6.64,
+   "z": 1.08,
+   "note": "Design bunting ni ada 3 benda. Yang pertama sekali,",
+   "cap": "Design bunting ni|ada *3 benda*.|Yang pertama sekali,"
+  },
+  {
+   "src": "c1",
+   "in": 7.13,
+   "out": 8.22,
+   "a": 7.18,
+   "b": 8.06,
+   "z": 1.0,
+   "note": "kena pilih saiz.",
+   "cap": "kena pilih *saiz*."
+  },
+  {
+   "src": "c1",
+   "in": 8.97,
+   "out": 15.48,
+   "a": 9.02,
+   "b": 15.4,
+   "z": 1.14,
+   "note": "Biasanya saiz bunting ni 2×5 ataupun 2×6 kaki. Jadi kena bagi format,",
+   "cap": "Biasanya saiz bunting ni|*2×5* ataupun *2×6 kaki*.|Jadi kena bagi|*format*,"
+  },
+  {
+   "src": "c1",
+   "in": 15.69,
+   "out": 17.02,
+   "a": 15.74,
+   "b": 16.86,
+   "z": 1.0,
+   "note": "saiz apa yang kita nak.",
+   "cap": "saiz apa yang kita nak."
+  },
+  {
+   "src": "c1",
+   "in": 17.55,
+   "out": 18.48,
+   "a": 17.6,
+   "b": 18.4,
+   "z": 1.08,
+   "note": "Yang kedua,",
+   "cap": "Yang *kedua*,"
+  },
+  {
+   "src": "c1",
+   "in": 18.97,
+   "out": 22.64,
+   "a": 19.02,
+   "b": 22.48,
+   "z": 1.0,
+   "note": "kena bagi teks. Teks apa yang kita nak dalam bunting.",
+   "cap": "kena bagi *teks*.|Teks apa yang kita nak|dalam bunting."
+  },
+  {
+   "src": "c1",
+   "in": 24.87,
+   "out": 27.46,
+   "a": 24.92,
+   "b": 27.3,
+   "z": 1.14,
+   "note": "Apa yang kita nak: Selamat datang ke kelas.",
+   "cap": "Apa yang kita nak:|*Selamat datang*|*ke kelas*."
+  },
+  {
+   "src": "c1",
+   "in": 27.61,
+   "out": 30.12,
+   "a": 27.66,
+   "b": 29.96,
+   "z": 1.0,
+   "note": "Kena pilih teks yang macam mana.",
+   "cap": "Kena pilih teks|yang *macam mana*."
+  },
+  {
+   "src": "c1",
+   "in": 30.37,
+   "out": 33.6,
+   "a": 30.42,
+   "b": 33.44,
+   "z": 1.08,
+   "note": "Lepas tu kena pilih warna tu.",
+   "cap": "Lepas tu|kena pilih *warna* tu."
+  },
+  {
+   "src": "c1",
+   "in": 33.65,
+   "out": 35.66,
+   "a": 33.7,
+   "b": 35.5,
+   "z": 1.0,
+   "note": "Bagi tahu gaya, macam mana kita nak.",
+   "cap": "Bagi tahu *gaya*,|macam mana kita nak."
+  },
+  {
+   "src": "c2",
+   "in": 4.19,
+   "out": 7.54,
+   "a": 4.24,
+   "b": 7.38,
+   "z": 1.0,
+   "note": "Lepas tu tekan butang tambah ni, jangan lupa plugin dulu.",
+   "cap": "Lepas tu tekan|butang *tambah* ni,|jangan lupa *plugin* dulu."
+  },
+  {
+   "src": "c2",
+   "in": 8.09,
+   "out": 9.76,
+   "a": 8.14,
+   "b": 9.6,
+   "z": 1.08,
+   "note": "Pilih Canva.",
+   "cap": "Pilih *Canva*."
+  },
+  {
+   "src": "c2",
+   "in": 11.57,
+   "out": 12.28,
+   "a": 11.62,
+   "b": 12.2,
+   "z": 1.0,
+   "note": "Kemudian,",
+   "cap": "Kemudian,"
+  },
+  {
+   "src": "c2",
+   "in": 12.61,
+   "out": 15.02,
+   "a": 12.66,
+   "b": 14.94,
+   "z": 1.14,
+   "note": "pilih dekat ni. Saya dah buat satu prompt,",
+   "cap": "pilih dekat ni.|Saya dah buat|satu *prompt*,"
+  },
+  {
+   "src": "c2",
+   "in": 20.63,
+   "out": 22.82,
+   "a": 20.68,
+   "b": 22.66,
+   "z": 1.0,
+   "note": "untuk design bunting sekolah rendah.",
+   "cap": "untuk design bunting|*sekolah rendah*."
+  },
+  {
+   "src": "c3",
+   "in": 0.0,
+   "out": 7.76,
+   "a": 0.0,
+   "b": 7.6,
+   "z": 1.0,
+   "note": "",
+   "cap": ""
+  },
+  {
+   "src": "c2",
+   "in": 75.51,
+   "out": 81.32,
+   "a": 75.56,
+   "b": 81.16,
+   "z": 1.0,
+   "note": "Jadi design bunting dah siap. Boleh tengok macam ni: Selamat datang ke kelas 1 Bestari.",
+   "cap": "Jadi design bunting|dah *siap*.|Boleh tengok macam ni:|*Selamat datang*|*ke kelas 1 Bestari*."
+  },
+  {
+   "src": "c2",
+   "in": 81.37,
+   "out": 89.2,
+   "a": 81.42,
+   "b": 89.04,
+   "z": 1.08,
+   "note": "Lepas tu kita boleh edit dekat Canva. Boleh buka dekat Canva dan edit kat sana. Kalau nak besarkan perkataan selamat datang tu, boleh edit kat situ.",
+   "cap": "Lepas tu kita boleh|*edit* dekat *Canva*.|Boleh buka dekat Canva|dan edit kat sana.|Kalau nak *besarkan*|perkataan|selamat datang tu,|boleh edit kat situ."
+  },
+  {
+   "src": "c2",
+   "in": 89.91,
+   "out": 92.16,
+   "a": 89.96,
+   "b": 92.08,
+   "z": 1.0,
+   "note": "Jadi siapa yang berminat nak lagi",
+   "cap": "Jadi siapa yang|*berminat* nak lagi"
+  },
+  {
+   "src": "c2",
+   "in": 92.51,
+   "out": 94.4,
+   "a": 92.56,
+   "b": 94.32,
+   "z": 1.14,
+   "note": "prompt untuk sekolah menengah",
+   "cap": "prompt untuk|*sekolah menengah*"
+  },
+  {
+   "src": "c2",
+   "in": 94.93,
+   "out": 96.0,
+   "a": 94.98,
+   "b": 95.92,
+   "z": 1.0,
+   "note": "dan sekolah",
+   "cap": "dan sekolah"
+  },
+  {
+   "src": "c2",
+   "in": 96.33,
+   "out": 97.02,
+   "a": 96.38,
+   "b": 96.94,
+   "z": 1.08,
+   "note": "KAFA,",
+   "cap": "*KAFA*,"
+  },
+  {
+   "src": "c2",
+   "in": 97.23,
+   "out": 99.2,
+   "a": 97.28,
+   "b": 99.04,
+   "z": 1.0,
+   "note": "boleh tekan komen kat bawah: \"Saya nak\".",
+   "cap": "boleh tekan *komen* kat bawah:|\"*Saya nak*\"."
+  },
+  {
+   "src": "c2",
+   "in": 99.67,
+   "out": 102.82,
+   "a": 99.72,
+   "b": 102.66,
+   "z": 1.14,
+   "note": "Nanti saya letak prompt tu kat bawah.",
+   "cap": "Nanti saya letak|*prompt* tu kat bawah."
+  }
+ ],
+ "tail": {
+  "src": "c2",
+  "in": 102.8,
+  "dur": 1.0
+ },
+ "overlays": [],
+ "cards": [
+  {
+   "id": "komen",
+   "kind": "comment",
+   "in": 0,
+   "out": [
+    "c1",
+    6.5
+   ],
+   "initial": "C",
+   "label": "Membalas komen Cikgu",
+   "text": "Ajarkan saya cara nak buat bunting “Selamat Datang Ke Kelas”.",
+   "y": 300
+  },
+  {
+   "id": "s1",
+   "kind": "step",
+   "in": [
+    "c1",
+    7.2
+   ],
+   "out": [
+    "c1",
+    13.3
+   ],
+   "num": "1",
+   "kicker": "Perlu ada",
+   "label": "Saiz bunting",
+   "chips": [
+    "2 × 5 kaki",
+    "2 × 6 kaki"
+   ],
+   "chipsAt": [
+    [
+     "c1",
+     10.5
+    ],
+    [
+     "c1",
+     12.1
+    ]
+   ]
+  },
+  {
+   "id": "p-saiz",
+   "kind": "photo",
+   "in": [
+    "c1",
+    13.35
+   ],
+   "out": [
+    "c1",
+    16.86
+   ],
+   "image": "assets/img/saiz-bunting.jpg",
+   "pos": "50% 0%",
+   "tag": "2×6 kaki = 61 × 183 cm"
+  },
+  {
+   "id": "s2",
+   "kind": "step",
+   "in": [
+    "c1",
+    17.6
+   ],
+   "out": [
+    "c1",
+    29.95
+   ],
+   "num": "2",
+   "label": "Teks bunting",
+   "chips": [
+    "SELAMAT DATANG KE KELAS",
+    "Jenis tulisan"
+   ],
+   "chipsAt": [
+    [
+     "c1",
+     25.7
+    ],
+    [
+     "c1",
+     28.1
+    ]
+   ]
+  },
+  {
+   "id": "s3",
+   "kind": "step",
+   "in": [
+    "c1",
+    30.42
+   ],
+   "out": [
+    "c1",
+    35.5
+   ],
+   "num": "3",
+   "label": "Warna & gaya",
+   "chips": [
+    "Warna",
+    "Gaya"
+   ],
+   "chipsAt": [
+    [
+     "c1",
+     31.3
+    ],
+    [
+     "c1",
+     33.9
+    ]
+   ]
+  },
+  {
+   "id": "t-buka",
+   "kind": "title",
+   "in": [
+    "c2",
+    4.24
+   ],
+   "out": [
+    "c2",
+    7.35
+   ],
+   "kicker": "Jom buat",
+   "title": "ChatGPT + Canva",
+   "sub": "plugin Canva dalam ChatGPT",
+   "logos": [
+    "assets/img/brand-chatgpt.png",
+    "assets/img/brand-canva.png"
+   ],
+   "y": 300
+  },
+  {
+   "id": "prompt",
+   "kind": "comment",
+   "in": [
+    "c2",
+    12.7
+   ],
+   "out": [
+    "c3",
+    3.4
+   ],
+   "initial": "✎",
+   "label": "Prompt bunting sekolah rendah",
+   "text": "Design bunting menegak 2x6 kaki, gaya kartun 3D yang comel. Atas: \"SELAMAT DATANG\". Tengah: \"KE KELAS 1 BESTARI\" dengan ilustrasi murid gembira dan seorang cikgu melambai. Bawah: \"Belajar, Bermain, Berjaya\" dengan pensel, buku dan pelangi. Warna kuning, biru muda dan oren. Font bulat dan tebal. Jangan tambah teks lain.",
+   "textSize": 31,
+   "textWeight": 600,
+   "y": 290
+  },
+  {
+   "id": "t-tunggu",
+   "kind": "title",
+   "in": [
+    "c3",
+    3.5
+   ],
+   "out": [
+    "c3",
+    7.5
+   ],
+   "kicker": "Dipercepat ×6",
+   "title": "Tunggu sekejap…",
+   "sub": "Canva jana design",
+   "y": 330
+  },
+  {
+   "id": "t-siap",
+   "kind": "title",
+   "in": [
+    "c2",
+    75.6
+   ],
+   "out": [
+    "c2",
+    78.6
+   ],
+   "kicker": "Design bunting",
+   "title": "SIAP!",
+   "sub": "Selamat Datang ke Kelas 1 Bestari",
+   "y": 300
+  },
+  {
+   "id": "s-edit",
+   "kind": "step",
+   "in": [
+    "c2",
+    81.45
+   ],
+   "out": [
+    "c2",
+    89.0
+   ],
+   "num": "✎",
+   "kicker": "Pembetulan",
+   "label": "Edit dalam Canva",
+   "chips": [
+    "Butang “Edit in Canva”",
+    "Besarkan tulisan"
+   ],
+   "chipsAt": [
+    [
+     "c2",
+     82.6
+    ],
+    [
+     "c2",
+     86.8
+    ]
+   ]
+  },
+  {
+   "id": "cta",
+   "kind": "cta",
+   "in": [
+    "c2",
+    92.56
+   ],
+   "kicker": "Nak prompt lagi?",
+   "title": "Sekolah Menengah & KAFA",
+   "by": "Komen di bawah, nanti saya kongsikan",
+   "button": "Saya nak",
+   "buttonAt": [
+    "c2",
+    97.6
+   ],
+   "pulseAt": [
+    "c2",
+    98.5
+   ],
+   "scrim": "linear-gradient(180deg, rgba(5,10,12,.9) 0%, rgba(5,10,12,.8) 50%, rgba(5,10,12,.55) 75%, rgba(5,10,12,.8) 100%)"
+  }
+ ],
+ "sfx": [
+  {
+   "file": "pop.mp3",
+   "at": 0.0,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": 1.4,
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.3
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    7.2
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.18
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    10.5
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.16
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    12.1
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.16
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    13.35
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.18
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    17.6
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.18
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    25.7
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.16
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    28.1
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.16
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    30.42
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.18
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    31.3
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.16
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    33.9
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.16
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c2",
+    4.24
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c2",
+    4.4
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.2
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c2",
+    12.7
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.16
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c3",
+    3.5
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "sparkle.mp3",
+   "at": [
+    "c2",
+    75.6
+   ],
+   "dur": 1.8,
+   "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c2",
+    81.45
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.18
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c2",
+    82.6
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.16
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c2",
+    86.8
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.16
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c2",
+    92.56
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.2
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c2",
+    97.6
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.2
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+# src start end [. = sentence end] | caption groups (*word* = emphasis)
+c1 0.38 2.36 . | *Ajarkan* saya|cara nak buat *bunting*.
+c1 3.42 6.64   | Design bunting ni|ada *3 benda*.|Yang pertama sekali,
+c1 7.18 8.06 . | kena pilih *saiz*.
+c1 9.02 15.40  | Biasanya saiz bunting ni|*2×5* ataupun *2×6 kaki*.|Jadi kena bagi *format*,
+c1 15.74 16.86 . | saiz apa yang kita nak.
+c1 17.60 18.40   | Yang *kedua*,
+c1 19.02 22.48 . | kena bagi *teks*.|Teks apa yang kita nak|dalam bunting.
+c1 24.92 27.30 . | Apa yang kita nak:|*Selamat datang ke kelas*.
+c1 27.66 29.96 . | Kena pilih teks|yang *macam mana*.
+c1 30.42 33.44 . | Lepas tu|kena pilih *warna* tu.
+c1 33.70 35.50 . | Bagi tahu *gaya*,|macam mana kita nak.
+c2 4.24 7.38 .  | Lepas tu tekan|butang *tambah* ni,|jangan lupa *plugin* dulu.
+c2 8.14 9.60 .  | Pilih *Canva*.
+c2 11.62 12.20  | Kemudian,
+c2 12.66 14.94  | pilih dekat ni.|Saya dah buat|satu *prompt*,
+c2 20.68 22.66 . | untuk design bunting|*sekolah rendah*.
+c3 0.00 7.60 . |
+c2 75.56 81.16 . | Jadi design bunting|dah *siap*.|Boleh tengok macam ni:|*Selamat datang ke kelas 1 Bestari*.
+c2 81.42 89.04 . | Lepas tu kita boleh|*edit* dekat *Canva*.|Boleh buka dekat Canva|dan edit kat sana.|Kalau nak *besarkan*|perkataan selamat datang tu,|boleh edit kat situ.
+c2 89.96 92.08   | Jadi siapa yang|*berminat* nak lagi
+c2 92.56 94.32   | prompt untuk|*sekolah menengah*
+c2 94.98 95.92   | dan sekolah
+c2 96.38 96.94   | *KAFA*,
+c2 97.28 99.04 . | boleh tekan *komen* kat bawah:|"*Saya nak*".
+c2 99.72 102.66 . | Nanti saya letak|*prompt* tu kat bawah.

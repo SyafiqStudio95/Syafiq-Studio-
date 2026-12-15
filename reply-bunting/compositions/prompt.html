@@ -1,0 +1,57 @@
+<template>
+  <style>
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-600.woff2") format("woff2"); font-weight: 600; }
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-800.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-400.woff2") format("woff2"); font-weight: 400; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-700.woff2") format("woff2"); font-weight: 700; }
+      :root {
+        --ink: #08201c;
+        --paper: #ffffff;
+        --gold: #ffc94d;
+        --gold-deep: #f0a020;
+        --gold-hi: #ffe17a;
+        --btn-ink: #1d1400;
+        --ember: #ff5a5f;
+        --serif: "Poppins", Arial, sans-serif;
+        --sans: "Inter", Arial, sans-serif;
+        --em-style: normal;
+        --cap-right: 200px;
+        --cta-size: 92px;
+        --title-size: 124px;
+        --slam-size: 150px;
+        --hook-scrim: .82;
+        --btn-size: 40px;
+      }
+    #root { position: absolute; inset: 0; overflow: visible; pointer-events: none; }
+
+    .cmt { position: absolute; left: 130px; right: 192px; top: 290px; display: flex; gap: 24px; align-items: flex-start;
+            padding: 28px 34px 32px; border-radius: 34px; background: #ffffff; transform-origin: 20% 0%;
+            box-shadow: 0 24px 60px rgba(0,0,0,.45); }
+    .cmt::after { content: ""; position: absolute; left: 70px; bottom: -22px; width: 44px; height: 44px; background: #fff;
+                   transform: rotate(45deg); border-radius: 6px; }
+    .cav { flex: none; width: 84px; height: 84px; border-radius: 50%; background: linear-gradient(135deg, var(--gold-hi), var(--gold-deep));
+            color: var(--btn-ink); font: 800 42px/84px var(--serif); text-align: center; }
+    .cbody { flex: 1; min-width: 0; }
+    .clbl { font: 700 28px/1.2 var(--sans); color: #8a8f98; letter-spacing: .02em; }
+    .ctxt { margin-top: 8px; font: 600 31px/1.25 var(--serif); color: #111418; }
+    .cw { display: inline-block; }
+
+  </style>
+  <div id="root" data-composition-id="prompt" data-start="0" data-duration="7.9333" data-width="1080" data-height="1920">
+    <div id="prompt-card" class="cmt">
+      <div class="cav">✎</div>
+      <div class="cbody">
+        <div class="clbl">Prompt bunting sekolah rendah</div>
+        <div id="prompt-txt" class="ctxt"><span class="cw">Design</span> <span class="cw">bunting</span> <span class="cw">menegak</span> <span class="cw">2x6</span> <span class="cw">kaki,</span> <span class="cw">gaya</span> <span class="cw">kartun</span> <span class="cw">3D</span> <span class="cw">yang</span> <span class="cw">comel.</span> <span class="cw">Atas:</span> <span class="cw">&quot;SELAMAT</span> <span class="cw">DATANG&quot;.</span> <span class="cw">Tengah:</span> <span class="cw">&quot;KE</span> <span class="cw">KELAS</span> <span class="cw">1</span> <span class="cw">BESTARI&quot;</span> <span class="cw">dengan</span> <span class="cw">ilustrasi</span> <span class="cw">murid</span> <span class="cw">gembira</span> <span class="cw">dan</span> <span class="cw">seorang</span> <span class="cw">cikgu</span> <span class="cw">melambai.</span> <span class="cw">Bawah:</span> <span class="cw">&quot;Belajar,</span> <span class="cw">Bermain,</span> <span class="cw">Berjaya&quot;</span> <span class="cw">dengan</span> <span class="cw">pensel,</span> <span class="cw">buku</span> <span class="cw">dan</span> <span class="cw">pelangi.</span> <span class="cw">Warna</span> <span class="cw">kuning,</span> <span class="cw">biru</span> <span class="cw">muda</span> <span class="cw">dan</span> <span class="cw">oren.</span> <span class="cw">Font</span> <span class="cw">bulat</span> <span class="cw">dan</span> <span class="cw">tebal.</span> <span class="cw">Jangan</span> <span class="cw">tambah</span> <span class="cw">teks</span> <span class="cw">lain.</span></div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#prompt-card", {opacity: 0, y: -40, scale: 0.7, rotation: -3}, {opacity: 1, y: 0, scale: 1, rotation: -1.5, duration: 0.5, ease: "back.out(1.7)"}, 0.02);
+    tl.fromTo("#prompt-txt .cw", {opacity: 0, y: 10}, {opacity: 1, y: 0, duration: 0.14, ease: "power3.out", stagger: 0.035}, 0.22);
+    tl.to("#prompt-card", {rotation: 0, duration: 7.13, ease: "sine.inOut"}, 0.55);
+    tl.to("#prompt-card", {opacity: 0, y: -30, scale: 0.9, filter: "blur(8px)", duration: 0.22, ease: "power2.in"}, 7.7);
+    window.__timelines["prompt"] = tl;
+  </script>
+</template>
