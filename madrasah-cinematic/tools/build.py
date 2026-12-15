@@ -45,7 +45,7 @@ for s in E["segments"]:
               f"lut3d={LUT}{gam},vignette=PI/4.6")
     elif s["frame"] == "scope":   # landscape shot shown as a 2.39:1 band on black
         vf = (f"fps={FPS},crop=1280:536:0:{s.get('cropY',60)},scale=2160:904:flags=lanczos,setsar=1,"
-              f"{zp}:s=1080x452,lut3d={LUT}{gam},vignette=PI/5,pad={W}:{H}:0:(oh-ih)/2:black")
+              f"{zp}:s=1080x452,lut3d={LUT}{gam},vignette=PI/5,pad={W}:{H}:0:(oh-ih)/2-150:black")
     else:  # logo: keep its own colours, large and centred, edges feathered into black
         vf = (f"fps={FPS},scale=1778:1000:flags=lanczos,crop=1080:1000,setsar=1,"
               f"pad={W}:{H}:0:(oh-ih)/2:black[v];movie={B}/feather.png[m];[v][m]overlay=0:0")
@@ -89,15 +89,15 @@ GOLD = (214, 186, 120, 255)
 t = E["title"]
 def title_layer():
     img = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(img)
-    for y in range(820, H):   # bottom scrim so the credit reads over the scene
-        a = int(190 * min(1, (y - 820) / 520) ** 1.3); d.line([(0, y), (W, y)], fill=(0, 0, 0, a))
+    for y in range(700, H):   # bottom scrim so the credit reads over the scene
+        a = int(190 * min(1, (y - 700) / 520) ** 1.3); d.line([(0, y), (W, y)], fill=(0, 0, 0, a))
     def draw(dd, fill):
         f1 = font("Inter-400.ttf", 28); f2 = font("EBGaramond-700.ttf", 86); f3 = font("EBGaramond-400.ttf", 46)
         gold = fill if fill[0] == 0 else GOLD
-        tracked(dd, 1150, t["lines"][0], f1, gold, 9)
-        dd.text((W / 2, 1245), t["lines"][1], font=f2, fill=fill, anchor="mm")
-        dd.line([(W / 2 - 70, 1322), (W / 2 + 70, 1322)], fill=gold, width=2)
-        dd.text((W / 2, 1385), t["lines"][2], font=f3, fill=fill, anchor="mm")
+        tracked(dd, 990, t["lines"][0], f1, gold, 9)
+        dd.text((W / 2, 1085), t["lines"][1], font=f2, fill=fill, anchor="mm")
+        dd.line([(W / 2 - 70, 1162), (W / 2 + 70, 1162)], fill=gold, width=2)
+        dd.text((W / 2, 1225), t["lines"][2], font=f3, fill=fill, anchor="mm")
     return Image.alpha_composite(img, shadowed(draw))
 title_layer().save(f"{B}/title.png")
 
@@ -113,11 +113,11 @@ subs = []
 fs = font("EBGaramond-400.ttf", 58)
 probe = ImageDraw.Draw(Image.new("RGBA", (10, 10)))
 for i, (a, b, text) in enumerate(E["subtitles"]):
-    lines = wrap(probe, text, fs, 860)
+    lines = wrap(probe, text, fs, 740)
     def draw(dd, fill, lines=lines):
-        y0 = 1420 - (len(lines) - 1) * 36
+        y0 = 1180 - (len(lines) - 1) * 36
         for k, ln in enumerate(lines):
-            dd.text((W / 2, y0 + k * 72), ln, font=fs, fill=fill, anchor="mm")
+            dd.text((520, y0 + k * 72), ln, font=fs, fill=fill, anchor="mm")
     p = f"{B}/sub_{i:02d}.png"; shadowed(draw).save(p)
     subs.append((a + E["voOffset"], b + E["voOffset"], p))
 
@@ -171,7 +171,7 @@ if MODE == "preview":
 else:
     # two-pass loudness
     tmp = f"{B}/mix.wav"
-    g = list(fc) + ["[amix]anull[aout]"]
+    g = list(fc) + [f"[{last}]nullsink", "[amix]anull[aout]"]
     run(["ffmpeg", "-v", "error", "-y"] + inputs + ["-filter_complex", ";".join(g), "-map", "[aout]",
          "-t", f"{TOTAL:.3f}", tmp])
     r = subprocess.run(["ffmpeg", "-hide_banner", "-i", tmp, "-af",
