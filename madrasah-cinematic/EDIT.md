@@ -1,7 +1,7 @@
 # Madrasah Uthmaniyah Smart Tahfiz — cinematic (Panitia Media 2026)
 
 9:16, 1080x1920, 30 fps, 57.6 s. Voice over: ElevenLabs "Zulfikar – Expressive Narrator" (from the Drive folder), starts at 5.0 s.
-Built with ffmpeg, not HyperFrames: `python3 tools/build.py preview` / `python3 tools/build.py final`.
+Built with the Syafiq Studio cinematic toolkit (toolkit/cinematic, ffmpeg): `python3 tools/build.py preview` / `python3 tools/build.py final` (writes master.mp4 and madrasah-cinematic-tiktok.mp4), `python3 tools/thumbnail.py`.
 Source files are in the Drive folder; copy them to assets/video (open, assembly, teachers, podium-wide, podium-close, logo) and assets/audio/vo.mp3.
 
 | T | dur | source | in | VO line |

@@ -11,7 +11,7 @@ Writes grading/film.cube (33^3).
 """
 import colorsys, math, os
 N = 33
-out = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "grading", "film.cube")
+out = os.path.join(os.getcwd(), "grading", "film.cube")
 
 def bump(h, c, w):
     d = abs(((h - c + 180) % 360) - 180)

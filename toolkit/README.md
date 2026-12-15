@@ -20,3 +20,19 @@ Rujukan lengkap: `alfu-sanatin/edit.json` (hook, kad, caption, SFX, grade) dan `
 **Gaya hook:** suara bermula dari saat pertama; footage hook (2–3 shot, ~2 saat) dimainkan di atas ayat pembuka dan teks hook ikut ayat tu (`"overVoice": true`, lalai).
 
 Untuk affiliate TikTok: hantar versi tanpa muzik, kemudian tambah lagu dari Commercial Music Library dalam app TikTok.
+
+## Gaya cinematic (video voice over, gaya filem)
+
+Dalam Claude Code, taip **`/cinematic-video`** atau sebut "guna gaya cinematic Syafiq Studio" — Claude akan ikut
+`.claude/skills/cinematic-video/SKILL.md`. Rujukan: `madrasah-cinematic/`.
+
+| Langkah | Skrip |
+| --- | --- |
+| 1. Projek baru | `toolkit/cinematic/new_cinematic.sh <nama>` |
+| 2. Isi `edit.json` (babak, VO, tajuk, sari kata) | contoh: `toolkit/cinematic/edit.example.json` |
+| 3. Pratonton | `cd <nama> && python3 tools/build.py preview` |
+| 4. Render akhir + versi TikTok | `python3 tools/build.py final` |
+| 5. Thumbnail | `python3 tools/thumbnail.py` |
+
+Gaya: LUT filem teal-amber (hijau → emerald), slow zoom, film grain, vignette, jalur 2.39:1,
+fon EB Garamond + aksen emas, logo di hujung, audio −14 LUFS.

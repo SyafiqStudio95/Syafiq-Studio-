@@ -1,0 +1,296 @@
+{
+ "name": "example",
+ "note": "Cinematic 9:16, voice-over driven. Segment times are in seconds; T (film time) is the running sum of dur + hold. Subtitle times are VO time (voiceover.offset is added).",
+ "fps": 30,
+ "accent": [
+  214,
+  186,
+  120
+ ],
+ "grain": 7,
+ "subtitleY": 1180,
+ "sources": {
+  "open": "assets/video/open.mp4",
+  "assembly": "assets/video/assembly.mov",
+  "teachers": "assets/video/teachers.mov",
+  "podium-wide": "assets/video/podium-wide.mov",
+  "podium-close": "assets/video/podium-close.mov",
+  "logo": "assets/video/logo.mp4"
+ },
+ "voiceover": {
+  "file": "assets/audio/vo.mp3",
+  "offset": 5.0,
+  "gain": 1.0
+ },
+ "bed": {
+  "src": "open",
+  "in": 0,
+  "dur": 36.3,
+  "at": 0,
+  "titleGain": 1.0,
+  "underVo": 0.22,
+  "note": "the boy's recitation from the opening scene, in sync with segments A/B"
+ },
+ "segments": [
+  {
+   "id": "A",
+   "src": "open",
+   "in": 0.0,
+   "dur": 9.0,
+   "frame": "portrait",
+   "zoom": [
+    1.0,
+    1.07
+   ],
+   "note": "opening scene + credit title"
+  },
+  {
+   "id": "B",
+   "src": "open",
+   "in": 9.0,
+   "dur": 5.8,
+   "frame": "portrait",
+   "zoom": [
+    1.1,
+    1.04
+   ],
+   "gamma": 1.06
+  },
+  {
+   "id": "C",
+   "src": "assembly",
+   "in": 0.0,
+   "dur": 3.3,
+   "frame": "portrait",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "audio": 0.1,
+   "note": "Di sini, kami datang"
+  },
+  {
+   "id": "D",
+   "src": "assembly",
+   "in": 5.5,
+   "dur": 2.9,
+   "frame": "portrait",
+   "zoom": [
+    1.06,
+    1.0
+   ],
+   "audio": 0.1,
+   "note": "ada yang laju, ada yang perlahan"
+  },
+  {
+   "id": "E",
+   "src": "teachers",
+   "in": 7.5,
+   "dur": 4.0,
+   "frame": "portrait",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "audio": 0.1,
+   "note": "setiap seorang sedang berjuang"
+  },
+  {
+   "id": "F",
+   "src": "open",
+   "in": 25.0,
+   "dur": 1.9,
+   "frame": "portrait",
+   "zoom": [
+    1.12,
+    1.15
+   ],
+   "gamma": 1.04,
+   "note": "semangat mula pudar"
+  },
+  {
+   "id": "G",
+   "src": "podium-wide",
+   "in": 0.0,
+   "dur": 2.2,
+   "frame": "scope",
+   "cropY": 70,
+   "zoom": [
+    1.0,
+    1.04
+   ],
+   "audio": 0.18,
+   "note": "ada suara yang mengingatkan kami"
+  },
+  {
+   "id": "H",
+   "src": "podium-close",
+   "in": 0.4,
+   "dur": 1.9,
+   "frame": "scope",
+   "cropY": 40,
+   "zoom": [
+    1.04,
+    1.0
+   ],
+   "audio": 0.18,
+   "note": "kenapa kami bermula?"
+  },
+  {
+   "id": "I",
+   "src": "open",
+   "in": 19.0,
+   "dur": 6.4,
+   "frame": "portrait",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "gamma": 1.06,
+   "note": "tahfiz bukan sekadar menghafaz"
+  },
+  {
+   "id": "J",
+   "src": "assembly",
+   "in": 10.0,
+   "dur": 3.9,
+   "frame": "portrait",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "audio": 0.1,
+   "note": "kami tidak sendiri"
+  },
+  {
+   "id": "K",
+   "src": "teachers",
+   "in": 0.0,
+   "dur": 4.7,
+   "frame": "portrait",
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "audio": 0.1,
+   "fadeOut": 0.4,
+   "note": "terima kasih ... ibu, ayah, ustaz"
+  },
+  {
+   "id": "L",
+   "src": "logo",
+   "in": 0.0,
+   "dur": 10.0,
+   "frame": "logo",
+   "audio": 0.55,
+   "fadeIn": 0.4,
+   "hold": 1.6,
+   "note": "end logo"
+  }
+ ],
+ "title": {
+  "start": 0.7,
+  "end": 4.7,
+  "lines": [
+   "VIDEO DIHASILKAN OLEH",
+   "Panitia Media 2026",
+   "Madrasah Uthmaniyah Smart Tahfiz"
+  ]
+ },
+ "subtitles": [
+  [
+   0.0,
+   1.9,
+   "Orang nampak aku hanya membaca."
+  ],
+  [
+   2.78,
+   5.62,
+   "Mereka tak nampak berapa kali aku tersangkut,"
+  ],
+  [
+   5.68,
+   9.56,
+   "berapa kali aku ulang, dan berapa kali aku hampir mengalah."
+  ],
+  [
+   9.78,
+   13.12,
+   "Di sini, kami datang dengan cerita yang berbeza."
+  ],
+  [
+   13.8,
+   15.74,
+   "Ada yang laju, ada yang perlahan."
+  ],
+  [
+   16.42,
+   18.62,
+   "Tapi setiap seorang sedang berjuang."
+  ],
+  [
+   20.0,
+   21.78,
+   "Dan ketika semangat mula pudar,"
+  ],
+  [
+   21.88,
+   23.94,
+   "ada suara yang mengingatkan kami,"
+  ],
+  [
+   24.14,
+   25.72,
+   "kenapa kami bermula."
+  ],
+  [
+   26.02,
+   28.32,
+   "Tahfiz bukan sekadar menghafaz."
+  ],
+  [
+   28.32,
+   32.3,
+   "Ia tentang sabar, jatuh, dan bangun semula."
+  ],
+  [
+   32.76,
+   36.2,
+   "Perjalanan ini panjang, tapi kami tidak sendiri."
+  ],
+  [
+   36.54,
+   38.58,
+   "Terima kasih kerana mendoakan kami."
+  ],
+  [
+   38.86,
+   42.1,
+   "Ibu, ayah, ustaz, kawan-kawan,"
+  ],
+  [
+   42.14,
+   46.12,
+   "serta anda semua yang mahu kami terus berusaha sehingga berjaya."
+  ],
+  [
+   46.38,
+   48.86,
+   "Bersama membina generasi Qurani."
+  ],
+  [
+   48.9,
+   49.8,
+   "Terima kasih."
+  ]
+ ],
+ "thumbnail": {
+  "segment": "A",
+  "at": 7.5,
+  "kicker": "TAHFIZ",
+  "line1": "Bukan Sekadar",
+  "line2": "Menghafaz.",
+  "sub": "Madrasah Uthmaniyah Smart Tahfiz",
+  "credit": "PANITIA MEDIA 2026"
+ }
+}
