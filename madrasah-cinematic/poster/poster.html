@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ms"><head><meta charset="utf-8"><title>Gaya Editing Cinematic</title>
+<style>
+@font-face{font-family:Garamond;src:url(../assets/fonts/EBGaramond-400.ttf);font-weight:400}
+@font-face{font-family:Garamond;src:url(../assets/fonts/EBGaramond-700.ttf);font-weight:700}
+@font-face{font-family:Inter;src:url(../assets/fonts/Inter-400.ttf);font-weight:400}
+@font-face{font-family:Inter;src:url(../assets/fonts/Inter-700.ttf);font-weight:700}
+:root{--gold:#d6ba78;--ink:#0b0d0c;--muted:#9aa39c;--line:rgba(214,186,120,.28)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1080px;height:1350px;background:var(--ink);color:#f3efe6;font-family:Inter,sans-serif;position:relative;overflow:hidden}
+body:before{content:"";position:absolute;inset:0;background:radial-gradient(120% 80% at 50% 0%,#1c2a24 0%,transparent 60%),radial-gradient(90% 60% at 50% 100%,#2a2116 0%,transparent 70%);z-index:0}
+.wrap{position:relative;z-index:1;padding:56px 64px 0}
+.kicker{font-size:17px;letter-spacing:.42em;color:var(--gold);text-transform:uppercase;text-align:center}
+h1{font-family:Garamond;font-weight:700;font-size:92px;line-height:1;text-align:center;margin-top:18px}
+h1 em{font-style:normal;color:var(--gold)}
+.sub{font-family:Garamond;font-size:27px;text-align:center;color:#d9d4c8;margin-top:12px}
+.rule{width:120px;height:2px;background:var(--gold);margin:22px auto 0}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:30px}
+.ba figure{position:relative;height:400px;overflow:hidden;border-radius:6px;border:1px solid var(--line)}
+.ba img{width:100%;height:100%;object-fit:cover;object-position:50% 12%}
+.ba figcaption{position:absolute;left:14px;bottom:12px;font-size:14px;letter-spacing:.3em;font-weight:700;
+  background:rgba(0,0,0,.55);padding:7px 12px;border-radius:3px}
+.ba figure:last-child figcaption{color:var(--gold)}
+.scope{margin-top:14px;height:190px;border-radius:6px;overflow:hidden;border:1px solid var(--line);position:relative;background:#000}
+.scope img{width:100%;height:100%;object-fit:cover;object-position:50% 60%}
+.scope span{position:absolute;right:14px;bottom:12px;font-size:14px;letter-spacing:.3em;font-weight:700;color:var(--gold);background:rgba(0,0,0,.55);padding:7px 12px;border-radius:3px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px 34px;margin-top:30px}
+.item{display:grid;grid-template-columns:52px 1fr;align-items:start;border-top:1px solid var(--line);padding-top:14px}
+.n{font-family:Garamond;font-size:34px;color:var(--gold);line-height:1}
+.t{font-family:Garamond;font-weight:700;font-size:29px;line-height:1.1}
+.d{font-size:16.5px;line-height:1.45;color:#c9c6bd;margin-top:6px}
+.foot{position:absolute;left:0;right:0;bottom:0;z-index:1;border-top:1px solid var(--line);padding:20px 64px;
+  display:flex;justify-content:space-between;font-size:14px;letter-spacing:.22em;color:var(--muted);text-transform:uppercase}
+.foot b{color:var(--gold);font-weight:700}
+</style></head>
+<body><div class="wrap">
+  <div class="kicker">Di Sebalik Tabir · Syafiq Studio</div>
+  <h1>Gaya Editing <em>Cinematic</em></h1>
+  <div class="sub">Madrasah Uthmaniyah Smart Tahfiz · Panitia Media 2026</div>
+  <div class="rule"></div>
+
+  <div class="ba">
+    <figure><img src="img/before.jpg" alt=""><figcaption>SEBELUM</figcaption></figure>
+    <figure><img src="img/after.jpg" alt=""><figcaption>SELEPAS</figcaption></figure>
+  </div>
+  <div class="scope"><img src="img/scope.jpg" alt=""><span>SKRIN 2.39:1</span></div>
+
+  <div class="grid">
+    <div class="item"><div class="n">01</div><div><div class="t">Colour Grading Teal &amp; Amber</div>
+      <div class="d">Hijau dilembutkan jadi emerald, bayang teal, cahaya amber, hitam lembut.</div></div></div>
+    <div class="item"><div class="n">02</div><div><div class="t">Slow Zoom (Ken Burns)</div>
+      <div class="d">Setiap babak bergerak perlahan 4–8%, macam kamera dolly.</div></div></div>
+    <div class="item"><div class="n">03</div><div><div class="t">Film Grain &amp; Vignette</div>
+      <div class="d">Tekstur seluloid dan tepi gelap, fokus ke wajah.</div></div></div>
+    <div class="item"><div class="n">04</div><div><div class="t">Fade &amp; Dip to Black</div>
+      <div class="d">Buka dari gelap, pudar ke logo, tutup dengan tenang.</div></div></div>
+    <div class="item"><div class="n">05</div><div><div class="t">Tipografi Serif Emas</div>
+      <div class="d">EB Garamond, aksen emas, sari kata muncul lembut.</div></div></div>
+    <div class="item"><div class="n">06</div><div><div class="t">Suara &amp; Cerita</div>
+      <div class="d">Babak ikut voice over, bacaan Al-Fatihah sebagai latar.</div></div></div>
+  </div>
+</div>
+<div class="foot"><span><b>Alat</b> · FFmpeg · Python · LUT 3D · ElevenLabs</span><span>9:16 · 30 fps · −14 LUFS</span></div>
+</body></html>
