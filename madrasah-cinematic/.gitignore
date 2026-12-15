@@ -1,0 +1,6 @@
+# large media: originals live in the Google Drive folder
+assets/video/
+assets/audio/
+build/
+renders/
+*.log
