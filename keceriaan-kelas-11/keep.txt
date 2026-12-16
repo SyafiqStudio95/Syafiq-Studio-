@@ -1,0 +1,14 @@
+# src start end [. = sentence end] | caption groups (*word* = emphasis)
+c1 0.00 3.96 . | Kelas yang *teratur* bermula|dengan *peraturan* yang jelas.
+c1 4.46 6.24 | Peraturan dalam kelas|yang *besar*
+c1 6.52 9.86 . | dan *berwarna*, boleh dipasang|di *pintu* atau *dinding*.
+c1 13.30 15.40 . | Saiz *2* *×* *4* *kaki*!
+c1 15.70 17.36 . | Murid *senang* *nampak*,|*senang* *ingat*.
+c1 18.04 20.30 | Ia ada dalam|*Set* *Keceriaan* *Kelas* 2027
+c1 22.60 27.02 | bersama *Jadual* *Waktu*,|*Jadual* *Tugasan*,|*Carta* *Organisasi*,
+c1 27.26 28.34 | *Carta* *Hari* *Lahir*,
+c1 28.60 32.64 . | *Parking* *Lot* dan *Carta* *Ganjaran*.|Ada *43* pilihan design!
+c1 33.10 39.30 . | Bahannya *tebal*,|tahan lasak & *kalis* *air*.|Guna duit sendiri|atau kutip yuran *RM2–3* pun boleh.
+c1 39.78 41.14 . | Murid pun lebih|*bertanggungjawab*.
+c1 41.56 43.96 . | Klik *beg* *kuning*|atau letak dulu dalam *troli*.
+c1 44.28 47.52 . | Kelas *Ceria*,|Anak Murid *Teruja*,|Cikgu *Meroket*!
