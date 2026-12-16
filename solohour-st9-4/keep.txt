@@ -1,0 +1,20 @@
+# Voice-over Video 4 (skrip dapur / tangan penuh tepung), penuh. c7 = test bunyi 10 s (lagu dari telefon), gain -12 dB.
+v1 0.06 1.22 . | Tangan penuh *tepung*.
+v1 1.52 2.78 . | Tiba-tiba,|phone *bunyi*?
+v1 3.19 6.41 . | Dengan *Solohour* *ST9*,|tak payah capai *phone*.
+v1 6.87 8.76 . | Tap *dua* kali pada earbud|untuk *angkat*.
+v1 9.26 9.85 . | Tak nak jawab?
+v1 10.17 11.42 . | Tekan *tahan* dua saat.
+v1 11.85 12.64 . | Nak dengar *lagu*?
+v1 12.91 15.15 . | Tap *sekali* untuk|pasang atau berhenti.
+v1 15.24 16.76 . | *Dua* kali,|lagu depan.
+v1 16.90 18.38 . | *Tiga* kali,|lagu belakang.
+v1 18.73 22.70 . | Beratnya hanya *3.5* *gram*,|selesa dipakai lama.
+v1 23.08 25.80 . | Case nya *kecil*,|ada warna *hitam*|dan *putih*.
+v1 26.13 29.30 . | Bunyi *padu* dari|pemacu besar *13mm*.
+v1 29.55 31.39 . | Jom kita dengar|kualiti *audio* nya.
+c7 1.05 11.05 . |
+v1 31.75 36.31 . | *Bluetooth* *6.0*,|sambungan lebih *stabil*|dan *low* *latency*.
+v1 36.64 37.55 | *IPX4*,
+v1 37.85 40.74 . | sesuai untuk anda|yang *berpeluh*|masa aktif bersukan.
+v1 41.08 43.70 . | Tekan *beg* *kuning*,|masuk dalam *troli* dulu!
