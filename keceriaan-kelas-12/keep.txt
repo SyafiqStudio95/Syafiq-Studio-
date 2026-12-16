@@ -1,0 +1,13 @@
+# src start end [. = sentence end] | caption groups (*word* = emphasis)
+c1 0.00 1.90 | Hiasan kelas|cepat *koyak?*
+c1 2.22 3.10 . | Cepat *lusuh?*
+c1 3.40 4.10 . | Yang ni *lain!*
+c1 4.44 9.18 . | *Set* *Keceriaan* *Kelas* *2027*|dibuat daripada bahan|yang *tebal*,|bukannya nipis.
+c1 9.42 10.18 | Tahan *lasak*,
+c1 10.60 12.60 . | tak mudah koyak|dan *kalis* *air!*
+c1 12.84 17.00 | Warna *terang*,|cetakan berkualiti,|ada *43* pilihan design
+c1 17.48 19.66 . | dengan *8* *item* penting|untuk kelas cikgu.
+c1 20.12 25.44 . | Nak beli guna|duit sendiri boleh,|atau nak kutip yuran|Keceriaan Kelas|*RM2–3* sahaja pun boleh.
+c1 25.72 29.08 . | Murid pun belajar lebih|bertanggungjawab|*menjaganya.*
+c1 29.30 32.16 . | Klik *beg* *kuning* sekarang,|atau letak dalam *troli* dulu.
+c1 32.62 36.22 . | Kelas *Ceria*,|anak murid *teruja*,|cikgu *meroket!*
