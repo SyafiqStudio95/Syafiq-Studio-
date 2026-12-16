@@ -1,0 +1,535 @@
+{
+ "c1": [
+  {
+   "start": 0.0,
+   "end": 3.28,
+   "text": " Jujur sahaja, bila kali terakhir anda makan kurma?",
+   "words": [
+    {
+     "w": " Jujur",
+     "s": 0.0,
+     "e": 0.46
+    },
+    {
+     "w": " sahaja,",
+     "s": 0.46,
+     "e": 0.84
+    },
+    {
+     "w": " bila",
+     "s": 0.96,
+     "e": 1.66
+    },
+    {
+     "w": " kali",
+     "s": 1.66,
+     "e": 1.82
+    },
+    {
+     "w": " terakhir",
+     "s": 1.82,
+     "e": 2.46
+    },
+    {
+     "w": " anda",
+     "s": 2.46,
+     "e": 2.64
+    },
+    {
+     "w": " makan",
+     "s": 2.64,
+     "e": 2.94
+    },
+    {
+     "w": " kurma?",
+     "s": 2.94,
+     "e": 3.28
+    }
+   ]
+  },
+  {
+   "start": 3.5,
+   "end": 4.92,
+   "text": " Bulan puasa yang lalu?",
+   "words": [
+    {
+     "w": " Bulan",
+     "s": 3.5,
+     "e": 4.16
+    },
+    {
+     "w": " puasa",
+     "s": 4.16,
+     "e": 4.46
+    },
+    {
+     "w": " yang",
+     "s": 4.46,
+     "e": 4.6
+    },
+    {
+     "w": " lalu?",
+     "s": 4.6,
+     "e": 4.92
+    }
+   ]
+  },
+  {
+   "start": 5.16,
+   "end": 7.76,
+   "text": " Ramai hanya mencari kurma bila tiba Ramadan.",
+   "words": [
+    {
+     "w": " Ramai",
+     "s": 5.16,
+     "e": 5.92
+    },
+    {
+     "w": " hanya",
+     "s": 5.92,
+     "e": 6.06
+    },
+    {
+     "w": " mencari",
+     "s": 6.06,
+     "e": 6.52
+    },
+    {
+     "w": " kurma",
+     "s": 6.52,
+     "e": 6.98
+    },
+    {
+     "w": " bila",
+     "s": 6.98,
+     "e": 7.22
+    },
+    {
+     "w": " tiba",
+     "s": 7.22,
+     "e": 7.5
+    },
+    {
+     "w": " Ramadan.",
+     "s": 7.5,
+     "e": 7.76
+    }
+   ]
+  },
+  {
+   "start": 8.36,
+   "end": 11.42,
+   "text": " Sedangkan ia boleh dinikmati sepanjang tahun.",
+   "words": [
+    {
+     "w": " Sedangkan",
+     "s": 8.36,
+     "e": 9.12
+    },
+    {
+     "w": " ia",
+     "s": 9.12,
+     "e": 9.42
+    },
+    {
+     "w": " boleh",
+     "s": 9.42,
+     "e": 9.7
+    },
+    {
+     "w": " dinikmati",
+     "s": 9.7,
+     "e": 10.38
+    },
+    {
+     "w": " sepanjang",
+     "s": 10.38,
+     "e": 11.14
+    },
+    {
+     "w": " tahun.",
+     "s": 11.14,
+     "e": 11.42
+    }
+   ]
+  },
+  {
+   "start": 11.8,
+   "end": 17.34,
+   "text": " Makan begitu sahaja, taburkan atas oat atau kisar bersama susu dan pisang.",
+   "words": [
+    {
+     "w": " Makan",
+     "s": 11.8,
+     "e": 12.46
+    },
+    {
+     "w": " begitu",
+     "s": 12.46,
+     "e": 12.66
+    },
+    {
+     "w": " sahaja,",
+     "s": 12.66,
+     "e": 13.24
+    },
+    {
+     "w": " taburkan",
+     "s": 13.42,
+     "e": 14.14
+    },
+    {
+     "w": " atas",
+     "s": 14.14,
+     "e": 14.5
+    },
+    {
+     "w": " oat",
+     "s": 14.5,
+     "e": 14.74
+    },
+    {
+     "w": " atau",
+     "s": 14.74,
+     "e": 15.32
+    },
+    {
+     "w": " kisar",
+     "s": 15.32,
+     "e": 15.86
+    },
+    {
+     "w": " bersama",
+     "s": 15.86,
+     "e": 16.28
+    },
+    {
+     "w": " susu",
+     "s": 16.28,
+     "e": 16.74
+    },
+    {
+     "w": " dan",
+     "s": 16.74,
+     "e": 16.84
+    },
+    {
+     "w": " pisang.",
+     "s": 16.84,
+     "e": 17.34
+    }
+   ]
+  },
+  {
+   "start": 17.54,
+   "end": 19.48,
+   "text": " Manis tanpa tambah gula.",
+   "words": [
+    {
+     "w": " Manis",
+     "s": 17.54,
+     "e": 18.3
+    },
+    {
+     "w": " tanpa",
+     "s": 18.3,
+     "e": 18.84
+    },
+    {
+     "w": " tambah",
+     "s": 18.84,
+     "e": 19.22
+    },
+    {
+     "w": " gula.",
+     "s": 19.22,
+     "e": 19.48
+    }
+   ]
+  },
+  {
+   "start": 20.240000000000002,
+   "end": 23.9,
+   "text": " Kurma membekalkan serat, mineral dan tenaga semula jadi.",
+   "words": [
+    {
+     "w": " Kurma",
+     "s": 20.040000000000003,
+     "e": 20.42
+    },
+    {
+     "w": " membekalkan",
+     "s": 20.42,
+     "e": 21.18
+    },
+    {
+     "w": " serat,",
+     "s": 21.18,
+     "e": 21.6
+    },
+    {
+     "w": " mineral",
+     "s": 21.74,
+     "e": 22.16
+    },
+    {
+     "w": " dan",
+     "s": 22.16,
+     "e": 22.72
+    },
+    {
+     "w": " tenaga",
+     "s": 22.72,
+     "e": 23.26
+    },
+    {
+     "w": " semula",
+     "s": 23.26,
+     "e": 23.72
+    },
+    {
+     "w": " jadi.",
+     "s": 23.72,
+     "e": 23.9
+    }
+   ]
+  },
+  {
+   "start": 24.28,
+   "end": 25.96,
+   "text": " Nikmati secara sederhana.",
+   "words": [
+    {
+     "w": " Nikmati",
+     "s": 24.28,
+     "e": 25.04
+    },
+    {
+     "w": " secara",
+     "s": 25.04,
+     "e": 25.52
+    },
+    {
+     "w": " sederhana.",
+     "s": 25.52,
+     "e": 25.96
+    }
+   ]
+  },
+  {
+   "start": 26.26,
+   "end": 28.94,
+   "text": " Jangan tunggu Ramadan untuk menjaga pemakanan.",
+   "words": [
+    {
+     "w": " Jangan",
+     "s": 26.26,
+     "e": 26.9
+    },
+    {
+     "w": " tunggu",
+     "s": 26.9,
+     "e": 27.2
+    },
+    {
+     "w": " Ramadan",
+     "s": 27.2,
+     "e": 27.4
+    },
+    {
+     "w": " untuk",
+     "s": 27.4,
+     "e": 27.86
+    },
+    {
+     "w": " menjaga",
+     "s": 27.86,
+     "e": 28.34
+    },
+    {
+     "w": " pemakanan.",
+     "s": 28.34,
+     "e": 28.94
+    }
+   ]
+  },
+  {
+   "start": 28.94,
+   "end": 31.02,
+   "text": " Hari ini pun hari yang baik.",
+   "words": [
+    {
+     "w": " Hari",
+     "s": 28.94,
+     "e": 29.52
+    },
+    {
+     "w": " ini",
+     "s": 29.52,
+     "e": 29.82
+    },
+    {
+     "w": " pun",
+     "s": 29.82,
+     "e": 30.04
+    },
+    {
+     "w": " hari",
+     "s": 30.04,
+     "e": 30.48
+    },
+    {
+     "w": " yang",
+     "s": 30.48,
+     "e": 30.74
+    },
+    {
+     "w": " baik.",
+     "s": 30.74,
+     "e": 31.02
+    }
+   ]
+  },
+  {
+   "start": 31.38,
+   "end": 35.0,
+   "text": " Kurma Ajwa Mix 1kg daripada Uhud Food.",
+   "words": [
+    {
+     "w": " Kurma",
+     "s": 31.38,
+     "e": 31.98
+    },
+    {
+     "w": " Ajwa",
+     "s": 31.98,
+     "e": 32.34
+    },
+    {
+     "w": " Mix",
+     "s": 32.34,
+     "e": 32.58
+    },
+    {
+     "w": " 1kg",
+     "s": 32.58,
+     "e": 33.38
+    },
+    {
+     "w": " daripada",
+     "s": 33.38,
+     "e": 34.38
+    },
+    {
+     "w": " Uhud",
+     "s": 34.38,
+     "e": 34.84
+    },
+    {
+     "w": " Food.",
+     "s": 34.84,
+     "e": 35.0
+    }
+   ]
+  },
+  {
+   "start": 35.18,
+   "end": 38.26,
+   "text": " Boleh tekan beg kuning sekarang dan letak dalam troli dulu.",
+   "words": [
+    {
+     "w": " Boleh",
+     "s": 35.18,
+     "e": 35.7
+    },
+    {
+     "w": " tekan",
+     "s": 35.7,
+     "e": 35.98
+    },
+    {
+     "w": " beg",
+     "s": 35.98,
+     "e": 36.08
+    },
+    {
+     "w": " kuning",
+     "s": 36.08,
+     "e": 36.42
+    },
+    {
+     "w": " sekarang",
+     "s": 36.42,
+     "e": 36.6
+    },
+    {
+     "w": " dan",
+     "s": 36.6,
+     "e": 37.06
+    },
+    {
+     "w": " letak",
+     "s": 37.06,
+     "e": 37.54
+    },
+    {
+     "w": " dalam",
+     "s": 37.54,
+     "e": 37.68
+    },
+    {
+     "w": " troli",
+     "s": 37.68,
+     "e": 38.08
+    },
+    {
+     "w": " dulu.",
+     "s": 38.08,
+     "e": 38.26
+    }
+   ]
+  },
+  {
+   "start": 38.5,
+   "end": 41.14,
+   "text": " Beli awal baru tak kalut persediaan Ramadan.",
+   "words": [
+    {
+     "w": " Beli",
+     "s": 38.5,
+     "e": 39.06
+    },
+    {
+     "w": " awal",
+     "s": 39.06,
+     "e": 39.48
+    },
+    {
+     "w": " baru",
+     "s": 39.48,
+     "e": 39.78
+    },
+    {
+     "w": " tak",
+     "s": 39.78,
+     "e": 40.04
+    },
+    {
+     "w": " kalut",
+     "s": 40.04,
+     "e": 40.5
+    },
+    {
+     "w": " persediaan",
+     "s": 40.5,
+     "e": 40.96
+    },
+    {
+     "w": " Ramadan.",
+     "s": 40.96,
+     "e": 41.14
+    }
+   ]
+  }
+ ]
+}
