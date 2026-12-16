@@ -1,0 +1,674 @@
+{
+ "c1": [
+  {
+   "start": 0.0,
+   "end": 4.04,
+   "text": " Touchpad laptop merosak, tapi belum ada bajet nak repair.",
+   "words": [
+    {
+     "w": " Touchpad",
+     "s": 0.0,
+     "e": 1.18
+    },
+    {
+     "w": " laptop",
+     "s": 1.18,
+     "e": 1.46
+    },
+    {
+     "w": " merosak,",
+     "s": 1.46,
+     "e": 2.16
+    },
+    {
+     "w": " tapi",
+     "s": 2.26,
+     "e": 2.78
+    },
+    {
+     "w": " belum",
+     "s": 2.78,
+     "e": 3.06
+    },
+    {
+     "w": " ada",
+     "s": 3.06,
+     "e": 3.24
+    },
+    {
+     "w": " bajet",
+     "s": 3.24,
+     "e": 3.72
+    },
+    {
+     "w": " nak",
+     "s": 3.72,
+     "e": 3.82
+    },
+    {
+     "w": " repair.",
+     "s": 3.82,
+     "e": 4.04
+    }
+   ]
+  },
+  {
+   "start": 4.58,
+   "end": 6.94,
+   "text": " Ada penyelesaian sementara yang jimat.",
+   "words": [
+    {
+     "w": " Ada",
+     "s": 4.58,
+     "e": 5.24
+    },
+    {
+     "w": " penyelesaian",
+     "s": 5.24,
+     "e": 6.06
+    },
+    {
+     "w": " sementara",
+     "s": 6.06,
+     "e": 6.56
+    },
+    {
+     "w": " yang",
+     "s": 6.56,
+     "e": 6.68
+    },
+    {
+     "w": " jimat.",
+     "s": 6.68,
+     "e": 6.94
+    }
+   ]
+  },
+  {
+   "start": 7.16,
+   "end": 9.6,
+   "text": " Touchpad rosak memang menyusahkan.",
+   "words": [
+    {
+     "w": " Touchpad",
+     "s": 7.16,
+     "e": 7.82
+    },
+    {
+     "w": " rosak",
+     "s": 7.82,
+     "e": 8.4
+    },
+    {
+     "w": " memang",
+     "s": 8.4,
+     "e": 8.58
+    },
+    {
+     "w": " menyusahkan.",
+     "s": 8.58,
+     "e": 9.6
+    }
+   ]
+  },
+  {
+   "start": 9.76,
+   "end": 13.46,
+   "text": " Nak buka fail pun susah, nak siapkan kerja pun henti.",
+   "words": [
+    {
+     "w": " Nak",
+     "s": 9.76,
+     "e": 10.22
+    },
+    {
+     "w": " buka",
+     "s": 10.22,
+     "e": 10.5
+    },
+    {
+     "w": " fail",
+     "s": 10.5,
+     "e": 10.84
+    },
+    {
+     "w": " pun",
+     "s": 10.84,
+     "e": 11.02
+    },
+    {
+     "w": " susah,",
+     "s": 11.02,
+     "e": 11.48
+    },
+    {
+     "w": " nak",
+     "s": 11.5,
+     "e": 11.9
+    },
+    {
+     "w": " siapkan",
+     "s": 11.9,
+     "e": 12.38
+    },
+    {
+     "w": " kerja",
+     "s": 12.38,
+     "e": 13.02
+    },
+    {
+     "w": " pun",
+     "s": 13.02,
+     "e": 13.14
+    },
+    {
+     "w": " henti.",
+     "s": 13.14,
+     "e": 13.46
+    }
+   ]
+  },
+  {
+   "start": 13.96,
+   "end": 17.28,
+   "text": " Tapi, kalau belum mampu repair, anda tak perlu tunggu.",
+   "words": [
+    {
+     "w": " Tapi,",
+     "s": 13.96,
+     "e": 14.62
+    },
+    {
+     "w": " kalau",
+     "s": 14.72,
+     "e": 15.26
+    },
+    {
+     "w": " belum",
+     "s": 15.26,
+     "e": 15.52
+    },
+    {
+     "w": " mampu",
+     "s": 15.52,
+     "e": 15.84
+    },
+    {
+     "w": " repair,",
+     "s": 15.84,
+     "e": 16.02
+    },
+    {
+     "w": " anda",
+     "s": 16.4,
+     "e": 16.6
+    },
+    {
+     "w": " tak",
+     "s": 16.6,
+     "e": 16.82
+    },
+    {
+     "w": " perlu",
+     "s": 16.82,
+     "e": 16.94
+    },
+    {
+     "w": " tunggu.",
+     "s": 16.94,
+     "e": 17.28
+    }
+   ]
+  },
+  {
+   "start": 17.5,
+   "end": 20.08,
+   "text": " Buat sementara waktu, beli mouse ini dahulu.",
+   "words": [
+    {
+     "w": " Buat",
+     "s": 17.5,
+     "e": 18.06
+    },
+    {
+     "w": " sementara",
+     "s": 18.06,
+     "e": 18.4
+    },
+    {
+     "w": " waktu,",
+     "s": 18.4,
+     "e": 18.62
+    },
+    {
+     "w": " beli",
+     "s": 18.8,
+     "e": 19.22
+    },
+    {
+     "w": " mouse",
+     "s": 19.22,
+     "e": 19.42
+    },
+    {
+     "w": " ini",
+     "s": 19.42,
+     "e": 19.66
+    },
+    {
+     "w": " dahulu.",
+     "s": 19.66,
+     "e": 20.08
+    }
+   ]
+  },
+  {
+   "start": 20.4,
+   "end": 24.62,
+   "text": " Harganya bajet, tidak membebakan dan boleh terus guna.",
+   "words": [
+    {
+     "w": " Harganya",
+     "s": 20.4,
+     "e": 21.06
+    },
+    {
+     "w": " bajet,",
+     "s": 21.06,
+     "e": 21.5
+    },
+    {
+     "w": " tidak",
+     "s": 21.54,
+     "e": 22.06
+    },
+    {
+     "w": " membebakan",
+     "s": 22.06,
+     "e": 22.74
+    },
+    {
+     "w": " dan",
+     "s": 22.74,
+     "e": 23.38
+    },
+    {
+     "w": " boleh",
+     "s": 23.38,
+     "e": 23.88
+    },
+    {
+     "w": " terus",
+     "s": 23.88,
+     "e": 24.14
+    },
+    {
+     "w": " guna.",
+     "s": 24.14,
+     "e": 24.62
+    }
+   ]
+  },
+  {
+   "start": 24.62,
+   "end": 29.98,
+   "text": " Ia tanpa wire, sambung ke Bluetooth atau guna receiver yang tersimpan di bawah mouse.",
+   "words": [
+    {
+     "w": " Ia",
+     "s": 24.62,
+     "e": 25.04
+    },
+    {
+     "w": " tanpa",
+     "s": 25.04,
+     "e": 25.32
+    },
+    {
+     "w": " wire,",
+     "s": 25.32,
+     "e": 25.54
+    },
+    {
+     "w": " sambung",
+     "s": 25.76,
+     "e": 26.46
+    },
+    {
+     "w": " ke",
+     "s": 26.46,
+     "e": 26.54
+    },
+    {
+     "w": " Bluetooth",
+     "s": 26.54,
+     "e": 26.8
+    },
+    {
+     "w": " atau",
+     "s": 26.8,
+     "e": 27.56
+    },
+    {
+     "w": " guna",
+     "s": 27.56,
+     "e": 28.1
+    },
+    {
+     "w": " receiver",
+     "s": 28.1,
+     "e": 28.34
+    },
+    {
+     "w": " yang",
+     "s": 28.34,
+     "e": 28.64
+    },
+    {
+     "w": " tersimpan",
+     "s": 28.64,
+     "e": 29.14
+    },
+    {
+     "w": " di",
+     "s": 29.14,
+     "e": 29.24
+    },
+    {
+     "w": " bawah",
+     "s": 29.24,
+     "e": 29.62
+    },
+    {
+     "w": " mouse.",
+     "s": 29.62,
+     "e": 29.98
+    }
+   ]
+  },
+  {
+   "start": 30.2,
+   "end": 33.74,
+   "text": " Ambil sahaja, cucuk pada laptop, terus boleh guna.",
+   "words": [
+    {
+     "w": " Ambil",
+     "s": 30.2,
+     "e": 30.82
+    },
+    {
+     "w": " sahaja,",
+     "s": 30.82,
+     "e": 31.3
+    },
+    {
+     "w": " cucuk",
+     "s": 31.44,
+     "e": 32.1
+    },
+    {
+     "w": " pada",
+     "s": 32.1,
+     "e": 32.2
+    },
+    {
+     "w": " laptop,",
+     "s": 32.2,
+     "e": 32.58
+    },
+    {
+     "w": " terus",
+     "s": 32.72,
+     "e": 33.02
+    },
+    {
+     "w": " boleh",
+     "s": 33.02,
+     "e": 33.28
+    },
+    {
+     "w": " guna.",
+     "s": 33.28,
+     "e": 33.74
+    }
+   ]
+  },
+  {
+   "start": 33.86,
+   "end": 37.72,
+   "text": " Beratnya hanya 92 gram dan reka bentuknya ergonomik.",
+   "words": [
+    {
+     "w": " Beratnya",
+     "s": 33.86,
+     "e": 34.54
+    },
+    {
+     "w": " hanya",
+     "s": 34.54,
+     "e": 34.72
+    },
+    {
+     "w": " 92",
+     "s": 34.72,
+     "e": 35.18
+    },
+    {
+     "w": " gram",
+     "s": 35.18,
+     "e": 35.72
+    },
+    {
+     "w": " dan",
+     "s": 35.72,
+     "e": 36.26
+    },
+    {
+     "w": " reka",
+     "s": 36.26,
+     "e": 36.54
+    },
+    {
+     "w": " bentuknya",
+     "s": 36.54,
+     "e": 37.02
+    },
+    {
+     "w": " ergonomik.",
+     "s": 37.02,
+     "e": 37.72
+    }
+   ]
+  },
+  {
+   "start": 37.8,
+   "end": 38.98,
+   "text": " Selesa digunakan.",
+   "words": [
+    {
+     "w": " Selesa",
+     "s": 37.8,
+     "e": 38.48
+    },
+    {
+     "w": " digunakan.",
+     "s": 38.48,
+     "e": 38.98
+    }
+   ]
+  },
+  {
+   "start": 39.22,
+   "end": 43.52,
+   "text": " Ada 3 tahap DPI, klik tak berbunyi dan boleh cas semula.",
+   "words": [
+    {
+     "w": " Ada",
+     "s": 39.22,
+     "e": 39.78
+    },
+    {
+     "w": " 3",
+     "s": 39.78,
+     "e": 40.02
+    },
+    {
+     "w": " tahap",
+     "s": 40.02,
+     "e": 40.5
+    },
+    {
+     "w": " DPI,",
+     "s": 40.5,
+     "e": 40.84
+    },
+    {
+     "w": " klik",
+     "s": 41.14,
+     "e": 41.72
+    },
+    {
+     "w": " tak",
+     "s": 41.72,
+     "e": 41.86
+    },
+    {
+     "w": " berbunyi",
+     "s": 41.86,
+     "e": 42.42
+    },
+    {
+     "w": " dan",
+     "s": 42.42,
+     "e": 42.66
+    },
+    {
+     "w": " boleh",
+     "s": 42.66,
+     "e": 42.94
+    },
+    {
+     "w": " cas",
+     "s": 42.94,
+     "e": 43.2
+    },
+    {
+     "w": " semula.",
+     "s": 43.2,
+     "e": 43.52
+    }
+   ]
+  },
+  {
+   "start": 43.9,
+   "end": 46.1,
+   "text": " Kabel pengecasan pun ada dalam kotak.",
+   "words": [
+    {
+     "w": " Kabel",
+     "s": 43.9,
+     "e": 44.5
+    },
+    {
+     "w": " pengecasan",
+     "s": 44.5,
+     "e": 45.16
+    },
+    {
+     "w": " pun",
+     "s": 45.16,
+     "e": 45.28
+    },
+    {
+     "w": " ada",
+     "s": 45.28,
+     "e": 45.46
+    },
+    {
+     "w": " dalam",
+     "s": 45.46,
+     "e": 45.66
+    },
+    {
+     "w": " kotak.",
+     "s": 45.66,
+     "e": 46.1
+    }
+   ]
+  },
+  {
+   "start": 46.24,
+   "end": 48.92,
+   "text": " Kerja tetap jalan, sementara tunggu repair.",
+   "words": [
+    {
+     "w": " Kerja",
+     "s": 46.24,
+     "e": 46.92
+    },
+    {
+     "w": " tetap",
+     "s": 46.92,
+     "e": 47.3
+    },
+    {
+     "w": " jalan,",
+     "s": 47.3,
+     "e": 47.72
+    },
+    {
+     "w": " sementara",
+     "s": 47.76,
+     "e": 48.28
+    },
+    {
+     "w": " tunggu",
+     "s": 48.28,
+     "e": 48.68
+    },
+    {
+     "w": " repair.",
+     "s": 48.68,
+     "e": 48.92
+    }
+   ]
+  },
+  {
+   "start": 49.2,
+   "end": 51.1,
+   "text": " Tekan beg kuning di bawah sekarang.",
+   "words": [
+    {
+     "w": " Tekan",
+     "s": 49.2,
+     "e": 49.82
+    },
+    {
+     "w": " beg",
+     "s": 49.82,
+     "e": 49.92
+    },
+    {
+     "w": " kuning",
+     "s": 49.92,
+     "e": 50.42
+    },
+    {
+     "w": " di",
+     "s": 50.42,
+     "e": 50.56
+    },
+    {
+     "w": " bawah",
+     "s": 50.56,
+     "e": 50.9
+    },
+    {
+     "w": " sekarang.",
+     "s": 50.9,
+     "e": 51.1
+    }
+   ]
+  }
+ ]
+}
