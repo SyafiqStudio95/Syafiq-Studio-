@@ -491,11 +491,39 @@ for i, o in enumerate(OV):
         wraps_js.append(f'    tl.fromTo("#ovi{i}", {{scale: 1.12}}, {{scale: 1.0, duration: {d}, ease: "power1.out"}}, {st});')
         wraps_js.append(f'    tl.to("#{wid}", {{opacity: 0, scale: 0.9, duration: 0.2, ease: "power2.in"}}, {fr(st + d - 0.2)});')
         continue
+    if o.get("mode") == "still":
+        # full-frame still (thumbnail / poster) with a slow push
+        vids.append(f'      <div id="{wid}" class="cam ovfull clip" data-start="{st}" data-duration="{d}" data-track-index="1" style="transform: scale({o.get("z", 1.0)}); transform-origin: 50% {o.get("oy", 50)}%">'
+                    f'<img id="ovi{i}" class="stillimg" src="{o["image"]}" alt="" style="object-position:{o.get("pos", "50% 50%")}"></div>')
+        wraps_js.append(f'    tl.fromTo("#ovi{i}", {{scale: 1.14}}, {{scale: 1.02, duration: {d}, ease: "power1.out"}}, {st});')
+        continue
+    if o.get("mode") == "phone":
+        # phone mockup in the middle of the frame (screen recordings), presenter dimmed behind it
+        pw = o.get("w", 290); ph = round(pw * 16 / 9); px = round((W - pw) / 2) + o.get("dx", 0)
+        vids.append(f'      <div id="{wid}-dim" class="phdim clip" data-start="{st}" data-duration="{d}" data-track-index="1"></div>')
+        vids.append(f'      <div id="{wid}" class="phone" style="left:{px}px; top:{o.get("y", 610)}px; width:{pw}px; height:{ph}px"><video id="ovv{i}" class="clip footage" src="assets/video/ov_{i}.mp4" '
+                    f'data-start="{st}" data-duration="{d}" data-media-start="0" data-track-index="1" muted playsinline></video><div class="notch"></div></div>')
+        wraps_js.append(f'    tl.set("#{wid}", {{opacity: 0}}, 0);')
+        wraps_js.append(f'    tl.fromTo("#{wid}-dim", {{opacity: 0}}, {{opacity: 1, duration: 0.3, ease: "power2.out"}}, {st});')
+        wraps_js.append(f'    tl.fromTo("#{wid}", {{opacity: 0, y: 220, rotation: {o.get("rot", -4)}, scale: 0.8}}, {{opacity: 1, y: 0, rotation: {o.get("rot", -4) / 2}, scale: 1, duration: 0.55, ease: "back.out(1.4)"}}, {st});')
+        wraps_js.append(f'    tl.to("#{wid}", {{opacity: 0, y: 160, duration: 0.25, ease: "power2.in"}}, {fr(st + d - 0.25)});')
+        wraps_js.append(f'    tl.to("#{wid}-dim", {{opacity: 0, duration: 0.25, ease: "power2.in"}}, {fr(st + d - 0.25)});')
+        continue
+    if o.get("mode") == "de":
+        # double exposure: b-roll screen-blended over the presenter while the voice carries on
+        vids.append(f'      <div id="{wid}" class="cam ovde" style="--de:{o.get("opacity", 0.55)}; mix-blend-mode:{o.get("blend", "screen")}"><video id="ovv{i}" class="clip footage" src="assets/video/ov_{i}.mp4" '
+                    f'data-start="{st}" data-duration="{d}" data-media-start="0" data-track-index="1" muted playsinline></video></div>')
+        wraps_js.append(f'    tl.fromTo("#{wid}", {{opacity: 0, scale: 1.08}}, {{opacity: 1, scale: {o.get("z", 1.0)}, duration: 0.5, ease: "power2.out", immediateRender: false}}, {st});')
+        wraps_js.append(f'    tl.to("#{wid}", {{opacity: 0, duration: 0.35, ease: "power2.in"}}, {fr(st + d - 0.35)});')
+        continue
     if o.get("mode", "pip") == "full":
+        ga = f'data-color-grading="{grade_attr(o["src"])}" ' if o.get("grade", True) else ""
         vids.append(f'      <div id="{wid}" class="cam ovfull"><video id="ovv{i}" class="clip footage" src="assets/video/ov_{i}.mp4" '
                     f'data-start="{st}" data-duration="{d}" data-media-start="0" data-track-index="1" muted '
-                    f'data-color-grading="{grade_attr(o["src"])}" playsinline></video></div>')
-        wraps_js.append(f'    tl.fromTo("#{wid}", {{scale: 1.12}}, {{scale: 1.0, duration: 0.5, ease: "expo.out", immediateRender: false}}, {st});')
+                    f'{ga}playsinline></video></div>')
+        z = o.get("z", 1.0)
+        wraps_js.append(f'    tl.set("#{wid}", {{transformOrigin: "50% {o.get("oy", 50)}%"}}, 0);')
+        wraps_js.append(f'    tl.fromTo("#{wid}", {{scale: {z * 1.12:.3f}}}, {{scale: {z}, duration: 0.5, ease: "expo.out", immediateRender: false}}, {st});')
     else:
         side = o.get("side", "left")
         x = 120 if side == "left" else 888 - 330 - 24  # TikTok-safe right edge, room for the tilt
@@ -548,7 +576,15 @@ index = f"""<!doctype html>
                  background: var(--img-tag-bg, #e8452f); color: #fff; font: 800 40px/1 "Poppins", Arial, sans-serif;
                  box-shadow: 0 12px 28px rgba(0,0,0,.35); }}
       .hookcam {{ z-index: 4; }}
-      .ovfull {{ z-index: 2; }}
+      .ovfull {{ z-index: 2; overflow: hidden; }}
+      .stillimg {{ position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transform-origin: 50% 40%; }}
+      .ovde {{ z-index: 3; mix-blend-mode: screen; }}
+      .phdim {{ position: absolute; inset: 0; z-index: 3; opacity: 0; background: radial-gradient(70% 45% at 50% 45%, rgba(0,0,0,.25), rgba(0,0,0,.6)); }}
+      .phone {{ position: absolute; z-index: 5; border-radius: 40px; overflow: hidden; background: #000;
+               border: 10px solid #1b1b1b; box-shadow: 0 0 0 2px rgba(255,255,255,.25), 0 30px 80px rgba(0,0,0,.6); }}
+      .phone video {{ position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }}
+      .notch {{ position: absolute; top: 10px; left: 50%; width: 90px; height: 22px; margin-left: -45px; border-radius: 12px; background: #111; }}
+      .ovde video {{ opacity: var(--de, .55); }}
       .pip {{ position: absolute; top: 300px; width: 330px; z-index: 5; transform-origin: 50% 0%; }}
       .pipFrame {{ position: relative; width: 330px; height: 587px; border-radius: 28px; overflow: hidden;
                   border: 6px solid #fff; box-shadow: 0 24px 60px rgba(0,0,0,.45); background: #000; }}

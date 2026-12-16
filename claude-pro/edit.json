@@ -1,7 +1,10 @@
 {
  "sources": {
   "c1": "assets/video/c1.mp4",
-  "c2": "assets/video/c2.mp4"
+  "c2": "assets/video/c2.mp4",
+  "b1": "assets/video/b1.mp4",
+  "b2": "assets/video/b2.mp4",
+  "b3": "assets/video/b3.mp4"
  },
  "theme": {
   "fonts": [
@@ -397,7 +400,125 @@
   "in": 95.14,
   "dur": 0.9
  },
- "overlays": [],
+ "overlays": [
+  {
+   "mode": "de",
+   "src": "b1",
+   "in": 18.0,
+   "dur": 3.9,
+   "at": [
+    "c1",
+    4.3
+   ],
+   "opacity": 0.6
+  },
+  {
+   "mode": "phone",
+   "src": "b2",
+   "in": 14.6,
+   "dur": 2.35,
+   "at": [
+    "c1",
+    11.98
+   ],
+   "w": 270,
+   "y": 600,
+   "rot": -4
+  },
+  {
+   "mode": "phone",
+   "src": "b2",
+   "in": 19.5,
+   "dur": 5.5,
+   "at": [
+    "c1",
+    20.74
+   ],
+   "w": 270,
+   "y": 600,
+   "rot": 4
+  },
+  {
+   "mode": "still",
+   "image": "assets/images/th2.jpg",
+   "at": [
+    "c1",
+    41.2
+   ],
+   "dur": 0.72,
+   "z": 1.9,
+   "oy": 100
+  },
+  {
+   "mode": "full",
+   "src": "b2",
+   "in": 64.6,
+   "dur": 0.8,
+   "at": [
+    "c1",
+    41.92
+   ],
+   "grade": false
+  },
+  {
+   "mode": "still",
+   "image": "assets/images/poster.jpg",
+   "at": [
+    "c1",
+    42.72
+   ],
+   "dur": 0.8,
+   "pos": "50% 40%",
+   "z": 1.15,
+   "oy": 60
+  },
+  {
+   "mode": "full",
+   "src": "c2",
+   "in": 0.6,
+   "dur": 0.75,
+   "at": [
+    "c1",
+    43.52
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "b1",
+   "in": 40.0,
+   "dur": 1.75,
+   "at": [
+    "c1",
+    44.27
+   ],
+   "grade": false,
+   "z": 1.25,
+   "oy": 100
+  },
+  {
+   "mode": "de",
+   "src": "b3",
+   "in": 1.0,
+   "dur": 3.5,
+   "at": [
+    "c1",
+    53.2
+   ],
+   "opacity": 0.75,
+   "blend": "multiply"
+  },
+  {
+   "mode": "de",
+   "src": "b2",
+   "in": 64.0,
+   "dur": 1.9,
+   "at": [
+    "c1",
+    80.72
+   ],
+   "opacity": 0.5
+  }
+ ],
  "cards": [
   {
    "id": "b-dulu",
@@ -717,6 +838,108 @@
     "c1",
     91.4
    ]
+  },
+  {
+   "id": "g-design",
+   "kind": "gallery",
+   "in": [
+    "c1",
+    47.2
+   ],
+   "out": [
+    "c1",
+    50.06
+   ],
+   "y": 600,
+   "w": 250,
+   "spread": 7,
+   "items": [
+    {
+     "image": "assets/images/th7.jpg",
+     "at": [
+      "c1",
+      47.3
+     ]
+    },
+    {
+     "image": "assets/images/th8.jpg",
+     "at": [
+      "c1",
+      47.85
+     ]
+    },
+    {
+     "image": "assets/images/th5.jpg",
+     "at": [
+      "c1",
+      48.4
+     ]
+    },
+    {
+     "image": "assets/images/th6.jpg",
+     "at": [
+      "c1",
+      48.95
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g-5video",
+   "kind": "gallery",
+   "in": [
+    "c1",
+    69.1
+   ],
+   "out": [
+    "c1",
+    72.6
+   ],
+   "y": 690,
+   "w": 220,
+   "spread": 6,
+   "items": [
+    {
+     "image": "assets/images/th1.jpg",
+     "n": "1",
+     "at": [
+      "c1",
+      69.35
+     ]
+    },
+    {
+     "image": "assets/images/th3.jpg",
+     "n": "2",
+     "at": [
+      "c1",
+      69.77
+     ]
+    },
+    {
+     "image": "assets/images/th4.jpg",
+     "n": "3",
+     "at": [
+      "c1",
+      70.19
+     ]
+    },
+    {
+     "image": "assets/images/th9.jpg",
+     "n": "4",
+     "at": [
+      "c1",
+      70.61
+     ]
+    },
+    {
+     "image": "assets/images/th2.jpg",
+     "n": "5",
+     "at": [
+      "c1",
+      71.03
+     ]
+    }
+   ]
   }
  ],
  "sfx": [
@@ -1011,6 +1234,170 @@
    "lead": 0.1,
    "dur": 0.72,
    "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    41.2
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.16,
+   "broll": true
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    41.92
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.16,
+   "broll": true
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    42.72
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.16,
+   "broll": true
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    43.52
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.16,
+   "broll": true
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    44.27
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.16,
+   "broll": true
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    47.3
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.2,
+   "broll": true
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    47.85
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.2,
+   "broll": true
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    48.4
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.2,
+   "broll": true
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    48.95
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.2,
+   "broll": true
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    69.35
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.2,
+   "broll": true
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    69.77
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.2,
+   "broll": true
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    70.19
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.2,
+   "broll": true
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    70.61
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.2,
+   "broll": true
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    71.03
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.2,
+   "broll": true
+  },
+  {
+   "file": "sparkle.mp3",
+   "at": [
+    "c1",
+    4.4
+   ],
+   "dur": 1.8,
+   "vol": 0.18,
+   "broll": true
   }
  ],
  "name": "Mahalnya Claude Pro. Berbaloi Ke?",

@@ -279,7 +279,36 @@ def register(ns):
               f'    tl.to("#{cid}-hrt", {{scale: 1, duration: 0.3, ease: "power2.inOut"}}, {fr(hb + 0.22)});']
         scenes[cid] = (a, d, scene(cid, css, body, "\n".join(js), d))
 
-    return {"label": label, "chat": chat, "checklist": checklist, "chips": chips, "connect": connect,
+    # ------------------------------------------------------------ fan of thumbnails (mid frame, under the top card)
+    def gallery(cid, c):
+        a, d = win(c)
+        its = c["items"]; n = len(its)
+        W = c.get("w", 260); H = round(W * 16 / 9)
+        span = 888 - 120 - W
+        cards, js = [], []
+        for i, it in enumerate(its):
+            x = 120 + (span * i / max(1, n - 1) if n > 1 else span / 2)
+            rot = (i - (n - 1) / 2) * c.get("spread", 6)
+            yy = abs(i - (n - 1) / 2) * 18
+            cards.append(f'      <div id="{cid}-g{i}" class="gc" style="left:{x:.0f}px; top:{c.get("y", 600) + yy:.0f}px; width:{W}px; height:{H}px; transform: rotate({rot:.1f}deg); z-index:{i + 1}">'
+                         f'<img src="{it["image"]}" alt="">{f"<div class=gn>{esc(it[chr(110)])}</div>" if it.get("n") else ""}</div>')
+            t = rel(it["at"], a)
+            js.append(f'    tl.fromTo("#{cid}-g{i}", {{opacity: 0, y: 160, scale: 0.6}}, {{opacity: 1, y: 0, scale: 1, duration: 0.45, ease: "back.out(1.7)"}}, {t});')
+        js.append(f'    tl.to("#{cid}-w .gc", {{opacity: 0, y: 80, duration: 0.22, ease: "power2.in", stagger: 0.03}}, {fr(d - 0.3)});')
+        body = f"""    <div id="{cid}-w" class="gal">
+{chr(10).join(cards)}
+    </div>"""
+        css = """
+    .gal { position: absolute; inset: 0; }
+    .gc { position: absolute; border-radius: 22px; overflow: hidden; border: 5px solid #fff; background: #111;
+          box-shadow: 0 24px 60px rgba(0,0,0,.55); transform-origin: 50% 100%; }
+    .gc img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .gn { position: absolute; left: 12px; top: 12px; width: 56px; height: 56px; border-radius: 50%; background: var(--gold);
+          color: #1d1400; font: 800 34px/56px var(--sans); text-align: center; box-shadow: 0 6px 16px rgba(0,0,0,.4); }
+"""
+        scenes[cid] = (a, d, scene(cid, css, body, "\n".join(js), d))
+
+    return {"gallery": gallery, "label": label, "chat": chat, "checklist": checklist, "chips": chips, "connect": connect,
             "bars": bars, "verdict": verdict, "comment": comment}
 
 

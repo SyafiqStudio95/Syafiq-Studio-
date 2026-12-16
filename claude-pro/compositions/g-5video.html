@@ -1,0 +1,54 @@
+<template>
+  <style>
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-600.woff2") format("woff2"); font-weight: 600; }
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-800.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-400.woff2") format("woff2"); font-weight: 400; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-700.woff2") format("woff2"); font-weight: 700; }
+      :root {
+        --ink: #141414;
+        --paper: #ffffff;
+        --gold: #ffe066;
+        --gold-deep: #f2b705;
+        --gold-hi: #fff1a8;
+        --btn-ink: #1d1400;
+        --ember: #ff5a5f;
+        --claude: #d97757;
+        --serif: "Poppins", Arial, sans-serif;
+        --sans: "Poppins", Arial, sans-serif;
+        --em-style: normal;
+        --cap-right: 192px;
+        --title-size: 112px;
+        --slam-size: 150px;
+        --hook-scrim: .25;
+        --cta-size: 104px;
+      }
+    #root { position: absolute; inset: 0; overflow: visible; pointer-events: none; }
+
+    .gal { position: absolute; inset: 0; }
+    .gc { position: absolute; border-radius: 22px; overflow: hidden; border: 5px solid #fff; background: #111;
+          box-shadow: 0 24px 60px rgba(0,0,0,.55); transform-origin: 50% 100%; }
+    .gc img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .gn { position: absolute; left: 12px; top: 12px; width: 56px; height: 56px; border-radius: 50%; background: var(--gold);
+          color: #1d1400; font: 800 34px/56px var(--sans); text-align: center; box-shadow: 0 6px 16px rgba(0,0,0,.4); }
+
+  </style>
+  <div id="root" data-composition-id="g-5video" data-start="0" data-duration="3.5" data-width="1080" data-height="1920">
+    <div id="g-5video-w" class="gal">
+      <div id="g-5video-g0" class="gc" style="left:120px; top:726px; width:220px; height:391px; transform: rotate(-12.0deg); z-index:1"><img src="assets/images/th1.jpg" alt=""><div class=gn>1</div></div>
+      <div id="g-5video-g1" class="gc" style="left:257px; top:708px; width:220px; height:391px; transform: rotate(-6.0deg); z-index:2"><img src="assets/images/th3.jpg" alt=""><div class=gn>2</div></div>
+      <div id="g-5video-g2" class="gc" style="left:394px; top:690px; width:220px; height:391px; transform: rotate(0.0deg); z-index:3"><img src="assets/images/th4.jpg" alt=""><div class=gn>3</div></div>
+      <div id="g-5video-g3" class="gc" style="left:531px; top:708px; width:220px; height:391px; transform: rotate(6.0deg); z-index:4"><img src="assets/images/th9.jpg" alt=""><div class=gn>4</div></div>
+      <div id="g-5video-g4" class="gc" style="left:668px; top:726px; width:220px; height:391px; transform: rotate(12.0deg); z-index:5"><img src="assets/images/th2.jpg" alt=""><div class=gn>5</div></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#g-5video-g0", {opacity: 0, y: 160, scale: 0.6}, {opacity: 1, y: 0, scale: 1, duration: 0.45, ease: "back.out(1.7)"}, 0.2333);
+    tl.fromTo("#g-5video-g1", {opacity: 0, y: 160, scale: 0.6}, {opacity: 1, y: 0, scale: 1, duration: 0.45, ease: "back.out(1.7)"}, 0.6667);
+    tl.fromTo("#g-5video-g2", {opacity: 0, y: 160, scale: 0.6}, {opacity: 1, y: 0, scale: 1, duration: 0.45, ease: "back.out(1.7)"}, 1.0667);
+    tl.fromTo("#g-5video-g3", {opacity: 0, y: 160, scale: 0.6}, {opacity: 1, y: 0, scale: 1, duration: 0.45, ease: "back.out(1.7)"}, 1.5);
+    tl.fromTo("#g-5video-g4", {opacity: 0, y: 160, scale: 0.6}, {opacity: 1, y: 0, scale: 1, duration: 0.45, ease: "back.out(1.7)"}, 1.9);
+    tl.to("#g-5video-w .gc", {opacity: 0, y: 80, duration: 0.22, ease: "power2.in", stagger: 0.03}, 3.2);
+    window.__timelines["g-5video"] = tl;
+  </script>
+</template>
