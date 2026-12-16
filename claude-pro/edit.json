@@ -1,0 +1,1025 @@
+{
+ "sources": {
+  "c1": "assets/video/c1.mp4",
+  "c2": "assets/video/c2.mp4"
+ },
+ "theme": {
+  "fonts": [
+   [
+    "Poppins",
+    "assets/fonts/Poppins-600.woff2",
+    600
+   ],
+   [
+    "Poppins",
+    "assets/fonts/Poppins-800.woff2",
+    800
+   ],
+   [
+    "Inter",
+    "assets/fonts/Inter-400.woff2",
+    400
+   ],
+   [
+    "Inter",
+    "assets/fonts/Inter-700.woff2",
+    700
+   ]
+  ],
+  "tokens": {
+   "--ink": "#141414",
+   "--paper": "#ffffff",
+   "--gold": "#ffe066",
+   "--gold-deep": "#f2b705",
+   "--gold-hi": "#fff1a8",
+   "--btn-ink": "#1d1400",
+   "--ember": "#ff5a5f",
+   "--claude": "#d97757",
+   "--serif": "\"Poppins\", Arial, sans-serif",
+   "--sans": "\"Poppins\", Arial, sans-serif",
+   "--em-style": "normal",
+   "--cap-right": "192px",
+   "--title-size": "112px",
+   "--slam-size": "150px",
+   "--hook-scrim": ".25",
+   "--cta-size": "104px"
+  }
+ },
+ "grade": {
+  "note": "Moody like the reference: bright white wall pulled down, warm skin, deeper blacks.",
+  "base": {
+   "intensity": 1,
+   "adjust": {
+    "contrast": 0.14,
+    "highlights": -0.22,
+    "shadows": 0.04,
+    "whites": -0.04,
+    "blacks": -0.05,
+    "temperature": 0.03,
+    "vibrance": 0.1,
+    "saturation": 0.0
+   },
+   "wheels": {
+    "highlights": {
+     "hue": 45,
+     "amount": 0.04,
+     "level": 0
+    },
+    "shadows": {
+     "hue": 200,
+     "amount": 0.03,
+     "level": 0
+    }
+   },
+   "details": {
+    "vignette": 0.22,
+    "vignetteFeather": 0.7
+   }
+  },
+  "exposure": {
+   "c1": -0.05,
+   "c2": 0.08
+  },
+  "bakedLut": "grading/teal-amber.cube"
+ },
+ "hook": {
+  "overVoice": true,
+  "clips": [],
+  "dur": 3.83,
+  "lines": [
+   {
+    "text": "SOALAN",
+    "style": "kicker",
+    "y": 330,
+    "in": 0.05,
+    "out": 3.75
+   },
+   {
+    "text": "Mahalnya Claude Pro?",
+    "style": "question",
+    "y": 410,
+    "in": 0.75,
+    "out": 2.62
+   },
+   {
+    "text": "BERBALOI KE?",
+    "style": "slam",
+    "y": 430,
+    "in": 2.66,
+    "out": 3.83
+   }
+  ]
+ },
+ "edl": [
+  {
+   "src": "c2",
+   "in": 0.0,
+   "out": 2.68,
+   "a": 0.0,
+   "b": 2.6,
+   "z": 1.0,
+   "note": "Soalan, mahalnya Claude Pro?",
+   "cap": "Soalan, mahalnya|*Claude* *Pro*?"
+  },
+  {
+   "src": "c2",
+   "in": 2.85,
+   "out": 4.0,
+   "a": 2.9,
+   "b": 3.84,
+   "z": 1.08,
+   "note": "Berbaloi ke?",
+   "cap": "Berbaloi ke?"
+  },
+  {
+   "src": "c2",
+   "in": 4.37,
+   "out": 5.9,
+   "a": 4.42,
+   "b": 5.74,
+   "z": 1.0,
+   "note": "Okey, kita akan jawab.",
+   "cap": "Okey, kita akan *jawab*."
+  },
+  {
+   "src": "c1",
+   "in": 1.59,
+   "out": 8.36,
+   "a": 1.64,
+   "b": 8.2,
+   "z": 1.0,
+   "note": "Dulu, satu video makan masa sejam. Sekarang, 5 video siap dalam 20 minit sahaja.",
+   "cap": "Dulu, satu video|makan masa *sejam*.|Sekarang, *5* *video*|siap dalam *20* *minit* sahaja."
+  },
+  {
+   "src": "c1",
+   "in": 8.49,
+   "out": 9.28,
+   "a": 8.54,
+   "b": 9.2,
+   "z": 1.08,
+   "note": "Rahsianya?",
+   "cap": "Rahsianya?"
+  },
+  {
+   "src": "c1",
+   "in": 9.57,
+   "out": 10.1,
+   "a": 9.62,
+   "b": 9.94,
+   "z": 1.0,
+   "note": "Claude.",
+   "cap": "*Claude*."
+  },
+  {
+   "src": "c1",
+   "in": 10.91,
+   "out": 11.62,
+   "a": 10.96,
+   "b": 11.54,
+   "z": 1.14,
+   "note": "Pertama,",
+   "cap": "*Pertama*,"
+  },
+  {
+   "src": "c1",
+   "in": 11.93,
+   "out": 14.32,
+   "a": 11.98,
+   "b": 14.16,
+   "z": 1.0,
+   "note": "Claude tolong saya edit video.",
+   "cap": "Claude tolong saya|*edit* *video*."
+  },
+  {
+   "src": "c1",
+   "in": 17.23,
+   "out": 19.0,
+   "a": 17.28,
+   "b": 18.84,
+   "z": 1.08,
+   "note": "Saya memang tak sempat nak edit video.",
+   "cap": "Saya memang tak sempat|nak edit video."
+  },
+  {
+   "src": "c1",
+   "in": 20.69,
+   "out": 24.08,
+   "a": 20.74,
+   "b": 24.0,
+   "z": 1.0,
+   "note": "Jadi Claude sediakan semuanya daripada awal. Skrip,",
+   "cap": "Jadi Claude sediakan|semuanya daripada awal.|*Skrip*,"
+  },
+  {
+   "src": "c1",
+   "in": 24.19,
+   "out": 26.3,
+   "a": 24.24,
+   "b": 26.14,
+   "z": 1.14,
+   "note": "storyline, sampailah editing.",
+   "cap": "*storyline*,|sampailah *editing*."
+  },
+  {
+   "src": "c1",
+   "in": 26.63,
+   "out": 29.16,
+   "a": 26.68,
+   "b": 29.0,
+   "z": 1.0,
+   "note": "Dan sebelum render, dia bagi saya review dulu.",
+   "cap": "Dan sebelum render,|dia bagi saya *review* dulu."
+  },
+  {
+   "src": "c1",
+   "in": 34.41,
+   "out": 39.02,
+   "a": 34.46,
+   "b": 38.86,
+   "z": 1.08,
+   "note": "Yang kedua, bukan satu jenis video sahaja Claude boleh hasilkan.",
+   "cap": "Yang *kedua*,|bukan satu jenis video sahaja|Claude boleh hasilkan."
+  },
+  {
+   "src": "c1",
+   "in": 39.55,
+   "out": 44.22,
+   "a": 39.6,
+   "b": 44.14,
+   "z": 1.0,
+   "note": "Claude bantu saya hasilkan video affiliate, animasi, cinematic, vlog,",
+   "cap": "Claude bantu saya hasilkan|video *affiliate*, *animasi*,|*cinematic*, *vlog*,"
+  },
+  {
+   "src": "c1",
+   "in": 44.43,
+   "out": 46.1,
+   "a": 44.48,
+   "b": 45.94,
+   "z": 1.14,
+   "note": "dokumentari, semua boleh.",
+   "cap": "*dokumentari*,|semua boleh."
+  },
+  {
+   "src": "c1",
+   "in": 46.53,
+   "out": 50.06,
+   "a": 46.58,
+   "b": 49.9,
+   "z": 1.0,
+   "note": "Dan ketiga, Claude bantu saya juga untuk buat design.",
+   "cap": "Dan *ketiga*,|Claude bantu saya juga|untuk buat *design*."
+  },
+  {
+   "src": "c1",
+   "in": 50.19,
+   "out": 54.32,
+   "a": 50.24,
+   "b": 54.16,
+   "z": 1.08,
+   "note": "Biasa saya akan connect Claude ke Canva.",
+   "cap": "Biasa saya akan *connect*|Claude ke *Canva*."
+  },
+  {
+   "src": "c1",
+   "in": 54.61,
+   "out": 56.9,
+   "a": 54.66,
+   "b": 56.74,
+   "z": 1.0,
+   "note": "Jadi saya tak perlu nak edit satu persatu.",
+   "cap": "Jadi saya tak perlu|nak edit *satu* *persatu*."
+  },
+  {
+   "src": "c1",
+   "in": 56.99,
+   "out": 63.88,
+   "a": 57.04,
+   "b": 63.8,
+   "z": 1.14,
+   "note": "Maksudnya kalau benda tu yang complicated, yang saya kena buka dekat laptop, saya bagi arahan dekat Claude, Claude akan edit.",
+   "cap": "Maksudnya kalau benda tu|yang *complicated*,|yang saya kena buka dekat laptop,|saya bagi arahan dekat Claude,|Claude akan *edit*."
+  },
+  {
+   "src": "c1",
+   "in": 64.63,
+   "out": 66.16,
+   "a": 64.68,
+   "b": 66.0,
+   "z": 1.0,
+   "note": "Cukup bagi arahan.",
+   "cap": "Cukup bagi *arahan*."
+  },
+  {
+   "src": "c1",
+   "in": 66.53,
+   "out": 68.82,
+   "a": 66.58,
+   "b": 68.66,
+   "z": 1.08,
+   "note": "Dan yang paling penting memang menjimatkan masa.",
+   "cap": "Dan yang paling penting|memang *menjimatkan* *masa*."
+  },
+  {
+   "src": "c1",
+   "in": 69.05,
+   "out": 72.6,
+   "a": 69.1,
+   "b": 72.44,
+   "z": 1.0,
+   "note": "5 video boleh siap dalam masa 20 minit sahaja.",
+   "cap": "*5* *video* boleh siap|dalam masa *20* *minit* sahaja."
+  },
+  {
+   "src": "c1",
+   "in": 72.87,
+   "out": 76.76,
+   "a": 72.92,
+   "b": 76.6,
+   "z": 1.14,
+   "note": "Kalau dulu 5 video mungkin sampai 4 hingga 5 jam.",
+   "cap": "Kalau dulu 5 video|mungkin sampai *4* hingga *5* *jam*."
+  },
+  {
+   "src": "c1",
+   "in": 77.09,
+   "out": 79.98,
+   "a": 77.14,
+   "b": 79.82,
+   "z": 1.0,
+   "note": "Sekarang saya dah jimat 4 jam 20 minit.",
+   "cap": "Sekarang saya dah jimat|*4* *jam* *20* *minit*."
+  },
+  {
+   "src": "c1",
+   "in": 80.67,
+   "out": 82.74,
+   "a": 80.72,
+   "b": 82.58,
+   "z": 1.08,
+   "note": "Jadi itulah antara cara saya guna Claude.",
+   "cap": "Jadi itulah antara cara|saya guna *Claude*."
+  },
+  {
+   "src": "c1",
+   "in": 84.07,
+   "out": 87.0,
+   "a": 84.12,
+   "b": 86.84,
+   "z": 1.0,
+   "note": "Jadi anda pula, macam mana anda guna Claude?",
+   "cap": "Jadi anda pula,|macam mana anda guna *Claude*?"
+  },
+  {
+   "src": "c1",
+   "in": 88.43,
+   "out": 90.88,
+   "a": 88.48,
+   "b": 90.72,
+   "z": 1.14,
+   "note": "Comment kat bawah, mungkin cara kita berbeza.",
+   "cap": "*Comment* kat bawah,|mungkin cara kita berbeza."
+  },
+  {
+   "src": "c1",
+   "in": 91.21,
+   "out": 95.14,
+   "a": 91.26,
+   "b": 94.98,
+   "z": 1.0,
+   "note": "Boleh kongsikan pengalaman anda kat bawah. Saya pun nak belajar daripada anda juga.",
+   "cap": "Boleh kongsikan|pengalaman anda kat bawah.|Saya pun nak *belajar*|daripada anda juga."
+  }
+ ],
+ "tail": {
+  "src": "c1",
+  "in": 95.14,
+  "dur": 0.9
+ },
+ "overlays": [],
+ "cards": [
+  {
+   "id": "b-dulu",
+   "kind": "bars",
+   "in": [
+    "c1",
+    1.64
+   ],
+   "out": [
+    "c1",
+    8.3
+   ],
+   "head": "Masa edit video",
+   "rows": [
+    {
+     "label": "Dulu · 1 video",
+     "value": "1 jam",
+     "w": 1.0,
+     "at": [
+      "c1",
+      2.6
+     ]
+    },
+    {
+     "label": "Sekarang · 5 video",
+     "value": "20 minit",
+     "w": 0.33,
+     "good": true,
+     "at": [
+      "c1",
+      5.0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chat-1",
+   "kind": "chat",
+   "in": [
+    "c1",
+    8.54
+   ],
+   "out": [
+    "c1",
+    10.9
+   ],
+   "prompt": "Edit video saya",
+   "typeDur": 0.6
+  },
+  {
+   "id": "l-1",
+   "kind": "label",
+   "in": [
+    "c1",
+    10.96
+   ],
+   "out": [
+    "c1",
+    14.3
+   ],
+   "num": "01/03",
+   "text": "edit video",
+   "sub": "dari awal sampai siap"
+  },
+  {
+   "id": "ck",
+   "kind": "checklist",
+   "in": [
+    "c1",
+    20.74
+   ],
+   "out": [
+    "c1",
+    29.1
+   ],
+   "head": "Claude sediakan",
+   "items": [
+    {
+     "label": "Skrip",
+     "at": [
+      "c1",
+      23.5
+     ]
+    },
+    {
+     "label": "Storyline",
+     "at": [
+      "c1",
+      24.3
+     ]
+    },
+    {
+     "label": "Editing",
+     "at": [
+      "c1",
+      25.6
+     ]
+    },
+    {
+     "label": "Review dulu",
+     "at": [
+      "c1",
+      27.7
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l-2",
+   "kind": "label",
+   "in": [
+    "c1",
+    34.46
+   ],
+   "out": [
+    "c1",
+    39.0
+   ],
+   "num": "02/03",
+   "text": "semua jenis",
+   "sub": "bukan satu jenis video sahaja"
+  },
+  {
+   "id": "chips",
+   "kind": "chips",
+   "in": [
+    "c1",
+    39.6
+   ],
+   "out": [
+    "c1",
+    46.1
+   ],
+   "head": "Claude bantu hasilkan",
+   "items": [
+    {
+     "label": "Affiliate",
+     "at": [
+      "c1",
+      41.4
+     ]
+    },
+    {
+     "label": "Animasi",
+     "at": [
+      "c1",
+      42.1
+     ]
+    },
+    {
+     "label": "Cinematic",
+     "at": [
+      "c1",
+      42.9
+     ]
+    },
+    {
+     "label": "Vlog",
+     "at": [
+      "c1",
+      43.7
+     ]
+    },
+    {
+     "label": "Dokumentari",
+     "hi": true,
+     "at": [
+      "c1",
+      44.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l-3",
+   "kind": "label",
+   "in": [
+    "c1",
+    46.58
+   ],
+   "out": [
+    "c1",
+    50.06
+   ],
+   "num": "03/03",
+   "text": "design",
+   "sub": "poster, thumbnail & grafik"
+  },
+  {
+   "id": "conn",
+   "kind": "connect",
+   "in": [
+    "c1",
+    50.24
+   ],
+   "out": [
+    "c1",
+    56.8
+   ],
+   "head": "Biasa saya connect",
+   "left": "Claude",
+   "right": "Canva",
+   "at": [
+    "c1",
+    53.2
+   ],
+   "ok": "Connected"
+  },
+  {
+   "id": "chat-2",
+   "kind": "chat",
+   "in": [
+    "c1",
+    57.04
+   ],
+   "out": [
+    "c1",
+    66.1
+   ],
+   "prompt": "Tukar warna tajuk, besarkan logo, siapkan 3 saiz",
+   "typeDur": 2.2,
+   "reply": "Siap! Design dah dikemas kini.",
+   "replyAt": [
+    "c1",
+    63.4
+   ]
+  },
+  {
+   "id": "l-4",
+   "kind": "label",
+   "in": [
+    "c1",
+    66.58
+   ],
+   "out": [
+    "c1",
+    68.8
+   ],
+   "num": "PALING PENTING",
+   "text": "jimat masa"
+  },
+  {
+   "id": "b-jimat",
+   "kind": "bars",
+   "in": [
+    "c1",
+    69.1
+   ],
+   "out": [
+    "c1",
+    80.0
+   ],
+   "head": "Siapkan 5 video",
+   "rows": [
+    {
+     "label": "Sekarang (dengan Claude)",
+     "value": "20 minit",
+     "w": 0.07,
+     "good": true,
+     "at": [
+      "c1",
+      70.8
+     ]
+    },
+    {
+     "label": "Dulu",
+     "value": "4 – 5 jam",
+     "w": 1.0,
+     "at": [
+      "c1",
+      75.2
+     ]
+    }
+   ],
+   "foot": "Jimat 4 jam 20 minit",
+   "footAt": [
+    "c1",
+    78.3
+   ]
+  },
+  {
+   "id": "verdict",
+   "kind": "verdict",
+   "in": [
+    "c1",
+    80.72
+   ],
+   "out": [
+    "c1",
+    85.0
+   ],
+   "question": "Mahalnya Claude Pro?",
+   "stamp": "BERBALOI",
+   "why": "masa yang dijimat lebih mahal",
+   "stampAt": [
+    "c1",
+    81.0
+   ]
+  },
+  {
+   "id": "cmt",
+   "kind": "comment",
+   "in": [
+    "c1",
+    85.0
+   ],
+   "head": "Anda guna Claude untuk apa?",
+   "who": "anda",
+   "avatar": "A",
+   "typed": "Saya guna Claude untuk...",
+   "button": "Comment kat bawah",
+   "buttonAt": [
+    "c1",
+    88.5
+   ],
+   "heartAt": [
+    "c1",
+    91.4
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "file": "whoosh.mp3",
+   "at": 0.0,
+   "dur": 0.57,
+   "vol": 0.2
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": 2.66,
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.3
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    1.64
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    2.6
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.28
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    5.0
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.28
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    8.54
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    10.96
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.28
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    23.5
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    24.3
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    25.6
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    28.2
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    34.46
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.28
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    39.6
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    41.4
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.2
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    42.1
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.2
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    42.9
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.2
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    43.7
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.2
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    44.5
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.25
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    46.58
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.28
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    50.24
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "sparkle.mp3",
+   "at": [
+    "c1",
+    53.9
+   ],
+   "dur": 1.8,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    57.04
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    63.4
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.28
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    66.58
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.28
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    69.1
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": [
+    "c1",
+    78.3
+   ],
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.28
+  },
+  {
+   "file": "impact-bass-2.mp3",
+   "at": [
+    "c1",
+    81.0
+   ],
+   "lead": 0.04,
+   "dur": 2.0,
+   "vol": 0.32
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    85.0
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    88.5
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    91.4
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.25
+  }
+ ],
+ "name": "Mahalnya Claude Pro. Berbaloi Ke?",
+ "header": {
+  "in": [
+   "c2",
+   4.42
+  ],
+  "title": "Mahalnya Claude Pro",
+  "sub": "berbaloi ke?"
+ }
+}

@@ -1,0 +1,68 @@
+<template>
+  <style>
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-600.woff2") format("woff2"); font-weight: 600; }
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-800.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-400.woff2") format("woff2"); font-weight: 400; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-700.woff2") format("woff2"); font-weight: 700; }
+      :root {
+        --ink: #141414;
+        --paper: #ffffff;
+        --gold: #ffe066;
+        --gold-deep: #f2b705;
+        --gold-hi: #fff1a8;
+        --btn-ink: #1d1400;
+        --ember: #ff5a5f;
+        --claude: #d97757;
+        --serif: "Poppins", Arial, sans-serif;
+        --sans: "Poppins", Arial, sans-serif;
+        --em-style: normal;
+        --cap-right: 192px;
+        --title-size: 112px;
+        --slam-size: 150px;
+        --hook-scrim: .25;
+        --cta-size: 104px;
+      }
+    #root { position: absolute; inset: 0; overflow: visible; pointer-events: none; }
+
+    .panel { position: absolute; left: 120px; right: 192px; top: 300px; border-radius: 28px; padding: 22px 28px 24px;
+             background: rgba(22,22,22,.86); border: 1px solid rgba(255,255,255,.14);
+             box-shadow: 0 26px 70px rgba(0,0,0,.45); color: #fff; font-family: var(--sans); }
+    .phead { display: flex; align-items: center; gap: 14px; font: 700 30px/1 var(--sans); color: rgba(255,255,255,.75); }
+    .spark { width: 38px; height: 38px; color: var(--claude); }
+    .pk { font: 800 30px/1 var(--sans); letter-spacing: .2em; color: var(--gold); text-transform: uppercase; }
+
+    .link { display: flex; align-items: center; justify-content: space-between; margin-top: 14px; }
+    .app { display: flex; flex-direction: column; align-items: center; gap: 12px; font: 800 36px/1 var(--sans); color: #fff; }
+    .ico { width: 100px; height: 100px; border-radius: 28px; display: flex; align-items: center; justify-content: center;
+           font: 800 60px/1 var(--sans); color: #fff; box-shadow: 0 14px 30px rgba(0,0,0,.4); }
+    .ico.l { background: #f4ede4; } .ico.l .spark { width: 60px; height: 60px; }
+    .ico.r { background: #2b2b2b; border: 2px solid rgba(255,255,255,.18); }
+    .wire { position: relative; flex: 1; height: 8px; margin: 0 26px 46px; border-radius: 4px; background: rgba(255,255,255,.16); }
+    .fill { position: absolute; inset: 0; border-radius: 4px; background: var(--gold); transform-origin: 0 50%; transform: scaleX(0); }
+    .pulse { position: absolute; top: -9px; left: 0; width: 26px; height: 26px; border-radius: 50%; background: var(--gold);
+             box-shadow: 0 0 24px var(--gold); opacity: 0; }
+    .ok { position: absolute; right: 28px; top: 22px; font: 800 30px/1 var(--sans); color: #7dff9a; opacity: 0; }
+
+  </style>
+  <div id="root" data-composition-id="conn" data-start="0" data-duration="6.3" data-width="1080" data-height="1920">
+    <div id="conn-p" class="panel">
+      <div class="pk">Biasa saya connect</div>
+      <div class="link">
+        <div id="conn-l" class="app"><div class="ico l"><svg class="spark" viewBox="0 0 24 24"><g stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 2.5v19"/><path d="M2.5 12h19"/><path d="M5.3 5.3l13.4 13.4"/><path d="M18.7 5.3L5.3 18.7"/></g></svg></div><span>Claude</span></div>
+        <div class="wire"><div id="conn-f" class="fill"></div></div>
+        <div id="conn-r" class="app"><div class="ico r"><svg viewBox="0 0 48 48" width="60" height="60"><rect x="5" y="5" width="20" height="20" rx="4" fill="#ffe066"/><circle cx="33" cy="33" r="11" fill="#ff7a59"/><path d="M28 6l14 0-7 13z" fill="#7dd3fc"/></svg></div><span>Canva</span></div>
+      </div>
+      <div id="conn-ok" class="ok">✓ Connected</div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#conn-p", {opacity: 0, y: -30, scale: 0.92, filter: "blur(8px)"}, {opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.45, ease: "expo.out"}, 0.0);
+    tl.fromTo("#conn-l", {scale: 0.5, opacity: 0}, {scale: 1, opacity: 1, duration: 0.4, ease: "back.out(2)"}, 0.1);
+    tl.fromTo("#conn-r", {scale: 0.5, opacity: 0}, {scale: 1, opacity: 1, duration: 0.4, ease: "back.out(2)"}, 2.9667);
+    tl.to("#conn-f", {scaleX: 1, duration: 0.5, ease: "power2.inOut"}, 3.1667);
+    tl.fromTo("#conn-ok", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.3, ease: "expo.out"}, 3.7);
+    tl.to("#conn-p", {opacity: 0, y: -20, filter: "blur(10px)", duration: 0.22, ease: "power2.in"}, 6.0667);
+    window.__timelines["conn"] = tl;
+  </script>
+</template>

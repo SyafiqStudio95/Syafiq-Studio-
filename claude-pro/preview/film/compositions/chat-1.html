@@ -1,0 +1,63 @@
+<template>
+  <style>
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-600.woff2") format("woff2"); font-weight: 600; }
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-800.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-400.woff2") format("woff2"); font-weight: 400; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-700.woff2") format("woff2"); font-weight: 700; }
+      :root {
+        --ink: #141414;
+        --paper: #ffffff;
+        --gold: #ffe066;
+        --gold-deep: #f2b705;
+        --gold-hi: #fff1a8;
+        --btn-ink: #1d1400;
+        --ember: #ff5a5f;
+        --claude: #d97757;
+        --serif: "Poppins", Arial, sans-serif;
+        --sans: "Poppins", Arial, sans-serif;
+        --em-style: normal;
+        --cap-right: 192px;
+        --title-size: 112px;
+        --slam-size: 150px;
+        --hook-scrim: .25;
+        --cta-size: 104px;
+      }
+    #root { position: absolute; inset: 0; overflow: visible; pointer-events: none; }
+
+    .panel { position: absolute; left: 120px; right: 192px; top: 300px; border-radius: 28px; padding: 22px 28px 24px;
+             background: rgba(22,22,22,.86); border: 1px solid rgba(255,255,255,.14);
+             box-shadow: 0 26px 70px rgba(0,0,0,.45); color: #fff; font-family: var(--sans); }
+    .phead { display: flex; align-items: center; gap: 14px; font: 700 30px/1 var(--sans); color: rgba(255,255,255,.75); }
+    .spark { width: 38px; height: 38px; color: var(--claude); }
+    .pk { font: 800 30px/1 var(--sans); letter-spacing: .2em; color: var(--gold); text-transform: uppercase; }
+
+    .tagpro { margin-left: auto; font: 800 28px/1 var(--sans); color: #1d1400; background: var(--gold); padding: 8px 14px; border-radius: 999px; }
+    .box { position: relative; margin-top: 16px; min-height: 96px; padding: 20px 100px 20px 24px; border-radius: 22px;
+           background: #2c2c2c; border: 1px solid rgba(255,255,255,.12); font: 600 38px/1.25 var(--sans); color: #fff; }
+    .wd { display: inline-block; white-space: nowrap; }
+    .tc { display: inline-block; opacity: 0; }
+    .cur { display: inline-block; width: 4px; height: 44px; background: var(--claude); vertical-align: -8px; margin-left: 4px; }
+    .send { position: absolute; right: 18px; bottom: 16px; width: 60px; height: 60px; border-radius: 18px; background: var(--claude);
+            display: flex; align-items: center; justify-content: center; }
+    .reply { display: flex; gap: 14px; align-items: center; margin-top: 16px; font: 700 36px/1.2 var(--sans); color: #fff; opacity: 0; }
+    .reply .spark { flex: none; }
+
+  </style>
+  <div id="root" data-composition-id="chat-1" data-start="0" data-duration="1.2667" data-width="1080" data-height="1920">
+    <div id="chat-1-p" class="panel">
+      <div class="phead"><svg class="spark" viewBox="0 0 24 24"><g stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 2.5v19"/><path d="M2.5 12h19"/><path d="M5.3 5.3l13.4 13.4"/><path d="M18.7 5.3L5.3 18.7"/></g></svg><span>Claude</span><span class="tagpro">Pro</span></div>
+      <div class="box"><span class="typed"><span class="wd"><span class="tc">E</span><span class="tc">d</span><span class="tc">i</span><span class="tc">t</span><span class="tc">&nbsp;</span></span><span class="wd"><span class="tc">v</span><span class="tc">i</span><span class="tc">d</span><span class="tc">e</span><span class="tc">o</span><span class="tc">&nbsp;</span></span><span class="wd"><span class="tc">s</span><span class="tc">a</span><span class="tc">y</span><span class="tc">a</span></span></span><span id="chat-1-cur" class="cur"></span>
+        <div id="chat-1-send" class="send"><svg viewBox="0 0 24 24" width="34" height="34"><path d="M12 19V5M6 11l6-6 6 6" stroke="#fff" stroke-width="2.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+      
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#chat-1-p", {opacity: 0, y: -30, scale: 0.92, filter: "blur(8px)"}, {opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.45, ease: "expo.out"}, 0.0);
+    tl.to("#chat-1-p .tc", {opacity: 1, duration: 0.01, stagger: 0.0400}, 0.3);
+    tl.fromTo("#chat-1-cur", {opacity: 1}, {opacity: 0, duration: 0.2, repeat: 3, yoyo: true, ease: "none"}, 0.3);
+    tl.fromTo("#chat-1-send", {scale: 1}, {scale: 1.18, duration: 0.12, yoyo: true, repeat: 1, ease: "power2.out"}, 0.9333);
+    tl.to("#chat-1-p", {opacity: 0, y: -20, filter: "blur(10px)", duration: 0.22, ease: "power2.in"}, 1.0333);
+    window.__timelines["chat-1"] = tl;
+  </script>
+</template>

@@ -1,0 +1,66 @@
+<template>
+  <style>
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-600.woff2") format("woff2"); font-weight: 600; }
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-800.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-400.woff2") format("woff2"); font-weight: 400; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-700.woff2") format("woff2"); font-weight: 700; }
+      :root {
+        --ink: #141414;
+        --paper: #ffffff;
+        --gold: #ffe066;
+        --gold-deep: #f2b705;
+        --gold-hi: #fff1a8;
+        --btn-ink: #1d1400;
+        --ember: #ff5a5f;
+        --claude: #d97757;
+        --serif: "Poppins", Arial, sans-serif;
+        --sans: "Poppins", Arial, sans-serif;
+        --em-style: normal;
+        --cap-right: 192px;
+        --title-size: 112px;
+        --slam-size: 150px;
+        --hook-scrim: .25;
+        --cta-size: 104px;
+      }
+    #root { position: absolute; inset: 0; overflow: visible; pointer-events: none; }
+
+    .panel { position: absolute; left: 120px; right: 192px; top: 300px; border-radius: 28px; padding: 22px 28px 24px;
+             background: rgba(22,22,22,.86); border: 1px solid rgba(255,255,255,.14);
+             box-shadow: 0 26px 70px rgba(0,0,0,.45); color: #fff; font-family: var(--sans); }
+    .phead { display: flex; align-items: center; gap: 14px; font: 700 30px/1 var(--sans); color: rgba(255,255,255,.75); }
+    .spark { width: 38px; height: 38px; color: var(--claude); }
+    .pk { font: 800 30px/1 var(--sans); letter-spacing: .2em; color: var(--gold); text-transform: uppercase; }
+
+    .cm { display: flex; gap: 18px; align-items: flex-start; margin-top: 16px; }
+    .av { flex: none; width: 76px; height: 76px; border-radius: 50%; background: var(--claude); color: #fff; font: 800 38px/76px var(--sans); text-align: center; }
+    .cb { flex: 1; }
+    .cn { font: 700 28px/1 var(--sans); color: rgba(255,255,255,.6); }
+    .ct { margin-top: 8px; font: 700 40px/1.25 var(--sans); color: #fff; min-height: 50px; }
+    .wd { display: inline-block; white-space: nowrap; }
+    .tc { display: inline-block; opacity: 0; }
+    .cur { display: inline-block; width: 4px; height: 42px; background: var(--gold); vertical-align: -6px; margin-left: 4px; }
+    .hrt { flex: none; color: rgba(255,255,255,.4); margin-top: 20px; }
+    .cbtn { margin-top: 16px; text-align: center; padding: 18px; border-radius: 999px; background: var(--gold); color: #1d1400; font: 800 42px/1 var(--sans); }
+
+  </style>
+  <div id="root" data-composition-id="cmt" data-start="0" data-duration="9.2667" data-width="1080" data-height="1920">
+    <div id="cmt-p" class="panel">
+      <div class="pk">Anda guna Claude untuk apa?</div>
+      <div class="cm"><div class="av">A</div>
+        <div class="cb"><div class="cn">anda</div><div class="ct"><span class="wd"><span class="tc">S</span><span class="tc">a</span><span class="tc">y</span><span class="tc">a</span><span class="tc">&nbsp;</span></span><span class="wd"><span class="tc">g</span><span class="tc">u</span><span class="tc">n</span><span class="tc">a</span><span class="tc">&nbsp;</span></span><span class="wd"><span class="tc">C</span><span class="tc">l</span><span class="tc">a</span><span class="tc">u</span><span class="tc">d</span><span class="tc">e</span><span class="tc">&nbsp;</span></span><span class="wd"><span class="tc">u</span><span class="tc">n</span><span class="tc">t</span><span class="tc">u</span><span class="tc">k</span><span class="tc">.</span><span class="tc">.</span><span class="tc">.</span></span><span id="cmt-cur" class="cur"></span></div></div>
+        <div id="cmt-hrt" class="hrt"><svg viewBox="0 0 24 24" width="44" height="44"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.7 4.5c2.1 0 3.6 1.2 5.3 3.1 1.7-1.9 3.2-3.1 5.3-3.1 3.7 0 5.8 3.9 4.3 7.3C19.5 16.4 12 21 12 21z" fill="currentColor"/></svg></div>
+      </div>
+      <div id="cmt-btn" class="cbtn">Comment kat bawah</div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#cmt-p", {opacity: 0, y: -30, scale: 0.92, filter: "blur(8px)"}, {opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.45, ease: "expo.out"}, 0.0);
+    tl.to("#cmt-p .tc", {opacity: 1, duration: 0.01, stagger: 0.0720}, 0.4);
+    tl.fromTo("#cmt-cur", {opacity: 1}, {opacity: 0, duration: 0.2, repeat: 23, yoyo: true, ease: "none"}, 0.4);
+    tl.fromTo("#cmt-btn", {opacity: 0, y: 30, scale: 0.85}, {opacity: 1, y: 0, scale: 1, duration: 0.5, ease: "back.out(1.8)"}, 2.0667);
+    tl.to("#cmt-hrt", {color: "#ff4d6d", scale: 1.35, duration: 0.18, ease: "power2.out"}, 4.6333);
+    tl.to("#cmt-hrt", {scale: 1, duration: 0.3, ease: "power2.inOut"}, 4.8667);
+    window.__timelines["cmt"] = tl;
+  </script>
+</template>

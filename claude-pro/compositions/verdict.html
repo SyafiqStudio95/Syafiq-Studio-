@@ -1,0 +1,50 @@
+<template>
+  <style>
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-600.woff2") format("woff2"); font-weight: 600; }
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-800.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-400.woff2") format("woff2"); font-weight: 400; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-700.woff2") format("woff2"); font-weight: 700; }
+      :root {
+        --ink: #141414;
+        --paper: #ffffff;
+        --gold: #ffe066;
+        --gold-deep: #f2b705;
+        --gold-hi: #fff1a8;
+        --btn-ink: #1d1400;
+        --ember: #ff5a5f;
+        --claude: #d97757;
+        --serif: "Poppins", Arial, sans-serif;
+        --sans: "Poppins", Arial, sans-serif;
+        --em-style: normal;
+        --cap-right: 192px;
+        --title-size: 112px;
+        --slam-size: 150px;
+        --hook-scrim: .25;
+        --cta-size: 104px;
+      }
+    #root { position: absolute; inset: 0; overflow: visible; pointer-events: none; }
+
+    .ver { position: absolute; left: 120px; right: 192px; top: 300px; text-align: center; }
+    .q { font: 800 50px/1.1 var(--sans); color: #fff; text-shadow: 0 3px 18px rgba(0,0,0,.7); }
+    .stamp { display: inline-block; margin-top: 18px; padding: 14px 40px 18px; border: 8px solid var(--gold); border-radius: 22px;
+             font: 800 112px/1 var(--sans); color: var(--gold); letter-spacing: -.02em; background: rgba(20,20,20,.55);
+             box-shadow: 0 18px 50px rgba(0,0,0,.4); transform: rotate(-4deg); }
+    .why { margin-top: 20px; font: 700 40px/1.15 var(--sans); color: #fff; text-shadow: 0 3px 18px rgba(0,0,0,.75); }
+
+  </style>
+  <div id="root" data-composition-id="verdict" data-start="0" data-duration="2.9333" data-width="1080" data-height="1920">
+    <div id="verdict-w" class="ver">
+      <div id="verdict-q" class="q">Mahalnya Claude Pro?</div>
+      <div id="verdict-s" class="stamp">BERBALOI</div>
+      <div id="verdict-why" class="why">masa yang dijimat lebih mahal</div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#verdict-q", {opacity: 0, y: 20}, {opacity: 1, y: 0, duration: 0.3, ease: "expo.out"}, 0);
+    tl.fromTo("#verdict-s", {opacity: 0, scale: 2.2, rotation: -14}, {opacity: 1, scale: 1, rotation: -4, duration: 0.32, ease: "power4.in"}, 0.0);
+    tl.fromTo("#verdict-why", {opacity: 0, filter: "blur(8px)"}, {opacity: 1, filter: "blur(0px)", duration: 0.3, ease: "power3.out"}, 0.5333);
+    tl.to("#verdict-w", {opacity: 0, y: -20, filter: "blur(10px)", duration: 0.22, ease: "power2.in"}, 2.7);
+    window.__timelines["verdict"] = tl;
+  </script>
+</template>

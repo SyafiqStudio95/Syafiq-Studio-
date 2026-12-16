@@ -1,0 +1,50 @@
+<template>
+  <style>
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-600.woff2") format("woff2"); font-weight: 600; }
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-800.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-400.woff2") format("woff2"); font-weight: 400; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-700.woff2") format("woff2"); font-weight: 700; }
+      :root {
+        --ink: #141414;
+        --paper: #ffffff;
+        --gold: #ffe066;
+        --gold-deep: #f2b705;
+        --gold-hi: #fff1a8;
+        --btn-ink: #1d1400;
+        --ember: #ff5a5f;
+        --claude: #d97757;
+        --serif: "Poppins", Arial, sans-serif;
+        --sans: "Poppins", Arial, sans-serif;
+        --em-style: normal;
+        --cap-right: 192px;
+        --title-size: 112px;
+        --slam-size: 150px;
+        --hook-scrim: .25;
+        --cta-size: 104px;
+      }
+    #root { position: absolute; inset: 0; overflow: visible; pointer-events: none; }
+
+    .lab { position: absolute; left: 120px; right: 192px; top: 300px; text-align: center; }
+    .num { display: inline-block; padding: 10px 22px; border-radius: 999px; background: rgba(20,20,20,.8); font: 800 40px/1 var(--sans); color: #fff; letter-spacing: .04em; }
+    .big { font: 800 126px/1 var(--sans); color: var(--gold); letter-spacing: -.03em; margin-top: 10px;
+           text-shadow: 0 4px 0 rgba(0,0,0,.3), 0 10px 40px rgba(0,0,0,.6); white-space: nowrap; }
+    .big .ch { display: inline-block; }
+    .ls { display: inline-block; padding: 8px 20px; border-radius: 14px; background: rgba(20,20,20,.7); font: 700 42px/1.1 var(--sans); color: #fff; margin-top: 12px; }
+
+  </style>
+  <div id="root" data-composition-id="l-1" data-start="0" data-duration="3.0333" data-width="1080" data-height="1920">
+    <div id="l-1-w" class="lab">
+      <div id="l-1-n" class="num">01/03</div>
+      <div id="l-1-t" class="big"><span class="ch">e</span><span class="ch">d</span><span class="ch">i</span><span class="ch">t</span><span class="ch">&nbsp;</span><span class="ch">v</span><span class="ch">i</span><span class="ch">d</span><span class="ch">e</span><span class="ch">o</span></div>
+      <div id="l-1-s" class="ls">dari awal sampai siap</div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#l-1-n", {opacity: 0, y: 20}, {opacity: 1, y: 0, duration: 0.3, ease: "expo.out"}, 0);
+    tl.fromTo("#l-1-t .ch", {opacity: 0, y: 50, scale: 0.6}, {opacity: 1, y: 0, scale: 1, duration: 0.42, ease: "back.out(2)", stagger: 0.03}, 0.08);
+    tl.fromTo("#l-1-s", {opacity: 0, filter: "blur(8px)"}, {opacity: 1, filter: "blur(0px)", duration: 0.3, ease: "power3.out"}, 0.45);
+    tl.to("#l-1-w", {opacity: 0, y: -20, filter: "blur(10px)", duration: 0.22, ease: "power2.in"}, 2.8);
+    window.__timelines["l-1"] = tl;
+  </script>
+</template>

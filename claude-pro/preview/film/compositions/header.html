@@ -1,0 +1,47 @@
+<template>
+  <style>
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-600.woff2") format("woff2"); font-weight: 600; }
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-800.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-400.woff2") format("woff2"); font-weight: 400; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-700.woff2") format("woff2"); font-weight: 700; }
+      :root {
+        --ink: #141414;
+        --paper: #ffffff;
+        --gold: #ffe066;
+        --gold-deep: #f2b705;
+        --gold-hi: #fff1a8;
+        --btn-ink: #1d1400;
+        --ember: #ff5a5f;
+        --claude: #d97757;
+        --serif: "Poppins", Arial, sans-serif;
+        --sans: "Poppins", Arial, sans-serif;
+        --em-style: normal;
+        --cap-right: 192px;
+        --title-size: 112px;
+        --slam-size: 150px;
+        --hook-scrim: .25;
+        --cta-size: 104px;
+      }
+    #root { position: absolute; inset: 0; overflow: visible; pointer-events: none; }
+
+    .hdr { position: absolute; left: 120px; right: 192px; top: 330px; text-align: center; }
+    .ht { font: 800 70px/1 var(--sans); color: var(--gold); letter-spacing: -.02em; text-shadow: 0 3px 0 rgba(0,0,0,.3), 0 6px 28px rgba(0,0,0,.6); }
+    .hs { font: 700 44px/1 var(--sans); color: #fff; margin-top: 6px; text-shadow: 0 3px 18px rgba(0,0,0,.7); }
+
+  </style>
+  <div id="root" data-composition-id="header" data-start="0" data-duration="76.7" data-width="1080" data-height="1920">
+    <div id="hdr" class="hdr">
+      <div id="hdr-t" class="ht">Mahalnya Claude Pro</div>
+      <div id="hdr-s" class="hs">berbaloi ke?</div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#hdr-t", {opacity: 0, y: -24, filter: "blur(8px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.4, ease: "expo.out"}, 0);
+    tl.fromTo("#hdr-s", {opacity: 0, y: -14}, {opacity: 1, y: 0, duration: 0.35, ease: "expo.out"}, 0.12);
+    tl.to("#hdr", {opacity: 0, y: -16, duration: 0.18, ease: "power2.in"}, 1.3667);
+    tl.to("#hdr", {opacity: 1, y: 0, duration: 0.3, ease: "expo.out"}, 12.7);
+    tl.to("#hdr", {opacity: 0, y: -16, duration: 0.18, ease: "power2.in"}, 14.3333);
+    window.__timelines["header"] = tl;
+  </script>
+</template>
