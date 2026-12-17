@@ -7,7 +7,7 @@ P = os.path.join(ROOT, "edit.json")
 E = json.load(open(P, encoding="utf8"))
 SRC = json.load(open(os.path.join(ROOT, "sources.json")))
 E["sources"] = {k: v["file"] for k, v in SRC.items()}
-E["sources"].update({"v1": "assets/video/v1.mp4", "r1": "assets/video/r1.mp4", "r2": "assets/video/r2.mp4", "r3": "assets/video/r3.mp4", "r4": "assets/video/r4.mp4", "r5": "assets/video/r5.mp4"})
+E["sources"].update({"v1": "assets/video/v1.mp4", "r1": "assets/video/r1.mp4", "r3": "assets/video/r3.mp4", "r5": "assets/video/r5.mp4"})
 E["edl"][[s["src"] for s in E["edl"]].index("c7")]["gain"] = -12  # test bunyi: music down to the voice level
 
 E["theme"] = {
@@ -19,12 +19,12 @@ E["theme"] = {
             "--title-size": "112px", "--slam-size": "140px", "--hook-scrim": ".45", "--panel": "440px"}}
 
 E["hook"] = {"overVoice": True,
- "clips": [{"src": "r2", "in": 0.3, "out": 1.12}, {"src": "r4", "in": 0.3, "out": 1.12}, {"src": "r1", "in": 0.3, "out": 1.12}],
+ "clips": [{"src": "r5", "in": 0.3, "out": 1.12}, {"src": "r1", "in": 0.3, "out": 1.12}, {"src": "r3", "in": 0.3, "out": 1.12}],
  "lines": [{"text": "BARU JOGGING", "style": "kicker", "y": 600, "in": 0.05, "out": 2.46},
            {"text": "dah mandi peluh?", "style": "question", "y": 680, "in": 1.4, "out": 2.46}]}
 
 # full-screen b-roll over the voice: (film start, src, src in); each runs to the next one
-OV = [(2.46, "c16", 9.0), (4.3, "c8", 0.0), (5.75, "r5", 0.3), (7.3, "r3", 0.3),
+OV = [(2.46, "c16", 9.0), (4.3, "c8", 0.0), (5.75, "r3", 1.8), (7.3, "r1", 1.8),
       (8.82, "c18", 5.0), (10.6, "c12", 9.0), (12.96, "c21", 0.3), (14.1, "c20", 0.0), (15.15, "c4", 6.0),
       (16.96, "c11", 30.0), (18.8, "c3", 12.0), (20.63, "c13", 6.0),
       (32.65, "c5", 0.0), (34.8, "c9", 0.0), (37.46, "c13", 8.0), (39.9, "c10", 12.0), (41.57, "c18", 2.0),
@@ -79,6 +79,6 @@ E["grade"] = {"note": "Teal-amber LUT like Video 1; jogging photo hook; dark pai
           "temperature": 0.02, "vibrance": 0.12, "saturation": 0.03},
           "wheels": {"highlights": {"hue": 45, "amount": 0.04, "level": 0}}, "details": {"vignette": 0.08, "vignetteFeather": 0.75}},
  "exposure": {k: 0 for k in E["sources"]}, "bakedLut": "grading/teal-amber.cube"}
-E["grade"]["exposure"].update({"c5": 0.15, "c21": 0.2, "c17": 0.1, "c19": 0.1, "c7": 0.05, "r1": 0, "r2": 0, "r3": 0, "r4": 0, "r5": 0})
+E["grade"]["exposure"].update({"c5": 0.15, "c21": 0.2, "c17": 0.1, "c19": 0.1, "c7": 0.05, "r1": 0, "r3": 0, "r5": 0})
 json.dump(E, open(P, "w"), ensure_ascii=False, indent=1)
 print("film", AEND, "+ tail", E["tail"]["dur"], "overlays", len(ov), "cards", len(E["cards"]), "sfx", len(sfx))
