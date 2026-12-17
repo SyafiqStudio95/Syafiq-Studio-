@@ -1,0 +1,21 @@
+# Voice-over Video 5 (skrip jogging / mandi peluh), penuh. c7 = test bunyi 10 s (lagu dari telefon), gain -12 dB.
+v1 0.04 2.30 . | Baru *jogging* sekejap,|dah mandi *peluh*?
+v1 2.72 5.80 . | *Solohour* *ST9*|ada *IPX4*.
+v1 6.20 9.06 . | Sesuai untuk anda|yang *berpeluh*|masa aktif bersukan.
+v1 9.46 11.82 | Beratnya hanya *3.5* *gram*,
+v1 12.10 13.54 . | *selesa* dipakai lama.
+v1 13.90 15.88 . | Case nya *kecil*,|senang masuk *poket*.
+v1 16.26 17.86 . | Ada warna *hitam*|dan *putih*.
+v1 18.26 21.72 . | Pemacu besar *13mm*,|bunyi pun *padu*.
+v1 22.10 23.70 . | Jom kita dengar|kualiti *audio* nya.
+c7 1.05 11.05 . |
+v1 24.14 28.74 . | *Bluetooth* *6.0*,|sambungan lebih *stabil*|dan *low* *latency*.
+v1 29.18 29.74 | Tap *sekali*,
+v1 30.06 31.60 . | pasang atau|berhentikan lagu.
+v1 31.94 33.40 . | *Dua* kali,|lagu depan.
+v1 33.76 35.22 . | *Tiga* kali,|lagu belakang.
+v1 35.62 36.16 . | Ada *call*?
+v1 36.52 37.70 . | Tap *dua* kali|untuk *angkat*.
+v1 38.16 38.66 . | Tak nak jawab?
+v1 39.00 40.20 . | Tekan *tahan* dua saat.
+v1 40.66 43.27 . | Tekan *beg* *kuning*,|masuk dalam *troli* dulu!
