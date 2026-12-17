@@ -1,0 +1,22 @@
+# src start end [. = sentence end] | caption groups (*word* = emphasis)
+# dropped: 22.59-23.81 "Bila guna," (restart), 28.52-29.41 "Kalau tak..." (restart),
+#          34.67-35.50 "Boleh sambungkan." + 35.71-35.90 "Mod" (stumble)
+c1 0.35 2.14 | Setiap kali|habis guna,
+c1 2.39 5.62 | cabut *receiver* mouse,|lepas itu terlupa|letak mana.
+c1 5.87 6.63 . | Pernah *alami*?
+c1 6.87 8.34 . | Receiver itu *kecil*.
+c1 8.89 12.56 . | Cabut sekejap,|letak di atas meja|dan esoknya dah *tak* *jumpa*.
+c1 12.71 16.84 . | Ada pula yang tertinggal|pada *laptop*,|lepas itu *hilang*|bila dibawa keluar.
+c1 16.98 19.53 . | Mouse ini *menyelesaikan*|masalah itu.
+c1 19.83 22.28 . | Receiver *tersimpan*|di bawah mouse.
+c1 24.17 26.75 . | Bila siap guna,|simpan semula|di *tempat* yang *sama*.
+c1 26.75 28.41 . | *Senang* dan|tak mudah *hilang*.
+c1 29.59 32.17 . | Kalau tak nak guna|receiver langsung,|*tak* *apa*.
+c1 32.40 34.45 | Mouse ni ada|mod *Bluetooth* juga,
+c1 35.97 38.10 . | jadi boleh sambung|*tanpa* receiver.
+c1 38.39 39.91 | Bentuknya *nipis*|dan padat,
+c1 40.03 41.49 . | hanya *92* *gram*.
+c1 41.96 44.60 . | Klik *tak* *berbunyi*|dan boleh *dicas* semula.
+c1 44.60 46.35 . | Kabel pengecasan|ada dalam *kotak*.
+c1 46.44 48.49 . | Tak perlu risau|receiver *hilang*.
+c1 48.76 50.64 . | Tekan *beg* *kuning*|di bawah sekarang!
