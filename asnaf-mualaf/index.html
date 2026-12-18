@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="ms" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-600.woff2") format("woff2"); font-weight: 600; }
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-800.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-400.woff2") format("woff2"); font-weight: 400; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-700.woff2") format("woff2"); font-weight: 700; }
+      :root {
+        --night: #04201d;
+        --deep: #073a33;
+        --teal: #0e5a4e;
+        --cream: #f6eedb;
+        --gold: #f2c14e;
+        --gold-soft: rgba(242, 193, 78, 0.18);
+        --mint: #8ad8bf;
+        --line: rgba(246, 238, 219, 0.16);
+        --display: "Poppins", Arial, sans-serif;
+        --sans: "Inter", Arial, sans-serif;
+      }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: var(--night); }
+      #root { position: relative; width: 100%; height: 100%; overflow: hidden; color: var(--cream); font-family: var(--sans); }
+
+      /* ---------- backdrop ---------- */
+      #bg { position: absolute; inset: 0;
+            background: radial-gradient(120% 70% at 50% 42%, #0d4c43 0%, var(--deep) 38%, var(--night) 100%); }
+      #glow { position: absolute; left: 140px; top: 560px; width: 800px; height: 800px; border-radius: 50%;
+              background: radial-gradient(circle, rgba(242,193,78,.16) 0%, rgba(242,193,78,0) 65%); }
+      #pattern { position: absolute; left: -460px; top: 200px; width: 2000px; height: 2000px; opacity: .07; }
+      #grain { position: absolute; inset: 0; opacity: .5;
+               background-image: radial-gradient(rgba(246,238,219,.07) 1px, transparent 1.4px); background-size: 36px 36px; }
+
+      /* ---------- chrome ---------- */
+      #topbar { position: absolute; left: 120px; right: 150px; top: 150px; display: flex; justify-content: space-between; align-items: center;
+                font: 700 28px/1 var(--sans); letter-spacing: .24em; text-transform: uppercase; color: rgba(246,238,219,.72); }
+      #topbar .dot { display: inline-block; width: 14px; height: 14px; border-radius: 50%; background: var(--gold); margin-right: 18px; vertical-align: 1px; }
+      #chapter { color: var(--gold); }
+      #source { position: absolute; left: 0; right: 0; bottom: 250px; text-align: center; font: 700 28px/1 var(--sans);
+                letter-spacing: .16em; text-transform: uppercase; color: rgba(246,238,219,.5); opacity: 0; }
+      #progress { position: absolute; left: 120px; right: 150px; bottom: 190px; height: 6px; border-radius: 3px; background: var(--line); }
+      #progress-fill { position: absolute; left: 0; top: 0; bottom: 0; width: 100%; border-radius: 3px; background: var(--gold); transform-origin: 0 50%; }
+      .tick { position: absolute; top: -7px; width: 20px; height: 20px; margin-left: -10px; border-radius: 50%; background: var(--night); border: 4px solid rgba(246,238,219,.35); }
+
+      /* ---------- shared ----------
+         readable text stays in the platform safe band: y 288-1248, x 120-888 (x 120-780 below y 840) */
+      .scene { position: absolute; inset: 0; opacity: 0; visibility: hidden; }
+      .head { position: absolute; left: 120px; width: 768px; top: 300px; font: 800 74px/1.12 var(--display); letter-spacing: -.01em; text-wrap: balance; }
+      .head em { font-style: normal; color: var(--gold); }
+      .kick { font: 700 28px/1 var(--sans); letter-spacing: .3em; text-transform: uppercase; color: var(--mint); margin-bottom: 26px; }
+      .w { display: inline-block; }
+      .big { font: 800 170px/.95 var(--display); letter-spacing: -.04em; color: var(--gold); }
+      .unit { font: 800 84px/1 var(--display); letter-spacing: -.02em; color: var(--gold); }
+      .lbl { font: 700 28px/1.3 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: rgba(246,238,219,.78); }
+      .card { position: absolute; left: 120px; width: 660px; border-radius: 30px; background: rgba(4,32,29,.55); border: 2px solid var(--line);
+              box-shadow: 0 30px 60px rgba(0,0,0,.25); }
+
+      /* S1 */
+      #s1-title { top: 310px; font-size: 84px; }
+      #s1-not { position: absolute; left: 130px; top: 700px; font: 600 60px/1.1 var(--display); color: var(--cream); }
+      #s1-not s { text-decoration: none; position: relative; }
+      #s1-strike { position: absolute; left: -6px; right: -6px; top: 52%; height: 8px; border-radius: 4px; background: var(--gold); transform-origin: 0 50%; }
+      #s1-path { position: absolute; left: 0; top: 830px; width: 1080px; height: 880px; overflow: visible; }
+      .pin { font: 700 30px/1 var(--sans); letter-spacing: .26em; fill: var(--gold); }
+
+      /* S2 */
+      .q { height: 150px; display: flex; align-items: center; gap: 30px; padding: 0 36px; }
+      .q .ico { flex: 0 0 90px; height: 90px; border-radius: 24px; background: var(--gold-soft); display: grid; place-items: center; }
+      .q .ico svg { width: 54px; height: 54px; }
+      .q .txt { font: 600 42px/1.15 var(--display); }
+
+      /* S3 */
+      #s3-year { position: absolute; left: 0; right: 0; top: 170px; text-align: center; font: 800 320px/1 var(--display); letter-spacing: -.04em;
+                 color: transparent; -webkit-text-stroke: 3px rgba(246,238,219,.22); }
+      #s3-money { position: absolute; left: 120px; width: 768px; top: 345px; }
+      #s3-money .lbl { margin-top: 20px; }
+      #s3-fam { position: absolute; left: 120px; width: 660px; top: 650px; }
+      #s3-fam-num { display: flex; align-items: center; gap: 26px; }
+      #s3-fam-num .n { font: 800 120px/1 var(--display); letter-spacing: -.03em; color: var(--cream); }
+      #s3-grid { margin-top: 34px; display: grid; grid-template-columns: repeat(12, 1fr); gap: 16px 0; justify-items: center; }
+      #s3-grid svg { width: 46px; height: 46px; }
+      .key { margin-top: 26px; font: 400 28px/1 var(--sans); color: rgba(246,238,219,.6); }
+
+      /* S4 */
+      #s4-a { position: absolute; left: 120px; width: 768px; top: 360px; }
+      #s4-grid { position: absolute; left: 120px; width: 660px; top: 640px; display: grid; grid-template-columns: repeat(15, 1fr); gap: 10px 0; justify-items: center; }
+      #s4-grid svg { width: 38px; height: 38px; }
+      #s4-b { top: 920px; height: 310px; padding: 36px 44px; }
+      #s4-b .row { display: flex; align-items: baseline; gap: 18px; }
+      .ratio { margin-top: 24px; display: flex; align-items: center; gap: 16px; font: 600 32px/1.2 var(--display); color: var(--mint); }
+      .ratio svg { flex: 0 0 44px; width: 44px; height: 44px; }
+
+      /* S5 */
+      .aid { height: 210px; padding: 34px 40px 0 160px; }
+      .aid .ico { position: absolute; left: 36px; top: 40px; width: 96px; height: 96px; border-radius: 24px; background: var(--gold-soft); display: grid; place-items: center; }
+      .aid .ico svg { width: 58px; height: 58px; }
+      .aid .t { font: 800 42px/1.1 var(--display); }
+      .aid .d { margin-top: 10px; font: 700 30px/1.2 var(--sans); color: var(--gold); }
+      .bar { position: absolute; left: 160px; right: 120px; bottom: 34px; height: 12px; border-radius: 6px; background: var(--line); overflow: hidden; }
+      .bar i { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 6px; background: var(--mint); transform-origin: 0 50%; }
+      .bar-l { position: absolute; right: 40px; bottom: 26px; font: 700 28px/1 var(--sans); color: rgba(246,238,219,.6); }
+      #s5-c { border-color: rgba(242,193,78,.6); background: rgba(242,193,78,.08); }
+
+      /* S6 */
+      #s6-walk { position: absolute; left: 0; top: 560px; width: 1080px; height: 640px; overflow: visible; }
+      #s6-line2 { position: absolute; left: 120px; width: 660px; top: 1050px; font: 600 44px/1.25 var(--display); text-wrap: balance; }
+      #s6-line2 em { font-style: normal; color: var(--gold); }
+
+      /* S7 */
+      #s7-thanks { top: 300px; text-align: center; font-size: 70px; }
+      #s7-rule { position: absolute; left: 434px; width: 140px; top: 620px; height: 8px; border-radius: 4px; background: var(--gold); transform-origin: 50% 50%; }
+      #s7-cta { position: absolute; left: 120px; width: 660px; top: 680px; text-align: center; }
+      #s7-cta .a { font: 400 40px/1.3 var(--sans); color: rgba(246,238,219,.85); }
+      #s7-cta .b { margin-top: 8px; font: 800 56px/1.15 var(--display); }
+      #s7-url { display: inline-block; margin-top: 48px; padding: 24px 44px; border-radius: 999px; background: var(--gold); color: var(--night);
+                font: 800 34px/1 var(--display); letter-spacing: 0; }
+      #s7-sign { position: absolute; left: 0; right: 0; top: 1290px; text-align: center; }
+      #s7-sign svg { width: 120px; height: 120px; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="62.6" data-fps="30" data-width="1080" data-height="1920">
+      <!-- shared symbols -->
+      <svg width="0" height="0" style="position:absolute">
+        <defs>
+          <symbol id="i-person" viewBox="0 0 48 48"><circle cx="24" cy="13" r="8.5" fill="currentColor"/><path d="M8 44c0-10 7-17 16-17s16 7 16 17z" fill="currentColor"/></symbol>
+          <symbol id="i-home" viewBox="0 0 48 48"><path d="M6 23 24 8l18 15v19a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2z" fill="currentColor"/><rect x="19" y="29" width="10" height="15" rx="1.5" fill="#04201d" opacity=".55"/></symbol>
+          <symbol id="i-book" viewBox="0 0 48 48"><path d="M6 10c7-2 13-1 18 3 5-4 11-5 18-3v28c-7-2-13-1-18 3-5-4-11-5-18-3z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M24 13v28" stroke="currentColor" stroke-width="3.5"/></symbol>
+          <symbol id="i-house" viewBox="0 0 48 48"><path d="M7 22 24 8l17 14M11 19v22h26V19" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M20 41V29h8v12" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/></symbol>
+          <symbol id="i-guide" viewBox="0 0 48 48"><circle cx="16" cy="12" r="6" fill="none" stroke="currentColor" stroke-width="3.5"/><circle cx="34" cy="16" r="5" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M5 42c0-9 5-15 11-15s11 6 11 15M27 42c0-7 3-12 7-12s9 5 9 12" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><path d="M24 30l4 -3" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/></symbol>
+          <symbol id="i-coins" viewBox="0 0 48 48"><ellipse cx="24" cy="12" rx="15" ry="6" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M9 12v8c0 3.3 6.7 6 15 6s15-2.7 15-6v-8M9 20v8c0 3.3 6.7 6 15 6s15-2.7 15-6v-8M9 28v8c0 3.3 6.7 6 15 6s15-2.7 15-6v-8" fill="none" stroke="currentColor" stroke-width="3.5"/></symbol>
+          <symbol id="i-door" viewBox="0 0 48 48"><path d="M10 44V20a14 14 0 0 1 28 0v24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><path d="M5 44h38" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="30" cy="30" r="2.4" fill="currentColor"/></symbol>
+          <symbol id="i-teacher" viewBox="0 0 48 48"><rect x="4" y="6" width="28" height="20" rx="2" fill="none" stroke="currentColor" stroke-width="3.2"/><circle cx="36" cy="22" r="6" fill="currentColor"/><path d="M26 44c0-8 4.5-13 10-13s10 5 10 13z" fill="currentColor"/></symbol>
+          <symbol id="star8" viewBox="-50 -50 100 100"><path d="M0-46 13-31 33-33 31-13 46 0 31 13 33 33 13 31 0 46-13 31-33 33-31 13-46 0-31-13-33-33-13-31z" fill="none" stroke="#f6eedb" stroke-width="1.6"/><circle r="18" fill="none" stroke="#f6eedb" stroke-width="1.2"/></symbol>
+        </defs>
+      </svg>
+
+      <!-- backdrop -->
+      <div id="bg"></div>
+      <div id="glow"></div>
+      <svg id="pattern" viewBox="0 0 2000 2000">
+        <g id="pattern-g">
+          <use href="#star8" x="0" y="0" width="400" height="400"/><use href="#star8" x="400" y="0" width="400" height="400"/><use href="#star8" x="800" y="0" width="400" height="400"/><use href="#star8" x="1200" y="0" width="400" height="400"/><use href="#star8" x="1600" y="0" width="400" height="400"/>
+          <use href="#star8" x="0" y="400" width="400" height="400"/><use href="#star8" x="400" y="400" width="400" height="400"/><use href="#star8" x="800" y="400" width="400" height="400"/><use href="#star8" x="1200" y="400" width="400" height="400"/><use href="#star8" x="1600" y="400" width="400" height="400"/>
+          <use href="#star8" x="0" y="800" width="400" height="400"/><use href="#star8" x="400" y="800" width="400" height="400"/><use href="#star8" x="800" y="800" width="400" height="400"/><use href="#star8" x="1200" y="800" width="400" height="400"/><use href="#star8" x="1600" y="800" width="400" height="400"/>
+          <use href="#star8" x="0" y="1200" width="400" height="400"/><use href="#star8" x="400" y="1200" width="400" height="400"/><use href="#star8" x="800" y="1200" width="400" height="400"/><use href="#star8" x="1200" y="1200" width="400" height="400"/><use href="#star8" x="1600" y="1200" width="400" height="400"/>
+          <use href="#star8" x="0" y="1600" width="400" height="400"/><use href="#star8" x="400" y="1600" width="400" height="400"/><use href="#star8" x="800" y="1600" width="400" height="400"/><use href="#star8" x="1200" y="1600" width="400" height="400"/><use href="#star8" x="1600" y="1600" width="400" height="400"/>
+        </g>
+      </svg>
+      <div id="grain"></div>
+
+      <!-- ===== S1 · permulaan (0 – 5.1) ===== -->
+      <div id="s1" class="scene">
+        <div id="s1-title" class="head"><div class="kick" id="s1-kick">Pembangunan Asnaf</div><span class="w">Memeluk</span> <span class="w">Islam</span> <span class="w">ialah</span> <em class="w" id="s1-em">permulaan.</em></div>
+        <div id="s1-not"><s>Bukan pengakhiran.<span id="s1-strike"></span></s></div>
+        <svg id="s1-path" viewBox="0 0 1080 880">
+          <path id="s1-trail" d="M200 820 C 200 640, 460 660, 520 520 S 420 300, 640 220 S 900 120, 900 20" fill="none" stroke="#f2c14e" stroke-width="7" stroke-linecap="round"/>
+          <path id="s1-trail-dash" d="M200 820 C 200 640, 460 660, 520 520 S 420 300, 640 220 S 900 120, 900 20" fill="none" stroke="rgba(246,238,219,.22)" stroke-width="4" stroke-dasharray="2 18" stroke-linecap="round"/>
+          <circle id="s1-halo" cx="200" cy="820" r="60" fill="rgba(242,193,78,.25)"/>
+          <circle cx="200" cy="820" r="18" fill="#f2c14e"/>
+          <text class="pin" data-layout-ignore x="240" y="830">SYAHADAH</text>
+          <circle id="s1-head" cx="200" cy="820" r="12" fill="#f6eedb"/>
+        </svg>
+      </div>
+
+      <!-- ===== S2 · soalan baharu (5.2 – 13.1) ===== -->
+      <div id="s2" class="scene">
+        <div class="head" id="s2-head"><div class="kick">Selepas syahadah</div><span class="w">Datang</span> <span class="w">soalan</span> <em class="w">baharu.</em></div>
+        <div class="card q" id="s2-q1" style="top:600px"><div class="ico"><svg style="color:#f2c14e"><use href="#i-book"/></svg></div><div class="txt">Bagaimana belajar solat?</div></div>
+        <div class="card q" id="s2-q2" style="top:780px"><div class="ico"><svg style="color:#f2c14e"><use href="#i-house"/></svg></div><div class="txt">Di mana hendak tinggal?</div></div>
+        <div class="card q" id="s2-q3" style="top:960px"><div class="ico"><svg style="color:#f2c14e"><use href="#i-guide"/></svg></div><div class="txt">Siapa yang membimbing?</div></div>
+      </div>
+
+      <!-- ===== S3 · agihan 2025 (13.2 – 22.2) ===== -->
+      <div id="s3" class="scene">
+        <div id="s3-year" data-layout-ignore>2025</div>
+        <div id="s3-money">
+          <div><span class="unit">RM</span><span class="big" id="s3-m">45.5</span><span class="unit"> juta</span></div>
+          <div class="lbl">diagihkan kepada asnaf mualaf</div>
+        </div>
+        <div id="s3-fam">
+          <div id="s3-fam-num"><span class="n" id="s3-f">4,748</span><span class="lbl">keluarga<br/>mualaf</span></div>
+          <div id="s3-grid"></div>
+          <div class="key">1 ikon ≈ 100 keluarga</div>
+        </div>
+      </div>
+
+      <!-- ===== S4 · kelas asas agama (22.3 – 35.2) ===== -->
+      <div id="s4" class="scene">
+        <div class="head" id="s4-head"><div class="kick">Kelas Asas Agama</div></div>
+        <div id="s4-a">
+          <div><span class="unit">RM</span><span class="big" id="s4-m" style="font-size:150px">11.3</span><span class="unit"> juta</span></div>
+          <div class="lbl" style="margin-top:18px">elaun kehadiran · <b id="s4-p" style="color:var(--cream)">3,686</b> penerima</div>
+        </div>
+        <div id="s4-grid"></div>
+        <div class="card" id="s4-b">
+          <div class="row"><span class="unit" style="font-size:64px">RM</span><span class="unit" id="s4-g" style="font-size:104px">6.8</span><span class="unit" style="font-size:64px">juta</span></div>
+          <div class="lbl" style="margin-top:12px">elaun guru · 183 guru</div>
+          <div class="ratio" id="s4-r"><svg style="color:#8ad8bf"><use href="#i-teacher"/></svg>≈ 1 guru : 20 pelajar</div>
+        </div>
+      </div>
+
+      <!-- ===== S5 · ketika hidup berubah (35.3 – 46.6) ===== -->
+      <div id="s5" class="scene">
+        <div class="head" id="s5-head"><span class="w">Ketika</span> <span class="w">hidup</span> <span class="w">sedang</span> <em class="w">berubah.</em></div>
+        <div class="card aid" id="s5-a" style="top:550px"><div class="ico"><svg style="color:#f2c14e"><use href="#i-home"/></svg></div><div class="t">Sewa rumah</div><div class="d">RM5.0 juta · 755 penerima</div><div class="bar-l">11%</div><div class="bar"><i id="s5-ba" style="width:11%"></i></div></div>
+        <div class="card aid" id="s5-b" style="top:785px"><div class="ico"><svg style="color:#f2c14e"><use href="#i-coins"/></svg></div><div class="t">Bantuan bulanan</div><div class="d">RM7.3 juta · 1,874 penerima</div><div class="bar-l">16%</div><div class="bar"><i id="s5-bb" style="width:16%"></i></div></div>
+        <div class="card aid" id="s5-c" style="top:1020px"><div class="ico"><svg style="color:#f2c14e"><use href="#i-door"/></svg></div><div class="t">Baitus Salam</div><div class="d">Pusat perlindungan mualaf</div></div>
+      </div>
+
+      <!-- ===== S6 · bukan seorang diri (46.7 – 53.6) ===== -->
+      <div id="s6" class="scene">
+        <div class="head" id="s6-head"><span class="w">Menjadi</span> <span class="w">muslim</span> <span class="w">bukan</span> <span class="w">perjalanan</span> <em class="w">seorang</em> <em class="w">diri.</em></div>
+        <svg id="s6-walk" viewBox="0 0 1080 640">
+          <path d="M-20 470 C 220 380, 420 560, 640 450 S 980 360, 1100 400" fill="none" stroke="rgba(246,238,219,.25)" stroke-width="4" stroke-dasharray="3 16" stroke-linecap="round"/>
+          <g id="s6-crowd" style="color:#8ad8bf"></g>
+          <g id="s6-hero" style="color:#f2c14e"><use href="#i-person" x="490" y="330" width="100" height="100"/></g>
+        </svg>
+        <div id="s6-line2"><em>Zakat anda</em> memastikan mereka tidak berjalan sendirian.</div>
+      </div>
+
+      <!-- ===== S7 · terima kasih (53.7 – 62.6) ===== -->
+      <div id="s7" class="scene">
+        <div class="head" id="s7-thanks"><span class="w">Terima</span> <span class="w">kasih</span> <span class="w">kerana</span> <span class="w">menyambut</span> <em class="w">saudara</em> <em class="w">baru</em> <span class="w">kita.</span></div>
+        <div id="s7-rule"></div>
+        <div id="s7-cta">
+          <div class="a" id="s7-a">Tunaikan zakat anda di</div>
+          <div class="b" id="s7-b">Lembaga Zakat Selangor</div>
+          <div id="s7-url">www.zakatselangor.com.my</div>
+        </div>
+        <div id="s7-sign"><svg viewBox="-50 -50 100 100"><path d="M0-46 13-31 33-33 31-13 46 0 31 13 33 33 13 31 0 46-13 31-33 33-31 13-46 0-31-13-33-33-13-31z" fill="none" stroke="#f2c14e" stroke-width="3"/><circle r="16" fill="#f2c14e"/></svg></div>
+      </div>
+
+      <!-- chrome -->
+      <div id="topbar" data-layout-allow-safe-zone><span><span class="dot"></span>Asnaf Mualaf</span><span id="chapter">2025</span></div>
+      <div id="source" data-layout-allow-safe-zone>Sumber: Laporan Bersepadu 2025, Zakat Selangor</div>
+      <div id="progress"><div id="progress-fill"></div></div>
+
+      <!-- audio: original voice-over (with its music bed) -->
+      <audio id="vo" class="clip" src="assets/audio/vo.m4a" data-start="0" data-duration="62.6" data-volume="1" data-track-index="1"></audio>
+      <audio id="sfx00" class="clip" src="assets/sfx/sparkle.mp3" data-start="1.8" data-duration="1.8" data-volume="0.18" data-track-index="2"></audio>
+      <audio id="sfx01" class="clip" src="assets/sfx/whoosh.mp3" data-start="5.05" data-duration="0.57" data-volume="0.2" data-track-index="3"></audio>
+      <audio id="sfx02" class="clip" src="assets/sfx/pop.mp3" data-start="8.4" data-duration="0.72" data-volume="0.22" data-track-index="2"></audio>
+      <audio id="sfx03" class="clip" src="assets/sfx/pop.mp3" data-start="10.0" data-duration="0.72" data-volume="0.22" data-track-index="2"></audio>
+      <audio id="sfx04" class="clip" src="assets/sfx/pop.mp3" data-start="11.56" data-duration="0.72" data-volume="0.22" data-track-index="2"></audio>
+      <audio id="sfx05" class="clip" src="assets/sfx/whoosh.mp3" data-start="13.0" data-duration="0.57" data-volume="0.2" data-track-index="3"></audio>
+      <audio id="sfx06" class="clip" src="assets/sfx/impact-bass-1.mp3" data-start="17.8" data-duration="2.1" data-volume="0.2" data-track-index="4"></audio>
+      <audio id="sfx07" class="clip" src="assets/sfx/whoosh.mp3" data-start="22.1" data-duration="0.57" data-volume="0.2" data-track-index="3"></audio>
+      <audio id="sfx08" class="clip" src="assets/sfx/pop.mp3" data-start="31.35" data-duration="0.72" data-volume="0.22" data-track-index="2"></audio>
+      <audio id="sfx09" class="clip" src="assets/sfx/whoosh.mp3" data-start="35.1" data-duration="0.57" data-volume="0.2" data-track-index="3"></audio>
+      <audio id="sfx10" class="clip" src="assets/sfx/pop.mp3" data-start="37.65" data-duration="0.72" data-volume="0.22" data-track-index="2"></audio>
+      <audio id="sfx11" class="clip" src="assets/sfx/pop.mp3" data-start="41.95" data-duration="0.72" data-volume="0.22" data-track-index="2"></audio>
+      <audio id="sfx12" class="clip" src="assets/sfx/whoosh.mp3" data-start="46.5" data-duration="0.57" data-volume="0.2" data-track-index="3"></audio>
+      <audio id="sfx13" class="clip" src="assets/sfx/sparkle.mp3" data-start="49.4" data-duration="1.8" data-volume="0.18" data-track-index="4"></audio>
+      <audio id="sfx14" class="clip" src="assets/sfx/whoosh.mp3" data-start="53.5" data-duration="0.57" data-volume="0.2" data-track-index="3"></audio>
+      <audio id="sfx15" class="clip" src="assets/sfx/impact-bass-2.mp3" data-start="56.8" data-duration="2.1" data-volume="0.18" data-track-index="2"></audio>
+    </div>
+    <script>
+      /* ---- build the repeated icons (deterministic, before the timeline) ---- */
+      (function () {
+        const g3 = document.getElementById("s3-grid");
+        for (let i = 0; i < 48; i++) g3.insertAdjacentHTML("beforeend", '<svg class="fam" style="color:#f6eedb"><use href="#i-home"/></svg>');
+        const g4 = document.getElementById("s4-grid");
+        for (let i = 0; i < 75; i++) g4.insertAdjacentHTML("beforeend", '<svg class="stu" style="color:#f6eedb"><use href="#i-person"/></svg>');
+        const crowd = document.getElementById("s6-crowd");
+        const spots = [[150,440,70],[260,420,76],[360,470,72],[690,420,74],[790,400,70],[890,390,66],[90,470,60],[980,390,60],[330,360,56],[760,330,56]];
+        spots.forEach(([x, y, s], i) => crowd.insertAdjacentHTML("beforeend",
+          `<use class="mate" href="#i-person" x="${x - s / 2}" y="${y - s}" width="${s}" height="${s}"/>`));
+        const pr = document.getElementById("progress");
+        [5.2, 13.2, 22.3, 35.3, 46.7, 53.7].forEach((t, i) => pr.insertAdjacentHTML("beforeend", `<div class="tick" id="tk${i}" style="left:${(t / 62.6) * 100}%"></div>`));
+      })();
+
+      const tl = gsap.timeline({ paused: true });
+      const D = 62.6;
+      const EIN = "expo.out";
+
+      /* scene windows */
+      const S = { s1: [0, 5.1], s2: [5.2, 13.1], s3: [13.2, 22.2], s4: [22.3, 35.2], s5: [35.3, 46.6], s6: [46.7, 53.6], s7: [53.7, D] };
+      for (const [id, [a, b]] of Object.entries(S)) {
+        tl.set("#" + id, { visibility: "visible" }, a);
+        if (a > 0) tl.fromTo("#" + id, { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "power2.out", immediateRender: false }, a); else tl.set("#" + id, { opacity: 1 }, 0);
+        if (b < D) {
+          tl.to("#" + id, { opacity: 0, filter: "blur(8px)", duration: 0.25, ease: "power2.in" }, b - 0.2);
+          tl.set("#" + id, { visibility: "hidden" }, b + 0.05);
+        }
+      }
+      const words = (sel, at, step = 0.09) =>
+        tl.fromTo(sel, { opacity: 0, y: 40, filter: "blur(8px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.5, ease: EIN, stagger: step }, at);
+      const rise = (sel, at, d = 0.6) =>
+        tl.fromTo(sel, { opacity: 0, y: 60 }, { opacity: 1, y: 0, duration: d, ease: EIN }, at);
+      const count = (sel, to, dec, at, d, prefix = "") => {
+        const o = { v: 0 };
+        tl.set(sel, { textContent: prefix + (0).toFixed(dec) }, 0);
+        tl.to(o, { v: to, duration: d, ease: "power3.out", onUpdate: () => {
+          const s = o.v.toFixed(dec);
+          document.querySelector(sel).textContent = prefix + (dec ? s : Number(s).toLocaleString("en-US"));
+        } }, at);
+      };
+
+      /* backdrop drift + progress */
+      tl.fromTo("#pattern", { rotation: 0 }, { rotation: 18, duration: D, ease: "none" }, 0);
+      tl.fromTo("#glow", { scale: 0.85, opacity: 0.7 }, { scale: 1.2, opacity: 1, duration: D / 2, ease: "sine.inOut", yoyo: true, repeat: 1 }, 0);
+      tl.fromTo("#progress-fill", { scaleX: 0 }, { scaleX: 1, duration: D, ease: "none" }, 0);
+      [5.2, 13.2, 22.3, 35.3, 46.7, 53.7].forEach((t, i) => tl.to("#tk" + i, { borderColor: "#f2c14e", backgroundColor: "#f2c14e", duration: 0.2 }, t));
+            tl.to("#source", { opacity: 1, duration: 0.4 }, 13.4);
+      tl.to("#source", { opacity: 0, duration: 0.3 }, 46.4);
+      const chap = [[0, "Permulaan"], [5.2, "Soalan baharu"], [13.2, "Agihan 2025"], [22.3, "Pendidikan"], [35.3, "Kebajikan"], [46.7, "Bersama"], [53.7, "Terima kasih"]];
+      chap.forEach(([t, txt]) => { tl.set("#chapter", { textContent: txt }, t); if (t) tl.fromTo("#chapter", { opacity: 0, x: 20 }, { opacity: 1, x: 0, duration: 0.4, ease: EIN, immediateRender: false }, t); });
+
+      /* S1 */
+      tl.fromTo("#s1-title", { scale: 1.04, transformOrigin: "0% 50%" }, { scale: 1, duration: 1.6, ease: "power2.out" }, 0);
+      tl.fromTo("#s1-em", { color: "#f6eedb" }, { color: "#f2c14e", duration: 0.3 }, 1.9);
+      const trailLen = 1240;
+      tl.set(["#s1-trail"], { strokeDasharray: trailLen, strokeDashoffset: trailLen }, 0);
+      tl.to("#s1-trail", { strokeDashoffset: 0, duration: 4.6, ease: "power1.inOut" }, 0.4);
+      tl.fromTo("#s1-halo", { scale: 0.6, transformOrigin: "50% 50%" }, { scale: 1.3, duration: 1.2, ease: "sine.inOut", yoyo: true, repeat: 3 }, 0);
+      tl.fromTo("#s1-not", { opacity: 0, x: -40 }, { opacity: 1, x: 0, duration: 0.5, ease: EIN }, 3.25);
+      tl.fromTo("#s1-strike", { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: "power3.inOut" }, 3.75);
+      tl.to("#s1-not", { opacity: 0.55, duration: 0.3 }, 4.2);
+
+      /* S2 */
+      words("#s2-head .w", 5.3, 0.12);
+      tl.fromTo("#s2-head .kick", { opacity: 0 }, { opacity: 1, duration: 0.4 }, 5.25);
+      [["#s2-q1", 8.4], ["#s2-q2", 10.0], ["#s2-q3", 11.56]].forEach(([s, t]) => {
+        tl.fromTo(s, { opacity: 0, x: 120, scale: 0.96 }, { opacity: 1, x: 0, scale: 1, duration: 0.6, ease: "back.out(1.6)" }, t);
+        tl.fromTo(s + " .ico", { rotation: -20, scale: 0.6 }, { rotation: 0, scale: 1, duration: 0.6, ease: "back.out(2)" }, t + 0.08);
+      });
+      tl.to(["#s2-q1", "#s2-q2"], { opacity: 0.5, duration: 0.3 }, 11.56);
+
+      /* S3 */
+      tl.fromTo("#s3-year", { opacity: 0, scale: 1.25 }, { opacity: 1, scale: 1, duration: 1.0, ease: EIN }, 13.25);
+      tl.to("#s3-year", { y: 1050, opacity: 0.6, duration: 1.4, ease: "power2.inOut" }, 14.9);
+      rise("#s3-money", 15.15);
+      count("#s3-m", 45.5, 1, 15.2, 2.6);
+      tl.fromTo("#s3-money .big", { textShadow: "0 0 0 rgba(242,193,78,0)" }, { textShadow: "0 0 60px rgba(242,193,78,.55)", duration: 0.4, yoyo: true, repeat: 1 }, 17.8);
+      rise("#s3-fam", 18.8);
+      count("#s3-f", 4748, 0, 18.85, 2.2);
+      tl.fromTo("#s3-grid .fam", { opacity: 0.08, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2)", stagger: 0.04 }, 18.95);
+
+      /* S4 */
+      tl.fromTo("#s4-head .kick", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.5, ease: EIN }, 22.35);
+      rise("#s4-a", 22.4);
+      count("#s4-m", 11.3, 1, 22.5, 2.0);
+      tl.set("#s4-grid .stu", { opacity: 0.12 }, 0);
+      tl.fromTo("#s4-grid", { opacity: 0 }, { opacity: 1, duration: 0.5 }, 25.3);
+      tl.to("#s4-grid .stu", { opacity: 1, duration: 0.25, stagger: 0.018 }, 28.9);
+      count("#s4-p", 3686, 0, 28.9, 1.4);
+      tl.to("#s4-grid .stu:nth-child(15n+8)", { color: "#f2c14e", duration: 0.3 }, 31.5);
+      tl.fromTo("#s4-b", { opacity: 0, y: 80 }, { opacity: 1, y: 0, duration: 0.6, ease: EIN }, 31.35);
+      count("#s4-g", 6.8, 1, 31.4, 1.4);
+      tl.fromTo("#s4-r", { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.5, ease: EIN }, 33.5);
+
+      /* S5 */
+      words("#s5-head .w", 35.35, 0.1);
+      [["#s5-a", "#s5-ba", 35.4], ["#s5-b", "#s5-bb", 37.7]].forEach(([c, b, t]) => {
+        tl.fromTo(c, { opacity: 0, y: 70 }, { opacity: 1, y: 0, duration: 0.6, ease: EIN }, t);
+        tl.fromTo(b, { scaleX: 0 }, { scaleX: 1, duration: 1.0, ease: "power3.out" }, t + 0.4);
+      });
+      tl.fromTo("#s5-c", { opacity: 0, y: 70 }, { opacity: 1, y: 0, duration: 0.6, ease: EIN }, 42.0);
+      tl.fromTo("#s5-c", { boxShadow: "0 0 0 0 rgba(242,193,78,0)" }, { boxShadow: "0 0 70px 6px rgba(242,193,78,.35)", duration: 0.6, yoyo: true, repeat: 1 }, 44.7);
+      tl.to(["#s5-a", "#s5-b"], { opacity: 0.55, duration: 0.4 }, 42.0);
+
+      /* S6 */
+      words("#s6-head .w", 46.8, 0.1);
+      tl.fromTo("#s6-hero", { x: -260 }, { x: 0, duration: 2.6, ease: "power2.out" }, 46.8);
+      tl.fromTo("#s6-crowd .mate", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.5, ease: "back.out(2)", stagger: 0.12 }, 49.45);
+      tl.fromTo("#s6-line2", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.6, ease: EIN }, 49.4);
+      tl.to("#s6-walk", { x: -40, duration: 4, ease: "none" }, 49.4);
+
+      /* S7 */
+      words("#s7-thanks .w", 53.8, 0.1);
+      tl.fromTo("#s7-rule", { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: EIN }, 55.9);
+      tl.fromTo("#s7-a", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.5, ease: EIN }, 56.8);
+      tl.fromTo("#s7-b", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.6, ease: EIN }, 58.3);
+      tl.fromTo("#s7-url", { opacity: 0, scale: 0.8 }, { opacity: 1, scale: 1, duration: 0.6, ease: "back.out(1.8)" }, 59.6);
+      tl.fromTo("#s7-sign svg", { opacity: 0, rotation: -90, scale: 0.4 }, { opacity: 1, rotation: 0, scale: 1, duration: 1.0, ease: EIN }, 60.2);
+
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>
