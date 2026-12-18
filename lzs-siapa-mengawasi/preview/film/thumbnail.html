@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8" />
+<title>Thumbnail · Siapa Mengawasi LZS</title>
+<style>
+  @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-800.woff2") format("woff2"); font-weight: 800; }
+  @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-700.woff2") format("woff2"); font-weight: 700; }
+  @font-face { font-family: "Mono"; src: url("assets/fonts/JetBrainsMono.woff2") format("woff2"); font-weight: 400 800; }
+  :root { --cream:#f4f1ea; --ink:#1b2236; --navy:#1f2b4a; --green:#1f8a5b; --red:#d4553a; --line:#2a2f3d; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1080px; height:1920px; overflow:hidden; font-family:"Inter",sans-serif; color:var(--ink);
+    background: radial-gradient(1200px 900px at 50% 40%, rgba(255,255,255,.6), rgba(255,255,255,0) 70%), var(--cream); position:relative; }
+  .mono { font-family:"Mono",monospace; font-weight:700; letter-spacing:.08em; text-transform:uppercase; }
+  #hdr { position:absolute; left:70px; right:70px; top:110px; display:flex; align-items:center; gap:24px; }
+  #hdr img { width:120px; }
+  #hdr .who { font-size:31px; line-height:1.25; }
+  #hdr .who b { color:var(--green); }
+  #rule { position:absolute; left:70px; right:70px; top:262px; height:5px; background:var(--line); }
+  .kick { position:absolute; left:70px; top:320px; background:var(--navy); color:#fff; padding:14px 24px; font-size:30px; }
+  h1 { position:absolute; left:70px; right:70px; top:410px; font:800 118px/1.02 "Poppins",sans-serif; }
+  h1 .kw { color:var(--red); text-decoration:underline; text-decoration-thickness:12px; text-underline-offset:16px; }
+  .bldg { position:absolute; right:70px; top:300px; width:220px; height:220px; color:var(--navy); }
+  .bldg .g { position:absolute; left:90px; top:80px; width:150px; height:150px; color:var(--red); }
+  .row { position:absolute; left:70px; right:70px; top:900px; display:flex; gap:16px; }
+  .row div { flex:1; height:150px; background:var(--navy); color:#fff; display:grid; place-items:center; position:relative; }
+  .row div svg { width:84px; height:84px; }
+  .row div span { position:absolute; left:10px; top:6px; font:800 28px "Poppins",sans-serif; color:#aab3c8; }
+  .cap { position:absolute; left:40px; right:40px; top:1080px; font-size:25px; letter-spacing:.04em; color:#4a505c; text-align:center; }
+  .stamp { position:absolute; left:110px; top:1185px; border:6px solid var(--green); color:var(--green); background:#fff;
+    padding:14px 28px; font-size:40px; transform:rotate(-5deg); }
+  #host { position:absolute; left:50%; bottom:-6px; width:720px; margin-left:-180px; }
+  #host img { width:100%; display:block; }
+  svg.ico { display:block; width:100%; height:100%; }
+</style>
+</head>
+<body>
+  <div id="hdr"><img src="assets/images/logo.png" alt="" /><div class="who mono"><b>MUST</b> · Penolong Amil<br/>Bertauliah Zakat Selangor</div></div>
+  <div id="rule"></div>
+  <div class="kick mono">Siri Zakat · Tadbir urus</div>
+  <div class="bldg"><svg class="ico" viewBox="0 0 200 200"><g fill="none" stroke="currentColor" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"><path d="M24 76 L100 32 L176 76 Z"/><path d="M46 88 V148 M78 88 V148 M122 88 V148 M154 88 V148"/><path d="M24 166 H176"/></g></svg>
+    <div class="g"><svg class="ico" viewBox="0 0 200 200"><g fill="none" stroke="currentColor" stroke-width="14" stroke-linecap="round"><circle cx="86" cy="86" r="52"/><path d="M124 124 L172 172"/></g></svg></div></div>
+  <h1>Siapa yang <span class="kw">mengawasi</span> zakat anda?</h1>
+  <div class="row" id="row"></div>
+  <div class="cap mono">Amanah · Fatwa · Audit Negara · Audit luar · Dalaman</div>
+  <div class="stamp mono">5 lapisan pengawasan</div>
+  <div id="host"><img src="assets/images/pengetua.png" alt="" /></div>
+  <script>
+    const P = [
+      '<circle cx="100" cy="64" r="30"/><path d="M42 172 Q42 112 100 112 Q158 112 158 172 Z"/>',
+      '<path d="M100 58 Q66 42 28 48 V160 Q66 156 100 172 Q134 156 172 160 V48 Q134 42 100 58 Z"/><path d="M100 58 V172"/>',
+      '<circle cx="86" cy="86" r="52"/><path d="M124 124 L172 172"/>',
+      '<path d="M50 24 H126 L156 54 V176 H50 Z"/><path d="M126 24 V54 H156"/><path d="M74 92 H132 M74 118 H132 M74 144 H112"/>',
+      '<path d="M100 24 L164 48 V100 Q164 150 100 178 Q36 150 36 100 V48 Z"/><path d="M70 100 L94 124 L134 80"/>'
+    ];
+    document.getElementById("row").innerHTML = P.map((p, i) =>
+      `<div><span>${i + 1}</span><svg class="ico" viewBox="0 0 200 200"><g fill="none" stroke="currentColor" stroke-width="11" stroke-linejoin="round" stroke-linecap="round">${p}</g></svg></div>`).join("");
+  </script>
+</body>
+</html>
