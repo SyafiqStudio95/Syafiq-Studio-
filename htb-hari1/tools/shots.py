@@ -110,7 +110,7 @@ for sec in E["sections"]:
     for shot in sec["shots"]:
         dur = fr(shot["dur"])
         key = hashlib.md5(json.dumps([shot, dur, sec.get("amb"), amb_off, GRADE,
-                                      open(__file__).read()], sort_keys=True).encode()).hexdigest()[:10]
+                                      picture_chain(shot, dur)], sort_keys=True).encode()).hexdigest()[:10]
         out = os.path.join(CACHE, f"s{k:02d}-{key}.mp4")
         if not os.path.exists(out):
             print(f"render s{k:02d} {sec['id']} {shot.get('v') or 'img ' + shot['p']} {dur}s", flush=True)
@@ -129,6 +129,6 @@ open(lst, "w").write("".join(f"file '{f}'\n" for f in files))
 subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", lst,
                 "-c:v", "libx264", "-preset", "veryfast", "-crf", "17", "-g", "30", "-pix_fmt", "yuv420p",
                 "-color_primaries", "bt709", "-color_trc", "bt709", "-colorspace", "bt709",
-                "-c:a", "aac", "-b:a", "192k", "-ar", "48000", os.path.join(OUT, "base.mp4")], check=True)
+                "-c:a", "aac", "-b:a", "192k", "-ar", "48000", os.path.join(OUT, "base_raw.mp4")], check=True)
 json.dump({"total": fr(t), "sections": timeline}, open(os.path.join(ROOT, "timeline.json"), "w"), indent=1)
 print(f"base.mp4 {fr(t)}s, {k} shots")

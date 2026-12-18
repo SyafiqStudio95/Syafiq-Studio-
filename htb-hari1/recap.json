@@ -92,6 +92,13 @@
      "in": 2.65,
      "out": 3.8
     }
+   ],
+   "vo": [
+    {
+     "f": "vo01",
+     "shot": null,
+     "at": 0.1
+    }
    ]
   },
   {
@@ -100,14 +107,21 @@
    "shots": [
     {
      "p": "0157",
-     "dur": 4.0,
+     "dur": 5.2,
      "focus": 0.45,
      "kb": "out"
     }
    ],
    "card": {
     "type": "title"
-   }
+   },
+   "vo": [
+    {
+     "f": "vo02",
+     "shot": null,
+     "at": 0.2
+    }
+   ]
   },
   {
    "id": "pagi",
@@ -133,7 +147,14 @@
       "Taklimat"
      ]
     ]
-   }
+   },
+   "vo": [
+    {
+     "f": "vo03",
+     "shot": null,
+     "at": 0.3
+    }
+   ]
   },
   {
    "id": "btb",
@@ -197,7 +218,14 @@
     "time": "10.30 pagi",
     "name": "Break The Boundaries",
     "sub": "Pecahkan rasa malu, kenal kawan baru"
-   }
+   },
+   "vo": [
+    {
+     "f": "vo04",
+     "shot": null,
+     "at": 0.4
+    }
+   ]
   },
   {
    "id": "tengahari",
@@ -205,7 +233,7 @@
    "shots": [
     {
      "p": "0012",
-     "dur": 2.8,
+     "dur": 3.4,
      "focus": 0.5,
      "kb": "in",
      "blur": 1
@@ -224,7 +252,14 @@
       "Makan Tengahari"
      ]
     ]
-   }
+   },
+   "vo": [
+    {
+     "f": "vo05",
+     "shot": null,
+     "at": 0.25
+    }
+   ]
   },
   {
    "id": "taaruf",
@@ -294,7 +329,14 @@
     "time": "1.00 petang",
     "name": "Ta'aruf",
     "sub": "Ukhuwah bermula di sini"
-   }
+   },
+   "vo": [
+    {
+     "f": "vo06",
+     "shot": null,
+     "at": 0.5
+    }
+   ]
   },
   {
    "id": "zohor",
@@ -317,7 +359,14 @@
       "Solat Zohor Berjemaah"
      ]
     ]
-   }
+   },
+   "vo": [
+    {
+     "f": "vo07",
+     "shot": null,
+     "at": 0.3
+    }
+   ]
   },
   {
    "id": "tazkirah",
@@ -377,7 +426,14 @@
     "text": "“Mengapa Tuhan memilih kita untuk memelihara al-Quran?”",
     "at": 4.8,
     "dur": 5.4
-   }
+   },
+   "vo": [
+    {
+     "f": "vo08",
+     "shot": null,
+     "at": 1.0
+    }
+   ]
   },
   {
    "id": "wudhuk",
@@ -410,7 +466,7 @@
     },
     {
      "p": "0020",
-     "dur": 1.8,
+     "dur": 2.5,
      "focus": 0.5,
      "kb": "in",
      "framed": 1
@@ -462,7 +518,24 @@
     "time": "3.30 petang",
     "name": "Tahsin Wudhuk",
     "sub": "Betulkan wudhuk, sempurnakan ibadah"
-   }
+   },
+   "vo": [
+    {
+     "f": "vo09",
+     "shot": 0,
+     "at": 0.4
+    },
+    {
+     "f": "vo10",
+     "shot": 2,
+     "at": 0.05
+    },
+    {
+     "f": "vo11",
+     "shot": 5,
+     "at": 0.3
+    }
+   ]
   },
   {
    "id": "asar",
@@ -484,7 +557,14 @@
       "Solat Asar Berjemaah"
      ]
     ]
-   }
+   },
+   "vo": [
+    {
+     "f": "vo12",
+     "shot": null,
+     "at": 0.4
+    }
+   ]
   },
   {
    "id": "explorace",
@@ -616,7 +696,19 @@
     "time": "5.00 petang",
     "name": "Explorace",
     "sub": "Kerjasama, strategi & semangat berpasukan"
-   }
+   },
+   "vo": [
+    {
+     "f": "vo13",
+     "shot": 0,
+     "at": 0.3
+    },
+    {
+     "f": "vo14",
+     "shot": 3,
+     "at": 0.35
+    }
+   ]
   },
   {
    "id": "malam",
@@ -672,7 +764,14 @@
       "Tidur"
      ]
     ]
-   }
+   },
+   "vo": [
+    {
+     "f": "vo15",
+     "shot": null,
+     "at": 0.6
+    }
+   ]
   },
   {
    "id": "close",
@@ -680,14 +779,21 @@
    "shots": [
     {
      "p": "0114",
-     "dur": 6.0,
+     "dur": 7.2,
      "focus": 0.6,
      "kb": "out"
     }
    ],
    "card": {
     "type": "close"
-   }
+   },
+   "vo": [
+    {
+     "f": "vo16",
+     "shot": null,
+     "at": 0.3
+    }
+   ]
   }
  ]
 }

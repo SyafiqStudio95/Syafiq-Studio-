@@ -1,5 +1,5 @@
 {
- "total": 119.2,
+ "total": 122.9,
  "sections": [
   {
    "id": "hook",
@@ -57,20 +57,20 @@
     {
      "k": 6,
      "start": 3.8,
-     "dur": 4.0,
+     "dur": 5.2,
      "src": "0157",
      "kind": "p"
     }
    ],
-   "dur": 4.0
+   "dur": 5.2
   },
   {
    "id": "pagi",
-   "start": 7.8,
+   "start": 9.0,
    "shots": [
     {
      "k": 7,
-     "start": 7.8,
+     "start": 9.0,
      "dur": 3.6,
      "src": "0008",
      "kind": "p"
@@ -80,53 +80,53 @@
   },
   {
    "id": "btb",
-   "start": 11.4,
+   "start": 12.6,
    "shots": [
     {
      "k": 8,
-     "start": 11.4,
+     "start": 12.6,
      "dur": 2.6,
      "src": "0111",
      "kind": "v"
     },
     {
      "k": 9,
-     "start": 14.0,
+     "start": 15.2,
      "dur": 1.8,
      "src": "0104",
      "kind": "v"
     },
     {
      "k": 10,
-     "start": 15.8,
+     "start": 17.0,
      "dur": 1.7,
      "src": "0011",
      "kind": "p"
     },
     {
      "k": 11,
-     "start": 17.5,
+     "start": 18.7,
      "dur": 1.8,
      "src": "0107",
      "kind": "v"
     },
     {
      "k": 12,
-     "start": 19.3,
+     "start": 20.5,
      "dur": 2.2,
      "src": "0108",
      "kind": "v"
     },
     {
      "k": 13,
-     "start": 21.5,
+     "start": 22.7,
      "dur": 1.6,
      "src": "0103",
      "kind": "v"
     },
     {
      "k": 14,
-     "start": 23.1,
+     "start": 24.3,
      "dur": 1.7,
      "src": "0097",
      "kind": "p"
@@ -136,74 +136,74 @@
   },
   {
    "id": "tengahari",
-   "start": 24.8,
+   "start": 26.0,
    "shots": [
     {
      "k": 15,
-     "start": 24.8,
-     "dur": 2.8,
+     "start": 26.0,
+     "dur": 3.4,
      "src": "0012",
      "kind": "p"
     }
    ],
-   "dur": 2.8
+   "dur": 3.4
   },
   {
    "id": "taaruf",
-   "start": 27.6,
+   "start": 29.4,
    "shots": [
     {
      "k": 16,
-     "start": 27.6,
+     "start": 29.4,
      "dur": 2.4,
      "src": "0110",
      "kind": "v"
     },
     {
      "k": 17,
-     "start": 30.0,
+     "start": 31.8,
      "dur": 1.7,
      "src": "0105",
      "kind": "v"
     },
     {
      "k": 18,
-     "start": 31.7,
+     "start": 33.5,
      "dur": 1.6,
      "src": "0093",
      "kind": "p"
     },
     {
      "k": 19,
-     "start": 33.3,
+     "start": 35.1,
      "dur": 1.9,
      "src": "0102",
      "kind": "v"
     },
     {
      "k": 20,
-     "start": 35.2,
+     "start": 37.0,
      "dur": 1.5,
      "src": "0096",
      "kind": "p"
     },
     {
      "k": 21,
-     "start": 36.7,
+     "start": 38.5,
      "dur": 1.9,
      "src": "0109",
      "kind": "v"
     },
     {
      "k": 22,
-     "start": 38.6,
+     "start": 40.4,
      "dur": 1.6,
      "src": "0106",
      "kind": "v"
     },
     {
      "k": 23,
-     "start": 40.2,
+     "start": 42.0,
      "dur": 1.6,
      "src": "0099",
      "kind": "p"
@@ -213,11 +213,11 @@
   },
   {
    "id": "zohor",
-   "start": 41.8,
+   "start": 43.6,
    "shots": [
     {
      "k": 24,
-     "start": 41.8,
+     "start": 43.6,
      "dur": 2.2,
      "src": "0092",
      "kind": "p"
@@ -227,46 +227,46 @@
   },
   {
    "id": "tazkirah",
-   "start": 44.0,
+   "start": 45.8,
    "shots": [
     {
      "k": 25,
-     "start": 44.0,
+     "start": 45.8,
      "dur": 2.6,
      "src": "0046",
      "kind": "p"
     },
     {
      "k": 26,
-     "start": 46.6,
+     "start": 48.4,
      "dur": 2.0,
      "src": "0044",
      "kind": "p"
     },
     {
      "k": 27,
-     "start": 48.6,
+     "start": 50.4,
      "dur": 2.2,
      "src": "0016",
      "kind": "p"
     },
     {
      "k": 28,
-     "start": 50.8,
+     "start": 52.6,
      "dur": 1.8,
      "src": "0047",
      "kind": "p"
     },
     {
      "k": 29,
-     "start": 52.6,
+     "start": 54.4,
      "dur": 2.0,
      "src": "0022",
      "kind": "p"
     },
     {
      "k": 30,
-     "start": 54.6,
+     "start": 56.4,
      "dur": 1.6,
      "src": "0045",
      "kind": "p"
@@ -276,18 +276,18 @@
   },
   {
    "id": "wudhuk",
-   "start": 56.2,
+   "start": 58.0,
    "shots": [
     {
      "k": 31,
-     "start": 56.2,
+     "start": 58.0,
      "dur": 3.0,
      "src": "0051",
      "kind": "v"
     },
     {
      "k": 32,
-     "start": 59.2,
+     "start": 61.0,
      "dur": 2.4667,
      "cap": [
       [
@@ -301,14 +301,14 @@
     },
     {
      "k": 33,
-     "start": 61.6667,
-     "dur": 1.8,
+     "start": 63.4667,
+     "dur": 2.5,
      "src": "0020",
      "kind": "p"
     },
     {
      "k": 34,
-     "start": 63.4667,
+     "start": 65.9667,
      "dur": 4.1,
      "cap": [
       [
@@ -327,7 +327,7 @@
     },
     {
      "k": 35,
-     "start": 67.5667,
+     "start": 70.0667,
      "dur": 1.5,
      "cap": [
       [
@@ -341,21 +341,21 @@
     },
     {
      "k": 36,
-     "start": 69.0667,
+     "start": 71.5667,
      "dur": 1.8,
      "src": "0051",
      "kind": "v"
     }
    ],
-   "dur": 14.6667
+   "dur": 15.3667
   },
   {
    "id": "asar",
-   "start": 70.8667,
+   "start": 73.3667,
    "shots": [
     {
      "k": 37,
-     "start": 70.8667,
+     "start": 73.3667,
      "dur": 2.6,
      "src": "0100",
      "kind": "p"
@@ -365,18 +365,18 @@
   },
   {
    "id": "explorace",
-   "start": 73.4667,
+   "start": 75.9667,
    "shots": [
     {
      "k": 38,
-     "start": 73.4667,
+     "start": 75.9667,
      "dur": 3.0,
      "src": "0155",
      "kind": "v"
     },
     {
      "k": 39,
-     "start": 76.4667,
+     "start": 78.9667,
      "dur": 5.9333,
      "cap": [
       [
@@ -395,7 +395,7 @@
     },
     {
      "k": 40,
-     "start": 82.4,
+     "start": 84.9,
      "dur": 2.5,
      "cap": [
       [
@@ -409,77 +409,77 @@
     },
     {
      "k": 41,
-     "start": 84.9,
+     "start": 87.4,
      "dur": 1.9,
      "src": "0160",
      "kind": "v"
     },
     {
      "k": 42,
-     "start": 86.8,
+     "start": 89.3,
      "dur": 2.0,
      "src": "0165",
      "kind": "v"
     },
     {
      "k": 43,
-     "start": 88.8,
+     "start": 91.3,
      "dur": 1.6,
      "src": "0181",
      "kind": "v"
     },
     {
      "k": 44,
-     "start": 90.4,
+     "start": 92.9,
      "dur": 1.5,
      "src": "0128",
      "kind": "p"
     },
     {
      "k": 45,
-     "start": 91.9,
+     "start": 94.4,
      "dur": 2.7,
      "src": "0176",
      "kind": "v"
     },
     {
      "k": 46,
-     "start": 94.6,
+     "start": 97.1,
      "dur": 1.9,
      "src": "0172",
      "kind": "v"
     },
     {
      "k": 47,
-     "start": 96.5,
+     "start": 99.0,
      "dur": 2.1,
      "src": "0179",
      "kind": "v"
     },
     {
      "k": 48,
-     "start": 98.6,
+     "start": 101.1,
      "dur": 1.5,
      "src": "0124",
      "kind": "p"
     },
     {
      "k": 49,
-     "start": 100.1,
+     "start": 102.6,
      "dur": 1.7,
      "src": "0175",
      "kind": "v"
     },
     {
      "k": 50,
-     "start": 101.8,
+     "start": 104.3,
      "dur": 1.8,
      "src": "0166",
      "kind": "v"
     },
     {
      "k": 51,
-     "start": 103.6,
+     "start": 106.1,
      "dur": 2.2,
      "src": "0163",
      "kind": "v"
@@ -489,18 +489,18 @@
   },
   {
    "id": "malam",
-   "start": 105.8,
+   "start": 108.3,
    "shots": [
     {
      "k": 52,
-     "start": 105.8,
+     "start": 108.3,
      "dur": 3.8,
      "src": "0019",
      "kind": "p"
     },
     {
      "k": 53,
-     "start": 109.6,
+     "start": 112.1,
      "dur": 3.6,
      "src": "0024",
      "kind": "p"
@@ -510,17 +510,17 @@
   },
   {
    "id": "close",
-   "start": 113.2,
+   "start": 115.7,
    "shots": [
     {
      "k": 54,
-     "start": 113.2,
-     "dur": 6.0,
+     "start": 115.7,
+     "dur": 7.2,
      "src": "0114",
      "kind": "p"
     }
    ],
-   "dur": 6.0
+   "dur": 7.2
   }
  ]
 }
