@@ -1,2 +1,78 @@
 {
- "c1": {"file": "assets/video/c1.mp4", "original": "vo-video8.mp4"}}
+ "c1": {
+  "file": "assets/video/c1.mp4",
+  "original": "Video 8/Recorder - 20261213-0743.m4a (voice-over over a black frame)"
+ },
+ "f1": {
+  "file": "assets/video/f1.mp4",
+  "original": "SVID_20261202_034244_1.mp4"
+ },
+ "f2": {
+  "file": "assets/video/f2.mp4",
+  "original": "VID_20261202_044426.mp4"
+ },
+ "f3": {
+  "file": "assets/video/f3.mp4",
+  "original": "VID_20261202_044547.mp4"
+ },
+ "f4": {
+  "file": "assets/video/f4.mp4",
+  "original": "VID_20261202_044614.mp4"
+ },
+ "f5": {
+  "file": "assets/video/f5.mp4",
+  "original": "VID_20261202_044926.mp4"
+ },
+ "f6": {
+  "file": "assets/video/f6.mp4",
+  "original": "VID_20261202_045131.mp4"
+ },
+ "f7": {
+  "file": "assets/video/f7.mp4",
+  "original": "VID_20261202_045149.mp4"
+ },
+ "f8": {
+  "file": "assets/video/f8.mp4",
+  "original": "VID_20261202_045226.mp4"
+ },
+ "f9": {
+  "file": "assets/video/f9.mp4",
+  "original": "VID_20261202_045255.mp4"
+ },
+ "f10": {
+  "file": "assets/video/f10.mp4",
+  "original": "VID_20261202_045532.mp4"
+ },
+ "f11": {
+  "file": "assets/video/f11.mp4",
+  "original": "VID_20261202_050604.mp4"
+ },
+ "f12": {
+  "file": "assets/video/f12.mp4",
+  "original": "VID_20261202_050650.mp4"
+ },
+ "f13": {
+  "file": "assets/video/f13.mp4",
+  "original": "VID_20261202_050807.mp4"
+ },
+ "f14": {
+  "file": "assets/video/f14.mp4",
+  "original": "VID_20261202_051112.mp4"
+ },
+ "f15": {
+  "file": "assets/video/f15.mp4",
+  "original": "VID_20261202_051210.mp4"
+ },
+ "f16": {
+  "file": "assets/video/f16.mp4",
+  "original": "VID_20261202_051435.mp4"
+ },
+ "f17": {
+  "file": "assets/video/f17.mp4",
+  "original": "VID_20261202_051547.mp4"
+ },
+ "f18": {
+  "file": "assets/video/f18.mp4",
+  "original": "VID_20261202_051604.mp4"
+ }
+}

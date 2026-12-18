@@ -12,7 +12,25 @@
   "b9": "assets/video/b9.mp4",
   "b10": "assets/video/b10.mp4",
   "b11": "assets/video/b11.mp4",
-  "b12": "assets/video/b12.mp4"
+  "b12": "assets/video/b12.mp4",
+  "f1": "assets/video/f1.mp4",
+  "f2": "assets/video/f2.mp4",
+  "f3": "assets/video/f3.mp4",
+  "f4": "assets/video/f4.mp4",
+  "f5": "assets/video/f5.mp4",
+  "f6": "assets/video/f6.mp4",
+  "f7": "assets/video/f7.mp4",
+  "f8": "assets/video/f8.mp4",
+  "f9": "assets/video/f9.mp4",
+  "f10": "assets/video/f10.mp4",
+  "f11": "assets/video/f11.mp4",
+  "f12": "assets/video/f12.mp4",
+  "f13": "assets/video/f13.mp4",
+  "f14": "assets/video/f14.mp4",
+  "f15": "assets/video/f15.mp4",
+  "f16": "assets/video/f16.mp4",
+  "f17": "assets/video/f17.mp4",
+  "f18": "assets/video/f18.mp4"
  },
  "theme": {
   "fonts": [
@@ -57,17 +75,28 @@
   }
  },
  "grade": {
-  "note": "Product stills, not phone footage: no LUT (keeps true product colours), light contrast/vibrance only.",
+  "note": "Silver mouse on a cyan backdrop: teal-amber LUT calms the cyan (as Kipas Goojodoq), keeps the LED colours; product stills share the grade.",
   "base": {
    "intensity": 1,
    "adjust": {
-    "contrast": 0.06,
-    "highlights": -0.06,
-    "shadows": 0.04,
-    "vibrance": 0.08
+    "contrast": 0.1,
+    "highlights": -0.14,
+    "shadows": 0.08,
+    "whites": 0.02,
+    "blacks": -0.03,
+    "temperature": 0.02,
+    "vibrance": 0.12,
+    "saturation": 0.03
+   },
+   "wheels": {
+    "highlights": {
+     "hue": 45,
+     "amount": 0.04,
+     "level": 0
+    }
    },
    "details": {
-    "vignette": 0.1,
+    "vignette": 0.08,
     "vignetteFeather": 0.75
    }
   },
@@ -84,27 +113,45 @@
    "b9": 0,
    "b10": 0,
    "b11": 0,
-   "b12": 0
+   "b12": 0,
+   "f1": 0,
+   "f2": 0,
+   "f3": 0,
+   "f4": 0,
+   "f5": 0,
+   "f6": 0,
+   "f7": 0.08,
+   "f8": 0,
+   "f9": 0,
+   "f10": 0.08,
+   "f11": 0.08,
+   "f12": 0.08,
+   "f13": 0,
+   "f14": 0,
+   "f15": 0,
+   "f16": 0,
+   "f17": 0,
+   "f18": 0
   },
-  "bakedLut": null
+  "bakedLut": "grading/teal-amber.cube"
  },
  "hook": {
   "overVoice": true,
   "clips": [
    {
-    "src": "b5",
-    "in": 0.0,
-    "out": 0.88
+    "src": "f17",
+    "in": 0.6,
+    "out": 1.5
    },
    {
-    "src": "b8",
-    "in": 0.5,
-    "out": 1.38
+    "src": "f8",
+    "in": 2.5,
+    "out": 3.4
    },
    {
-    "src": "b9",
-    "in": 0.3,
-    "out": 1.2667
+    "src": "f9",
+    "in": 3.2,
+    "out": 4.1333
    }
   ],
   "lines": [
@@ -294,15 +341,15 @@
   }
  ],
  "tail": {
-  "src": "b11",
-  "in": 7.4,
+  "src": "f17",
+  "in": 5.0,
   "dur": 2.4
  },
  "overlays": [
   {
    "mode": "full",
-   "src": "b4",
-   "in": 0.0,
+   "src": "f2",
+   "in": 0.3,
    "at": [
     "c1",
     3.2
@@ -311,8 +358,8 @@
   },
   {
    "mode": "full",
-   "src": "b1",
-   "in": 0.0,
+   "src": "f2",
+   "in": 3.0,
    "at": [
     "c1",
     4.66
@@ -321,8 +368,8 @@
   },
   {
    "mode": "full",
-   "src": "b8",
-   "in": 2.0,
+   "src": "f2",
+   "in": 19.6,
    "at": [
     "c1",
     9.44
@@ -331,58 +378,128 @@
   },
   {
    "mode": "full",
-   "src": "b11",
-   "in": 0.0,
+   "src": "f9",
+   "in": 1.8,
    "at": [
     "c1",
     11.9
    ],
-   "dur": 6.1
-  },
-  {
-   "mode": "full",
-   "src": "b7",
-   "in": 0.0,
-   "at": [
-    "c1",
-    18.1
-   ],
-   "dur": 5.3
-  },
-  {
-   "mode": "full",
-   "src": "b12",
-   "in": 0.0,
-   "at": [
-    "c1",
-    23.42
-   ],
-   "dur": 4.2667
-  },
-  {
-   "mode": "full",
-   "src": "b9",
-   "in": 0.0,
-   "at": [
-    "c1",
-    29.45
-   ],
-   "dur": 4.4
-  },
-  {
-   "mode": "full",
-   "src": "b10",
-   "in": 0.0,
-   "at": [
-    "c1",
-    34.15
-   ],
-   "dur": 5.0
+   "dur": 1.5
   },
   {
    "mode": "full",
    "src": "b11",
+   "in": 0.0,
+   "at": [
+    "c1",
+    13.46
+   ],
+   "dur": 4.6
+  },
+  {
+   "mode": "full",
+   "src": "f8",
+   "in": 0.2,
+   "at": [
+    "c1",
+    18.1
+   ],
+   "dur": 3.4667
+  },
+  {
+   "mode": "full",
+   "src": "f13",
+   "in": 2.0,
+   "at": [
+    "c1",
+    21.55
+   ],
+   "dur": 1.8333
+  },
+  {
+   "mode": "full",
+   "src": "f11",
+   "in": 1.0,
+   "at": [
+    "c1",
+    23.42
+   ],
+   "dur": 1.1667
+  },
+  {
+   "mode": "full",
+   "src": "f16",
+   "in": 46.8,
+   "at": [
+    "c1",
+    26.22
+   ],
+   "dur": 2.0
+  },
+  {
+   "mode": "full",
+   "src": "f11",
+   "in": 16.0,
+   "at": [
+    "c1",
+    28.36
+   ],
+   "dur": 1.1
+  },
+  {
+   "mode": "full",
+   "src": "f10",
+   "in": 14.5,
+   "at": [
+    "c1",
+    29.45
+   ],
+   "dur": 2.5
+  },
+  {
+   "mode": "full",
+   "src": "f6",
    "in": 3.0,
+   "at": [
+    "c1",
+    32.06
+   ],
+   "dur": 0.6
+  },
+  {
+   "mode": "full",
+   "src": "f5",
+   "in": 20.5,
+   "at": [
+    "c1",
+    32.82
+   ],
+   "dur": 1.3
+  },
+  {
+   "mode": "full",
+   "src": "f2",
+   "in": 11.5,
+   "at": [
+    "c1",
+    34.15
+   ],
+   "dur": 2.4333
+  },
+  {
+   "mode": "full",
+   "src": "f16",
+   "in": 3.0,
+   "at": [
+    "c1",
+    36.6
+   ],
+   "dur": 2.5667
+  },
+  {
+   "mode": "full",
+   "src": "f17",
+   "in": 0.3,
    "at": [
     "c1",
     39.2
@@ -440,21 +557,20 @@
    "y": 330
   },
   {
-   "id": "f-led",
-   "kind": "feature",
+   "id": "t-led",
+   "kind": "title",
    "in": [
     "c1",
     18.1
    ],
    "out": [
     "c1",
-    21.45
+    21.0
    ],
-   "image": "assets/images/i8-senyap.jpg",
-   "pos": "30% 45%",
-   "stat": "LED RGB",
-   "statSize": 104,
-   "label": "sentiasa bertukar warna"
+   "kicker": "Lampu LED",
+   "title": "RGB",
+   "sub": "sentiasa bertukar warna",
+   "y": 330
   },
   {
    "id": "t-ringan",
@@ -473,21 +589,20 @@
    "y": 330
   },
   {
-   "id": "f-dual",
-   "kind": "feature",
+   "id": "t-dual",
+   "kind": "title",
    "in": [
     "c1",
     29.45
    ],
    "out": [
     "c1",
-    34.1
+    32.5
    ],
-   "image": "assets/images/i3-laptop.jpg",
-   "pos": "55% 60%",
-   "stat": "2.4G + BT",
-   "statSize": 100,
-   "label": "laptop · PC · tablet · telefon"
+   "kicker": "2.4G + Bluetooth",
+   "title": "Dual mode",
+   "sub": "laptop · PC · tablet · telefon",
+   "y": 330
   },
   {
    "id": "t-cas",
@@ -727,6 +842,66 @@
    "lead": 0.04,
    "dur": 2.1,
    "vol": 0.35
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    13.46
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.18
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    21.55
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.18
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    26.22
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.18
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    28.36
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.18
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    32.82
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.18
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    36.6
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.18
   }
  ]
 }
