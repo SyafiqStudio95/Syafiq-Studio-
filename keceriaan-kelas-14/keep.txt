@@ -1,0 +1,17 @@
+# src start end [. = sentence end] | caption groups (*word* = emphasis)
+c1 0.38 1.62 | Beli untuk kelas?
+c1 1.66 2.58 | Boleh *claim* ke?
+c1 2.66 3.38 . | *Boleh!*
+c1 3.62 5.92 | Untuk *Set* *Keceriaan*|*Kelas* *2027*,
+c1 6.18 8.94 . | Cikgu boleh minta|*invoice* untuk|tujuan *claim*.
+c1 9.16 11.06 | Ada *43* pilihan design,
+c1 11.34 13.38 . | dengan *8* *item* lengkap|untuk Cikgu.
+c1 13.66 16.36 . | Bahannya *tebal*,|*tahan* *lasak*|dan *kalis* *air*.
+c1 16.48 17.98 | Nak guna *duit* *sendiri*|pun tak apa,
+c1 18.08 22.20 . | atau nak kutip yuran|keceriaan kelas|*RM2-3* seorang|pun boleh.
+c1 22.34 24.74 . | Murid akan rasa lebih|*bertanggungjawab*.
+c1 25.30 26.46 . | Klik *beg* *kuning* sekarang.
+c1 26.88 29.26 . | Kalau belum pasti,|letak dalam *troli* dulu!
+c1 29.58 30.18 | *Ready* *stock*,
+c1 30.50 32.14 . | hantar *1-2* *hari*.
+c1 32.62 35.80 . | Kelas *Ceria*,|Anak Murid *Teruja*,|Cikgu *Meroket*!
