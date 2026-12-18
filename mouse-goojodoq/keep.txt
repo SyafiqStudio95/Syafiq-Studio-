@@ -1,0 +1,17 @@
+# src start end [. = sentence end] | caption groups (*word* = emphasis)
+c1 0.40 2.84 . | Nak beri *hadiah*|kepada kawan atau adik?
+c1 3.20 4.28 . | Tapi *bajet* *terhad*?
+c1 4.66 9.06 . | Ini idea yang *berguna*!|Hadiah yang bagus|bukan semestinya *mahal*.
+c1 9.44 11.68 . | Yang penting ia *berguna*|dan *menarik*.
+c1 11.90 13.20 . | *Mouse* ini sesuai.
+c1 13.46 17.85 . | Ada banyak *pilihan* *warna*,|jadi anda boleh pilih|ikut citarasa penerima.
+c1 18.10 21.40 . | Lampu *LED* di sekelilingnya|sentiasa *bertukar* *warna*.
+c1 21.55 23.20 . | Nampak *cantik*|dan *bergaya*.
+c1 23.42 24.42 | Ia *tanpa* *wayar*,
+c1 26.22 28.10 | ringan hanya *92* *gram*
+c1 28.36 29.30 . | dan *ergonomik*.
+c1 29.45 31.82 | Boleh guna pada|*laptop*, komputer,
+c1 32.06 32.52 | *tablet*
+c1 32.82 34.15 . | dan telefon yang ada *Bluetooth*.
+c1 34.15 38.92 . | *Kabel* *pengecasan*|sudah ada dalam kotak,|jadi boleh *terus* digunakan.
+c1 39.20 43.22 . | Hadiah *murah*|tapi *bermakna*.|Tekan *beg* *kuning*|di bawah sekarang!

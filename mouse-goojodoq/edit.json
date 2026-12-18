@@ -1,0 +1,732 @@
+{
+ "sources": {
+  "c1": "assets/video/c1.mp4",
+  "b1": "assets/video/b1.mp4",
+  "b2": "assets/video/b2.mp4",
+  "b3": "assets/video/b3.mp4",
+  "b4": "assets/video/b4.mp4",
+  "b5": "assets/video/b5.mp4",
+  "b6": "assets/video/b6.mp4",
+  "b7": "assets/video/b7.mp4",
+  "b8": "assets/video/b8.mp4",
+  "b9": "assets/video/b9.mp4",
+  "b10": "assets/video/b10.mp4",
+  "b11": "assets/video/b11.mp4",
+  "b12": "assets/video/b12.mp4"
+ },
+ "theme": {
+  "fonts": [
+   [
+    "Poppins",
+    "assets/fonts/Poppins-600.woff2",
+    600
+   ],
+   [
+    "Poppins",
+    "assets/fonts/Poppins-800.woff2",
+    800
+   ],
+   [
+    "Inter",
+    "assets/fonts/Inter-400.woff2",
+    400
+   ],
+   [
+    "Inter",
+    "assets/fonts/Inter-700.woff2",
+    700
+   ]
+  ],
+  "tokens": {
+   "--ink": "#0b1a12",
+   "--paper": "#ffffff",
+   "--gold": "#6fe9ff",
+   "--gold-deep": "#ffb400",
+   "--gold-hi": "#ffe45c",
+   "--btn-ink": "#1d1400",
+   "--ember": "#ff4fa3",
+   "--serif": "\"Poppins\", Arial, sans-serif",
+   "--sans": "\"Inter\", Arial, sans-serif",
+   "--em-style": "normal",
+   "--cap-right": "300px",
+   "--cta-size": "112px",
+   "--title-size": "112px",
+   "--slam-size": "92px",
+   "--hook-scrim": ".5",
+   "--panel": "440px"
+  }
+ },
+ "grade": {
+  "note": "Product stills, not phone footage: no LUT (keeps true product colours), light contrast/vibrance only.",
+  "base": {
+   "intensity": 1,
+   "adjust": {
+    "contrast": 0.06,
+    "highlights": -0.06,
+    "shadows": 0.04,
+    "vibrance": 0.08
+   },
+   "details": {
+    "vignette": 0.1,
+    "vignetteFeather": 0.75
+   }
+  },
+  "exposure": {
+   "c1": 0,
+   "b1": 0,
+   "b2": 0,
+   "b3": 0,
+   "b4": 0,
+   "b5": 0,
+   "b6": 0,
+   "b7": 0,
+   "b8": 0,
+   "b9": 0,
+   "b10": 0,
+   "b11": 0,
+   "b12": 0
+  },
+  "bakedLut": null
+ },
+ "hook": {
+  "overVoice": true,
+  "clips": [
+   {
+    "src": "b5",
+    "in": 0.0,
+    "out": 0.88
+   },
+   {
+    "src": "b8",
+    "in": 0.5,
+    "out": 1.38
+   },
+   {
+    "src": "b9",
+    "in": 0.3,
+    "out": 1.2667
+   }
+  ],
+  "lines": [
+   {
+    "text": "NAK BERI HADIAH",
+    "style": "kicker",
+    "y": 540,
+    "in": 0.05,
+    "out": 2.64
+   },
+   {
+    "text": "kepada kawan",
+    "style": "question",
+    "y": 620,
+    "in": 0.75,
+    "out": 2.64
+   },
+   {
+    "text": "atau adik?",
+    "style": "slam",
+    "y": 960,
+    "in": 1.6,
+    "out": 2.64
+   }
+  ]
+ },
+ "edl": [
+  {
+   "src": "c1",
+   "in": 0.35,
+   "out": 3.0,
+   "a": 0.4,
+   "b": 2.84,
+   "z": 1.0,
+   "note": "Nak beri hadiah kepada kawan atau adik?",
+   "cap": ""
+  },
+  {
+   "src": "c1",
+   "in": 3.15,
+   "out": 4.44,
+   "a": 3.2,
+   "b": 4.28,
+   "z": 1.08,
+   "note": "Tapi bajet terhad?",
+   "cap": "Tapi *bajet* *terhad*?"
+  },
+  {
+   "src": "c1",
+   "in": 4.61,
+   "out": 9.22,
+   "a": 4.66,
+   "b": 9.06,
+   "z": 1.0,
+   "note": "Ini idea yang berguna! Hadiah yang bagus bukan semestinya mahal.",
+   "cap": "Ini idea yang *berguna*!|Hadiah yang bagus|bukan semestinya *mahal*."
+  },
+  {
+   "src": "c1",
+   "in": 9.39,
+   "out": 11.84,
+   "a": 9.44,
+   "b": 11.68,
+   "z": 1.14,
+   "note": "Yang penting ia berguna dan menarik.",
+   "cap": "Yang penting ia *berguna*|dan *menarik*."
+  },
+  {
+   "src": "c1",
+   "in": 11.85,
+   "out": 13.36,
+   "a": 11.9,
+   "b": 13.2,
+   "z": 1.0,
+   "note": "Mouse ini sesuai.",
+   "cap": "*Mouse* ini sesuai."
+  },
+  {
+   "src": "c1",
+   "in": 13.41,
+   "out": 18.01,
+   "a": 13.46,
+   "b": 17.85,
+   "z": 1.08,
+   "note": "Ada banyak pilihan warna, jadi anda boleh pilih ikut citarasa penerima.",
+   "cap": "Ada banyak *pilihan* *warna*,|jadi anda boleh pilih|ikut citarasa penerima."
+  },
+  {
+   "src": "c1",
+   "in": 18.05,
+   "out": 21.5,
+   "a": 18.1,
+   "b": 21.4,
+   "z": 1.0,
+   "note": "Lampu LED di sekelilingnya sentiasa bertukar warna.",
+   "cap": "Lampu *LED* di sekelilingnya|sentiasa *bertukar* *warna*."
+  },
+  {
+   "src": "c1",
+   "in": 21.5,
+   "out": 23.36,
+   "a": 21.55,
+   "b": 23.2,
+   "z": 1.14,
+   "note": "Nampak cantik dan bergaya.",
+   "cap": "Nampak *cantik*|dan *bergaya*."
+  },
+  {
+   "src": "c1",
+   "in": 23.37,
+   "out": 24.5,
+   "a": 23.42,
+   "b": 24.42,
+   "z": 1.0,
+   "note": "Ia tanpa wayar,",
+   "cap": "Ia *tanpa* *wayar*,"
+  },
+  {
+   "src": "c1",
+   "in": 26.17,
+   "out": 28.18,
+   "a": 26.22,
+   "b": 28.1,
+   "z": 1.08,
+   "note": "ringan hanya 92 gram",
+   "cap": "ringan hanya *92* *gram*"
+  },
+  {
+   "src": "c1",
+   "in": 28.31,
+   "out": 29.4,
+   "a": 28.36,
+   "b": 29.3,
+   "z": 1.0,
+   "note": "dan ergonomik.",
+   "cap": "dan *ergonomik*."
+  },
+  {
+   "src": "c1",
+   "in": 29.4,
+   "out": 31.9,
+   "a": 29.45,
+   "b": 31.82,
+   "z": 1.14,
+   "note": "Boleh guna pada laptop, komputer,",
+   "cap": "Boleh guna pada|*laptop*, komputer,"
+  },
+  {
+   "src": "c1",
+   "in": 32.01,
+   "out": 32.6,
+   "a": 32.06,
+   "b": 32.52,
+   "z": 1.0,
+   "note": "tablet",
+   "cap": "*tablet*"
+  },
+  {
+   "src": "c1",
+   "in": 32.77,
+   "out": 34.15,
+   "a": 32.82,
+   "b": 34.15,
+   "z": 1.08,
+   "note": "dan telefon yang ada Bluetooth.",
+   "cap": "dan telefon yang ada *Bluetooth*."
+  },
+  {
+   "src": "c1",
+   "in": 34.15,
+   "out": 39.08,
+   "a": 34.15,
+   "b": 38.92,
+   "z": 1.0,
+   "note": "Kabel pengecasan sudah ada dalam kotak, jadi boleh terus digunakan.",
+   "cap": "*Kabel* *pengecasan*|sudah ada dalam kotak,|jadi boleh *terus* digunakan."
+  },
+  {
+   "src": "c1",
+   "in": 39.15,
+   "out": 43.38,
+   "a": 39.2,
+   "b": 43.22,
+   "z": 1.14,
+   "note": "Hadiah murah tapi bermakna. Tekan beg kuning di bawah sekarang!",
+   "cap": "Hadiah *murah*|tapi *bermakna*.|Tekan *beg* *kuning*|di bawah sekarang!"
+  }
+ ],
+ "tail": {
+  "src": "b11",
+  "in": 7.4,
+  "dur": 2.4
+ },
+ "overlays": [
+  {
+   "mode": "full",
+   "src": "b4",
+   "in": 0.0,
+   "at": [
+    "c1",
+    3.2
+   ],
+   "dur": 1.3
+  },
+  {
+   "mode": "full",
+   "src": "b1",
+   "in": 0.0,
+   "at": [
+    "c1",
+    4.66
+   ],
+   "dur": 4.6
+  },
+  {
+   "mode": "full",
+   "src": "b8",
+   "in": 2.0,
+   "at": [
+    "c1",
+    9.44
+   ],
+   "dur": 2.4333
+  },
+  {
+   "mode": "full",
+   "src": "b11",
+   "in": 0.0,
+   "at": [
+    "c1",
+    11.9
+   ],
+   "dur": 6.1
+  },
+  {
+   "mode": "full",
+   "src": "b7",
+   "in": 0.0,
+   "at": [
+    "c1",
+    18.1
+   ],
+   "dur": 5.3
+  },
+  {
+   "mode": "full",
+   "src": "b12",
+   "in": 0.0,
+   "at": [
+    "c1",
+    23.42
+   ],
+   "dur": 4.2667
+  },
+  {
+   "mode": "full",
+   "src": "b9",
+   "in": 0.0,
+   "at": [
+    "c1",
+    29.45
+   ],
+   "dur": 4.4
+  },
+  {
+   "mode": "full",
+   "src": "b10",
+   "in": 0.0,
+   "at": [
+    "c1",
+    34.15
+   ],
+   "dur": 5.0
+  },
+  {
+   "mode": "full",
+   "src": "b11",
+   "in": 3.0,
+   "at": [
+    "c1",
+    39.2
+   ],
+   "dur": 4.1667
+  }
+ ],
+ "cards": [
+  {
+   "id": "t-bajet",
+   "kind": "title",
+   "in": [
+    "c1",
+    3.2
+   ],
+   "out": [
+    "c1",
+    4.44
+   ],
+   "kicker": "Tapi bajet",
+   "title": "Terhad?",
+   "sub": "jangan risau…",
+   "y": 360
+  },
+  {
+   "id": "t-mahal",
+   "kind": "title",
+   "in": [
+    "c1",
+    5.9
+   ],
+   "out": [
+    "c1",
+    9.2
+   ],
+   "kicker": "Hadiah yang bagus",
+   "title": "Tak perlu mahal",
+   "sub": "asal berguna",
+   "y": 300
+  },
+  {
+   "id": "title-main",
+   "kind": "title",
+   "in": [
+    "c1",
+    11.9
+   ],
+   "out": [
+    "c1",
+    14.6
+   ],
+   "kicker": "GOOJODOQ",
+   "title": "Wireless Mouse",
+   "sub": "LED · senyap · boleh cas",
+   "y": 330
+  },
+  {
+   "id": "f-led",
+   "kind": "feature",
+   "in": [
+    "c1",
+    18.1
+   ],
+   "out": [
+    "c1",
+    21.45
+   ],
+   "image": "assets/images/i8-senyap.jpg",
+   "pos": "30% 45%",
+   "stat": "LED RGB",
+   "statSize": 104,
+   "label": "sentiasa bertukar warna"
+  },
+  {
+   "id": "t-ringan",
+   "kind": "title",
+   "in": [
+    "c1",
+    26.22
+   ],
+   "out": [
+    "c1",
+    29.35
+   ],
+   "kicker": "Tanpa wayar",
+   "title": "92 g",
+   "sub": "ringan · ergonomik",
+   "y": 330
+  },
+  {
+   "id": "f-dual",
+   "kind": "feature",
+   "in": [
+    "c1",
+    29.45
+   ],
+   "out": [
+    "c1",
+    34.1
+   ],
+   "image": "assets/images/i3-laptop.jpg",
+   "pos": "55% 60%",
+   "stat": "2.4G + BT",
+   "statSize": 100,
+   "label": "laptop · PC · tablet · telefon"
+  },
+  {
+   "id": "t-cas",
+   "kind": "title",
+   "in": [
+    "c1",
+    34.15
+   ],
+   "out": [
+    "c1",
+    37.0
+   ],
+   "kicker": "Kabel pengecasan",
+   "title": "Ada dalam kotak",
+   "sub": "terus boleh guna",
+   "y": 330
+  },
+  {
+   "id": "cta",
+   "kind": "cta",
+   "in": [
+    "c1",
+    39.2
+   ],
+   "buttonAt": [
+    "c1",
+    41.05
+   ],
+   "pulseAt": [
+    "c1",
+    41.7
+   ],
+   "kicker": "Murah tapi bermakna",
+   "title": "GOOJODOQ",
+   "by": "Wireless Mouse LED",
+   "button": "Tekan beg kuning"
+  }
+ ],
+ "sfx": [
+  {
+   "file": "whoosh.mp3",
+   "at": 0.0,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": 1.6,
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.28
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    3.2
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": [
+    "c1",
+    3.6
+   ],
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    4.66
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    9.44
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    11.9
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": [
+    "c1",
+    12.0
+   ],
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.3
+  },
+  {
+   "file": "sparkle.mp3",
+   "at": [
+    "c1",
+    12.1
+   ],
+   "dur": 1.8,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    18.1
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    18.1
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "sparkle.mp3",
+   "at": [
+    "c1",
+    18.6
+   ],
+   "dur": 1.8,
+   "vol": 0.2
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    23.42
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    26.22
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    29.45
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    29.6
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    34.15
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    34.2
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    39.2
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    41.05
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.35
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": [
+    "c1",
+    41.7
+   ],
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.35
+  }
+ ]
+}
