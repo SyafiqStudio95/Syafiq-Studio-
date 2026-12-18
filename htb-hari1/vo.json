@@ -2,97 +2,97 @@
  {
   "f": "vo01",
   "start": 0.1,
-  "dur": 2.873,
+  "dur": 3.291,
   "sec": "hook"
  },
  {
   "f": "vo02",
   "start": 4.0,
-  "dur": 4.78,
+  "dur": 6.296,
   "sec": "title"
  },
  {
   "f": "vo03",
-  "start": 9.3,
-  "dur": 2.769,
+  "start": 10.9,
+  "dur": 4.075,
   "sec": "pagi"
  },
  {
   "f": "vo04",
-  "start": 13.0,
-  "dur": 10.527,
+  "start": 15.6,
+  "dur": 13.819,
   "sec": "btb"
  },
  {
   "f": "vo05",
-  "start": 26.25,
-  "dur": 2.926,
+  "start": 30.05,
+  "dur": 4.127,
   "sec": "tengahari"
  },
  {
   "f": "vo06",
-  "start": 29.9,
-  "dur": 9.378,
+  "start": 34.9,
+  "dur": 12.199,
   "sec": "taaruf"
  },
  {
   "f": "vo07",
-  "start": 43.9,
-  "dur": 1.254,
+  "start": 48.9,
+  "dur": 1.437,
   "sec": "zohor"
  },
  {
   "f": "vo08",
-  "start": 46.8,
-  "dur": 6.949,
+  "start": 51.8,
+  "dur": 9.091,
   "sec": "tazkirah"
  },
  {
   "f": "vo09",
-  "start": 58.4,
-  "dur": 1.515,
+  "start": 63.4,
+  "dur": 1.855,
   "sec": "wudhuk"
  },
  {
   "f": "vo10",
-  "start": 63.517,
+  "start": 68.517,
   "dur": 2.273,
   "sec": "wudhuk"
  },
  {
   "f": "vo11",
-  "start": 71.867,
-  "dur": 1.149,
+  "start": 76.867,
+  "dur": 1.28,
   "sec": "wudhuk"
  },
  {
   "f": "vo12",
-  "start": 73.767,
-  "dur": 1.567,
+  "start": 78.767,
+  "dur": 1.855,
   "sec": "asar"
  },
  {
   "f": "vo13",
-  "start": 76.267,
-  "dur": 1.855,
+  "start": 81.267,
+  "dur": 2.273,
   "sec": "explorace"
  },
  {
   "f": "vo14",
-  "start": 87.75,
-  "dur": 17.032,
+  "start": 92.75,
+  "dur": 18.051,
   "sec": "explorace"
  },
  {
   "f": "vo15",
-  "start": 108.9,
-  "dur": 6.113,
+  "start": 113.9,
+  "dur": 8.307,
   "sec": "malam"
  },
  {
   "f": "vo16",
-  "start": 116.0,
-  "dur": 6.296,
+  "start": 122.8,
+  "dur": 6.87,
   "sec": "close"
  }
 ]
