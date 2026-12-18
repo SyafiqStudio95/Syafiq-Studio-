@@ -6,3 +6,4 @@
 | `zakat-ada-mana/` | Video animasi zakat MUST: Zakat Ada Mana (HyperFrames) |
 | `toolkit/` | Skrip boleh guna semula untuk suntingan video seterusnya |
 | `.claude/skills/edit-video/` | Skill `/edit-video`: aliran kerja penuh untuk Claude |
+| `.claude/skills/video-infografik/` | Skill `/video-infografik`: video animasi gaya MUST (krim, Pengetua, logo MUST, kad amil) dari suara video Drive |

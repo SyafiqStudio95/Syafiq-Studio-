@@ -9,4 +9,5 @@ caption kata kunci merah, Pengetua MUST sebagai penyampai, logo MUST di header).
   Skuad Saidina Umar, hospital RM41j, jenazah asnaf, setiap fasa, terima kasih, tunaikan → MUST.
 - 71–77 s: animasi logo MUST (`assets/video/logo_reveal.mp4`, dari projek Riqab). 77–85 s: kad Penolong Amil.
 - Bina: `python3 tools/make_index.py` → `index.html`. Render: `npm run render`.
-- Preview: `preview/` (film/index.html = index.html dengan gsap & runtime tempatan).
+- Preview: `tools/make_preview.sh` bina `preview/` (film/index.html = index.html dengan gsap & runtime tempatan).
+- Gaya ini disimpan sebagai skill `/video-infografik` (`.claude/skills/video-infografik/SKILL.md`).
