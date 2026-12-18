@@ -1,0 +1,561 @@
+<!doctype html>
+<html lang="ms" data-resolution="portrait">
+  <head>
+    <script src="../runtime.js"></script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="../gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-600.woff2") format("woff2"); font-weight: 600; }
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-800.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-400.woff2") format("woff2"); font-weight: 400; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-700.woff2") format("woff2"); font-weight: 700; }
+      @font-face { font-family: "Mono"; src: url("assets/fonts/JetBrainsMono.woff2") format("woff2"); font-weight: 400 800; }
+      :root { --cream:#f4f1ea; --ink:#1b2236; --navy:#1f2b4a; --green:#1f8a5b; --red:#d4553a; --gold:#d9a531; --line:#2a2f3d; }
+      * { margin:0; padding:0; box-sizing:border-box; }
+      html, body { width:1080px; height:1920px; overflow:hidden; background:var(--cream); }
+      #root { position:relative; width:100%; height:100%; overflow:hidden; background:var(--cream); color:var(--ink); font-family:"Inter",Arial,sans-serif; }
+      .paper { position:absolute; inset:0; background:
+          radial-gradient(1200px 900px at 50% 40%, rgba(255,255,255,.55), rgba(255,255,255,0) 70%), var(--cream); }
+      .mono { font-family:"Mono",monospace; font-weight:700; letter-spacing:.08em; text-transform:uppercase; }
+      /* header */
+      #hdr { position:absolute; left:70px; right:70px; top:110px; height:130px; display:flex; align-items:center; gap:24px; z-index:30; }
+      #hdr img { width:120px; height:auto; }
+      #hdr .who { font-size:31px; line-height:1.25; color:var(--ink); }
+      #hdr .who b { color:var(--green); }
+      #chap { margin-left:auto; position:relative; height:40px; width:330px; text-align:right; font-size:26px; color:#59606f; }
+      #chap span { position:absolute; right:0; top:0; white-space:nowrap; opacity:0; }
+      #rule { position:absolute; left:70px; right:70px; top:262px; height:5px; background:var(--line); z-index:30; transform-origin:0 50%; }
+      /* scenes */
+      .scene { position:absolute; left:70px; width:783px; top:300px; height:640px; transform:scale(1.2); transform-origin:0 0; opacity:0; z-index:10; }
+      .lbl { display:inline-block; border:3px solid var(--line); background:#fff; padding:14px 22px 16px; }
+      .lbl small { display:block; font-size:22px; color:#59606f; margin-bottom:6px; }
+      .lbl strong { font:800 54px/1.08 "Poppins",sans-serif; color:var(--ink); }
+      .lbl.navy { background:var(--navy); border-color:var(--navy); } .lbl.navy small { color:#aab3c8; } .lbl.navy strong { color:#fff; }
+      .lbl.green { background:var(--green); border-color:var(--green); } .lbl.green small { color:#cfeadc; } .lbl.green strong { color:#fff; }
+      .lbl.red { background:var(--red); border-color:var(--red); } .lbl.red small { color:#ffd9cf; } .lbl.red strong { color:#fff; }
+      .card { border:3px solid var(--line); background:#fff; }
+      .card .bar { background:var(--navy); color:#fff; text-align:center; font-size:22px; padding:14px; }
+      .card .body { padding:30px 34px 34px; text-align:center; }
+      .card .big { font:800 56px/1.12 "Poppins",sans-serif; color:var(--red); }
+      .card .sub { margin-top:16px; font-size:24px; color:#59606f; }
+      .chain { display:flex; justify-content:center; color:var(--navy); }
+      .lk { display:block; width:118px; margin:0 -14px; } .lk svg { display:block; width:100%; }
+      .lk:nth-child(even) { transform:scaleY(.62); }
+      .row { display:flex; align-items:center; gap:18px; margin-top:18px; }
+      .num { width:84px; height:84px; flex:none; background:var(--navy); color:#fff; display:grid; place-items:center; font:800 40px "Poppins",sans-serif; }
+      .item { flex:1; height:84px; border:3px solid var(--line); background:#fff; display:flex; align-items:center; padding:0 26px; font:800 40px "Poppins",sans-serif; gap:16px; }
+      .item .mono { margin-left:auto; font-size:20px; color:#4a505c; }
+      .item.hot { background:var(--red); border-color:var(--red); color:#fff; } .item.hot .mono { color:#ffe1d8; }
+      .grid { display:grid; grid-template-columns:repeat(10, 1fr); gap:8px; width:680px; margin:26px auto 0; }
+      .tile { height:58px; background:var(--navy); color:#fff; display:grid; place-items:center; font:800 22px/1 "Poppins",sans-serif; }
+      .tile em { display:none; }
+      .tile.part { background:linear-gradient(90deg,var(--navy) 60%, #c8ccd6 60%); }
+      .flow { display:flex; align-items:center; justify-content:center; gap:22px; margin-top:34px; }
+      .box { border:3px solid var(--line); padding:18px 24px; text-align:center; background:#fff; }
+      .box b { display:block; font:800 36px/1.1 "Poppins",sans-serif; }
+      .box small { display:block; margin-top:6px; font-size:18px; color:#59606f; }
+      .box.navy { background:var(--navy); border-color:var(--navy); color:#fff; } .box.navy small { color:#aab3c8; }
+      .box.green { background:var(--green); border-color:var(--green); color:#fff; } .box.green small { color:#cfeadc; }
+      .arrow { width:110px; height:6px; background:var(--line); position:relative; transform-origin:0 50%; }
+      .arrow::after { content:""; position:absolute; right:-4px; top:-11px; border:14px solid transparent; border-left:20px solid var(--line); border-right:0; }
+      .brow { margin-top:28px; }
+      .brow .t { display:flex; align-items:baseline; gap:14px; }
+      .brow .t b { font:800 40px "Poppins",sans-serif; }
+      .brow .t .mono { font-size:20px; color:#59606f; }
+      .brow .t .v { margin-left:auto; font:800 40px "Poppins",sans-serif; color:var(--red); }
+      .track { margin-top:10px; height:34px; border:3px solid var(--line); background:#fff; }
+      .fill { height:100%; background:var(--navy); transform-origin:0 50%; }
+      .fill.g { background:var(--green); }
+      .person { width:120px; height:120px; margin:0 auto; background:var(--green); display:grid; place-items:center; }
+      .person svg { width:70px; height:70px; }
+      .stamp { display:inline-block; border:4px solid var(--green); color:var(--green); padding:10px 22px; font-size:22px; transform:rotate(-4deg); background:#fff; }
+      /* captions */
+      #caps { position:absolute; left:60px; right:60px; top:1095px; height:120px; z-index:40; }
+      .cap { position:absolute; inset:0; display:flex; align-items:center; justify-content:center; text-align:center;
+              font:800 54px/1.15 "Poppins",sans-serif; color:var(--ink); opacity:0; }
+      .kw { color:var(--red); text-decoration:underline; text-decoration-thickness:5px; text-underline-offset:8px; }
+      /* presenter */
+      #host { position:absolute; left:50%; bottom:-6px; width:720px; margin-left:-360px; z-index:35; transform-origin:50% 100%; }
+      #host img { display:block; width:100%; height:auto; }
+      #tag { position:absolute; left:680px; top:1420px; z-index:36; background:var(--navy); color:#fff; padding:14px 24px; font-size:28px; opacity:0; }
+      #tag b { display:block; font:800 40px/1.1 "Poppins",sans-serif; letter-spacing:0; text-transform:none; margin-top:4px; }
+      /* wipe */
+      #wipe { position:absolute; top:0; bottom:0; left:0; width:1080px; background:var(--red); z-index:80; }
+      /* logo reveal */
+      #revealcam { position:absolute; inset:0; z-index:60; opacity:0; }
+      #revealcam video { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+      #revealTxt { position:absolute; left:60px; right:60px; top:200px; z-index:61; text-align:center; color:#fff; opacity:0; }
+      #revealTxt .mono { font-size:34px; color:#e9c46a; }
+      #revealTxt h2 { font:800 76px/1.1 "Poppins",sans-serif; margin-top:12px; }
+      #revealBadge { position:absolute; left:60px; right:60px; top:1370px; z-index:61; text-align:center; opacity:0; }
+      #revealBadge span { display:inline-block; background:var(--gold); color:#1d1400; padding:20px 36px; font:800 52px "Poppins",sans-serif; }
+      /* end card */
+      #endc { position:absolute; inset:0; z-index:50; opacity:0; }
+      #endc .logo { position:absolute; left:365px; top:110px; width:350px; }
+      #endc .name { position:absolute; left:60px; right:60px; top:495px; text-align:center; font:800 68px/1.1 "Poppins",sans-serif; }
+      #endc .name small { display:block; font:700 22px "Mono",monospace; letter-spacing:.08em; color:var(--green); margin-top:8px; }
+      #endc .amil { position:absolute; left:70px; right:70px; top:690px; }
+      #endc .amil .body { padding:28px 30px 32px; } #endc .amil .bar { font-size:34px; padding:20px; }
+      #endc .amil .big { font-size:62px; line-height:1.1; color:var(--green); }
+      #endc .amil .sub { font-size:32px; line-height:1.3; margin-top:16px; color:var(--ink); }
+      #endc .amil .sub b { color:var(--red); }
+      #endc .pct { position:absolute; right:70px; top:150px; width:230px; height:230px; border-radius:50%; background:var(--red); color:#fff;
+                    display:grid; place-items:center; text-align:center; font:800 72px/1 "Poppins",sans-serif; transform:rotate(8deg); }
+      #endc .pct small { display:block; font:700 28px "Mono",monospace; letter-spacing:.05em; margin-top:6px; }
+      #endc .contact { position:absolute; left:70px; right:70px; top:1120px; }
+      #endc .crow { display:flex; align-items:stretch; border:4px solid var(--line); background:#fff; margin-top:18px; }
+      #endc .crow .k { background:var(--navy); color:#fff; padding:14px 18px; font-size:28px; width:230px; flex:none; display:flex; align-items:center; }
+      #endc .crow .v { padding:14px 24px; font:800 46px/1.1 "Poppins",sans-serif; }
+      #endc .crow .v small { display:block; font:700 36px "Poppins",sans-serif; color:#59606f; }
+      #endc .jom { position:absolute; left:60px; right:60px; top:1610px; text-align:center; font:800 66px/1.15 "Poppins",sans-serif; color:var(--ink); }
+      #endc .jom span { color:var(--green); }
+
+      .ico { display:block; width:100%; height:100%; }
+      .hero { width:230px; height:230px; margin:34px auto 0; color:var(--navy); position:relative; }
+      .split { display:flex; align-items:center; gap:34px; margin-top:34px; }
+      .split .hero { margin:0; flex:none; width:210px; height:210px; }
+      .split .card { flex:1; }
+      .card .big.n { font-size:76px; color:var(--red); white-space:nowrap; }
+      .card .big .u { font-size:44px; }
+      .card .sub b { color:var(--ink); }
+      .meta { margin-top:18px; text-align:center; font-size:20px; color:#59606f; }
+      .qs { display:flex; justify-content:center; gap:22px; margin-top:70px; }
+      .q { width:126px; height:126px; background:var(--navy); color:#fff; display:grid; place-items:center; font:800 70px/1 "Poppins",sans-serif; position:relative; }
+      .q svg { position:absolute; inset:22px; width:82px; height:82px; color:#fff; opacity:0; }
+      .dots { display:flex; justify-content:center; gap:14px; margin-top:26px; }
+      .dot { width:40px; height:40px; border:3px solid var(--line); background:#fff; }
+      .dot.on { background:var(--green); border-color:var(--green); }
+      .steam path { fill:none; stroke:var(--navy); stroke-width:8; stroke-linecap:round; }
+      .env { width:360px; height:240px; margin:56px auto 0; position:relative; }
+      .env svg { width:100%; height:100%; display:block; }
+      .strike { position:absolute; left:-30px; right:-30px; top:50%; height:16px; background:var(--red); transform-origin:0 50%; }
+      .tl5 .row { margin-top:12px; }
+      .tl5 .num { width:72px; height:72px; padding:12px; }
+      .tl5 .num svg { width:48px; height:48px; color:#fff; }
+      .tl5 .item { height:72px; font-size:34px; }
+      .tl5 .item.on { background:var(--green); border-color:var(--green); color:#fff; } .tl5 .item.on .mono { color:#d8f1e4; }
+      .heart { display:flex; justify-content:center; gap:18px; margin-top:44px; }
+      .heart div { width:104px; height:104px; background:#fff; border:3px solid var(--line); padding:18px; color:var(--navy); }
+      .heart div.on { background:var(--green); border-color:var(--green); color:#fff; }
+
+      .hero.sm { width:150px; height:150px; margin:0; flex:none; }
+      .lzs { position:relative; width:300px; height:300px; margin:40px auto 0; color:var(--navy); }
+      .lzs .glass { position:absolute; left:120px; top:110px; width:190px; height:190px; color:var(--red); }
+      .ppl { display:flex; justify-content:center; gap:6px; margin-top:40px; }
+      .ppl div { width:64px; height:78px; background:var(--navy); color:#fff; padding:10px 8px 6px; }
+      .ppl div.b { }
+      .legend { display:flex; justify-content:center; gap:30px; margin-top:16px; font-size:20px; color:#59606f; }
+      .legend i { display:inline-block; width:22px; height:22px; vertical-align:-4px; margin-right:8px; }
+      .ratio { margin-top:30px; }
+      .ratio .big { font-size:92px; }
+      .flow.tight { gap:14px; margin-top:40px; }
+      .flow.tight .arrow { width:62px; }
+      .flow .hero.sm { width:150px; height:150px; color:var(--navy); }
+      .chk .num { background:var(--line); }
+      .chk .num.on { background:var(--green); }
+      .chk .item { font-size:36px; }
+      .yrs { display:flex; justify-content:center; gap:24px; margin-top:30px; }
+      .yr { width:150px; border:3px solid var(--line); background:#fff; text-align:center; padding:12px 0 14px; }
+      .yr b { display:block; font:800 36px "Poppins",sans-serif; }
+      .yr .c { width:56px; height:56px; margin:8px auto 0; background:#c8ccd6; color:#fff; padding:8px; }
+      .yr .c.on { background:var(--green); }
+      .org { position:relative; width:783px; height:430px; margin-top:34px; }
+      .org .top { position:absolute; left:121px; top:0; width:540px; }
+      .org .l { position:absolute; left:0; top:270px; width:350px; }
+      .org .r { position:absolute; right:0; top:270px; width:350px; }
+      .org .box b { font-size:34px; }
+      .org .up { position:absolute; width:8px; height:150px; top:110px; background:var(--line); transform-origin:50% 100%; }
+      .org .up::after { content:""; position:absolute; left:-12px; top:-18px; border:16px solid transparent; border-bottom:22px solid var(--line); border-top:0; }
+      .org .stamp { position:absolute; left:262px; top:162px; }
+      .rings { display:block; width:783px; margin-top:20px; }
+      .thanks { display:flex; justify-content:center; gap:18px; margin-top:40px; }
+      .thanks div { width:96px; height:96px; background:#fff; border:3px solid var(--line); padding:16px; color:var(--navy); }
+      .thanks div.on { background:var(--green); border-color:var(--green); color:#fff; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="69.5" data-fps="30" data-width="1080" data-height="1920">
+      <div class="paper"></div>
+
+      <div id="hdr">
+        <img src="assets/images/logo.png" alt="" />
+        <div class="who mono"><b>MUST</b> · Penolong Amil<br/>Bertauliah Zakat Selangor</div>
+        <div id="chap" class="mono"><span id="ch_s1">SIAPA MENGAWASI?</span><span id="ch_s2">BUKAN SATU PIHAK</span><span id="ch_s3">01 / 05 · AMANAH</span><span id="ch_s4">02 / 05 · FATWA</span><span id="ch_s5">03 / 05 · AUDIT</span><span id="ch_s6">04 / 05 · LUAR</span><span id="ch_s7">05 / 05 · DALAMAN</span><span id="ch_s8">DALAM & LUAR</span><span id="ch_s9">TERIMA KASIH</span><span id="ch_s10">TUNAIKAN ZAKAT</span></div>
+      </div>
+      <div id="rule"></div>
+
+      <!-- S1 hook: siapa mengawasi LZS? -->
+      <div id="s1" class="scene">
+        <div class="lbl navy" id="s1a"><small class="mono">Siri Zakat · Tadbir urus</small><strong>Siapa yang mengawasi?</strong></div>
+        <div class="lzs" id="s1h"><svg class="ico" viewBox="0 0 200 200"><g fill="none" stroke="currentColor" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"><path d="M24 76 L100 32 L176 76 Z"/><path d="M46 88 V148 M78 88 V148 M122 88 V148 M154 88 V148"/><path d="M24 166 H176"/></g></svg><div class="glass" id="s1g"><svg class="ico" viewBox="0 0 200 200"><g fill="none" stroke="currentColor" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"><circle cx="86" cy="86" r="52"/><path d="M124 124 L172 172"/></g></svg></div></div>
+        <div style="text-align:center;margin-top:26px"><span class="stamp mono" id="s1s" style="border-color:var(--navy);color:var(--navy)">Lembaga Zakat Selangor</span></div>
+      </div>
+
+      <!-- S2 bukan satu pihak -->
+      <div id="s2" class="scene">
+        <div class="lbl" id="s2a"><small class="mono">Jawapannya</small><strong>Bukan satu pihak sahaja</strong></div>
+        <div class="qs" id="s2qs"><div class="q"><span>1</span><svg class="ico" viewBox="0 0 200 200"><g fill="none" stroke="currentColor" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"><circle cx="100" cy="64" r="30"/><path d="M42 172 Q42 112 100 112 Q158 112 158 172 Z"/></g></svg></div><div class="q"><span>2</span><svg class="ico" viewBox="0 0 200 200"><g fill="none" stroke="currentColor" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"><path d="M100 58 Q66 42 28 48 V160 Q66 156 100 172 Q134 156 172 160 V48 Q134 42 100 58 Z"/><path d="M100 58 V172"/></g></svg></div><div class="q"><span>3</span><svg class="ico" viewBox="0 0 200 200"><g fill="none" stroke="currentColor" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"><circle cx="86" cy="86" r="52"/><path d="M124 124 L172 172"/></g></svg></div><div class="q"><span>4</span><svg class="ico" viewBox="0 0 200 200"><g fill="none" stroke="currentColor" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"><path d="M50 24 H126 L156 54 V176 H50 Z"/><path d="M126 24 V54 H156"/><path d="M74 92 H132 M74 118 H132 M74 144 H112"/></g></svg></div><div class="q"><span>5</span><svg class="ico" viewBox="0 0 200 200"><g fill="none" stroke="currentColor" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"><path d="M100 24 L164 48 V100 Q164 150 100 178 Q36 150 36 100 V48 Z"/><path d="M70 100 L94 124 L134 80"/></g></svg></div></div>
+        <div class="meta mono" id="s2m" style="font-size:22px;margin-top:30px">Amanah · Fatwa · Audit Negara · Audit luar · Dalaman</div>
+      </div>
+
+      <!-- S3 lembaga pemegang amanah -->
+      <div id="s3" class="scene">
+        <div class="lbl navy" id="s3a"><small class="mono">Pengawas 01</small><strong>Lembaga Pemegang Amanah</strong></div>
+        <div class="ppl" id="s3ppl"><div id="p0"><svg class="ico" viewBox="0 0 200 200"><g fill="none" stroke="currentColor" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"><circle cx="100" cy="64" r="30"/><path d="M42 172 Q42 112 100 112 Q158 112 158 172 Z"/></g></svg></div><div id="p1"><svg class="ico" viewBox="0 0 200 200"><g fill="none" stroke="currentColor" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"><circle cx="100" cy="64" r="30"/><path d="M42 172 Q42 112 100 112 Q158 112 158 172 Z"/></g></svg></div><div id="p2"><svg class="ico" viewBox="0 0 200 200"><g fill="none" stroke="currentColor" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"><circle cx="100" cy="64" r="30"/><path d="M42 172 Q42 112 100 112 Q158 112 158 172 Z"/></g></svg></div><div id="p3"><svg class="ico" viewBox="0 0 200 200"><g fill="none" stroke="currentColor" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"><circle cx="100" cy="64" r="30"/><path d="M42 172 Q42 112 100 112 Q158 112 158 172 Z"/></g></svg></div><div id="p4"><svg class="ico" viewBox="0 0 200 200"><g fill="none" stroke="currentColor" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"><circle cx="100" cy="64" r="30"/><path d="M42 172 Q42 112 100 112 Q158 112 158 172 Z"/></g></svg></div><div id="p5"><svg class="ico" viewBox="0 0 200 200"><g fill="none" stroke="currentColor" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"><circle cx="100" cy="64" r="30"/><path d="M42 172 Q42 112 100 112 Q158 112 158 172 Z"/></g></svg></div><div id="p6"><svg class="ico" viewBox="0 0 200 200"><g fill="none" stroke="currentColor" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"><circle cx="100" cy="64" r="30"/><path d="M42 172 Q42 112 100 112 Q158 112 158 172 Z"/></g></svg></div><div id="p7"><svg class="ico" viewBox="0 0 200 200"><g fill="none" stroke="currentColor" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"><circle cx="100" cy="64" r="30"/><path d="M42 172 Q42 112 100 112 Q158 112 158 172 Z"/></g></svg></div><div id="p8"><svg class="ico" viewBox="0 0 200 200"><g fill="none" stroke="currentColor" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"><circle cx="100" cy="64" r="30"/><path d="M42 172 Q42 112 100 112 Q158 112 158 172 Z"/></g></svg></div><div id="p9"><svg class="ico" viewBox="0 0 200 200"><g fill="none" stroke="currentColor" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"><circle cx="100" cy="64" r="30"/><path d="M42 172 Q42 112 100 112 Q158 112 158 172 Z"/></g></svg></div><div id="p10"><svg class="ico" viewBox="0 0 200 200"><g fill="none" stroke="currentColor" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"><circle cx="100" cy="64" r="30"/><path d="M42 172 Q42 112 100 112 Q158 112 158 172 Z"/></g></svg></div></div>
+        <div class="legend mono" id="s3l"><span><i style="background:var(--green)"></i>Ahli bebas</span><span><i style="background:var(--navy)"></i>Ahli lain</span></div>
+        <div class="card ratio" id="s3card">
+          <div class="bar mono">Ahli lembaga bebas</div>
+          <div class="body"><div class="big n"><span id="s3n">0</span><span style="color:var(--ink)"> / 11</span></div>
+          <div class="sub"><b>Majoriti</b> ahli lembaga adalah bebas</div></div>
+        </div>
+      </div>
+
+      <!-- S4 fatwa -->
+      <div id="s4" class="scene">
+        <div class="lbl" id="s4a"><small class="mono">Pengawas 02 · Berpandukan</small><strong>Fatwa</strong></div>
+        <div class="flow tight">
+          <div class="box navy" id="s4b1"><small class="mono">Semua</small><b>Kutipan</b></div>
+          <div class="arrow" id="s4ar1"></div>
+          <div class="hero sm" id="s4h"><svg class="ico" viewBox="0 0 200 200"><g fill="none" stroke="currentColor" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"><path d="M50 24 H126 L156 54 V176 H50 Z"/><path d="M126 24 V54 H156"/><path d="M74 92 H132 M74 118 H132 M74 144 H112"/></g></svg></div>
+          <div class="arrow" id="s4ar2"></div>
+          <div class="box green" id="s4b2"><small class="mono">Semua</small><b>Agihan</b></div>
+        </div>
+        <div class="card" id="s4card" style="margin-top:34px">
+          <div class="bar mono">Fatwa dikeluarkan oleh</div>
+          <div class="body"><div class="big" style="color:var(--ink);font-size:50px">Jawatankuasa <span style="color:var(--red)">Fatwa</span><br/>Negeri Selangor</div>
+          <div class="sub mono" id="s4s" style="color:var(--green)">Patuh ketetapan syarak</div></div>
+        </div>
+      </div>
+
+      <!-- S5 jabatan audit negara -->
+      <div id="s5" class="scene">
+        <div class="lbl navy" id="s5a"><small class="mono">Pengawas 03</small><strong>Jabatan Audit Negara</strong></div>
+        <div class="split" style="margin-top:30px">
+          <div class="hero sm" id="s5h" style="color:var(--navy)"><svg class="ico" viewBox="0 0 200 200"><g fill="none" stroke="currentColor" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"><circle cx="86" cy="86" r="52"/><path d="M124 124 L172 172"/></g></svg></div>
+          <div class="meta mono" id="s5m" style="text-align:left;font-size:28px;margin:0;color:var(--ink)">Menyemak &amp;<br/>mengesahkan</div>
+        </div>
+        <div class="tl5 chk" style="margin-top:18px">
+          <div class="row" id="s5r0"><div class="num" id="s5c0"><svg class="ico" viewBox="0 0 200 200"><g fill="none" stroke="currentColor" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"><path d="M40 104 L84 146 L162 58"/></g></svg></div><div class="item">Kawalan dalaman <span class="mono">Disemak</span></div></div>
+          <div class="row" id="s5r1"><div class="num" id="s5c1"><svg class="ico" viewBox="0 0 200 200"><g fill="none" stroke="currentColor" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"><path d="M40 104 L84 146 L162 58"/></g></svg></div><div class="item">Penyata kutipan &amp; agihan <span class="mono">Tepat</span></div></div>
+        </div>
+        <div style="text-align:center;margin-top:34px"><span class="stamp mono" id="s5s">Disahkan</span></div>
+      </div>
+
+      <!-- S6 juruaudit luar bebas -->
+      <div id="s6" class="scene">
+        <div class="lbl red" id="s6a"><small class="mono">Pengawas 04</small><strong>Juruaudit luar bebas</strong></div>
+        <div class="split">
+          <div class="hero" id="s6h"><svg class="ico" viewBox="0 0 200 200"><g fill="none" stroke="currentColor" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"><path d="M50 24 H126 L156 54 V176 H50 Z"/><path d="M126 24 V54 H156"/><path d="M74 92 H132 M74 118 H132 M74 144 H112"/></g></svg></div>
+          <div class="card" id="s6card">
+            <div class="bar mono">Dilantik untuk mengaudit</div>
+            <div class="body"><div class="big" style="font-size:60px">Akaun amil</div>
+            <div class="sub"><b>setiap tahun</b></div></div>
+          </div>
+        </div>
+        <div class="yrs" id="s6yrs"><div class="yr" id="y0"><b>2023</b><div class="c" id="yc0"><svg class="ico" viewBox="0 0 200 200"><g fill="none" stroke="currentColor" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"><path d="M40 104 L84 146 L162 58"/></g></svg></div></div><div class="yr" id="y1"><b>2024</b><div class="c" id="yc1"><svg class="ico" viewBox="0 0 200 200"><g fill="none" stroke="currentColor" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"><path d="M40 104 L84 146 L162 58"/></g></svg></div></div><div class="yr" id="y2"><b>2025</b><div class="c" id="yc2"><svg class="ico" viewBox="0 0 200 200"><g fill="none" stroke="currentColor" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"><path d="M40 104 L84 146 L162 58"/></g></svg></div></div></div>
+      </div>
+
+      <!-- S7 di dalam organisasi -->
+      <div id="s7" class="scene">
+        <div class="lbl green" id="s7a"><small class="mono">Pengawas 05 · Di dalam</small><strong>Organisasi</strong></div>
+        <div class="org">
+          <div class="box navy top" id="s7top"><small class="mono">Melapor terus kepada</small><b>Jawatankuasa Lembaga Bebas</b></div>
+          <div class="up" id="s7u1" style="left:171px"></div>
+          <div class="up" id="s7u2" style="left:604px"></div>
+          <div class="box l" id="s7l"><small class="mono">Unit</small><b>Audit Dalam</b></div>
+          <div class="box r" id="s7r"><small class="mono">Pengurusan</small><b>Risiko &amp; Integriti</b></div>
+          <span class="stamp mono" id="s7s">Melapor terus</span>
+        </div>
+      </div>
+
+      <!-- S8 dari dalam & luar -->
+      <div id="s8" class="scene">
+        <div class="lbl red" id="s8a"><small class="mono">Amanah sebesar ini</small><strong>Diawasi dalam &amp; luar</strong></div>
+        <svg class="rings" viewBox="0 0 783 450">
+          <g id="s8out"><circle cx="391" cy="225" r="205" fill="none" stroke="#d4553a" stroke-width="8" stroke-dasharray="22 14"/>
+            <text x="391" y="46" font-family="Mono" font-weight="700" font-size="24" fill="#d4553a" text-anchor="middle">LUAR</text></g>
+          <g id="s8in"><circle cx="391" cy="225" r="130" fill="#ffffff" stroke="#1f2b4a" stroke-width="8"/>
+            <text x="391" y="132" font-family="Mono" font-weight="700" font-size="20" fill="#1f2b4a" text-anchor="middle">DALAM</text></g>
+          <g id="s8c"><rect x="301" y="190" width="180" height="76" fill="#1f2b4a"/>
+            <text x="391" y="241" font-family="Poppins" font-weight="800" font-size="40" fill="#ffffff" text-anchor="middle">LZS</text></g>
+          <g font-family="Mono" font-weight="700" font-size="20" text-anchor="middle">
+            <g class="chipo"><rect x="10" y="80" width="170" height="44" fill="#d4553a"/><text x="95" y="109" fill="#fff">AMANAH</text></g>
+            <g class="chipo"><rect x="603" y="80" width="170" height="44" fill="#d4553a"/><text x="688" y="109" fill="#fff">FATWA</text></g>
+            <g class="chipo"><rect x="10" y="330" width="170" height="44" fill="#d4553a"/><text x="95" y="359" fill="#fff">AUDIT NEGARA</text></g>
+            <g class="chipo"><rect x="603" y="330" width="170" height="44" fill="#d4553a"/><text x="688" y="359" fill="#fff">AUDIT LUAR</text></g>
+            <g class="chipi"><rect x="306" y="284" width="170" height="40" fill="#1f8a5b"/><text x="391" y="311" fill="#fff">AUDIT DALAM</text></g>
+            <g class="chipi"><rect x="306" y="146" width="170" height="36" fill="#1f8a5b"/><text x="391" y="171" fill="#fff">RISIKO</text></g>
+          </g>
+        </svg>
+      </div>
+
+      <!-- S9 terima kasih -->
+      <div id="s9" class="scene">
+        <div class="card" id="s9card" style="margin-top:20px">
+          <div class="bar mono">Terima kasih</div>
+          <div class="body">
+            <div class="big" style="color:var(--ink)">Kerana terus <span style="color:var(--red)">mempercayai</span> kami</div>
+            <div class="sub mono">Lembaga Zakat Selangor</div>
+          </div>
+        </div>
+        <div class="thanks" id="s9h"><div><svg class="ico" viewBox="0 0 200 200"><g fill="none" stroke="currentColor" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"><circle cx="100" cy="64" r="30"/><path d="M42 172 Q42 112 100 112 Q158 112 158 172 Z"/></g></svg></div><div><svg class="ico" viewBox="0 0 200 200"><g fill="none" stroke="currentColor" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"><path d="M100 58 Q66 42 28 48 V160 Q66 156 100 172 Q134 156 172 160 V48 Q134 42 100 58 Z"/><path d="M100 58 V172"/></g></svg></div><div><svg class="ico" viewBox="0 0 200 200"><g fill="none" stroke="currentColor" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"><circle cx="86" cy="86" r="52"/><path d="M124 124 L172 172"/></g></svg></div><div><svg class="ico" viewBox="0 0 200 200"><g fill="none" stroke="currentColor" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"><path d="M50 24 H126 L156 54 V176 H50 Z"/><path d="M126 24 V54 H156"/><path d="M74 92 H132 M74 118 H132 M74 144 H112"/></g></svg></div><div><svg class="ico" viewBox="0 0 200 200"><g fill="none" stroke="currentColor" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"><path d="M100 24 L164 48 V100 Q164 150 100 178 Q36 150 36 100 V48 Z"/><path d="M70 100 L94 124 L134 80"/></g></svg></div></div>
+        <div class="meta mono" id="s9m">5 lapisan pengawasan · 1 amanah</div>
+      </div>
+
+      <!-- S10 tunaikan -->
+      <div id="s10" class="scene">
+        <div class="lbl red" id="s10a"><small class="mono">Jom</small><strong>Tunaikan zakat anda</strong></div>
+        <div class="flow" style="margin-top:70px">
+          <div class="box navy" id="s10b1"><small class="mono">Lembaga</small><b>Zakat Selangor</b></div>
+          <div class="arrow" id="s10ar"></div>
+          <div class="box green" id="s10b2"><small class="mono">Penolong Amil</small><b>MUST</b></div>
+        </div>
+        <div style="text-align:center;margin-top:50px"><span class="stamp mono" id="s10s">Melalui sekolah anak kita</span></div>
+      </div>
+
+      <div id="caps"><div class="cap" id="cap0"><span>Siapa yang <span class="kw">mengawasi</span></span></div><div class="cap" id="cap1"><span>Lembaga Zakat Selangor?</span></div><div class="cap" id="cap2"><span>Jawapannya, <span class="kw">bukan satu pihak</span> sahaja.</span></div><div class="cap" id="cap3"><span><span class="kw">Pertama</span>, Lembaga Pemegang Amanah.</span></div><div class="cap" id="cap4"><span><span class="kw">Enam daripada sebelas</span> ahlinya</span></div><div class="cap" id="cap5"><span>ialah ahli <span class="kw">lembaga bebas</span>.</span></div><div class="cap" id="cap6"><span><span class="kw">Kedua</span>, Fatwa.</span></div><div class="cap" id="cap7"><span>Semua <span class="kw">kutipan dan agihan</span></span></div><div class="cap" id="cap8"><span>berpandukan fatwa yang dikeluarkan oleh</span></div><div class="cap" id="cap9"><span><span class="kw">Jawatankuasa Fatwa</span> Negeri Selangor.</span></div><div class="cap" id="cap10"><span><span class="kw">Ketiga</span>, Jabatan Audit Negara.</span></div><div class="cap" id="cap11"><span>Ia menyemak dan <span class="kw">mengesahkan</span></span></div><div class="cap" id="cap12"><span><span class="kw">kawalan dalaman</span> serta</span></div><div class="cap" id="cap13"><span>ketepatan <span class="kw">penyata kutipan dan agihan</span>.</span></div><div class="cap" id="cap14"><span><span class="kw">Keempat</span>, Juruaudit Luar yang Bebas</span></div><div class="cap" id="cap15"><span>dilantik untuk mengaudit <span class="kw">akaun amil</span></span></div><div class="cap" id="cap16"><span><span class="kw">setiap tahun</span>.</span></div><div class="cap" id="cap17"><span>Dan <span class="kw">di dalam organisasi</span>,</span></div><div class="cap" id="cap18"><span>Audit Dalam serta</span></div><div class="cap" id="cap19"><span>Pengurusan <span class="kw">Risiko dan Integriti</span></span></div><div class="cap" id="cap20"><span><span class="kw">melapor terus</span> kepada</span></div><div class="cap" id="cap21"><span>jawatankuasa <span class="kw">lembaga yang bebas</span>.</span></div><div class="cap" id="cap22"><span>Kerana <span class="kw">amanah</span> sebesar ini</span></div><div class="cap" id="cap23"><span>perlu diawasi</span></div><div class="cap" id="cap24"><span>dari <span class="kw">dalam</span> dan dari <span class="kw">luar</span>.</span></div><div class="cap" id="cap25"><span>Terima kasih kerana</span></div><div class="cap" id="cap26"><span>terus <span class="kw">mempercayai</span> kami.</span></div><div class="cap" id="cap27"><span><span class="kw">Tunaikan zakat</span> anda di</span></div><div class="cap" id="cap28"><span>Lembaga Zakat Selangor.</span></div></div>
+
+      <div id="host"><img src="assets/images/pengetua.png" alt="" /></div>
+      <div id="tag" class="mono" data-layout-allow-safe-zone>Pengetua<b>MUST</b></div>
+
+      <!-- logo reveal -->
+      <div id="revealcam"><video id="reveal" class="clip" src="assets/video/logo_reveal.mp4" data-start="55.4" data-duration="6.0" data-media-start="0" data-has-audio="true" data-volume="0.7" data-track-index="1" playsinline></video></div>
+      <div id="revealTxt"><div class="mono">Tunaikan zakat melalui</div><h2>Madrasah Uthmaniyah<br/>Smart Tahfiz</h2></div>
+      <div id="revealBadge"><span>Penolong Amil Bertauliah</span><div class="mono" style="color:#fff;font-size:32px;line-height:1.35;margin-top:24px">Dilantik rasmi oleh<br/>Lembaga Zakat Selangor</div></div>
+
+      <!-- end card -->
+      <div id="endc">
+        <img class="logo" id="e_logo" src="assets/images/logo.png" alt="" />
+        <div class="name" id="e_name">Madrasah Uthmaniyah<br/>Smart Tahfiz (MUST)</div>
+        <div class="pct" id="e_pct"><div>2.5%<small>sahaja</small></div></div>
+        <div class="card amil" id="e_amil">
+          <div class="bar mono">Penolong Amil Bertauliah</div>
+          <div class="body"><div class="big">Dilantik rasmi oleh<br/>Lembaga Zakat Selangor</div>
+          <div class="sub">Tunai zakat, <b>sokong institusi ilmu agama</b><br/>anak-anak kita</div></div>
+        </div>
+        <div class="contact">
+          <div class="crow" id="e_c1"><div class="k mono">Hubungi</div><div class="v">Ustaz Abdul Baith<small>011-1521 3259</small></div></div>
+          <div class="crow" id="e_c2"><div class="k mono">Hubungi</div><div class="v">Ustaz Firas<small>011-2069 3250</small></div></div>
+          <div class="crow" id="e_c3"><div class="k mono">E-mel</div><div class="v">mutahfiz@gmail.com</div></div>
+        </div>
+        <div class="jom" id="e_jom">Jom sucikan harta,<br/><span>suburkan pahala!</span></div>
+      </div>
+
+      <div id="wipe"></div>
+
+      <audio id="vo" class="clip" src="assets/audio/vo.mp3" data-start="0" data-duration="55.6" data-media-start="0" data-volume="1" data-track-index="0"></audio>
+      <audio id="sfx00" class="clip" src="assets/sfx/impact-bass-1.mp3" data-start="0.10" data-duration="1.6" data-volume="0.3" data-track-index="2"></audio>
+      <audio id="sfx01" class="clip" src="assets/sfx/pop.mp3" data-start="1.55" data-duration="0.4" data-volume="0.45" data-track-index="2"></audio>
+      <audio id="sfx02" class="clip" src="assets/sfx/pop.mp3" data-start="2.20" data-duration="0.4" data-volume="0.4" data-track-index="2"></audio>
+      <audio id="sfx03" class="clip" src="assets/sfx/whoosh.mp3" data-start="3.22" data-duration="0.6" data-volume="0.22" data-track-index="2"></audio>
+      <audio id="sfx04" class="clip" src="assets/sfx/pop.mp3" data-start="4.30" data-duration="0.4" data-volume="0.4" data-track-index="2"></audio>
+      <audio id="sfx05" class="clip" src="assets/sfx/pop.mp3" data-start="4.42" data-duration="0.4" data-volume="0.25" data-track-index="2"></audio>
+      <audio id="sfx06" class="clip" src="assets/sfx/pop.mp3" data-start="4.66" data-duration="0.4" data-volume="0.25" data-track-index="2"></audio>
+      <audio id="sfx07" class="clip" src="assets/sfx/pop.mp3" data-start="4.90" data-duration="0.4" data-volume="0.25" data-track-index="2"></audio>
+      <audio id="sfx08" class="clip" src="assets/sfx/pop.mp3" data-start="5.14" data-duration="0.4" data-volume="0.25" data-track-index="2"></audio>
+      <audio id="sfx09" class="clip" src="assets/sfx/whoosh.mp3" data-start="6.22" data-duration="0.6" data-volume="0.22" data-track-index="2"></audio>
+      <audio id="sfx10" class="clip" src="assets/sfx/pop.mp3" data-start="7.40" data-duration="0.4" data-volume="0.35" data-track-index="2"></audio>
+      <audio id="sfx11" class="clip" src="assets/sfx/impact-bass-1.mp3" data-start="9.15" data-duration="1.6" data-volume="0.3" data-track-index="2"></audio>
+      <audio id="sfx12" class="clip" src="assets/sfx/sparkle.mp3" data-start="11.00" data-duration="1.2" data-volume="0.35" data-track-index="2"></audio>
+      <audio id="sfx13" class="clip" src="assets/sfx/whoosh.mp3" data-start="12.95" data-duration="0.6" data-volume="0.22" data-track-index="2"></audio>
+      <audio id="sfx14" class="clip" src="assets/sfx/pop.mp3" data-start="15.50" data-duration="0.4" data-volume="0.45" data-track-index="2"></audio>
+      <audio id="sfx15" class="clip" src="assets/sfx/pop.mp3" data-start="16.20" data-duration="0.4" data-volume="0.45" data-track-index="2"></audio>
+      <audio id="sfx16" class="clip" src="assets/sfx/pop.mp3" data-start="17.30" data-duration="0.4" data-volume="0.4" data-track-index="2"></audio>
+      <audio id="sfx17" class="clip" src="assets/sfx/sparkle.mp3" data-start="19.90" data-duration="1.2" data-volume="0.35" data-track-index="2"></audio>
+      <audio id="sfx18" class="clip" src="assets/sfx/whoosh.mp3" data-start="20.92" data-duration="0.6" data-volume="0.22" data-track-index="2"></audio>
+      <audio id="sfx19" class="clip" src="assets/sfx/pop.mp3" data-start="24.00" data-duration="0.4" data-volume="0.4" data-track-index="2"></audio>
+      <audio id="sfx20" class="clip" src="assets/sfx/sparkle.mp3" data-start="25.75" data-duration="1.2" data-volume="0.35" data-track-index="2"></audio>
+      <audio id="sfx21" class="clip" src="assets/sfx/sparkle.mp3" data-start="28.30" data-duration="1.2" data-volume="0.35" data-track-index="2"></audio>
+      <audio id="sfx22" class="clip" src="assets/sfx/impact-bass-1.mp3" data-start="28.95" data-duration="1.6" data-volume="0.25" data-track-index="2"></audio>
+      <audio id="sfx23" class="clip" src="assets/sfx/whoosh.mp3" data-start="29.17" data-duration="0.6" data-volume="0.22" data-track-index="2"></audio>
+      <audio id="sfx24" class="clip" src="assets/sfx/pop.mp3" data-start="32.30" data-duration="0.4" data-volume="0.45" data-track-index="2"></audio>
+      <audio id="sfx25" class="clip" src="assets/sfx/pop.mp3" data-start="34.46" data-duration="0.4" data-volume="0.35" data-track-index="2"></audio>
+      <audio id="sfx26" class="clip" src="assets/sfx/pop.mp3" data-start="34.68" data-duration="0.4" data-volume="0.35" data-track-index="2"></audio>
+      <audio id="sfx27" class="clip" src="assets/sfx/pop.mp3" data-start="34.90" data-duration="0.4" data-volume="0.35" data-track-index="2"></audio>
+      <audio id="sfx28" class="clip" src="assets/sfx/whoosh.mp3" data-start="35.25" data-duration="0.6" data-volume="0.22" data-track-index="2"></audio>
+      <audio id="sfx29" class="clip" src="assets/sfx/pop.mp3" data-start="37.35" data-duration="0.4" data-volume="0.45" data-track-index="2"></audio>
+      <audio id="sfx30" class="clip" src="assets/sfx/pop.mp3" data-start="38.75" data-duration="0.4" data-volume="0.45" data-track-index="2"></audio>
+      <audio id="sfx31" class="clip" src="assets/sfx/whoosh.mp3" data-start="40.45" data-duration="0.6" data-volume="0.2" data-track-index="2"></audio>
+      <audio id="sfx32" class="clip" src="assets/sfx/impact-bass-1.mp3" data-start="41.90" data-duration="1.6" data-volume="0.28" data-track-index="2"></audio>
+      <audio id="sfx33" class="clip" src="assets/sfx/whoosh.mp3" data-start="43.82" data-duration="0.6" data-volume="0.22" data-track-index="2"></audio>
+      <audio id="sfx34" class="clip" src="assets/sfx/pop.mp3" data-start="47.10" data-duration="0.4" data-volume="0.45" data-track-index="2"></audio>
+      <audio id="sfx35" class="clip" src="assets/sfx/impact-bass-1.mp3" data-start="48.30" data-duration="1.6" data-volume="0.3" data-track-index="2"></audio>
+      <audio id="sfx36" class="clip" src="assets/sfx/whoosh.mp3" data-start="49.17" data-duration="0.6" data-volume="0.22" data-track-index="2"></audio>
+      <audio id="sfx37" class="clip" src="assets/sfx/sparkle.mp3" data-start="50.40" data-duration="1.2" data-volume="0.4" data-track-index="2"></audio>
+      <audio id="sfx38" class="clip" src="assets/sfx/whoosh.mp3" data-start="51.47" data-duration="0.6" data-volume="0.22" data-track-index="2"></audio>
+      <audio id="sfx39" class="clip" src="assets/sfx/pop.mp3" data-start="53.30" data-duration="0.4" data-volume="0.45" data-track-index="2"></audio>
+      <audio id="sfx40" class="clip" src="assets/sfx/pop.mp3" data-start="54.20" data-duration="0.4" data-volume="0.5" data-track-index="2"></audio>
+      <audio id="sfx41" class="clip" src="assets/sfx/impact-bass-1.mp3" data-start="59.55" data-duration="1.6" data-volume="0.3" data-track-index="2"></audio>
+      <audio id="sfx42" class="clip" src="assets/sfx/whoosh.mp3" data-start="61.40" data-duration="0.6" data-volume="0.3" data-track-index="2"></audio>
+      <audio id="sfx43" class="clip" src="assets/sfx/pop.mp3" data-start="62.15" data-duration="0.4" data-volume="0.4" data-track-index="2"></audio>
+      <audio id="sfx44" class="clip" src="assets/sfx/pop.mp3" data-start="63.00" data-duration="0.4" data-volume="0.5" data-track-index="2"></audio>
+      <audio id="sfx45" class="clip" src="assets/sfx/pop.mp3" data-start="63.70" data-duration="0.4" data-volume="0.3" data-track-index="2"></audio>
+      <audio id="sfx46" class="clip" src="assets/sfx/pop.mp3" data-start="64.00" data-duration="0.4" data-volume="0.3" data-track-index="2"></audio>
+      <audio id="sfx47" class="clip" src="assets/sfx/pop.mp3" data-start="64.30" data-duration="0.4" data-volume="0.3" data-track-index="2"></audio>
+      <audio id="sfx48" class="clip" src="assets/sfx/sparkle.mp3" data-start="65.00" data-duration="1.2" data-volume="0.35" data-track-index="2"></audio>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      const E = "expo.out", B = "back.out(1.7)";
+      const IN = (sel, t, from, d) => { const f = Object.assign({opacity:0, y:40}, from || {}); const kr = f.keepRot; delete f.keepRot; tl.set(sel, {opacity:0}, 0); return tl.fromTo(sel, f, {opacity:1, x:0, y:0, scale:1, rotation: kr ? f.rotation : 0, duration:d||0.45, ease:E, immediateRender:false}, t); };
+      tl.set("#wipe", {x:-1100}, 0);
+      const COUNT = (id, to, dec, t, d) => { const o = {v:0}; tl.fromTo(o, {v:0}, {v:to, duration:d, ease:"power2.out", immediateRender:false, onUpdate:()=>{ document.getElementById(id).textContent = o.v.toLocaleString("en-US", {minimumFractionDigits:dec, maximumFractionDigits:dec}); }}, t); };
+      tl.fromTo("#hdr", {opacity:0, y:-20}, {opacity:1, y:0, duration:0.5, ease:E, immediateRender:false}, 0.05);
+      tl.fromTo("#rule", {scaleX:0}, {scaleX:1, duration:0.7, ease:E, immediateRender:false}, 0.1);
+      tl.set(["#hdr","#rule"], {opacity:0}, 55.4);
+      tl.set("#s1", {opacity:1}, 0.0); tl.set("#s1", {opacity:0}, 3.35);
+      tl.fromTo("#ch_s1", {opacity:0, y:12}, {opacity:1, y:0, duration:0.35, ease:E, immediateRender:false}, 0.0); tl.set("#ch_s1", {opacity:0}, 3.35);
+      tl.set("#s2", {opacity:1}, 3.35); tl.set("#s2", {opacity:0}, 6.35);
+      tl.fromTo("#ch_s2", {opacity:0, y:12}, {opacity:1, y:0, duration:0.35, ease:E, immediateRender:false}, 3.35); tl.set("#ch_s2", {opacity:0}, 6.35);
+      tl.set("#s3", {opacity:1}, 6.35); tl.set("#s3", {opacity:0}, 13.08);
+      tl.fromTo("#ch_s3", {opacity:0, y:12}, {opacity:1, y:0, duration:0.35, ease:E, immediateRender:false}, 6.35); tl.set("#ch_s3", {opacity:0}, 13.08);
+      tl.set("#s4", {opacity:1}, 13.08); tl.set("#s4", {opacity:0}, 21.05);
+      tl.fromTo("#ch_s4", {opacity:0, y:12}, {opacity:1, y:0, duration:0.35, ease:E, immediateRender:false}, 13.08); tl.set("#ch_s4", {opacity:0}, 21.05);
+      tl.set("#s5", {opacity:1}, 21.05); tl.set("#s5", {opacity:0}, 29.3);
+      tl.fromTo("#ch_s5", {opacity:0, y:12}, {opacity:1, y:0, duration:0.35, ease:E, immediateRender:false}, 21.05); tl.set("#ch_s5", {opacity:0}, 29.3);
+      tl.set("#s6", {opacity:1}, 29.3); tl.set("#s6", {opacity:0}, 35.38);
+      tl.fromTo("#ch_s6", {opacity:0, y:12}, {opacity:1, y:0, duration:0.35, ease:E, immediateRender:false}, 29.3); tl.set("#ch_s6", {opacity:0}, 35.38);
+      tl.set("#s7", {opacity:1}, 35.38); tl.set("#s7", {opacity:0}, 43.95);
+      tl.fromTo("#ch_s7", {opacity:0, y:12}, {opacity:1, y:0, duration:0.35, ease:E, immediateRender:false}, 35.38); tl.set("#ch_s7", {opacity:0}, 43.95);
+      tl.set("#s8", {opacity:1}, 43.95); tl.set("#s8", {opacity:0}, 49.3);
+      tl.fromTo("#ch_s8", {opacity:0, y:12}, {opacity:1, y:0, duration:0.35, ease:E, immediateRender:false}, 43.95); tl.set("#ch_s8", {opacity:0}, 49.3);
+      tl.set("#s9", {opacity:1}, 49.3); tl.set("#s9", {opacity:0}, 51.6);
+      tl.fromTo("#ch_s9", {opacity:0, y:12}, {opacity:1, y:0, duration:0.35, ease:E, immediateRender:false}, 49.3); tl.set("#ch_s9", {opacity:0}, 51.6);
+      tl.set("#s10", {opacity:1}, 51.6); tl.set("#s10", {opacity:0}, 55.4);
+      tl.fromTo("#ch_s10", {opacity:0, y:12}, {opacity:1, y:0, duration:0.35, ease:E, immediateRender:false}, 51.6); tl.set("#ch_s10", {opacity:0}, 55.4);
+      tl.fromTo("#cap0", {opacity:0, y:14}, {opacity:1, y:0, duration:0.22, ease:"power2.out", immediateRender:false}, 0.15); tl.set("#cap0", {opacity:0}, 1.48);
+      tl.fromTo("#cap1", {opacity:0, y:14}, {opacity:1, y:0, duration:0.22, ease:"power2.out", immediateRender:false}, 1.5); tl.set("#cap1", {opacity:0}, 3.4);
+      tl.fromTo("#cap2", {opacity:0, y:14}, {opacity:1, y:0, duration:0.22, ease:"power2.out", immediateRender:false}, 3.42); tl.set("#cap2", {opacity:0}, 6.4);
+      tl.fromTo("#cap3", {opacity:0, y:14}, {opacity:1, y:0, duration:0.22, ease:"power2.out", immediateRender:false}, 6.42); tl.set("#cap3", {opacity:0}, 9.16);
+      tl.fromTo("#cap4", {opacity:0, y:14}, {opacity:1, y:0, duration:0.22, ease:"power2.out", immediateRender:false}, 9.18); tl.set("#cap4", {opacity:0}, 11.3);
+      tl.fromTo("#cap5", {opacity:0, y:14}, {opacity:1, y:0, duration:0.22, ease:"power2.out", immediateRender:false}, 11.32); tl.set("#cap5", {opacity:0}, 13.14);
+      tl.fromTo("#cap6", {opacity:0, y:14}, {opacity:1, y:0, duration:0.22, ease:"power2.out", immediateRender:false}, 13.16); tl.set("#cap6", {opacity:0}, 14.8);
+      tl.fromTo("#cap7", {opacity:0, y:14}, {opacity:1, y:0, duration:0.22, ease:"power2.out", immediateRender:false}, 14.82); tl.set("#cap7", {opacity:0}, 16.54);
+      tl.fromTo("#cap8", {opacity:0, y:14}, {opacity:1, y:0, duration:0.22, ease:"power2.out", immediateRender:false}, 16.56); tl.set("#cap8", {opacity:0}, 18.94);
+      tl.fromTo("#cap9", {opacity:0, y:14}, {opacity:1, y:0, duration:0.22, ease:"power2.out", immediateRender:false}, 18.96); tl.set("#cap9", {opacity:0}, 21.08);
+      tl.fromTo("#cap10", {opacity:0, y:14}, {opacity:1, y:0, duration:0.22, ease:"power2.out", immediateRender:false}, 21.1); tl.set("#cap10", {opacity:0}, 23.6);
+      tl.fromTo("#cap11", {opacity:0, y:14}, {opacity:1, y:0, duration:0.22, ease:"power2.out", immediateRender:false}, 23.62); tl.set("#cap11", {opacity:0}, 25.58);
+      tl.fromTo("#cap12", {opacity:0, y:14}, {opacity:1, y:0, duration:0.22, ease:"power2.out", immediateRender:false}, 25.6); tl.set("#cap12", {opacity:0}, 27.1);
+      tl.fromTo("#cap13", {opacity:0, y:14}, {opacity:1, y:0, duration:0.22, ease:"power2.out", immediateRender:false}, 27.12); tl.set("#cap13", {opacity:0}, 29.32);
+      tl.fromTo("#cap14", {opacity:0, y:14}, {opacity:1, y:0, duration:0.22, ease:"power2.out", immediateRender:false}, 29.34); tl.set("#cap14", {opacity:0}, 32.24);
+      tl.fromTo("#cap15", {opacity:0, y:14}, {opacity:1, y:0, duration:0.22, ease:"power2.out", immediateRender:false}, 32.26); tl.set("#cap15", {opacity:0}, 34.44);
+      tl.fromTo("#cap16", {opacity:0, y:14}, {opacity:1, y:0, duration:0.22, ease:"power2.out", immediateRender:false}, 34.46); tl.set("#cap16", {opacity:0}, 35.42);
+      tl.fromTo("#cap17", {opacity:0, y:14}, {opacity:1, y:0, duration:0.22, ease:"power2.out", immediateRender:false}, 35.44); tl.set("#cap17", {opacity:0}, 37.3);
+      tl.fromTo("#cap18", {opacity:0, y:14}, {opacity:1, y:0, duration:0.22, ease:"power2.out", immediateRender:false}, 37.32); tl.set("#cap18", {opacity:0}, 38.68);
+      tl.fromTo("#cap19", {opacity:0, y:14}, {opacity:1, y:0, duration:0.22, ease:"power2.out", immediateRender:false}, 38.7); tl.set("#cap19", {opacity:0}, 40.48);
+      tl.fromTo("#cap20", {opacity:0, y:14}, {opacity:1, y:0, duration:0.22, ease:"power2.out", immediateRender:false}, 40.5); tl.set("#cap20", {opacity:0}, 41.88);
+      tl.fromTo("#cap21", {opacity:0, y:14}, {opacity:1, y:0, duration:0.22, ease:"power2.out", immediateRender:false}, 41.9); tl.set("#cap21", {opacity:0}, 44.0);
+      tl.fromTo("#cap22", {opacity:0, y:14}, {opacity:1, y:0, duration:0.22, ease:"power2.out", immediateRender:false}, 44.02); tl.set("#cap22", {opacity:0}, 45.7);
+      tl.fromTo("#cap23", {opacity:0, y:14}, {opacity:1, y:0, duration:0.22, ease:"power2.out", immediateRender:false}, 45.72); tl.set("#cap23", {opacity:0}, 46.92);
+      tl.fromTo("#cap24", {opacity:0, y:14}, {opacity:1, y:0, duration:0.22, ease:"power2.out", immediateRender:false}, 46.94); tl.set("#cap24", {opacity:0}, 48.76);
+      tl.fromTo("#cap25", {opacity:0, y:14}, {opacity:1, y:0, duration:0.22, ease:"power2.out", immediateRender:false}, 48.78); tl.set("#cap25", {opacity:0}, 50.12);
+      tl.fromTo("#cap26", {opacity:0, y:14}, {opacity:1, y:0, duration:0.22, ease:"power2.out", immediateRender:false}, 50.14); tl.set("#cap26", {opacity:0}, 51.66);
+      tl.fromTo("#cap27", {opacity:0, y:14}, {opacity:1, y:0, duration:0.22, ease:"power2.out", immediateRender:false}, 51.68); tl.set("#cap27", {opacity:0}, 53.32);
+      tl.fromTo("#cap28", {opacity:0, y:14}, {opacity:1, y:0, duration:0.22, ease:"power2.out", immediateRender:false}, 53.34); tl.set("#cap28", {opacity:0}, 55.2);
+      tl.fromTo("#host", {y:700}, {y:0, duration:0.8, ease:E, immediateRender:false}, 0);
+      tl.to("#host", {rotation:1.2, duration:1.6, ease:"sine.inOut", yoyo:true, repeat:33}, 0.8);
+      tl.to("#host", {scale:1.025, duration:0.16, ease:"power2.out", yoyo:true, repeat:1}, 1.5);
+      tl.to("#host", {scale:1.025, duration:0.16, ease:"power2.out", yoyo:true, repeat:1}, 3.42);
+      tl.to("#host", {scale:1.025, duration:0.16, ease:"power2.out", yoyo:true, repeat:1}, 6.42);
+      tl.to("#host", {scale:1.025, duration:0.16, ease:"power2.out", yoyo:true, repeat:1}, 9.18);
+      tl.to("#host", {scale:1.025, duration:0.16, ease:"power2.out", yoyo:true, repeat:1}, 11.32);
+      tl.to("#host", {scale:1.025, duration:0.16, ease:"power2.out", yoyo:true, repeat:1}, 13.16);
+      tl.to("#host", {scale:1.025, duration:0.16, ease:"power2.out", yoyo:true, repeat:1}, 14.82);
+      tl.to("#host", {scale:1.025, duration:0.16, ease:"power2.out", yoyo:true, repeat:1}, 16.56);
+      tl.to("#host", {scale:1.025, duration:0.16, ease:"power2.out", yoyo:true, repeat:1}, 18.96);
+      tl.to("#host", {scale:1.025, duration:0.16, ease:"power2.out", yoyo:true, repeat:1}, 21.1);
+      tl.to("#host", {scale:1.025, duration:0.16, ease:"power2.out", yoyo:true, repeat:1}, 23.62);
+      tl.to("#host", {scale:1.025, duration:0.16, ease:"power2.out", yoyo:true, repeat:1}, 25.6);
+      tl.to("#host", {scale:1.025, duration:0.16, ease:"power2.out", yoyo:true, repeat:1}, 27.12);
+      tl.to("#host", {scale:1.025, duration:0.16, ease:"power2.out", yoyo:true, repeat:1}, 29.34);
+      tl.to("#host", {scale:1.025, duration:0.16, ease:"power2.out", yoyo:true, repeat:1}, 32.26);
+      tl.to("#host", {scale:1.025, duration:0.16, ease:"power2.out", yoyo:true, repeat:1}, 34.46);
+      tl.to("#host", {scale:1.025, duration:0.16, ease:"power2.out", yoyo:true, repeat:1}, 35.44);
+      tl.to("#host", {scale:1.025, duration:0.16, ease:"power2.out", yoyo:true, repeat:1}, 37.32);
+      tl.to("#host", {scale:1.025, duration:0.16, ease:"power2.out", yoyo:true, repeat:1}, 38.7);
+      tl.to("#host", {scale:1.025, duration:0.16, ease:"power2.out", yoyo:true, repeat:1}, 40.5);
+      tl.to("#host", {scale:1.025, duration:0.16, ease:"power2.out", yoyo:true, repeat:1}, 41.9);
+      tl.to("#host", {scale:1.025, duration:0.16, ease:"power2.out", yoyo:true, repeat:1}, 44.02);
+      tl.to("#host", {scale:1.025, duration:0.16, ease:"power2.out", yoyo:true, repeat:1}, 45.72);
+      tl.to("#host", {scale:1.025, duration:0.16, ease:"power2.out", yoyo:true, repeat:1}, 46.94);
+      tl.to("#host", {scale:1.025, duration:0.16, ease:"power2.out", yoyo:true, repeat:1}, 48.78);
+      tl.to("#host", {scale:1.025, duration:0.16, ease:"power2.out", yoyo:true, repeat:1}, 50.14);
+      tl.to("#host", {scale:1.025, duration:0.16, ease:"power2.out", yoyo:true, repeat:1}, 51.68);
+      tl.to("#host", {scale:1.025, duration:0.16, ease:"power2.out", yoyo:true, repeat:1}, 53.34);
+      tl.fromTo("#tag", {opacity:0, x:-30}, {opacity:1, x:0, duration:0.45, ease:E, immediateRender:false}, 0.7); tl.to("#tag", {opacity:0, duration:0.3}, 3.2);
+      tl.to("#host", {y:700, duration:0.4, ease:"power2.in"}, 55.0);
+      tl.set(["#s7u1","#s7u2"], {scaleY:0}, 0); tl.set(["#s4ar1","#s4ar2","#s10ar"], {scaleX:0}, 0);
+      tl.set(["#s2qs .q","#s3ppl div","#s6yrs .yr",".chipo",".chipi","#s9h div"], {opacity:0}, 0);
+      IN("#s1a", 0.15, {y:-30, scale:0.92});
+      IN("#s1h", 1.5, {scale:0.5, y:40}, 0.55);
+      tl.fromTo("#s1g", {x:-140, y:-60, rotation:-10}, {x:-20, y:-90, rotation:0, duration:0.9, ease:"sine.inOut", yoyo:true, repeat:1, immediateRender:false}, 1.6);
+      IN("#s1s", 2.2, {scale:1.8, keepRot:true, rotation:-4}, 0.3);
+      IN("#s2a", 3.45, {y:-30});
+      tl.fromTo("#s2qs .q", {opacity:0, scale:0.3, rotation:-15}, {opacity:1, scale:1, rotation:0, duration:0.4, ease:B, stagger:0.24, immediateRender:false}, 4.3);
+      tl.set("#s2qs .q span", {opacity:1}, 3.3); tl.set("#s2qs .q svg", {opacity:0}, 3.3);
+      tl.to("#s2qs .q span", {opacity:0, duration:0.15, stagger:0.08}, 5.3); tl.to("#s2qs .q svg", {opacity:1, duration:0.25, stagger:0.08}, 5.35);
+      IN("#s2m", 4.9, {y:16});
+      IN("#s3a", 6.5, {x:-50});
+      tl.fromTo("#s3ppl div", {opacity:0, y:30, scale:0.6}, {opacity:1, y:0, scale:1, duration:0.3, ease:B, stagger:0.06, immediateRender:false}, 7.4);
+      tl.set("#s3ppl div", {backgroundColor:"#1f2b4a"}, 6.3);
+      tl.to(["#p0","#p1","#p2","#p3","#p4","#p5"], {backgroundColor:"#1f8a5b", duration:0.15, stagger:0.12}, 11.0);
+      IN("#s3card", 9.2, {y:50}); COUNT("s3n", 6, 0, 9.4, 1.2);
+      IN("#s3l", 11.3, {y:12});
+      IN("#s4a", 13.2, {x:-50});
+      IN("#s4b1", 15.5, {x:-40}); tl.fromTo("#s4ar1", {scaleX:0}, {scaleX:1, duration:0.35, ease:E, immediateRender:false}, 16.0);
+      IN("#s4h", 16.2, {scale:0.4}, 0.5); tl.fromTo("#s4ar2", {scaleX:0}, {scaleX:1, duration:0.35, ease:E, immediateRender:false}, 16.5); IN("#s4b2", 16.2, {x:40});
+      IN("#s4card", 17.3, {y:50});
+      IN("#s4s", 19.9, {y:16});
+      IN("#s5a", 21.2, {x:-50}); IN("#s5h", 22.2, {scale:0.4}, 0.5);
+      tl.to("#s5h", {x:16, y:-10, duration:0.5, ease:"sine.inOut", yoyo:true, repeat:5}, 22.8);
+      IN("#s5m", 24.0, {y:16});
+      IN("#s5r0", 25.5, {x:-60}); IN("#s5r1", 27.1, {x:-60});
+      tl.set(["#s5c0","#s5c1"], {className:"num"}, 21.0);
+      tl.set("#s5c0", {className:"num on"}, 25.75); tl.set("#s5c1", {className:"num on"}, 28.3);
+      IN("#s5s", 28.95, {scale:1.8, keepRot:true, rotation:-4}, 0.3);
+      IN("#s6a", 29.45, {y:-30}); IN("#s6h", 30.3, {scale:0.4, y:40}, 0.55);
+      IN("#s6card", 32.3, {y:50});
+      tl.fromTo("#s6yrs .yr", {opacity:0, y:30}, {opacity:1, y:0, duration:0.3, ease:B, stagger:0.12, immediateRender:false}, 33.6);
+      tl.set(["#yc0","#yc1","#yc2"], {className:"c"}, 29.2);
+      tl.set("#yc0", {className:"c on"}, 34.46); tl.set("#yc1", {className:"c on"}, 34.68); tl.set("#yc2", {className:"c on"}, 34.90);
+      IN("#s7a", 35.55, {scale:0.85});
+      IN("#s7l", 37.35, {x:-50}); IN("#s7r", 38.75, {x:50});
+      tl.fromTo(["#s7u1","#s7u2"], {scaleY:0}, {scaleY:1, duration:0.5, ease:E, stagger:0.15, immediateRender:false}, 40.5);
+      IN("#s7s", 40.9, {scale:1.8, keepRot:true, rotation:-4}, 0.3);
+      IN("#s7top", 41.9, {y:-40, scale:0.9});
+      IN("#s8a", 44.1, {y:-30}); IN("#s8c", 44.7, {scale:0.5}, 0.5);
+      tl.set("#s8c", {transformOrigin:"50% 50%"}, 0);
+      tl.fromTo("#s8in", {opacity:0, scale:0.4, transformOrigin:"50% 50%"}, {opacity:1, scale:1, duration:0.5, ease:B, immediateRender:false}, 47.08);
+      tl.set("#s8in", {opacity:0}, 43.9);
+      tl.fromTo(".chipi", {opacity:0}, {opacity:1, duration:0.25, stagger:0.12, immediateRender:false}, 47.3);
+      tl.fromTo("#s8out", {opacity:0, scale:0.6, transformOrigin:"50% 50%"}, {opacity:1, scale:1, duration:0.5, ease:B, immediateRender:false}, 48.3);
+      tl.set("#s8out", {opacity:0}, 43.9);
+      tl.fromTo(".chipo", {opacity:0, scale:0.6, transformOrigin:"50% 50%"}, {opacity:1, scale:1, duration:0.25, stagger:0.06, immediateRender:false}, 48.4);
+      IN("#s9card", 49.4, {y:50});
+      tl.fromTo("#s9h div", {opacity:0, y:30}, {opacity:1, y:0, duration:0.35, ease:B, stagger:0.1, immediateRender:false}, 49.8);
+      tl.set("#s9h div", {className:""}, 49.2); tl.set("#s9h div", {className:"on", stagger:0.12}, 50.4);
+      IN("#s9m", 50.6, {y:12});
+      IN("#s10a", 51.75, {scale:0.85}); IN("#s10b1", 53.3, {x:-50});
+      tl.fromTo("#s10ar", {scaleX:0}, {scaleX:1, duration:0.4, ease:E, immediateRender:false}, 53.9); IN("#s10b2", 54.2, {scale:0.6}, 0.45);
+      IN("#s10s", 54.7, {scale:1.6, keepRot:true, rotation:-4}, 0.3);
+      tl.fromTo("#wipe", {x:-1100}, {x:0, duration:0.22, ease:"power2.in", immediateRender:false}, 6.13);
+      tl.to("#wipe", {x:1100, duration:0.28, ease:"power2.out"}, 6.35);
+      tl.fromTo("#wipe", {x:-1100}, {x:0, duration:0.22, ease:"power2.in", immediateRender:false}, 43.73);
+      tl.to("#wipe", {x:1100, duration:0.28, ease:"power2.out"}, 43.95);
+      tl.fromTo("#wipe", {x:-1100}, {x:0, duration:0.22, ease:"power2.in", immediateRender:false}, 55.18);
+      tl.to("#wipe", {x:1100, duration:0.28, ease:"power2.out"}, 55.4);
+      tl.set("#revealcam", {opacity:1}, 55.4); tl.set("#revealcam", {opacity:0}, 61.4);
+      IN("#revealTxt", 58.80, {y:-30}, 0.6); tl.set("#revealTxt", {opacity:0}, 61.4);
+      IN("#revealBadge", 59.60, {scale:0.6}, 0.5); tl.set("#revealBadge", {opacity:0}, 61.4);
+      tl.set("#endc", {opacity:1}, 61.4);
+      IN("#e_logo", 61.45, {scale:0.5}, 0.6); IN("#e_name", 61.75); IN("#e_amil", 62.15, {y:50});
+      IN("#e_pct", 63.00, {scale:0.3, keepRot:true, rotation:8}, 0.5);
+      IN("#e_c1", 63.70, {x:-50}); IN("#e_c2", 64.00, {x:-50}); IN("#e_c3", 64.30, {x:-50}); IN("#e_jom", 65.00, {scale:0.85});
+      tl.to("#e_logo", {rotation:4, duration:1.5, ease:"sine.inOut", yoyo:true, repeat:2}, 62.20);
+      tl.set({}, {}, 69.5);
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>
