@@ -1,0 +1,53 @@
+<template>
+  <style>
+      @font-face { font-family: "EB Garamond"; src: url("assets/fonts/EBGaramond-400.woff2") format("woff2"); font-weight: 400; }
+      @font-face { font-family: "EB Garamond"; src: url("assets/fonts/EBGaramond-700.woff2") format("woff2"); font-weight: 700; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-400.woff2") format("woff2"); font-weight: 400; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-700.woff2") format("woff2"); font-weight: 700; }
+      :root {
+        --ink: #07130d;
+        --green: #0f4a2c;
+        --paper: #f7efdc;
+        --gold: #e6bd62;
+        --gold-deep: #b98a2e;
+        --serif: "EB Garamond", Georgia, serif;
+        --sans: "Inter", Arial, sans-serif;
+      }
+    #root { position: absolute; inset: 0; overflow: visible; pointer-events: none; }
+    .w { display: inline-block; }
+    .scrim { position: absolute; inset: 0; background: radial-gradient(110% 60% at 50% 48%, rgba(4,12,8,.25), rgba(4,12,8,.78)); }
+    .kick { font: 700 34px/1.2 var(--sans); letter-spacing: .3em; text-transform: uppercase; color: var(--gold); }
+    .rule { height: 3px; width: 300px; margin: 0 auto; transform-origin: 50% 50%;
+            background: linear-gradient(90deg, rgba(230,189,98,0), var(--gold), rgba(230,189,98,0)); }
+
+    .c { position: absolute; left: 120px; right: 192px; text-align: center; color: var(--paper); text-shadow: 0 6px 30px rgba(0,0,0,.6); }
+    .biglogo { position: absolute; left: 400px; top: 450px; width: 220px; height: 236px; filter: drop-shadow(0 14px 40px rgba(0,0,0,.6)); }
+    .t1 { top: 760px; font: italic 400 76px/1 var(--serif); }
+    .t2 { font: 700 170px/0.95 var(--serif); color: var(--gold); text-shadow: 0 10px 50px rgba(0,0,0,.6), 0 0 80px rgba(230,189,98,.25); }
+    .t2 i { font-weight: 400; font-size: 84px; color: var(--paper); }
+    .t3 { top: 1162px; font-size: 28px; letter-spacing: .16em; }
+
+  </style>
+  <div id="root" data-composition-id="title" data-start="0" data-duration="4.0" data-width="1080" data-height="1920">
+    <div id="tscrim" class="scrim"></div>
+    <img id="tlogo" class="biglogo" src="assets/logo.png" alt="">
+    <div id="tk" class="c kick" style="top:712px">Kem Cuti Sekolah</div>
+    <div id="t1" class="c t1" style="top:760px">Temuduga</div>
+    <div id="t2" class="c t2" style="top:856px">HAFIZ</div>
+    <div id="t2b" class="c t1" style="top:1032px"><i>to be</i> <b style="font-style:normal;color:var(--gold)">2026</b></div>
+    <div id="tr" class="rule" style="position:absolute;left:354px;top:1136px"></div>
+    <div id="t3" class="c kick t3">Hari 1 · Rabu · 16.12.2026</div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#tlogo", {opacity: 0, scale: 0.7, filter: "blur(10px)"}, {opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.6, ease: "expo.out"}, 0.05);
+    tl.fromTo("#tk", {opacity: 0, y: 14}, {opacity: 1, y: 0, duration: 0.4, ease: "power3.out"}, 0.3);
+    tl.fromTo("#t1", {opacity: 0, filter: "blur(8px)"}, {opacity: 1, filter: "blur(0px)", duration: 0.35}, 0.4);
+    tl.fromTo("#t2b", {opacity: 0, filter: "blur(8px)"}, {opacity: 1, filter: "blur(0px)", duration: 0.35}, 0.75);
+    tl.fromTo("#t2", {opacity: 0, scale: 1.25, filter: "blur(14px)"}, {opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.5, ease: "expo.out"}, 0.45);
+    tl.fromTo("#tr", {scaleX: 0}, {scaleX: 1, duration: 0.6, ease: "power2.out"}, 0.8);
+    tl.fromTo("#t3", {opacity: 0}, {opacity: 1, duration: 0.4, ease: "power2.out"}, 0.95);
+    tl.to("#tlogo, #tk, #t1, #t2, #t2b, #tr, #t3, #tscrim", {opacity: 0, filter: "blur(8px)", duration: 0.3, ease: "power2.in"}, 3.700);
+    window.__timelines["title"] = tl;
+  </script>
+</template>

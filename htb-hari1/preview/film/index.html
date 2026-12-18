@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="ms" data-resolution="portrait">
+  <head>
+    <script src="../runtime.js"></script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="../gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: #040c08; }
+      #root { position: relative; width: 100%; height: 100%; overflow: hidden; }
+      .cam { position: absolute; inset: 0; }
+      .cam video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+      .layer { position: absolute; inset: 0; z-index: 10; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="119.2" data-fps="30" data-width="1080" data-height="1920">
+      <div id="cam" class="cam"><video id="base" class="clip footage" src="assets/video/base.mp4" data-start="0" data-duration="119.2" data-media-start="0" data-track-index="0" data-has-audio="true" playsinline></video></div>
+      <div id="L-hook" class="layer" data-composition-id="hook" data-composition-src="compositions/hook.html" data-start="0.0" data-duration="3.8" data-track-index="10" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="L-frame" class="layer" data-composition-id="frame" data-composition-src="compositions/frame.html" data-start="3.8" data-duration="109.4" data-track-index="9" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="L-title" class="layer" data-composition-id="title" data-composition-src="compositions/title.html" data-start="3.8" data-duration="4.0" data-track-index="10" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="L-ch-btb" class="layer" data-composition-id="ch-btb" data-composition-src="compositions/ch-btb.html" data-start="11.4" data-duration="13.4" data-track-index="10" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="L-ch-taaruf" class="layer" data-composition-id="ch-taaruf" data-composition-src="compositions/ch-taaruf.html" data-start="27.6" data-duration="14.2" data-track-index="10" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="L-ch-tazkirah" class="layer" data-composition-id="ch-tazkirah" data-composition-src="compositions/ch-tazkirah.html" data-start="44.0" data-duration="12.2" data-track-index="10" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="L-ch-wudhuk" class="layer" data-composition-id="ch-wudhuk" data-composition-src="compositions/ch-wudhuk.html" data-start="56.2" data-duration="14.6667" data-track-index="10" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="L-ch-explorace" class="layer" data-composition-id="ch-explorace" data-composition-src="compositions/ch-explorace.html" data-start="73.4667" data-duration="32.3333" data-track-index="10" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="L-rail-pagi" class="layer" data-composition-id="rail-pagi" data-composition-src="compositions/rail-pagi.html" data-start="7.8" data-duration="3.6" data-track-index="10" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="L-rail-tengahari" class="layer" data-composition-id="rail-tengahari" data-composition-src="compositions/rail-tengahari.html" data-start="24.8" data-duration="2.8" data-track-index="10" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="L-rail-zohor" class="layer" data-composition-id="rail-zohor" data-composition-src="compositions/rail-zohor.html" data-start="41.8" data-duration="2.2" data-track-index="10" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="L-rail-asar" class="layer" data-composition-id="rail-asar" data-composition-src="compositions/rail-asar.html" data-start="70.8667" data-duration="2.6" data-track-index="10" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="L-rail-malam" class="layer" data-composition-id="rail-malam" data-composition-src="compositions/rail-malam.html" data-start="105.8" data-duration="7.4" data-track-index="10" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="L-quote" class="layer" data-composition-id="quote" data-composition-src="compositions/quote.html" data-start="48.8" data-duration="5.4" data-track-index="11" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="L-cap-0" class="layer" data-composition-id="cap-0" data-composition-src="compositions/cap-0.html" data-start="59.2" data-duration="2.3" data-track-index="12" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="L-cap-1" class="layer" data-composition-id="cap-1" data-composition-src="compositions/cap-1.html" data-start="63.6333" data-duration="1.9333" data-track-index="12" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="L-cap-2" class="layer" data-composition-id="cap-2" data-composition-src="compositions/cap-2.html" data-start="65.9667" data-duration="1.4" data-track-index="12" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="L-cap-3" class="layer" data-composition-id="cap-3" data-composition-src="compositions/cap-3.html" data-start="67.7333" data-duration="1.3" data-track-index="12" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="L-cap-4" class="layer" data-composition-id="cap-4" data-composition-src="compositions/cap-4.html" data-start="76.5667" data-duration="2.6" data-track-index="12" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="L-cap-5" class="layer" data-composition-id="cap-5" data-composition-src="compositions/cap-5.html" data-start="79.1667" data-duration="3.1" data-track-index="12" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="L-cap-6" class="layer" data-composition-id="cap-6" data-composition-src="compositions/cap-6.html" data-start="82.5" data-duration="2.3" data-track-index="12" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="L-close" class="layer" data-composition-id="close" data-composition-src="compositions/close.html" data-start="113.2" data-duration="6.0" data-track-index="10" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <audio id="sfx00" class="clip" src="assets/sfx/whoosh.mp3" data-start="0.5667" data-duration="0.570" data-volume="0.16" data-track-index="2"></audio>
+      <audio id="sfx01" class="clip" src="assets/sfx/whoosh.mp3" data-start="1.1667" data-duration="0.570" data-volume="0.16" data-track-index="3"></audio>
+      <audio id="sfx02" class="clip" src="assets/sfx/impact-bass-1.mp3" data-start="1.2667" data-duration="2.000" data-volume="0.4" data-track-index="4"></audio>
+      <audio id="sfx03" class="clip" src="assets/sfx/whoosh.mp3" data-start="1.7667" data-duration="0.570" data-volume="0.16" data-track-index="2"></audio>
+      <audio id="sfx04" class="clip" src="assets/sfx/whoosh.mp3" data-start="2.3667" data-duration="0.570" data-volume="0.16" data-track-index="3"></audio>
+      <audio id="sfx05" class="clip" src="assets/sfx/impact-bass-1.mp3" data-start="2.6" data-duration="2.000" data-volume="0.4" data-track-index="4"></audio>
+      <audio id="sfx06" class="clip" src="assets/sfx/whoosh.mp3" data-start="2.9667" data-duration="0.570" data-volume="0.16" data-track-index="2"></audio>
+      <audio id="sfx07" class="clip" src="assets/sfx/whoosh.mp3" data-start="3.6667" data-duration="0.570" data-volume="0.3" data-track-index="3"></audio>
+      <audio id="sfx08" class="clip" src="assets/sfx/sparkle.mp3" data-start="4.2" data-duration="1.800" data-volume="0.22" data-track-index="4"></audio>
+      <audio id="sfx09" class="clip" src="assets/sfx/impact-bass-2.mp3" data-start="4.2" data-duration="2.000" data-volume="0.3" data-track-index="2"></audio>
+      <audio id="sfx10" class="clip" src="assets/sfx/whoosh.mp3" data-start="7.6667" data-duration="0.570" data-volume="0.26" data-track-index="3"></audio>
+      <audio id="sfx11" class="clip" src="assets/sfx/pop.mp3" data-start="8.0667" data-duration="0.720" data-volume="0.2" data-track-index="4"></audio>
+      <audio id="sfx12" class="clip" src="assets/sfx/pop.mp3" data-start="8.6" data-duration="0.720" data-volume="0.2" data-track-index="2"></audio>
+      <audio id="sfx13" class="clip" src="assets/sfx/whoosh.mp3" data-start="11.2667" data-duration="0.570" data-volume="0.3" data-track-index="3"></audio>
+      <audio id="sfx14" class="clip" src="assets/sfx/impact-bass-1.mp3" data-start="11.6" data-duration="2.000" data-volume="0.28" data-track-index="4"></audio>
+      <audio id="sfx15" class="clip" src="assets/sfx/pop.mp3" data-start="14.2" data-duration="0.720" data-volume="0.22" data-track-index="2"></audio>
+      <audio id="sfx16" class="clip" src="assets/sfx/whoosh.mp3" data-start="24.6667" data-duration="0.570" data-volume="0.26" data-track-index="3"></audio>
+      <audio id="sfx17" class="clip" src="assets/sfx/pop.mp3" data-start="25.0667" data-duration="0.720" data-volume="0.2" data-track-index="4"></audio>
+      <audio id="sfx18" class="clip" src="assets/sfx/pop.mp3" data-start="25.6" data-duration="0.720" data-volume="0.2" data-track-index="2"></audio>
+      <audio id="sfx19" class="clip" src="assets/sfx/whoosh.mp3" data-start="27.4667" data-duration="0.570" data-volume="0.3" data-track-index="3"></audio>
+      <audio id="sfx20" class="clip" src="assets/sfx/impact-bass-1.mp3" data-start="27.8" data-duration="2.000" data-volume="0.28" data-track-index="4"></audio>
+      <audio id="sfx21" class="clip" src="assets/sfx/pop.mp3" data-start="30.4" data-duration="0.720" data-volume="0.22" data-track-index="2"></audio>
+      <audio id="sfx22" class="clip" src="assets/sfx/whoosh.mp3" data-start="41.6667" data-duration="0.570" data-volume="0.26" data-track-index="3"></audio>
+      <audio id="sfx23" class="clip" src="assets/sfx/pop.mp3" data-start="42.0667" data-duration="0.720" data-volume="0.2" data-track-index="4"></audio>
+      <audio id="sfx24" class="clip" src="assets/sfx/whoosh.mp3" data-start="43.8667" data-duration="0.570" data-volume="0.3" data-track-index="2"></audio>
+      <audio id="sfx25" class="clip" src="assets/sfx/impact-bass-1.mp3" data-start="44.2" data-duration="2.000" data-volume="0.28" data-track-index="3"></audio>
+      <audio id="sfx26" class="clip" src="assets/sfx/pop.mp3" data-start="46.8" data-duration="0.720" data-volume="0.22" data-track-index="4"></audio>
+      <audio id="sfx27" class="clip" src="assets/sfx/sparkle.mp3" data-start="48.8" data-duration="1.800" data-volume="0.16" data-track-index="2"></audio>
+      <audio id="sfx28" class="clip" src="assets/sfx/whoosh.mp3" data-start="56.0667" data-duration="0.570" data-volume="0.3" data-track-index="3"></audio>
+      <audio id="sfx29" class="clip" src="assets/sfx/impact-bass-1.mp3" data-start="56.4" data-duration="2.000" data-volume="0.28" data-track-index="4"></audio>
+      <audio id="sfx30" class="clip" src="assets/sfx/pop.mp3" data-start="59.0" data-duration="0.720" data-volume="0.22" data-track-index="2"></audio>
+      <audio id="sfx31" class="clip" src="assets/sfx/whoosh.mp3" data-start="70.7333" data-duration="0.570" data-volume="0.26" data-track-index="3"></audio>
+      <audio id="sfx32" class="clip" src="assets/sfx/pop.mp3" data-start="71.1333" data-duration="0.720" data-volume="0.2" data-track-index="4"></audio>
+      <audio id="sfx33" class="clip" src="assets/sfx/whoosh.mp3" data-start="73.3333" data-duration="0.570" data-volume="0.3" data-track-index="2"></audio>
+      <audio id="sfx34" class="clip" src="assets/sfx/impact-bass-1.mp3" data-start="73.6667" data-duration="2.000" data-volume="0.28" data-track-index="3"></audio>
+      <audio id="sfx35" class="clip" src="assets/sfx/pop.mp3" data-start="76.2667" data-duration="0.720" data-volume="0.22" data-track-index="4"></audio>
+      <audio id="sfx36" class="clip" src="assets/sfx/whoosh.mp3" data-start="105.6667" data-duration="0.570" data-volume="0.26" data-track-index="2"></audio>
+      <audio id="sfx37" class="clip" src="assets/sfx/pop.mp3" data-start="106.0667" data-duration="0.720" data-volume="0.2" data-track-index="3"></audio>
+      <audio id="sfx38" class="clip" src="assets/sfx/pop.mp3" data-start="106.6" data-duration="0.720" data-volume="0.2" data-track-index="4"></audio>
+      <audio id="sfx39" class="clip" src="assets/sfx/pop.mp3" data-start="107.1333" data-duration="0.720" data-volume="0.2" data-track-index="2"></audio>
+      <audio id="sfx40" class="clip" src="assets/sfx/pop.mp3" data-start="107.7" data-duration="0.720" data-volume="0.2" data-track-index="3"></audio>
+      <audio id="sfx41" class="clip" src="assets/sfx/pop.mp3" data-start="108.2667" data-duration="0.720" data-volume="0.2" data-track-index="4"></audio>
+      <audio id="sfx42" class="clip" src="assets/sfx/pop.mp3" data-start="108.8" data-duration="0.720" data-volume="0.2" data-track-index="2"></audio>
+      <audio id="sfx43" class="clip" src="assets/sfx/pop.mp3" data-start="109.3667" data-duration="0.720" data-volume="0.2" data-track-index="3"></audio>
+      <audio id="sfx44" class="clip" src="assets/sfx/whoosh.mp3" data-start="113.0667" data-duration="0.570" data-volume="0.26" data-track-index="4"></audio>
+      <audio id="sfx45" class="clip" src="assets/sfx/impact-bass-2.mp3" data-start="113.3667" data-duration="2.000" data-volume="0.3" data-track-index="2"></audio>
+      <audio id="sfx46" class="clip" src="assets/sfx/sparkle.mp3" data-start="113.4" data-duration="1.800" data-volume="0.2" data-track-index="3"></audio>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

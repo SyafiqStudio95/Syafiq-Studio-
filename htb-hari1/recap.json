@@ -1,0 +1,693 @@
+{
+ "note": "Recap Hari 1, Kem Cuti Sekolah Temuduga Hafiz to be 2026 (MUST). Shots in tentative order. v = video [file no, in, dur], p = photo [file no, dur]. focus = horizontal centre of the crop (0..1). Times in seconds.",
+ "src": "/tmp/claude-0/s/124764417761/scratchpad/dl/hari1",
+ "sections": [
+  {
+   "id": "hook",
+   "amb": null,
+   "shots": [
+    {
+     "v": "0176",
+     "in": 12.0,
+     "dur": 0.7,
+     "focus": 0.45,
+     "lufs": -24
+    },
+    {
+     "v": "0165",
+     "in": 1.6,
+     "dur": 0.6,
+     "focus": 0.5,
+     "lufs": -24
+    },
+    {
+     "v": "0104",
+     "in": 0.6,
+     "dur": 0.6,
+     "focus": 0.55,
+     "lufs": -24
+    },
+    {
+     "v": "0053",
+     "in": 2.4,
+     "dur": 0.6,
+     "focus": 0.5,
+     "lufs": -24
+    },
+    {
+     "v": "0155",
+     "in": 1.2,
+     "dur": 0.6,
+     "focus": 0.45,
+     "lufs": -24
+    },
+    {
+     "v": "0108",
+     "in": 1.6,
+     "dur": 0.7,
+     "focus": 0.5,
+     "lufs": -24
+    }
+   ],
+   "hook": [
+    {
+     "text": "KEM CUTI SEKOLAH",
+     "style": "kicker",
+     "y": 640,
+     "in": 0.08,
+     "out": 1.25
+    },
+    {
+     "text": "Temuduga",
+     "style": "question",
+     "y": 720,
+     "in": 0.2,
+     "out": 1.25
+    },
+    {
+     "text": "HAFIZ",
+     "style": "slam",
+     "y": 600,
+     "in": 1.3,
+     "out": 2.5
+    },
+    {
+     "text": "to be 2026",
+     "style": "sub",
+     "y": 840,
+     "in": 1.45,
+     "out": 2.5
+    },
+    {
+     "text": "Hari",
+     "style": "question",
+     "y": 640,
+     "in": 2.55,
+     "out": 3.8
+    },
+    {
+     "text": "Pertama",
+     "style": "slam",
+     "y": 760,
+     "in": 2.65,
+     "out": 3.8
+    }
+   ]
+  },
+  {
+   "id": "title",
+   "amb": "0158",
+   "shots": [
+    {
+     "p": "0157",
+     "dur": 4.0,
+     "focus": 0.45,
+     "kb": "out"
+    }
+   ],
+   "card": {
+    "type": "title"
+   }
+  },
+  {
+   "id": "pagi",
+   "amb": "0102",
+   "shots": [
+    {
+     "p": "0008",
+     "dur": 3.6,
+     "focus": 0.5,
+     "kb": "in"
+    }
+   ],
+   "card": {
+    "type": "rail",
+    "kicker": "Pagi",
+    "items": [
+     [
+      "9.00 pagi",
+      "Pendaftaran"
+     ],
+     [
+      "10.00 pagi",
+      "Taklimat"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "btb",
+   "amb": "0111",
+   "chip": [
+    "10.30 pagi",
+    "Break The Boundaries"
+   ],
+   "shots": [
+    {
+     "v": "0111",
+     "in": 0.2,
+     "dur": 2.6,
+     "focus": 0.5,
+     "lufs": -22
+    },
+    {
+     "v": "0104",
+     "in": 1.4,
+     "dur": 1.8,
+     "focus": 0.55,
+     "lufs": -24
+    },
+    {
+     "p": "0011",
+     "dur": 1.7,
+     "focus": 0.5,
+     "kb": "in"
+    },
+    {
+     "v": "0107",
+     "in": 0.4,
+     "dur": 1.8,
+     "focus": 0.5,
+     "lufs": -24
+    },
+    {
+     "v": "0108",
+     "in": 2.6,
+     "dur": 2.2,
+     "focus": 0.5,
+     "lufs": -22
+    },
+    {
+     "v": "0103",
+     "in": 0.1,
+     "dur": 1.6,
+     "focus": 0.5,
+     "lufs": -24
+    },
+    {
+     "p": "0097",
+     "dur": 1.7,
+     "focus": 0.45,
+     "kb": "out"
+    }
+   ],
+   "card": {
+    "type": "chapter",
+    "n": "01",
+    "time": "10.30 pagi",
+    "name": "Break The Boundaries",
+    "sub": "Pecahkan rasa malu, kenal kawan baru"
+   }
+  },
+  {
+   "id": "tengahari",
+   "amb": "0102",
+   "shots": [
+    {
+     "p": "0012",
+     "dur": 2.8,
+     "focus": 0.5,
+     "kb": "in",
+     "blur": 1
+    }
+   ],
+   "card": {
+    "type": "rail",
+    "kicker": "Rehat",
+    "items": [
+     [
+      "11.40 pagi",
+      "Qailulah"
+     ],
+     [
+      "12.20 t/hari",
+      "Makan Tengahari"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "taaruf",
+   "amb": "0105",
+   "chip": [
+    "1.00 petang",
+    "Ta'aruf"
+   ],
+   "shots": [
+    {
+     "v": "0110",
+     "in": 0.4,
+     "dur": 2.4,
+     "focus": 0.5,
+     "lufs": -24
+    },
+    {
+     "v": "0105",
+     "in": 0.0,
+     "dur": 1.7,
+     "focus": 0.5,
+     "lufs": -24
+    },
+    {
+     "p": "0093",
+     "dur": 1.6,
+     "focus": 0.5,
+     "kb": "in"
+    },
+    {
+     "v": "0102",
+     "in": 1.4,
+     "dur": 1.9,
+     "focus": 0.5,
+     "lufs": -26
+    },
+    {
+     "p": "0096",
+     "dur": 1.5,
+     "focus": 0.5,
+     "kb": "out"
+    },
+    {
+     "v": "0109",
+     "in": 1.5,
+     "dur": 1.9,
+     "focus": 0.5,
+     "lufs": -26
+    },
+    {
+     "v": "0106",
+     "in": 1.8,
+     "dur": 1.6,
+     "focus": 0.5,
+     "lufs": -26
+    },
+    {
+     "p": "0099",
+     "dur": 1.6,
+     "focus": 0.5,
+     "kb": "in"
+    }
+   ],
+   "card": {
+    "type": "chapter",
+    "n": "02",
+    "time": "1.00 petang",
+    "name": "Ta'aruf",
+    "sub": "Ukhuwah bermula di sini"
+   }
+  },
+  {
+   "id": "zohor",
+   "amb": "0102",
+   "shots": [
+    {
+     "p": "0092",
+     "dur": 2.2,
+     "focus": 0.5,
+     "kb": "in",
+     "blur": 1
+    }
+   ],
+   "card": {
+    "type": "rail",
+    "kicker": "Solat",
+    "items": [
+     [
+      "2.00 petang",
+      "Solat Zohor Berjemaah"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "tazkirah",
+   "amb": null,
+   "chip": [
+    "2.30 petang",
+    "Tazkirah"
+   ],
+   "shots": [
+    {
+     "p": "0046",
+     "dur": 2.6,
+     "focus": 0.62,
+     "kb": "in"
+    },
+    {
+     "p": "0044",
+     "dur": 2.0,
+     "focus": 0.58,
+     "kb": "out"
+    },
+    {
+     "p": "0016",
+     "dur": 2.2,
+     "focus": 0.5,
+     "kb": "in",
+     "framed": 1
+    },
+    {
+     "p": "0047",
+     "dur": 1.8,
+     "focus": 0.6,
+     "kb": "out"
+    },
+    {
+     "p": "0022",
+     "dur": 2.0,
+     "focus": 0.5,
+     "kb": "in",
+     "framed": 1
+    },
+    {
+     "p": "0045",
+     "dur": 1.6,
+     "focus": 0.5,
+     "kb": "out"
+    }
+   ],
+   "card": {
+    "type": "chapter",
+    "n": "03",
+    "time": "2.30 petang",
+    "name": "Tazkirah",
+    "sub": "bersama Ustaz Abdullah Amin"
+   },
+   "quote": {
+    "text": "“Mengapa Tuhan memilih kita untuk memelihara al-Quran?”",
+    "at": 4.8,
+    "dur": 5.4
+   }
+  },
+  {
+   "id": "wudhuk",
+   "amb": "0051",
+   "chip": [
+    "3.30 petang",
+    "Tahsin Wudhuk"
+   ],
+   "shots": [
+    {
+     "v": "0051",
+     "in": 0.0,
+     "dur": 3.0,
+     "focus": 0.5,
+     "lufs": -24
+    },
+    {
+     "v": "0052",
+     "in": 0.0,
+     "dur": 2.45,
+     "focus": 0.5,
+     "lufs": -17,
+     "cap": [
+      [
+       0.0,
+       2.3,
+       "Okey, basuh muka… basuh muka."
+      ]
+     ]
+    },
+    {
+     "p": "0020",
+     "dur": 1.8,
+     "focus": 0.5,
+     "kb": "in",
+     "framed": 1
+    },
+    {
+     "v": "0053",
+     "in": 6.3,
+     "dur": 4.1,
+     "focus": 0.5,
+     "lufs": -17,
+     "cap": [
+      [
+       0.15,
+       2.1,
+       "Sampai ke siku…"
+      ],
+      [
+       2.5,
+       3.9,
+       "Okey, buat tiga kali."
+      ]
+     ]
+    },
+    {
+     "v": "0053",
+     "in": 14.85,
+     "dur": 1.5,
+     "focus": 0.5,
+     "lufs": -17,
+     "cap": [
+      [
+       0.15,
+       1.45,
+       "Tak sampai siku pun!"
+      ]
+     ]
+    },
+    {
+     "v": "0051",
+     "in": 15.5,
+     "dur": 1.8,
+     "focus": 0.5,
+     "lufs": -24
+    }
+   ],
+   "card": {
+    "type": "chapter",
+    "n": "04",
+    "time": "3.30 petang",
+    "name": "Tahsin Wudhuk",
+    "sub": "Betulkan wudhuk, sempurnakan ibadah"
+   }
+  },
+  {
+   "id": "asar",
+   "amb": "0155",
+   "shots": [
+    {
+     "p": "0100",
+     "dur": 2.6,
+     "focus": 0.5,
+     "kb": "in"
+    }
+   ],
+   "card": {
+    "type": "rail",
+    "kicker": "Solat",
+    "items": [
+     [
+      "4.30 petang",
+      "Solat Asar Berjemaah"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "explorace",
+   "amb": "0175",
+   "chip": [
+    "5.00 petang",
+    "Explorace"
+   ],
+   "shots": [
+    {
+     "v": "0155",
+     "in": 0.0,
+     "dur": 3.0,
+     "focus": 0.55,
+     "lufs": -24
+    },
+    {
+     "v": "0168",
+     "in": 3.0,
+     "dur": 5.95,
+     "focus": 0.5,
+     "lufs": -16,
+     "cap": [
+      [
+       0.1,
+       2.7,
+       "So, ketua kumpulan…"
+      ],
+      [
+       2.7,
+       5.8,
+       "awak kena main peranan penting, boleh?"
+      ]
+     ]
+    },
+    {
+     "v": "0159",
+     "in": 0.5,
+     "dur": 2.5,
+     "focus": 0.5,
+     "lufs": -17,
+     "cap": [
+      [
+       0.1,
+       2.4,
+       "Pegang checkpoint ni."
+      ]
+     ]
+    },
+    {
+     "v": "0160",
+     "in": 1.4,
+     "dur": 1.9,
+     "focus": 0.45,
+     "lufs": -24
+    },
+    {
+     "v": "0165",
+     "in": 1.4,
+     "dur": 2.0,
+     "focus": 0.5,
+     "lufs": -22
+    },
+    {
+     "v": "0181",
+     "in": 10.2,
+     "dur": 1.6,
+     "focus": 0.5,
+     "lufs": -24
+    },
+    {
+     "p": "0128",
+     "dur": 1.5,
+     "focus": 0.45,
+     "kb": "in"
+    },
+    {
+     "v": "0176",
+     "in": 10.6,
+     "dur": 2.7,
+     "focus": 0.45,
+     "lufs": -21
+    },
+    {
+     "v": "0172",
+     "in": 5.0,
+     "dur": 1.9,
+     "focus": 0.5,
+     "lufs": -24
+    },
+    {
+     "v": "0179",
+     "in": 12.0,
+     "dur": 2.1,
+     "focus": 0.5,
+     "lufs": -23
+    },
+    {
+     "p": "0124",
+     "dur": 1.5,
+     "focus": 0.45,
+     "kb": "out"
+    },
+    {
+     "v": "0175",
+     "in": 9.4,
+     "dur": 1.7,
+     "focus": 0.6,
+     "lufs": -24
+    },
+    {
+     "v": "0166",
+     "in": 4.0,
+     "dur": 1.8,
+     "focus": 0.5,
+     "lufs": -24
+    },
+    {
+     "v": "0163",
+     "in": 2.0,
+     "dur": 2.2,
+     "focus": 0.5,
+     "lufs": -22
+    }
+   ],
+   "card": {
+    "type": "chapter",
+    "n": "05",
+    "time": "5.00 petang",
+    "name": "Explorace",
+    "sub": "Kerjasama, strategi & semangat berpasukan"
+   }
+  },
+  {
+   "id": "malam",
+   "amb": null,
+   "shots": [
+    {
+     "p": "0019",
+     "dur": 3.8,
+     "focus": 0.5,
+     "kb": "in",
+     "framed": 1,
+     "blur": 1
+    },
+    {
+     "p": "0024",
+     "dur": 3.6,
+     "focus": 0.5,
+     "kb": "out",
+     "framed": 1,
+     "blur": 1
+    }
+   ],
+   "card": {
+    "type": "rail",
+    "kicker": "Malam",
+    "items": [
+     [
+      "6.15 petang",
+      "Makan Malam"
+     ],
+     [
+      "6.30 petang",
+      "Kendiri"
+     ],
+     [
+      "7.00 malam",
+      "Mathurat & Solat Maghrib"
+     ],
+     [
+      "7.30 malam",
+      "Hafazan Al-Quran"
+     ],
+     [
+      "9.30 malam",
+      "Solat Isyak Berjemaah"
+     ],
+     [
+      "10.00 malam",
+      "Kendiri"
+     ],
+     [
+      "10.30 malam",
+      "Tidur"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "close",
+   "amb": null,
+   "shots": [
+    {
+     "p": "0114",
+     "dur": 6.0,
+     "focus": 0.6,
+     "kb": "out"
+    }
+   ],
+   "card": {
+    "type": "close"
+   }
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+<template>
+  <style>
+      @font-face { font-family: "EB Garamond"; src: url("assets/fonts/EBGaramond-400.woff2") format("woff2"); font-weight: 400; }
+      @font-face { font-family: "EB Garamond"; src: url("assets/fonts/EBGaramond-700.woff2") format("woff2"); font-weight: 700; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-400.woff2") format("woff2"); font-weight: 400; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-700.woff2") format("woff2"); font-weight: 700; }
+      :root {
+        --ink: #07130d;
+        --green: #0f4a2c;
+        --paper: #f7efdc;
+        --gold: #e6bd62;
+        --gold-deep: #b98a2e;
+        --serif: "EB Garamond", Georgia, serif;
+        --sans: "Inter", Arial, sans-serif;
+      }
+    #root { position: absolute; inset: 0; overflow: visible; pointer-events: none; }
+    .w { display: inline-block; }
+    .scrim { position: absolute; inset: 0; background: radial-gradient(110% 60% at 50% 48%, rgba(4,12,8,.25), rgba(4,12,8,.78)); }
+    .kick { font: 700 34px/1.2 var(--sans); letter-spacing: .3em; text-transform: uppercase; color: var(--gold); }
+    .rule { height: 3px; width: 300px; margin: 0 auto; transform-origin: 50% 50%;
+            background: linear-gradient(90deg, rgba(230,189,98,0), var(--gold), rgba(230,189,98,0)); }
+
+    .panel { position: absolute; left: 90px; right: 160px; border-radius: 28px; padding: 46px 36px 40px;
+             background: rgba(4,12,8,.66); border: 1px solid rgba(230,189,98,.4); box-shadow: 0 24px 70px rgba(0,0,0,.45); }
+    .hd { font: 700 30px/1 var(--sans); letter-spacing: .34em; color: var(--gold); text-transform: uppercase; margin-bottom: 30px; }
+    .row { position: relative; display: flex; align-items: baseline; gap: 22px; padding: 12px 0 12px 44px; height: 80px; }
+    .row::before { content: ""; position: absolute; left: 6px; top: 30px; width: 16px; height: 16px; border-radius: 50%;
+                   background: var(--gold); box-shadow: 0 0 14px rgba(230,189,98,.8); }
+    .line { position: absolute; left: 49px; width: 4px; border-radius: 2px; background: rgba(230,189,98,.35); transform-origin: 50% 0; }
+    .tm { font: 700 26px/1 var(--sans); letter-spacing: .08em; color: var(--gold); min-width: 206px; text-transform: uppercase; white-space: nowrap; }
+    .nm { font: 700 40px/1.05 var(--serif); color: var(--paper); white-space: nowrap; }
+
+  </style>
+  <div id="root" data-composition-id="rail-malam" data-start="0" data-duration="7.4" data-width="1080" data-height="1920">
+    <div id="panel" class="panel" style="top:447px">
+      <div id="rh" class="hd">Malam · Hari 1</div>
+      <div id="rl" class="line" style="top:136px;height:480px"></div>
+      <div id="r0" class="row"><span class="tm">6.15 petang</span><span class="nm">Makan Malam</span></div>
+      <div id="r1" class="row"><span class="tm">6.30 petang</span><span class="nm">Kendiri</span></div>
+      <div id="r2" class="row"><span class="tm">7.00 malam</span><span class="nm">Mathurat &amp; Solat Maghrib</span></div>
+      <div id="r3" class="row"><span class="tm">7.30 malam</span><span class="nm">Hafazan Al-Quran</span></div>
+      <div id="r4" class="row"><span class="tm">9.30 malam</span><span class="nm">Solat Isyak Berjemaah</span></div>
+      <div id="r5" class="row"><span class="tm">10.00 malam</span><span class="nm">Kendiri</span></div>
+      <div id="r6" class="row"><span class="tm">10.30 malam</span><span class="nm">Tidur</span></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#panel", {opacity: 0, y: 40, filter: "blur(8px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.5, ease: "expo.out"}, 0.05);
+    tl.fromTo("#rl", {scaleY: 0}, {scaleY: 1, duration: 3.30, ease: "none"}, 0.35);
+    tl.fromTo("#r0", {opacity: 0, x: -30, filter: "blur(6px)"}, {opacity: 1, x: 0, filter: "blur(0px)", duration: 0.35, ease: "power3.out"}, 0.35);
+    tl.fromTo("#r1", {opacity: 0, x: -30, filter: "blur(6px)"}, {opacity: 1, x: 0, filter: "blur(0px)", duration: 0.35, ease: "power3.out"}, 0.9);
+    tl.fromTo("#r2", {opacity: 0, x: -30, filter: "blur(6px)"}, {opacity: 1, x: 0, filter: "blur(0px)", duration: 0.35, ease: "power3.out"}, 1.45);
+    tl.fromTo("#r3", {opacity: 0, x: -30, filter: "blur(6px)"}, {opacity: 1, x: 0, filter: "blur(0px)", duration: 0.35, ease: "power3.out"}, 2.0);
+    tl.fromTo("#r4", {opacity: 0, x: -30, filter: "blur(6px)"}, {opacity: 1, x: 0, filter: "blur(0px)", duration: 0.35, ease: "power3.out"}, 2.55);
+    tl.fromTo("#r5", {opacity: 0, x: -30, filter: "blur(6px)"}, {opacity: 1, x: 0, filter: "blur(0px)", duration: 0.35, ease: "power3.out"}, 3.1);
+    tl.fromTo("#r6", {opacity: 0, x: -30, filter: "blur(6px)"}, {opacity: 1, x: 0, filter: "blur(0px)", duration: 0.35, ease: "power3.out"}, 3.65);
+    tl.to("#panel", {opacity: 0, y: -20, filter: "blur(10px)", duration: 0.3, ease: "power2.in"}, 7.080);
+    window.__timelines["rail-malam"] = tl;
+  </script>
+</template>
