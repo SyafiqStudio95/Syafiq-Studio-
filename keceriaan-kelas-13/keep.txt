@@ -1,0 +1,15 @@
+# src start end [. = sentence end] | caption groups (*word* = emphasis)
+c1 0.62 2.06 . | Takut susah|nak *pasang?*
+c1 2.36 3.16 . | Tak payah *risau!*
+c1 3.44 6.94 | *Peraturan* *Kelas*|boleh dipasang guna|*double* *side* *tape*
+c1 7.22 10.40 . | atau *stapler* sahaja,|di pintu atau dinding kelas.
+c1 10.84 12.96 . | Carta lain pula|boleh ditampal dengan *mudah.*
+c1 13.68 14.60 . | Nak *isi?*
+c1 14.98 17.80 . | *Tulis* guna marker pen|atau tampal *sticker!*
+c1 18.10 22.94 . | Semua ni ada dalam|*Set* *Keceriaan* *Kelas* *2027*|dengan *43* pilihan design.
+c1 23.20 25.66 . | Bahannya *tebal*,|tahan lasak|dan *kalis* *air.*
+c1 26.14 27.70 | Guna duit sendiri boleh,
+c1 28.00 30.18 . | atau nak kutip yuran|*RM2–3* pun boleh.
+c1 30.44 32.54 . | Murid akan jadi lebih|*bertanggungjawab.*
+c1 33.14 35.68 . | Klik *beg* *kuning*|atau letak dalam *troli* dulu.
+c1 36.20 39.80 . | Kelas *Ceria*,|anak murid *teruja*,|cikgu *meroket!*
