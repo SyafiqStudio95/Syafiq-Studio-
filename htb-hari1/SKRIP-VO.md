@@ -72,3 +72,24 @@ Alhamdulillah, hari pertama selesai. Bersama membina generasi Qur'ani. Jumpa di 
 - `...` = jeda pendek. Nak jeda lebih jelas, guna `<break time="0.6s" />` (Multilingual v2).
 - Sebutan: kalau "Ta'aruf" tersasul, guna **Ta-aruf**; "Mathurat" → **Ma'thurat**; "Explorace" → **Eksplo-reis**; "Qailulah" → **Kai-lu-lah**.
 - Export MP3 44.1 kHz; satu fail setiap perenggan supaya mudah diselaraskan dengan video.
+
+---
+
+## Versi bersemangat (eleven_v4 + tag emosi) — yang digunakan sekarang
+
+1. [excited] Tiga hari. Satu impian... menjadi HAFIZ!
+2. [excited] Kem Cuti Sekolah, Temuduga Hafiz to be 2026! Hari pertama!
+3. [happy] Pagi Rabu, peserta tiba... dan taklimat bermula!
+4. [excited] Sesi pertama, Break The Boundaries! Rasa malu dan segan dipecahkan, satu demi satu. [happy] Berpegang tangan, bergelak ketawa... yang tadinya asing, kini mula mesra!
+5. [happy] Rehat seketika. Qailulah, dan makan tengah hari!
+6. [excited] Selepas itu, sesi Ta-aruf! Berbisik nama, mengenal hati. [warmly] Kerana ukhuwah... adalah langkah pertama, sebelum memulakan perjalanan seorang hafiz.
+7. [warmly] Zohor, berjemaah.
+8. [excited] Tazkirah bersama Ustaz Abdullah Amin! [dramatically] Satu soalan untuk direnung... Mengapa Tuhan memilih kita, untuk memelihara al-Quran?
+9. [excited] Kemudian, Tahsin Wudhuk!
+10. [happy] Satu demi satu, diperbetulkan!
+11. [excited] Biar SEMPURNA!
+12. [warmly] Asar, berjemaah.
+13. [excited] Lima petang... [shouting] EXPLORACE!
+14. [excited] Setiap kumpulan, satu misi! Membaca arahan, merangka strategi, berlari dari satu checkpoint ke checkpoint yang lain! [laughs] Ada yang jatuh, ada yang ketawa... [warmly] tetapi semuanya belajar satu perkara. [excited] Bersama, kita lebih KUAT!
+15. [happy] Malamnya diisi dengan Ma'thurat, solat berjemaah, dan hafazan al-Quran... [warmly] sebelum berehat untuk hari esok.
+16. [warmly] Alhamdulillah, hari pertama selesai. [excited] Bersama membina generasi Qur'ani! Jumpa di hari kedua!
