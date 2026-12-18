@@ -1,0 +1,16 @@
+# src start end [. = sentence end] | caption groups (*word* = emphasis)
+c1 0.00 1.06 | *Setiap* *pagi*,
+c1 1.20 2.96 . | ibu bapa tertanya|yang *sama*.
+c1 3.34 5.56 . | Apa nak letak dalam|*bekal* *anak*|hari ini?
+c1 6.00 7.96 . | Kadangkala, kita|*terburu-buru*.
+c1 8.20 11.08 . | Lalu bekalkan snek|*bergula* dan|*berproses*.
+c1 11.38 11.94 | *Esok*,
+c1 12.16 15.12 . | cuba letak *2* *biji*|*kurma* *Ajwa*|tanpa biji.
+c1 15.44 19.36 . | *Ringkas*, tidak *berselerak*|dan anak-anak|suka *manisnya*.
+c1 19.80 23.02 | Kurma membekalkan|*tenaga* *semula* *jadi*|serta *serat*,
+c1 23.28 25.46 . | untuk anak yang *aktif*|sepanjang hari.
+c1 25.64 27.82 . | Letakkan bersama|*botol* *air* *kosong*.
+c1 28.16 29.48 | Tabiat makan|yang *baik*,
+c1 29.60 31.48 . | kita bentuk sejak|mereka *kecil*.
+c1 31.90 35.38 . | *Kurma* *Ajwa* *Mix* 1 kg|daripada *Uhud* *Food*.
+c1 35.54 38.34 . | Boleh tekan *beg* *kuning*|dan letak dalam *troli!*
