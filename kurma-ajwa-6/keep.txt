@@ -1,0 +1,17 @@
+# src start end [. = sentence end] | caption groups (*word* = emphasis)
+c1 0.00 1.66 . | Pukul *4* *petang*.
+c1 1.74 3.26 . | Perut mula|*berbunyi*.
+c1 3.46 6.00 . | Tetapi, waktu makan malam|masih *jauh*.
+c1 6.36 10.36 . | Tangan mula mencapai|*keropok*, *biskut*|atau *minuman* *manis*.
+c1 10.56 15.04 . | Cuba ganti dengan|beberapa biji *kurma* *Ajwa*|dan secawan *teh*|tanpa *gula*.
+c1 15.26 17.08 . | *Manisnya*|*semula* *jadi*.
+c1 17.16 19.72 . | Ditambah *serat*|yang membantu|*penghadaman*.
+c1 19.92 21.40 | Cukup untuk|*mengalas* *perut*,
+c1 21.58 23.36 . | tanpa perlu makan|*berlebihan*.
+c1 23.60 24.02 | *Ingat*,
+c1 24.24 25.48 . | ambil *secukupnya*.
+c1 25.70 28.02 | Pemakanan sihat|*bukan* tentang *larangan*,
+c1 28.20 30.66 . | tetapi tentang pilihan|yang lebih *bijak*.
+c1 30.94 34.32 . | *Kurma* *Ajwa* *Mix* 1 kg|daripada *Uhud* *Food*.
+c1 34.56 35.98 . | Tekan *beg* *kuning*|sekarang,
+c1 36.12 37.40 . | letak dalam *troli!*

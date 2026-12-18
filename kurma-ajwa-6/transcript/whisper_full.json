@@ -1,0 +1,398 @@
+{
+ "c1": [
+  {
+   "start": 0.0,
+   "end": 23.14,
+   "text": " Pukul 4 petang, perut mula berbunyi. Tetapi, waktu makan malam masih jauh. Tangan mula mencapai keropok, biskut atau minuman manis. Cuba ganti dengan beberapa biji kurma Ajwa dan secawan teh tanpa gula. Manisnya semula jadi. Ditambah serat yang membantu penghadaman. Cukup untuk mengalas perut, tanpa perlu makan berlebihan.",
+   "words": [
+    {
+     "w": " Pukul",
+     "s": 0.0,
+     "e": 0.38
+    },
+    {
+     "w": " 4",
+     "s": 0.38,
+     "e": 0.62
+    },
+    {
+     "w": " petang,",
+     "s": 0.62,
+     "e": 1.2
+    },
+    {
+     "w": " perut",
+     "s": 1.26,
+     "e": 2.02
+    },
+    {
+     "w": " mula",
+     "s": 2.02,
+     "e": 2.52
+    },
+    {
+     "w": " berbunyi.",
+     "s": 2.52,
+     "e": 3.08
+    },
+    {
+     "w": " Tetapi,",
+     "s": 3.16,
+     "e": 3.96
+    },
+    {
+     "w": " waktu",
+     "s": 3.96,
+     "e": 4.38
+    },
+    {
+     "w": " makan",
+     "s": 4.38,
+     "e": 4.64
+    },
+    {
+     "w": " malam",
+     "s": 4.64,
+     "e": 5.06
+    },
+    {
+     "w": " masih",
+     "s": 5.06,
+     "e": 5.2
+    },
+    {
+     "w": " jauh.",
+     "s": 5.2,
+     "e": 5.88
+    },
+    {
+     "w": " Tangan",
+     "s": 5.92,
+     "e": 6.58
+    },
+    {
+     "w": " mula",
+     "s": 6.58,
+     "e": 7.06
+    },
+    {
+     "w": " mencapai",
+     "s": 7.06,
+     "e": 7.52
+    },
+    {
+     "w": " keropok,",
+     "s": 7.52,
+     "e": 8.02
+    },
+    {
+     "w": " biskut",
+     "s": 8.16,
+     "e": 8.9
+    },
+    {
+     "w": " atau",
+     "s": 8.9,
+     "e": 9.18
+    },
+    {
+     "w": " minuman",
+     "s": 9.18,
+     "e": 9.66
+    },
+    {
+     "w": " manis.",
+     "s": 9.66,
+     "e": 10.14
+    },
+    {
+     "w": " Cuba",
+     "s": 10.22,
+     "e": 10.76
+    },
+    {
+     "w": " ganti",
+     "s": 10.76,
+     "e": 11.24
+    },
+    {
+     "w": " dengan",
+     "s": 11.24,
+     "e": 11.42
+    },
+    {
+     "w": " beberapa",
+     "s": 11.42,
+     "e": 11.94
+    },
+    {
+     "w": " biji",
+     "s": 11.94,
+     "e": 12.24
+    },
+    {
+     "w": " kurma",
+     "s": 12.24,
+     "e": 12.54
+    },
+    {
+     "w": " Ajwa",
+     "s": 12.54,
+     "e": 12.92
+    },
+    {
+     "w": " dan",
+     "s": 12.92,
+     "e": 13.32
+    },
+    {
+     "w": " secawan",
+     "s": 13.32,
+     "e": 13.82
+    },
+    {
+     "w": " teh",
+     "s": 13.82,
+     "e": 14.14
+    },
+    {
+     "w": " tanpa",
+     "s": 14.14,
+     "e": 14.46
+    },
+    {
+     "w": " gula.",
+     "s": 14.46,
+     "e": 14.84
+    },
+    {
+     "w": " Manisnya",
+     "s": 15.1,
+     "e": 15.9
+    },
+    {
+     "w": " semula",
+     "s": 15.9,
+     "e": 16.38
+    },
+    {
+     "w": " jadi.",
+     "s": 16.38,
+     "e": 16.68
+    },
+    {
+     "w": " Ditambah",
+     "s": 16.96,
+     "e": 17.76
+    },
+    {
+     "w": " serat",
+     "s": 17.76,
+     "e": 18.16
+    },
+    {
+     "w": " yang",
+     "s": 18.16,
+     "e": 18.36
+    },
+    {
+     "w": " membantu",
+     "s": 18.36,
+     "e": 18.96
+    },
+    {
+     "w": " penghadaman.",
+     "s": 18.96,
+     "e": 19.4
+    },
+    {
+     "w": " Cukup",
+     "s": 19.62,
+     "e": 20.36
+    },
+    {
+     "w": " untuk",
+     "s": 20.36,
+     "e": 20.52
+    },
+    {
+     "w": " mengalas",
+     "s": 20.52,
+     "e": 20.96
+    },
+    {
+     "w": " perut,",
+     "s": 20.96,
+     "e": 21.34
+    },
+    {
+     "w": " tanpa",
+     "s": 21.38,
+     "e": 21.84
+    },
+    {
+     "w": " perlu",
+     "s": 21.84,
+     "e": 22.12
+    },
+    {
+     "w": " makan",
+     "s": 22.12,
+     "e": 22.42
+    },
+    {
+     "w": " berlebihan.",
+     "s": 22.42,
+     "e": 23.14
+    }
+   ]
+  },
+  {
+   "start": 23.14,
+   "end": 37.04,
+   "text": " Ingat, ambil secukupnya. Pemakanan sihat bukan tentang larangan, tetapi tentang pilihan yang lebih bijak. Kurma Ajwa Mix 1kg daripada Uhud Food. Tekan beg kuning sekarang, letak dalam troli.",
+   "words": [
+    {
+     "w": " Ingat,",
+     "s": 23.14,
+     "e": 23.96
+    },
+    {
+     "w": " ambil",
+     "s": 23.98,
+     "e": 24.66
+    },
+    {
+     "w": " secukupnya.",
+     "s": 24.66,
+     "e": 25.28
+    },
+    {
+     "w": " Pemakanan",
+     "s": 25.42,
+     "e": 26.14
+    },
+    {
+     "w": " sihat",
+     "s": 26.14,
+     "e": 26.5
+    },
+    {
+     "w": " bukan",
+     "s": 26.5,
+     "e": 26.8
+    },
+    {
+     "w": " tentang",
+     "s": 26.8,
+     "e": 27.3
+    },
+    {
+     "w": " larangan,",
+     "s": 27.3,
+     "e": 27.78
+    },
+    {
+     "w": " tetapi",
+     "s": 27.88,
+     "e": 28.66
+    },
+    {
+     "w": " tentang",
+     "s": 28.66,
+     "e": 28.9
+    },
+    {
+     "w": " pilihan",
+     "s": 28.9,
+     "e": 29.62
+    },
+    {
+     "w": " yang",
+     "s": 29.62,
+     "e": 29.78
+    },
+    {
+     "w": " lebih",
+     "s": 29.78,
+     "e": 30.08
+    },
+    {
+     "w": " bijak.",
+     "s": 30.08,
+     "e": 30.58
+    },
+    {
+     "w": " Kurma",
+     "s": 30.7,
+     "e": 31.28
+    },
+    {
+     "w": " Ajwa",
+     "s": 31.28,
+     "e": 31.56
+    },
+    {
+     "w": " Mix",
+     "s": 31.56,
+     "e": 31.76
+    },
+    {
+     "w": " 1kg",
+     "s": 31.76,
+     "e": 32.56
+    },
+    {
+     "w": " daripada",
+     "s": 32.56,
+     "e": 33.56
+    },
+    {
+     "w": " Uhud",
+     "s": 33.56,
+     "e": 34.0
+    },
+    {
+     "w": " Food.",
+     "s": 34.0,
+     "e": 34.18
+    },
+    {
+     "w": " Tekan",
+     "s": 34.32,
+     "e": 34.9
+    },
+    {
+     "w": " beg",
+     "s": 34.9,
+     "e": 34.98
+    },
+    {
+     "w": " kuning",
+     "s": 34.98,
+     "e": 35.34
+    },
+    {
+     "w": " sekarang,",
+     "s": 35.34,
+     "e": 35.54
+    },
+    {
+     "w": " letak",
+     "s": 35.82,
+     "e": 36.5
+    },
+    {
+     "w": " dalam",
+     "s": 36.5,
+     "e": 36.62
+    },
+    {
+     "w": " troli.",
+     "s": 36.62,
+     "e": 37.04
+    }
+   ]
+  }
+ ]
+}
