@@ -20,3 +20,14 @@ Rujukan lengkap: `alfu-sanatin/edit.json` (hook, kad, caption, SFX, grade) dan `
 **Gaya hook:** suara bermula dari saat pertama; footage hook (2–3 shot, ~2 saat) dimainkan di atas ayat pembuka dan teks hook ikut ayat tu (`"overVoice": true`, lalai).
 
 Untuk affiliate TikTok: hantar versi tanpa muzik, kemudian tambah lagu dari Commercial Music Library dalam app TikTok.
+
+## Video infografik MUST (gaya Zakat Ada Mana / Riqab)
+
+Taip **`/video-infografik`** dan kongsi link video Drive. Projek rujukan: `zakat-ada-mana/`.
+
+| Langkah | Skrip |
+| --- | --- |
+| 1. Projek baru + suara + transkrip | `toolkit/new_infografik.sh <nama> <link video Drive> <folder scratch>` |
+| 2. Tulis babak & caption | edit `<nama>/tools/make_index.py`, kemudian `python3 tools/make_index.py` |
+| 3. Preview | `cd <nama> && tools/make_preview.sh` → publish `preview/` |
+| 4. Render | `npx --yes hyperframes@0.9.96 render -o renders/<nama>-must.mp4` |
