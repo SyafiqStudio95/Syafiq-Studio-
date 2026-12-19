@@ -1,0 +1,608 @@
+{
+ "c1": [
+  {
+   "start": 0.0,
+   "end": 10.86,
+   "text": " Ramadhan bakal tiba. Seperti biasa, kita sibuk menyiapkan juadah untuk keluarga sendiri. Tetapi cuba fikirkan sabda Rasulullah sallallahu alaihi wasallam.",
+   "words": [
+    {
+     "w": " Ramadhan",
+     "s": 0.0,
+     "e": 0.48
+    },
+    {
+     "w": " bakal",
+     "s": 0.48,
+     "e": 0.9
+    },
+    {
+     "w": " tiba.",
+     "s": 0.9,
+     "e": 1.18
+    },
+    {
+     "w": " Seperti",
+     "s": 1.36,
+     "e": 2.16
+    },
+    {
+     "w": " biasa,",
+     "s": 2.16,
+     "e": 2.52
+    },
+    {
+     "w": " kita",
+     "s": 2.7,
+     "e": 3.14
+    },
+    {
+     "w": " sibuk",
+     "s": 3.14,
+     "e": 3.78
+    },
+    {
+     "w": " menyiapkan",
+     "s": 3.78,
+     "e": 4.24
+    },
+    {
+     "w": " juadah",
+     "s": 4.24,
+     "e": 4.72
+    },
+    {
+     "w": " untuk",
+     "s": 4.72,
+     "e": 4.86
+    },
+    {
+     "w": " keluarga",
+     "s": 4.86,
+     "e": 5.36
+    },
+    {
+     "w": " sendiri.",
+     "s": 5.36,
+     "e": 5.54
+    },
+    {
+     "w": " Tetapi",
+     "s": 6.0,
+     "e": 6.8
+    },
+    {
+     "w": " cuba",
+     "s": 6.8,
+     "e": 7.44
+    },
+    {
+     "w": " fikirkan",
+     "s": 7.44,
+     "e": 7.96
+    },
+    {
+     "w": " sabda",
+     "s": 7.96,
+     "e": 8.28
+    },
+    {
+     "w": " Rasulullah",
+     "s": 8.28,
+     "e": 8.86
+    },
+    {
+     "w": " sallallahu",
+     "s": 8.86,
+     "e": 9.88
+    },
+    {
+     "w": " alaihi",
+     "s": 9.88,
+     "e": 10.24
+    },
+    {
+     "w": " wasallam.",
+     "s": 10.24,
+     "e": 10.86
+    }
+   ]
+  },
+  {
+   "start": 10.98,
+   "end": 21.02,
+   "text": " Sesiapa yang memberi makan orang yang berpuasa untuk berbuka, dia mendapat pahala seperti orang yang berpuasa itu tanpa mengurangkan pahala mereka sedikit pun.",
+   "words": [
+    {
+     "w": " Sesiapa",
+     "s": 10.98,
+     "e": 11.78
+    },
+    {
+     "w": " yang",
+     "s": 11.78,
+     "e": 12.0
+    },
+    {
+     "w": " memberi",
+     "s": 12.0,
+     "e": 12.34
+    },
+    {
+     "w": " makan",
+     "s": 12.34,
+     "e": 12.52
+    },
+    {
+     "w": " orang",
+     "s": 12.52,
+     "e": 12.86
+    },
+    {
+     "w": " yang",
+     "s": 12.86,
+     "e": 13.14
+    },
+    {
+     "w": " berpuasa",
+     "s": 13.14,
+     "e": 13.66
+    },
+    {
+     "w": " untuk",
+     "s": 13.66,
+     "e": 13.88
+    },
+    {
+     "w": " berbuka,",
+     "s": 13.88,
+     "e": 14.5
+    },
+    {
+     "w": " dia",
+     "s": 14.6,
+     "e": 15.16
+    },
+    {
+     "w": " mendapat",
+     "s": 15.16,
+     "e": 15.64
+    },
+    {
+     "w": " pahala",
+     "s": 15.64,
+     "e": 16.06
+    },
+    {
+     "w": " seperti",
+     "s": 16.06,
+     "e": 16.42
+    },
+    {
+     "w": " orang",
+     "s": 16.42,
+     "e": 16.9
+    },
+    {
+     "w": " yang",
+     "s": 16.9,
+     "e": 17.14
+    },
+    {
+     "w": " berpuasa",
+     "s": 17.14,
+     "e": 17.54
+    },
+    {
+     "w": " itu",
+     "s": 17.54,
+     "e": 17.86
+    },
+    {
+     "w": " tanpa",
+     "s": 17.86,
+     "e": 18.72
+    },
+    {
+     "w": " mengurangkan",
+     "s": 18.72,
+     "e": 19.4
+    },
+    {
+     "w": " pahala",
+     "s": 19.4,
+     "e": 19.7
+    },
+    {
+     "w": " mereka",
+     "s": 19.7,
+     "e": 19.96
+    },
+    {
+     "w": " sedikit",
+     "s": 19.96,
+     "e": 20.78
+    },
+    {
+     "w": " pun.",
+     "s": 20.78,
+     "e": 21.02
+    }
+   ]
+  },
+  {
+   "start": 21.02,
+   "end": 31.14,
+   "text": " Berbuka dengan kurma ialah amalan yang indah. Manisnya semula jadi, mudah dimakan dan lembut untuk perut yang kosong selepas seharian berpuasa.",
+   "words": [
+    {
+     "w": " Berbuka",
+     "s": 21.02,
+     "e": 22.1
+    },
+    {
+     "w": " dengan",
+     "s": 22.1,
+     "e": 22.22
+    },
+    {
+     "w": " kurma",
+     "s": 22.22,
+     "e": 22.76
+    },
+    {
+     "w": " ialah",
+     "s": 22.76,
+     "e": 23.14
+    },
+    {
+     "w": " amalan",
+     "s": 23.14,
+     "e": 23.62
+    },
+    {
+     "w": " yang",
+     "s": 23.62,
+     "e": 23.78
+    },
+    {
+     "w": " indah.",
+     "s": 23.78,
+     "e": 24.34
+    },
+    {
+     "w": " Manisnya",
+     "s": 24.58,
+     "e": 25.3
+    },
+    {
+     "w": " semula",
+     "s": 25.3,
+     "e": 25.72
+    },
+    {
+     "w": " jadi,",
+     "s": 25.72,
+     "e": 25.94
+    },
+    {
+     "w": " mudah",
+     "s": 26.16,
+     "e": 26.84
+    },
+    {
+     "w": " dimakan",
+     "s": 26.84,
+     "e": 27.38
+    },
+    {
+     "w": " dan",
+     "s": 27.38,
+     "e": 27.64
+    },
+    {
+     "w": " lembut",
+     "s": 27.64,
+     "e": 28.4
+    },
+    {
+     "w": " untuk",
+     "s": 28.4,
+     "e": 28.66
+    },
+    {
+     "w": " perut",
+     "s": 28.66,
+     "e": 29.0
+    },
+    {
+     "w": " yang",
+     "s": 29.0,
+     "e": 29.1
+    },
+    {
+     "w": " kosong",
+     "s": 29.1,
+     "e": 29.54
+    },
+    {
+     "w": " selepas",
+     "s": 29.54,
+     "e": 30.0
+    },
+    {
+     "w": " seharian",
+     "s": 30.0,
+     "e": 30.64
+    },
+    {
+     "w": " berpuasa.",
+     "s": 30.64,
+     "e": 31.14
+    }
+   ]
+  },
+  {
+   "start": 31.36,
+   "end": 46.58,
+   "text": " Tahun ini, belilah lebih daripada satu pak. Satu untuk keluarga, satu lagi untuk surau, jiran atau mereka yang memerlukan. Sedikit pun cukup. Asalkan ikhlas. Makan secara sederhana dan berkongsi dengan murah hati.",
+   "words": [
+    {
+     "w": " Tahun",
+     "s": 31.36,
+     "e": 31.88
+    },
+    {
+     "w": " ini,",
+     "s": 31.88,
+     "e": 32.12
+    },
+    {
+     "w": " belilah",
+     "s": 32.24,
+     "e": 32.9
+    },
+    {
+     "w": " lebih",
+     "s": 32.9,
+     "e": 33.22
+    },
+    {
+     "w": " daripada",
+     "s": 33.22,
+     "e": 33.84
+    },
+    {
+     "w": " satu",
+     "s": 33.84,
+     "e": 34.06
+    },
+    {
+     "w": " pak.",
+     "s": 34.06,
+     "e": 34.3
+    },
+    {
+     "w": " Satu",
+     "s": 34.44,
+     "e": 35.1
+    },
+    {
+     "w": " untuk",
+     "s": 35.1,
+     "e": 35.26
+    },
+    {
+     "w": " keluarga,",
+     "s": 35.26,
+     "e": 35.82
+    },
+    {
+     "w": " satu",
+     "s": 35.94,
+     "e": 36.46
+    },
+    {
+     "w": " lagi",
+     "s": 36.46,
+     "e": 36.66
+    },
+    {
+     "w": " untuk",
+     "s": 36.66,
+     "e": 36.94
+    },
+    {
+     "w": " surau,",
+     "s": 36.94,
+     "e": 37.48
+    },
+    {
+     "w": " jiran",
+     "s": 37.56,
+     "e": 38.14
+    },
+    {
+     "w": " atau",
+     "s": 38.14,
+     "e": 38.56
+    },
+    {
+     "w": " mereka",
+     "s": 38.56,
+     "e": 38.88
+    },
+    {
+     "w": " yang",
+     "s": 38.88,
+     "e": 39.18
+    },
+    {
+     "w": " memerlukan.",
+     "s": 39.18,
+     "e": 39.62
+    },
+    {
+     "w": " Sedikit",
+     "s": 39.92,
+     "e": 40.64
+    },
+    {
+     "w": " pun",
+     "s": 40.64,
+     "e": 40.84
+    },
+    {
+     "w": " cukup.",
+     "s": 40.84,
+     "e": 41.32
+    },
+    {
+     "w": " Asalkan",
+     "s": 41.46,
+     "e": 42.18
+    },
+    {
+     "w": " ikhlas.",
+     "s": 42.18,
+     "e": 42.6
+    },
+    {
+     "w": " Makan",
+     "s": 42.78,
+     "e": 43.46
+    },
+    {
+     "w": " secara",
+     "s": 43.46,
+     "e": 43.92
+    },
+    {
+     "w": " sederhana",
+     "s": 43.92,
+     "e": 44.46
+    },
+    {
+     "w": " dan",
+     "s": 44.46,
+     "e": 44.96
+    },
+    {
+     "w": " berkongsi",
+     "s": 44.96,
+     "e": 45.76
+    },
+    {
+     "w": " dengan",
+     "s": 45.76,
+     "e": 45.92
+    },
+    {
+     "w": " murah",
+     "s": 45.92,
+     "e": 46.24
+    },
+    {
+     "w": " hati.",
+     "s": 46.24,
+     "e": 46.58
+    }
+   ]
+  },
+  {
+   "start": 46.74,
+   "end": 50.04,
+   "text": " Kurma Ajwa Mix 1kg daripada Uhud Food.",
+   "words": [
+    {
+     "w": " Kurma",
+     "s": 46.74,
+     "e": 47.3
+    },
+    {
+     "w": " Ajwa",
+     "s": 47.3,
+     "e": 47.6
+    },
+    {
+     "w": " Mix",
+     "s": 47.6,
+     "e": 47.86
+    },
+    {
+     "w": " 1kg",
+     "s": 47.86,
+     "e": 48.6
+    },
+    {
+     "w": " daripada",
+     "s": 48.6,
+     "e": 49.52
+    },
+    {
+     "w": " Uhud",
+     "s": 49.52,
+     "e": 49.82
+    },
+    {
+     "w": " Food.",
+     "s": 49.82,
+     "e": 50.04
+    }
+   ]
+  },
+  {
+   "start": 50.22,
+   "end": 51.0,
+   "text": " Tekan backcode.",
+   "words": [
+    {
+     "w": " Tekan",
+     "s": 50.22,
+     "e": 50.76
+    },
+    {
+     "w": " backcode.",
+     "s": 50.76,
+     "e": 51.0
+    }
+   ]
+  },
+  {
+   "start": 51.02,
+   "end": 52.98,
+   "text": " Kulit kuning sekarang. Letak dalam troli.",
+   "words": [
+    {
+     "w": " Kulit",
+     "s": 51.02,
+     "e": 51.14
+    },
+    {
+     "w": " kuning",
+     "s": 51.14,
+     "e": 51.22
+    },
+    {
+     "w": " sekarang.",
+     "s": 51.22,
+     "e": 51.36
+    },
+    {
+     "w": " Letak",
+     "s": 52.16,
+     "e": 52.42
+    },
+    {
+     "w": " dalam",
+     "s": 52.42,
+     "e": 52.54
+    },
+    {
+     "w": " troli.",
+     "s": 52.54,
+     "e": 52.98
+    }
+   ]
+  }
+ ]
+}
