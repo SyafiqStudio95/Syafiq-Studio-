@@ -1,0 +1,6 @@
+renders/
+snapshots/
+.hyperframes/
+node_modules/
+preview/film/assets/video/
+*.log
