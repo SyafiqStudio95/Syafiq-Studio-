@@ -1,0 +1,43 @@
+<style>
+    .panel { position: absolute; left: 120px; right: 192px; top: 300px; border-radius: 28px; padding: 22px 28px 24px;
+             background: rgba(22,22,22,.88); border: 1px solid rgba(255,255,255,.14);
+             box-shadow: 0 26px 70px rgba(0,0,0,.45); color: #fff; font-family: var(--sans); }
+    .phead { display: flex; align-items: center; gap: 14px; font: 700 30px/1 var(--sans); color: rgba(255,255,255,.75); }
+    .spark { width: 38px; height: 38px; color: var(--claude); flex: none; }
+    .pk { font: 800 30px/1 var(--sans); letter-spacing: .16em; color: var(--gold); text-transform: uppercase; }
+    .tagpro { margin-left: auto; font: 800 28px/1 var(--sans); color: #1d1400; background: var(--gold); padding: 8px 14px; border-radius: 999px; }
+    .src { display: flex; gap: 12px; margin-top: 18px; }
+    .src span { padding: 10px 18px; border-radius: 999px; background: rgba(255,255,255,.1); font: 700 30px/1 var(--sans); }
+    .lbl { display: flex; justify-content: space-between; align-items: baseline; margin-top: 24px; font: 700 30px/1 var(--sans); color: rgba(255,255,255,.7); }
+    .cnt { font: 800 64px/1 var(--sans); color: var(--gold); font-variant-numeric: tabular-nums; }
+    .track { position: relative; margin-top: 14px; height: 44px; border-radius: 22px; background: rgba(255,255,255,.1); }
+    .fill { position: absolute; left: 0; top: 0; bottom: 0; width: 72%; border-radius: 22px; background: var(--gold); transform-origin: 0 50%; transform: scaleX(0); }
+    .over { position: absolute; left: 72%; top: 0; bottom: 0; width: 28%; border-radius: 0 22px 22px 0; background: var(--ok); transform-origin: 0 50%; transform: scaleX(0); }
+    .mark { position: absolute; left: 72%; top: -12px; bottom: -12px; width: 5px; margin-left: -2px; background: #fff; border-radius: 3px; }
+    .marktx { position: absolute; left: 72%; top: 60px; transform: translateX(-50%); white-space: nowrap; font: 700 28px/1 var(--sans); color: #fff; }
+    .res { display: flex; gap: 14px; margin-top: 70px; }
+    .res div { flex: 1; text-align: center; padding: 14px 10px; border-radius: 18px; font: 800 34px/1.1 var(--sans); opacity: 0; }
+    .paid { background: rgba(255,224,102,.16); border: 3px solid var(--gold); color: var(--gold); }
+    .prof { background: rgba(94,227,138,.16); border: 3px solid var(--ok); color: var(--ok); }
+</style>
+<body>
+    <div id="{CID}-p" class="panel">
+      <div class="phead"><svg class="spark" viewBox="0 0 24 24"><g stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 2.5v19"/><path d="M2.5 12h19"/><path d="M5.3 5.3l13.4 13.4"/><path d="M18.7 5.3L5.3 18.7"/></g></svg><span class="pk">Hasil guna Claude</span></div>
+      <div class="src"><span id="{CID}-k1">konten</span><span id="{CID}-k2">affiliate</span></div>
+      <div class="lbl"><span>pendapatan</span><span class="cnt"><span id="{CID}-cnt">RM0</span><span id="{CID}-plus" style="opacity:0">+</span></span></div>
+      <div class="track"><div id="{CID}-fill" class="fill"></div><div id="{CID}-over" class="over"></div><div class="mark"></div><div class="marktx">Claude Pro</div></div>
+      <div class="res"><div id="{CID}-paid" class="paid">✓ bayar balik</div><div id="{CID}-prof" class="prof">+ untung</div></div>
+    </div>
+</body>
+<script>
+    tl.fromTo("#{CID}-p", {opacity: 0, y: -30, scale: 0.92, filter: "blur(8px)"}, {opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.45, ease: "expo.out"}, 0);
+    tl.fromTo(["#{CID}-k1", "#{CID}-k2"], {opacity: 0, scale: 0.7}, {opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2)", stagger: 0.25}, 0.2);
+    tl.to("#{CID}-fill", {scaleX: 1, duration: 3.6, ease: "power1.inOut"}, @[c2,14.6]);
+    const c = {v: 0};
+    tl.to(c, {v: 83, duration: 3.6, ease: "power1.inOut", onUpdate: () => { document.querySelector("#{CID}-cnt").textContent = "RM" + Math.round(c.v); }}, @[c2,14.6]);
+    tl.fromTo("#{CID}-paid", {opacity: 0, y: 20, scale: 0.8}, {opacity: 1, y: 0, scale: 1, duration: 0.35, ease: "back.out(2)"}, @[c2,18.2]);
+    tl.to("#{CID}-over", {scaleX: 1, duration: 1.0, ease: "power2.out"}, @[c2,22.8]);
+    tl.to("#{CID}-plus", {opacity: 1, duration: 0.2}, @[c2,22.85]);
+    tl.fromTo("#{CID}-prof", {opacity: 0, y: 20, scale: 0.8}, {opacity: 1, y: 0, scale: 1, duration: 0.35, ease: "back.out(2)"}, @[c2,23.0]);
+    tl.to("#{CID}-p", {opacity: 0, y: -20, filter: "blur(10px)", duration: 0.22, ease: "power2.in"}, {END});
+</script>

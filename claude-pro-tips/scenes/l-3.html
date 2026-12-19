@@ -1,0 +1,23 @@
+<style>
+    .lab { position: absolute; left: 120px; right: 192px; top: 300px; text-align: center; }
+    .num { display: inline-block; padding: 10px 22px; border-radius: 999px; background: rgba(20,20,20,.8); font: 800 40px/1 var(--sans); color: #fff; letter-spacing: .04em; }
+    .num b { color: var(--gold); }
+    .big { font: 800 104px/1.0 var(--sans); color: var(--gold); letter-spacing: -.03em; margin-top: 10px;
+           text-shadow: 0 4px 0 rgba(0,0,0,.3), 0 10px 40px rgba(0,0,0,.6); }
+    .big .wd { display: inline-block; white-space: nowrap; }
+    .big .ch { display: inline-block; }
+    .ls { display: inline-block; padding: 8px 20px; border-radius: 14px; background: rgba(20,20,20,.7); font: 700 42px/1.1 var(--sans); color: #fff; margin-top: 12px; }
+</style>
+<body>
+    <div id="{CID}-w" class="lab">
+      <div id="{CID}-n" class="num">TIP <b>03</b>/03</div>
+      <div id="{CID}-t" class="big"><span class="wd"><span class="ch">C</span><span class="ch">U</span><span class="ch">B</span><span class="ch">A</span></span> <span class="wd"><span class="ch">S</span><span class="ch">E</span><span class="ch">B</span><span class="ch">U</span><span class="ch">L</span><span class="ch">A</span><span class="ch">N</span></span></div>
+      <div id="{CID}-s" class="ls">kemudian baru tentukan</div>
+    </div>
+</body>
+<script>
+    tl.fromTo("#{CID}-n", {opacity: 0, y: 20}, {opacity: 1, y: 0, duration: 0.3, ease: "expo.out"}, 0);
+    tl.fromTo("#{CID}-t .ch", {opacity: 0, y: 50, scale: 0.6}, {opacity: 1, y: 0, scale: 1, duration: 0.42, ease: "back.out(2)", stagger: 0.03}, @[c1,42.2]);
+    tl.fromTo("#{CID}-s", {opacity: 0, filter: "blur(8px)"}, {opacity: 1, filter: "blur(0px)", duration: 0.3, ease: "power3.out"}, @[c1,46.9]);
+    tl.to("#{CID}-w", {opacity: 0, y: -20, filter: "blur(10px)", duration: 0.22, ease: "power2.in"}, {END});
+</script>

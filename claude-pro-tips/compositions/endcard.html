@@ -1,0 +1,53 @@
+<template>
+  <style>
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-600.woff2") format("woff2"); font-weight: 600; }
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-800.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-400.woff2") format("woff2"); font-weight: 400; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-700.woff2") format("woff2"); font-weight: 700; }
+      :root {
+        --ink: #141414;
+        --paper: #ffffff;
+        --gold: #ffe066;
+        --gold-deep: #f2b705;
+        --gold-hi: #fff1a8;
+        --btn-ink: #1d1400;
+        --ember: #ff5a5f;
+        --claude: #d97757;
+        --ok: #5ee38a;
+        --serif: "Poppins", Arial, sans-serif;
+        --sans: "Poppins", Arial, sans-serif;
+        --em-style: normal;
+        --cap-right: 192px;
+        --title-size: 112px;
+        --slam-size: 140px;
+        --hook-scrim: .3;
+        --cta-size: 104px;
+      }
+    #root { position: absolute; inset: 0; overflow: visible; pointer-events: none; }
+
+    .hdr { position: absolute; left: 120px; right: 192px; top: 330px; text-align: center; }
+    .ht { font: 800 96px/1 var(--sans); color: var(--gold); letter-spacing: -.02em; text-shadow: 0 3px 0 rgba(0,0,0,.3), 0 6px 28px rgba(0,0,0,.6); }
+    .hs { font: 700 50px/1.1 var(--sans); color: #fff; margin-top: 8px; text-shadow: 0 3px 18px rgba(0,0,0,.7); }
+    .by { display: inline-block; margin-top: 22px; padding: 12px 26px; border-radius: 999px; border: 2px solid var(--gold); color: var(--gold);
+          font: 800 32px/1 var(--sans); letter-spacing: .18em; background: rgba(20,20,20,.6); }
+
+  </style>
+  <div id="root" data-composition-id="endcard" data-start="0" data-duration="3.3667" data-width="1080" data-height="1920">
+
+    <div id="endcard-w" class="hdr">
+      <div id="endcard-t" class="ht">3 TIPS</div>
+      <div id="endcard-s" class="hs">manfaatkan Claude Pro</div>
+      <div id="endcard-b" class="by">SYAFIQ STUDIO</div>
+    </div>
+
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    tl.fromTo("#endcard-t", {opacity: 0, y: -24, filter: "blur(8px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.4, ease: "expo.out"}, 0);
+    tl.fromTo("#endcard-s", {opacity: 0, y: -14}, {opacity: 1, y: 0, duration: 0.35, ease: "expo.out"}, 0.12);
+    tl.fromTo("#endcard-b", {opacity: 0, scale: 0.8}, {opacity: 1, scale: 1, duration: 0.4, ease: "back.out(2)"}, 0.5);
+
+    window.__timelines["endcard"] = tl;
+  </script>
+</template>

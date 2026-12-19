@@ -1,0 +1,66 @@
+<style>
+    .panel { position: absolute; left: 120px; right: 192px; top: 300px; border-radius: 28px; padding: 22px 28px 24px;
+             background: rgba(22,22,22,.88); border: 1px solid rgba(255,255,255,.14);
+             box-shadow: 0 26px 70px rgba(0,0,0,.45); color: #fff; font-family: var(--sans); }
+    .phead { display: flex; align-items: center; gap: 14px; font: 700 30px/1 var(--sans); color: rgba(255,255,255,.75); }
+    .spark { width: 38px; height: 38px; color: var(--claude); flex: none; }
+    .pk { font: 800 30px/1 var(--sans); letter-spacing: .16em; color: var(--gold); text-transform: uppercase; }
+    .tagpro { margin-left: auto; font: 800 28px/1 var(--sans); color: #1d1400; background: var(--gold); padding: 8px 14px; border-radius: 999px; }
+    .shot { position: absolute; left: 120px; right: 192px; top: 300px; opacity: 0; }
+    .sframe { position: relative; width: 768px; border-radius: 26px; overflow: hidden; border: 6px solid #fff;
+              box-shadow: 0 26px 70px rgba(0,0,0,.5); background: #111; }
+    .sframe img { position: absolute; display: block; }
+    .hl { position: absolute; border: 5px solid var(--gold); border-radius: 14px; box-shadow: 0 0 0 9999px rgba(0,0,0,.35); opacity: 0; }
+    .stag { margin: -28px auto 0; position: relative; width: max-content; white-space: nowrap; padding: 14px 26px; border-radius: 999px;
+            font: 800 36px/1 var(--sans); box-shadow: 0 12px 28px rgba(0,0,0,.35); }
+    .stag.bad { background: #e8452f; color: #fff; }
+    .stag.good { background: var(--gold); color: #1d1400; }
+    #{CID}-cmp { opacity: 0; }
+    .row { display: flex; align-items: center; gap: 18px; margin-top: 18px; padding: 18px 22px; border-radius: 20px; background: rgba(255,255,255,.07); }
+    .row .ico { flex: none; width: 64px; height: 64px; border-radius: 50%; display: grid; place-items: center; font: 800 38px/1 var(--sans); }
+    .row.bad .ico { background: #e8452f; color: #fff; }
+    .row.good { background: rgba(255,224,102,.14); border: 2px solid var(--gold); }
+    .row.good .ico { background: var(--ok); color: #0b2414; }
+    .row .nm { flex: 1; font: 700 36px/1.1 var(--sans); }
+    .row .nm small { display: block; font: 600 28px/1.2 var(--sans); color: rgba(255,255,255,.6); margin-top: 4px; }
+    .row .pr { position: relative; font: 800 50px/1 var(--sans); white-space: nowrap; }
+    .row.good .pr { color: var(--gold); }
+    .strike { position: absolute; left: -6px; right: -6px; top: 52%; height: 7px; background: #ff5a5f; border-radius: 4px; transform-origin: 0 50%; transform: scaleX(0); }
+    .badge { margin: 20px auto 0; width: max-content; padding: 12px 28px; border-radius: 16px; border: 6px solid var(--gold); color: var(--gold);
+             font: 800 54px/1 var(--sans); transform: rotate(-3deg); opacity: 0; }
+</style>
+<body>
+    <div id="{CID}-a" class="shot">
+      <div class="sframe" style="height:200px"><img src="assets/images/playstore.jpg" alt="" style="width:1152px; left:-58px; top:-192px">
+        <div id="{CID}-hla" class="hl" style="left:266px; top:118px; width:200px; height:60px"></div></div>
+      <div class="stag bad">Play Store: RM99.90/bulan</div>
+    </div>
+    <div id="{CID}-b" class="shot">
+      <div class="sframe" style="height:330px"><img src="assets/images/web-price.jpg" alt="" style="width:823px; left:-27px; top:-117px">
+        <div id="{CID}-hlb" class="hl" style="left:288px; top:0px; width:400px; height:56px"></div>
+        <div id="{CID}-hlc" class="hl" style="left:4px; top:250px; width:272px; height:50px"></div></div>
+      <div class="stag good">Website: $20 ≈ RM83/bulan</div>
+    </div>
+    <div id="{CID}-cmp" class="panel">
+      <div class="phead"><svg class="spark" viewBox="0 0 24 24"><g stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 2.5v19"/><path d="M2.5 12h19"/><path d="M5.3 5.3l13.4 13.4"/><path d="M18.7 5.3L5.3 18.7"/></g></svg><span>Claude Pro · sebulan</span></div>
+      <div id="{CID}-r1" class="row bad"><div class="ico">✕</div><div class="nm">App / Play Store<small>bayar dalam app</small></div><div class="pr">RM99.90<div id="{CID}-st" class="strike"></div></div></div>
+      <div id="{CID}-r2" class="row good"><div class="ico">✓</div><div class="nm">Website<small>claude.ai</small></div><div class="pr">≈ RM83</div></div>
+      <div id="{CID}-bd" class="badge">LEBIH MURAH</div>
+    </div>
+</body>
+<script>
+    tl.fromTo("#{CID}-a", {opacity: 0, y: 60, scale: 0.85, rotation: -2}, {opacity: 1, y: 0, scale: 1, rotation: 0, duration: 0.45, ease: "back.out(1.5)"}, 0);
+    tl.to("#{CID}-hla", {opacity: 1, duration: 0.25}, 0.6);
+    tl.to("#{CID}-a", {opacity: 0, x: -80, duration: 0.22, ease: "power2.in"}, @[c1,15.75]);
+    tl.fromTo("#{CID}-b", {opacity: 0, x: 80}, {opacity: 1, x: 0, duration: 0.4, ease: "expo.out"}, @[c1,15.95]);
+    tl.to("#{CID}-hlb", {opacity: 1, duration: 0.25}, @[c1,17.6]);
+    tl.to("#{CID}-hlb", {opacity: 0, duration: 0.2}, @[c1,19.3]);
+    tl.to("#{CID}-hlc", {opacity: 1, duration: 0.25}, @[c1,19.3]);
+    tl.to("#{CID}-b", {opacity: 0, y: -20, duration: 0.22, ease: "power2.in"}, @[c1,19.6]);
+    tl.fromTo("#{CID}-cmp", {opacity: 0, y: -30, scale: 0.92, filter: "blur(8px)"}, {opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.45, ease: "expo.out"}, @[c1,19.75]);
+    tl.fromTo("#{CID}-r1", {opacity: 0, x: -40}, {opacity: 1, x: 0, duration: 0.3, ease: "expo.out"}, @[c1,19.85]);
+    tl.fromTo("#{CID}-r2", {opacity: 0, x: -40}, {opacity: 1, x: 0, duration: 0.3, ease: "expo.out"}, @[c1,20.05]);
+    tl.to("#{CID}-st", {scaleX: 1, duration: 0.25, ease: "power2.out"}, @[c1,21.0]);
+    tl.fromTo("#{CID}-bd", {opacity: 0, scale: 2, rotation: -12}, {opacity: 1, scale: 1, rotation: -3, duration: 0.3, ease: "power4.in"}, @[c1,20.25]);
+    tl.to("#{CID}-cmp", {opacity: 0, y: -20, filter: "blur(10px)", duration: 0.22, ease: "power2.in"}, {END});
+</script>

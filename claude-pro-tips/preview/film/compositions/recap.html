@@ -1,0 +1,63 @@
+<template>
+  <style>
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-600.woff2") format("woff2"); font-weight: 600; }
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-800.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-400.woff2") format("woff2"); font-weight: 400; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-700.woff2") format("woff2"); font-weight: 700; }
+      :root {
+        --ink: #141414;
+        --paper: #ffffff;
+        --gold: #ffe066;
+        --gold-deep: #f2b705;
+        --gold-hi: #fff1a8;
+        --btn-ink: #1d1400;
+        --ember: #ff5a5f;
+        --claude: #d97757;
+        --ok: #5ee38a;
+        --serif: "Poppins", Arial, sans-serif;
+        --sans: "Poppins", Arial, sans-serif;
+        --em-style: normal;
+        --cap-right: 192px;
+        --title-size: 112px;
+        --slam-size: 140px;
+        --hook-scrim: .3;
+        --cta-size: 104px;
+      }
+    #root { position: absolute; inset: 0; overflow: visible; pointer-events: none; }
+
+    .panel { position: absolute; left: 120px; right: 192px; top: 300px; border-radius: 28px; padding: 22px 28px 24px;
+             background: rgba(22,22,22,.88); border: 1px solid rgba(255,255,255,.14);
+             box-shadow: 0 26px 70px rgba(0,0,0,.45); color: #fff; font-family: var(--sans); }
+    .phead { display: flex; align-items: center; gap: 14px; font: 700 30px/1 var(--sans); color: rgba(255,255,255,.75); }
+    .spark { width: 38px; height: 38px; color: var(--claude); flex: none; }
+    .pk { font: 800 30px/1 var(--sans); letter-spacing: .16em; color: var(--gold); text-transform: uppercase; }
+    .tagpro { margin-left: auto; font: 800 28px/1 var(--sans); color: #1d1400; background: var(--gold); padding: 8px 14px; border-radius: 999px; }
+    .it { display: flex; align-items: center; gap: 18px; margin-top: 16px; opacity: 0; }
+    .it .n { flex: none; width: 62px; height: 62px; border-radius: 16px; background: var(--gold); color: #1d1400; font: 800 34px/62px var(--sans); text-align: center; }
+    .it .t { font: 800 42px/1.1 var(--sans); }
+    .it .t small { display: block; font: 600 28px/1.2 var(--sans); color: rgba(255,255,255,.6); }
+    .share { margin-top: 22px; text-align: center; padding: 18px; border-radius: 999px; background: var(--claude); color: #fff; font: 800 42px/1 var(--sans); opacity: 0; }
+
+  </style>
+  <div id="root" data-composition-id="recap" data-start="0" data-duration="2.4667" data-width="1080" data-height="1920">
+
+    <div id="recap-p" class="panel">
+      <div class="phead"><svg class="spark" viewBox="0 0 24 24"><g stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 2.5v19"/><path d="M2.5 12h19"/><path d="M5.3 5.3l13.4 13.4"/><path d="M18.7 5.3L5.3 18.7"/></g></svg><span class="pk">3 tips Claude Pro</span></div>
+      <div id="recap-i1" class="it"><div class="n">1</div><div class="t">Beli di website<small>lebih murah dari app</small></div></div>
+      <div id="recap-i2" class="it"><div class="n">2</div><div class="t">Guna sepenuhnya<small>design, animasi, automation</small></div></div>
+      <div id="recap-i3" class="it"><div class="n">3</div><div class="t">Cuba sebulan dulu<small>untung bayar Claude Pro</small></div></div>
+      <div id="recap-sh" class="share">share kepada kawan ↗</div>
+    </div>
+
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    tl.fromTo("#recap-p", {opacity: 0, y: -30, scale: 0.92, filter: "blur(8px)"}, {opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.45, ease: "expo.out"}, 0);
+    tl.fromTo(["#recap-i1", "#recap-i2", "#recap-i3"], {opacity: 0, x: -40}, {opacity: 1, x: 0, duration: 0.3, ease: "expo.out", stagger: 0.22}, 0.25);
+    tl.fromTo("#recap-sh", {opacity: 0, y: 30, scale: 0.85}, {opacity: 1, y: 0, scale: 1, duration: 0.45, ease: "back.out(1.8)"}, 0.7);
+    tl.to("#recap-p", {opacity: 0, y: -20, filter: "blur(10px)", duration: 0.22, ease: "power2.in"}, 2.2333);
+
+    window.__timelines["recap"] = tl;
+  </script>
+</template>

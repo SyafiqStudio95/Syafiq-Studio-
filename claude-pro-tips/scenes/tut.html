@@ -1,0 +1,37 @@
+<style>
+    .ph { position: absolute; left: 120px; top: 300px; width: 330px; transform-origin: 50% 0%; }
+    .pf { position: relative; width: 330px; height: 587px; border-radius: 34px; overflow: hidden; border: 8px solid #1b1b1b;
+          box-shadow: 0 0 0 2px rgba(255,255,255,.3), 0 24px 60px rgba(0,0,0,.5); background: #000; }
+    .pf img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    .play { position: absolute; left: 50%; top: 50%; width: 96px; height: 96px; margin: -48px 0 0 -48px; border-radius: 50%;
+            background: rgba(0,0,0,.55); border: 3px solid rgba(255,255,255,.8); display: grid; place-items: center; }
+    .bar { position: absolute; left: 18px; right: 18px; bottom: 18px; height: 8px; border-radius: 4px; background: rgba(255,255,255,.3); overflow: hidden; }
+    .bar i { position: absolute; left: 0; top: 0; bottom: 0; width: 100%; background: #ff2d55; transform-origin: 0 50%; transform: scaleX(0); }
+    .tg { margin: -24px auto 0; position: relative; width: max-content; white-space: nowrap; padding: 12px 22px; border-radius: 999px;
+          background: var(--gold); color: #1d1400; font: 800 34px/1 var(--sans); box-shadow: 0 10px 24px rgba(0,0,0,.3); }
+    .side { position: absolute; left: 490px; right: 192px; top: 360px; display: grid; gap: 16px; }
+    .pill { padding: 14px 20px; border-radius: 18px; background: rgba(22,22,22,.86); border: 1px solid rgba(255,255,255,.16); color: #fff;
+            font: 700 32px/1.15 var(--sans); box-shadow: 0 14px 34px rgba(0,0,0,.35); }
+    .pill b { color: var(--gold); }
+</style>
+<body>
+    <div id="{CID}-p" class="ph"><div class="pf"><img src="assets/images/tutorial-thumb.jpg" alt="">
+      <div class="play"><svg viewBox="0 0 24 24" width="44" height="44"><path d="M8 5v14l11-7z" fill="#fff"/></svg></div>
+      <div class="bar"><i id="{CID}-bar"></i></div></div>
+      <div class="tg">tonton tutorial</div></div>
+    <div class="side">
+      <div id="{CID}-s1" class="pill">tutorial <b>#1</b></div>
+      <div id="{CID}-s2" class="pill">tutorial <b>#2</b></div>
+      <div id="{CID}-s3" class="pill">tutorial <b>#3</b></div>
+      <div id="{CID}-s4" class="pill"><b>guna sepenuhnya</b></div>
+    </div>
+</body>
+<script>
+    tl.fromTo("#{CID}-p", {opacity: 0, y: 220, rotation: -4, scale: 0.8}, {opacity: 1, y: 0, rotation: -2, scale: 1, duration: 0.55, ease: "back.out(1.4)"}, 0);
+    tl.to("#{CID}-bar", {scaleX: 1, duration: {D}, ease: "none"}, 0);
+    tl.fromTo("#{CID}-s1", {opacity: 0, x: 60}, {opacity: 1, x: 0, duration: 0.3, ease: "expo.out"}, 0.4);
+    tl.fromTo("#{CID}-s2", {opacity: 0, x: 60}, {opacity: 1, x: 0, duration: 0.3, ease: "expo.out"}, 0.75);
+    tl.fromTo("#{CID}-s3", {opacity: 0, x: 60}, {opacity: 1, x: 0, duration: 0.3, ease: "expo.out"}, 1.1);
+    tl.fromTo("#{CID}-s4", {opacity: 0, scale: 0.7}, {opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2)"}, @[c1,33.2]);
+    tl.to(["#{CID}-p", "#{CID}-s1", "#{CID}-s2", "#{CID}-s3", "#{CID}-s4"], {opacity: 0, y: 40, duration: 0.22, ease: "power2.in"}, {END});
+</script>

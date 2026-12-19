@@ -1,0 +1,57 @@
+<template>
+  <style>
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-600.woff2") format("woff2"); font-weight: 600; }
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-800.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-400.woff2") format("woff2"); font-weight: 400; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-700.woff2") format("woff2"); font-weight: 700; }
+      :root {
+        --ink: #141414;
+        --paper: #ffffff;
+        --gold: #ffe066;
+        --gold-deep: #f2b705;
+        --gold-hi: #fff1a8;
+        --btn-ink: #1d1400;
+        --ember: #ff5a5f;
+        --claude: #d97757;
+        --ok: #5ee38a;
+        --serif: "Poppins", Arial, sans-serif;
+        --sans: "Poppins", Arial, sans-serif;
+        --em-style: normal;
+        --cap-right: 192px;
+        --title-size: 112px;
+        --slam-size: 140px;
+        --hook-scrim: .3;
+        --cta-size: 104px;
+      }
+    #root { position: absolute; inset: 0; overflow: visible; pointer-events: none; }
+
+    .lab { position: absolute; left: 120px; right: 192px; top: 300px; text-align: center; }
+    .num { display: inline-block; padding: 10px 22px; border-radius: 999px; background: rgba(20,20,20,.8); font: 800 40px/1 var(--sans); color: #fff; letter-spacing: .04em; }
+    .num b { color: var(--gold); }
+    .big { font: 800 104px/1.0 var(--sans); color: var(--gold); letter-spacing: -.03em; margin-top: 10px;
+           text-shadow: 0 4px 0 rgba(0,0,0,.3), 0 10px 40px rgba(0,0,0,.6); }
+    .big .wd { display: inline-block; white-space: nowrap; }
+    .big .ch { display: inline-block; }
+    .ls { display: inline-block; padding: 8px 20px; border-radius: 14px; background: rgba(20,20,20,.7); font: 700 42px/1.1 var(--sans); color: #fff; margin-top: 12px; }
+
+  </style>
+  <div id="root" data-composition-id="l-1" data-start="0" data-duration="6.1333" data-width="1080" data-height="1920">
+
+    <div id="l-1-w" class="lab">
+      <div id="l-1-n" class="num">TIP <b>01</b>/03</div>
+      <div id="l-1-t" class="big"><span class="wd"><span class="ch">B</span><span class="ch">E</span><span class="ch">L</span><span class="ch">I</span></span> <span class="wd"><span class="ch">D</span><span class="ch">I</span></span> <span class="wd"><span class="ch">W</span><span class="ch">E</span><span class="ch">B</span><span class="ch">S</span><span class="ch">I</span><span class="ch">T</span><span class="ch">E</span></span></div>
+      <div id="l-1-s" class="ls">harga lebih murah</div>
+    </div>
+
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    tl.fromTo("#l-1-n", {opacity: 0, y: 20}, {opacity: 1, y: 0, duration: 0.3, ease: "expo.out"}, 0);
+    tl.fromTo("#l-1-t .ch", {opacity: 0, y: 50, scale: 0.6}, {opacity: 1, y: 0, scale: 1, duration: 0.42, ease: "back.out(2)", stagger: 0.03}, 1.1333);
+    tl.fromTo("#l-1-s", {opacity: 0, filter: "blur(8px)"}, {opacity: 1, filter: "blur(0px)", duration: 0.3, ease: "power3.out"}, 5.5667);
+    tl.to("#l-1-w", {opacity: 0, y: -20, filter: "blur(10px)", duration: 0.22, ease: "power2.in"}, 5.9);
+
+    window.__timelines["l-1"] = tl;
+  </script>
+</template>

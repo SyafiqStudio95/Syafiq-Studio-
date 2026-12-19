@@ -1,0 +1,71 @@
+<template>
+  <style>
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-600.woff2") format("woff2"); font-weight: 600; }
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-800.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-400.woff2") format("woff2"); font-weight: 400; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-700.woff2") format("woff2"); font-weight: 700; }
+      :root {
+        --ink: #141414;
+        --paper: #ffffff;
+        --gold: #ffe066;
+        --gold-deep: #f2b705;
+        --gold-hi: #fff1a8;
+        --btn-ink: #1d1400;
+        --ember: #ff5a5f;
+        --claude: #d97757;
+        --ok: #5ee38a;
+        --serif: "Poppins", Arial, sans-serif;
+        --sans: "Poppins", Arial, sans-serif;
+        --em-style: normal;
+        --cap-right: 192px;
+        --title-size: 112px;
+        --slam-size: 140px;
+        --hook-scrim: .3;
+        --cta-size: 104px;
+      }
+    #root { position: absolute; inset: 0; overflow: visible; pointer-events: none; }
+
+    .ph { position: absolute; left: 120px; top: 300px; width: 330px; transform-origin: 50% 0%; }
+    .pf { position: relative; width: 330px; height: 587px; border-radius: 34px; overflow: hidden; border: 8px solid #1b1b1b;
+          box-shadow: 0 0 0 2px rgba(255,255,255,.3), 0 24px 60px rgba(0,0,0,.5); background: #000; }
+    .pf img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    .play { position: absolute; left: 50%; top: 50%; width: 96px; height: 96px; margin: -48px 0 0 -48px; border-radius: 50%;
+            background: rgba(0,0,0,.55); border: 3px solid rgba(255,255,255,.8); display: grid; place-items: center; }
+    .bar { position: absolute; left: 18px; right: 18px; bottom: 18px; height: 8px; border-radius: 4px; background: rgba(255,255,255,.3); overflow: hidden; }
+    .bar i { position: absolute; left: 0; top: 0; bottom: 0; width: 100%; background: #ff2d55; transform-origin: 0 50%; transform: scaleX(0); }
+    .tg { margin: -24px auto 0; position: relative; width: max-content; white-space: nowrap; padding: 12px 22px; border-radius: 999px;
+          background: var(--gold); color: #1d1400; font: 800 34px/1 var(--sans); box-shadow: 0 10px 24px rgba(0,0,0,.3); }
+    .side { position: absolute; left: 490px; right: 192px; top: 360px; display: grid; gap: 16px; }
+    .pill { padding: 14px 20px; border-radius: 18px; background: rgba(22,22,22,.86); border: 1px solid rgba(255,255,255,.16); color: #fff;
+            font: 700 32px/1.15 var(--sans); box-shadow: 0 14px 34px rgba(0,0,0,.35); }
+    .pill b { color: var(--gold); }
+
+  </style>
+  <div id="root" data-composition-id="tut" data-start="0" data-duration="5.6" data-width="1080" data-height="1920">
+
+    <div id="tut-p" class="ph"><div class="pf"><img src="assets/images/tutorial-thumb.jpg" alt="">
+      <div class="play"><svg viewBox="0 0 24 24" width="44" height="44"><path d="M8 5v14l11-7z" fill="#fff"/></svg></div>
+      <div class="bar"><i id="tut-bar"></i></div></div>
+      <div class="tg">tonton tutorial</div></div>
+    <div class="side">
+      <div id="tut-s1" class="pill">tutorial <b>#1</b></div>
+      <div id="tut-s2" class="pill">tutorial <b>#2</b></div>
+      <div id="tut-s3" class="pill">tutorial <b>#3</b></div>
+      <div id="tut-s4" class="pill"><b>guna sepenuhnya</b></div>
+    </div>
+
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    tl.fromTo("#tut-p", {opacity: 0, y: 220, rotation: -4, scale: 0.8}, {opacity: 1, y: 0, rotation: -2, scale: 1, duration: 0.55, ease: "back.out(1.4)"}, 0);
+    tl.to("#tut-bar", {scaleX: 1, duration: 5.6, ease: "none"}, 0);
+    tl.fromTo("#tut-s1", {opacity: 0, x: 60}, {opacity: 1, x: 0, duration: 0.3, ease: "expo.out"}, 0.4);
+    tl.fromTo("#tut-s2", {opacity: 0, x: 60}, {opacity: 1, x: 0, duration: 0.3, ease: "expo.out"}, 0.75);
+    tl.fromTo("#tut-s3", {opacity: 0, x: 60}, {opacity: 1, x: 0, duration: 0.3, ease: "expo.out"}, 1.1);
+    tl.fromTo("#tut-s4", {opacity: 0, scale: 0.7}, {opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2)"}, 4.9);
+    tl.to(["#tut-p", "#tut-s1", "#tut-s2", "#tut-s3", "#tut-s4"], {opacity: 0, y: 40, duration: 0.22, ease: "power2.in"}, 5.3667);
+
+    window.__timelines["tut"] = tl;
+  </script>
+</template>

@@ -1,0 +1,1048 @@
+{
+ "name": "3 Tips Manfaatkan Claude Pro",
+ "sources": {
+  "c1": "assets/video/c1.mp4",
+  "c2": "assets/video/c2.mp4"
+ },
+ "theme": {
+  "fonts": [
+   [
+    "Poppins",
+    "assets/fonts/Poppins-600.woff2",
+    600
+   ],
+   [
+    "Poppins",
+    "assets/fonts/Poppins-800.woff2",
+    800
+   ],
+   [
+    "Inter",
+    "assets/fonts/Inter-400.woff2",
+    400
+   ],
+   [
+    "Inter",
+    "assets/fonts/Inter-700.woff2",
+    700
+   ]
+  ],
+  "tokens": {
+   "--ink": "#141414",
+   "--paper": "#ffffff",
+   "--gold": "#ffe066",
+   "--gold-deep": "#f2b705",
+   "--gold-hi": "#fff1a8",
+   "--btn-ink": "#1d1400",
+   "--ember": "#ff5a5f",
+   "--claude": "#d97757",
+   "--ok": "#5ee38a",
+   "--serif": "\"Poppins\", Arial, sans-serif",
+   "--sans": "\"Poppins\", Arial, sans-serif",
+   "--em-style": "normal",
+   "--cap-right": "192px",
+   "--title-size": "112px",
+   "--slam-size": "140px",
+   "--hook-scrim": ".3",
+   "--cta-size": "104px"
+  }
+ },
+ "grade": {
+  "note": "Moody like the reference: highlights on the pale wall pulled down, slight warmth, vignette.",
+  "base": {
+   "intensity": 1,
+   "adjust": {
+    "contrast": 0.1,
+    "highlights": -0.2,
+    "shadows": 0.06,
+    "whites": -0.02,
+    "blacks": -0.04,
+    "temperature": 0.03,
+    "vibrance": 0.1,
+    "saturation": 0.0
+   },
+   "wheels": {
+    "highlights": {
+     "hue": 45,
+     "amount": 0.03,
+     "level": 0
+    }
+   },
+   "details": {
+    "vignette": 0.16,
+    "vignetteFeather": 0.7
+   }
+  },
+  "exposure": {
+   "c1": 0,
+   "c2": 0
+  },
+  "bakedLut": "grading/teal-amber.cube"
+ },
+ "hook": {
+  "overVoice": true,
+  "clips": [],
+  "dur": 5.6,
+  "lines": [
+   {
+    "text": "3 TIPS",
+    "style": "kicker",
+    "y": 470,
+    "in": 0.1,
+    "out": 4.9
+   },
+   {
+    "text": "supaya Claude Pro",
+    "style": "question",
+    "y": 540,
+    "in": 1.9,
+    "out": 4.9
+   },
+   {
+    "text": "TAK RASA MAHAL",
+    "style": "slam",
+    "y": 480,
+    "in": 4.9,
+    "out": 5.6
+   }
+  ]
+ },
+ "edl": [
+  {
+   "src": "c1",
+   "in": 0.31,
+   "out": 5.99,
+   "a": 0.36,
+   "b": 5.86,
+   "z": 1.0,
+   "note": "Saya nak bagi 3 tips untuk anda tak rasa Claude Pro itu mahal.",
+   "cap": "Saya nak bagi *3* *tips*|untuk anda tak rasa|Claude Pro itu *mahal*."
+  },
+  {
+   "src": "c1",
+   "in": 5.99,
+   "out": 7.04,
+   "a": 6.04,
+   "b": 6.96,
+   "z": 1.08,
+   "note": "Pertama sekali,",
+   "cap": "*Pertama* sekali,"
+  },
+  {
+   "src": "c1",
+   "in": 7.15,
+   "out": 8.4,
+   "a": 7.2,
+   "b": 8.32,
+   "z": 1.0,
+   "note": "Beli Claude",
+   "cap": "Beli Claude"
+  },
+  {
+   "src": "c1",
+   "in": 8.75,
+   "out": 10.44,
+   "a": 8.8,
+   "b": 10.36,
+   "z": 1.14,
+   "note": "Pro, subscribe",
+   "cap": "Pro, *subscribe*"
+  },
+  {
+   "src": "c1",
+   "in": 10.61,
+   "out": 12.2,
+   "a": 10.66,
+   "b": 12.12,
+   "z": 1.0,
+   "note": "Claude Pro dekat",
+   "cap": "Claude Pro dekat"
+  },
+  {
+   "src": "c1",
+   "in": 12.41,
+   "out": 13.14,
+   "a": 12.46,
+   "b": 12.98,
+   "z": 1.08,
+   "note": "website.",
+   "cap": "*website*."
+  },
+  {
+   "src": "c1",
+   "in": 13.27,
+   "out": 14.88,
+   "a": 13.32,
+   "b": 14.8,
+   "z": 1.0,
+   "note": "Jangan beli dekat",
+   "cap": "Jangan beli dekat"
+  },
+  {
+   "src": "c1",
+   "in": 15.49,
+   "out": 18.76,
+   "a": 15.54,
+   "b": 18.68,
+   "z": 1.14,
+   "note": "App Store. Sebab dekat sana anda dapat harga 20",
+   "cap": "*App* *Store*.|Sebab dekat sana anda|dapat harga *20*"
+  },
+  {
+   "src": "c1",
+   "in": 19.01,
+   "out": 22.09,
+   "a": 19.06,
+   "b": 21.98,
+   "z": 1.0,
+   "note": "USD. Lebih murah berbanding beli dekat Play Store.",
+   "cap": "*USD*.|Lebih *murah* berbanding|beli dekat *Play* *Store*."
+  },
+  {
+   "src": "c1",
+   "in": 22.09,
+   "out": 23.32,
+   "a": 22.14,
+   "b": 23.24,
+   "z": 1.08,
+   "note": "Yang kedua,",
+   "cap": "Yang *kedua*,"
+  },
+  {
+   "src": "c1",
+   "in": 23.63,
+   "out": 25.96,
+   "a": 23.68,
+   "b": 25.88,
+   "z": 1.0,
+   "note": "bila anda dah beli Claude Pro,",
+   "cap": "bila anda dah beli Claude Pro,"
+  },
+  {
+   "src": "c1",
+   "in": 26.33,
+   "out": 30.57,
+   "a": 26.38,
+   "b": 30.43,
+   "z": 1.14,
+   "note": "tolong manfaatkan sebaiknya. Maksudnya anda kena tengok banyak video tutorial,",
+   "cap": "tolong *manfaatkan* sebaiknya.|Maksudnya anda kena tengok|banyak *video* *tutorial*,"
+  },
+  {
+   "src": "c1",
+   "in": 30.57,
+   "out": 36.34,
+   "a": 30.62,
+   "b": 36.26,
+   "z": 1.0,
+   "note": "cara nak hasilkan video. Maksudnya, guna sepenuhnya. Bukan sekadar edit video, boleh guna untuk design",
+   "cap": "cara nak hasilkan video.|Maksudnya, guna *sepenuhnya*.|Bukan sekadar *edit* *video*,|boleh guna untuk *design*"
+  },
+  {
+   "src": "c1",
+   "in": 36.43,
+   "out": 42.0,
+   "a": 36.48,
+   "b": 41.84,
+   "z": 1.08,
+   "note": "dan boleh juga guna untuk automation, bantu anda buat kerja lain selain edit video.",
+   "cap": "dan boleh juga guna|untuk *automation*,|bantu anda buat kerja lain|selain *edit* *video*."
+  },
+  {
+   "src": "c1",
+   "in": 42.07,
+   "out": 43.24,
+   "a": 42.12,
+   "b": 43.16,
+   "z": 1.0,
+   "note": "Yang ketiga,",
+   "cap": "Yang *ketiga*,"
+  },
+  {
+   "src": "c1",
+   "in": 43.77,
+   "out": 46.06,
+   "a": 43.82,
+   "b": 45.98,
+   "z": 1.14,
+   "note": "bila anda dah beli Claude Pro,",
+   "cap": "bila anda dah beli Claude Pro,"
+  },
+  {
+   "src": "c1",
+   "in": 46.75,
+   "out": 48.94,
+   "a": 46.8,
+   "b": 48.86,
+   "z": 1.0,
+   "note": "untuk bulan pertama, anda tengok dulu",
+   "cap": "untuk *bulan* *pertama*,|anda tengok dulu"
+  },
+  {
+   "src": "c1",
+   "in": 49.31,
+   "out": 52.94,
+   "a": 49.36,
+   "b": 52.78,
+   "z": 1.08,
+   "note": "adakah bulan depan anda masih perlu Claude Pro?",
+   "cap": "adakah *bulan* *depan*|anda masih *perlu*|Claude Pro?"
+  },
+  {
+   "src": "c1",
+   "in": 53.21,
+   "out": 54.36,
+   "a": 53.26,
+   "b": 54.28,
+   "z": 1.0,
+   "note": "Kalau dah tak perlu,",
+   "cap": "Kalau dah *tak* *perlu*,"
+  },
+  {
+   "src": "c1",
+   "in": 54.51,
+   "out": 55.78,
+   "a": 54.56,
+   "b": 55.7,
+   "z": 1.14,
+   "note": "maksudnya boleh stop",
+   "cap": "maksudnya boleh *stop*"
+  },
+  {
+   "src": "c1",
+   "in": 56.05,
+   "out": 57.69,
+   "a": 56.1,
+   "b": 57.53,
+   "z": 1.0,
+   "note": "beli Claude Pro.",
+   "cap": "beli Claude Pro."
+  },
+  {
+   "src": "c2",
+   "in": 9.49,
+   "out": 13.5,
+   "a": 9.54,
+   "b": 13.42,
+   "z": 1.0,
+   "note": "Cuba hasilkan konten ataupun buat affiliate,",
+   "cap": "Cuba hasilkan *konten*|ataupun buat *affiliate*,"
+  },
+  {
+   "src": "c2",
+   "in": 13.87,
+   "out": 17.0,
+   "a": 13.92,
+   "b": 16.92,
+   "z": 1.08,
+   "note": "dapatkan amount yang anda boleh",
+   "cap": "dapatkan *amount*|yang anda boleh"
+  },
+  {
+   "src": "c2",
+   "in": 17.67,
+   "out": 19.16,
+   "a": 17.72,
+   "b": 19.0,
+   "z": 1.0,
+   "note": "bayar balik.",
+   "cap": "dapat *bayar* *balik*."
+  },
+  {
+   "src": "c2",
+   "in": 22.49,
+   "out": 28.1,
+   "a": 22.54,
+   "b": 27.94,
+   "z": 1.14,
+   "note": "Anda dapat keuntungan untuk bayar balik Claude.",
+   "cap": "Anda dapat *keuntungan*|untuk *bayar* *balik*|Claude."
+  },
+  {
+   "src": "c2",
+   "in": 28.51,
+   "out": 31.28,
+   "a": 28.56,
+   "b": 31.2,
+   "z": 1.0,
+   "note": "Baru anda akan rasa penggunaan Claude itu,",
+   "cap": "Baru anda akan rasa|penggunaan Claude itu,"
+  },
+  {
+   "src": "c2",
+   "in": 31.55,
+   "out": 33.38,
+   "a": 31.6,
+   "b": 33.22,
+   "z": 1.08,
+   "note": "Claude Pro itu berbaloi bagi anda.",
+   "cap": "Claude Pro itu|*berbaloi* bagi anda."
+  },
+  {
+   "src": "c1",
+   "in": 57.65,
+   "out": 61.22,
+   "a": 57.7,
+   "b": 61.06,
+   "z": 1.0,
+   "note": "Jadi, dapat 3 tips ni. Boleh share dekat orang lain.",
+   "cap": "Jadi, dapat *3* *tips* ni.|Boleh *share*|dekat orang lain."
+  },
+  {
+   "src": "c1",
+   "in": 61.27,
+   "out": 65.34,
+   "a": 61.32,
+   "b": 65.26,
+   "z": 1.08,
+   "note": "Kalau nak belajar edit video pakai Claude,",
+   "cap": "Kalau anda nak belajar|macam mana nak|*edit* *video* pakai Claude,"
+  },
+  {
+   "src": "c1",
+   "in": 65.83,
+   "out": 67.84,
+   "a": 65.88,
+   "b": 67.68,
+   "z": 1.0,
+   "note": "boleh tengok video saya.",
+   "cap": "boleh tengok *video* saya."
+  },
+  {
+   "src": "c1",
+   "in": 69.08,
+   "out": 71.68,
+   "a": 69.13,
+   "b": 71.52,
+   "z": 1.14,
+   "note": "Saya dah pin dekat profile saya kat atas.",
+   "cap": "Saya dah *pin* dekat|*profile* saya kat atas."
+  },
+  {
+   "src": "c1",
+   "in": 72.29,
+   "out": 75.08,
+   "a": 72.34,
+   "b": 74.92,
+   "z": 1.0,
+   "note": "Terima kasih. Share kepada kawan-kawan. InsyaAllah.",
+   "cap": "Terima kasih.|*Share* kepada kawan-kawan.|InsyaAllah."
+  }
+ ],
+ "tail": {
+  "src": "c1",
+  "in": 75.0,
+  "dur": 0.8
+ },
+ "overlays": [],
+ "cards": [
+  {
+   "id": "l-1",
+   "kind": "raw",
+   "in": [
+    "c1",
+    6.04
+   ],
+   "out": [
+    "c1",
+    12.98
+   ]
+  },
+  {
+   "id": "price",
+   "kind": "raw",
+   "in": [
+    "c1",
+    13.32
+   ],
+   "out": [
+    "c1",
+    21.98
+   ]
+  },
+  {
+   "id": "l-2",
+   "kind": "raw",
+   "in": [
+    "c1",
+    22.14
+   ],
+   "out": [
+    "c1",
+    28.0
+   ]
+  },
+  {
+   "id": "tut",
+   "kind": "raw",
+   "in": [
+    "c1",
+    28.3
+   ],
+   "out": [
+    "c1",
+    33.9
+   ]
+  },
+  {
+   "id": "chips",
+   "kind": "raw",
+   "in": [
+    "c1",
+    33.96
+   ],
+   "out": [
+    "c1",
+    41.84
+   ]
+  },
+  {
+   "id": "l-3",
+   "kind": "raw",
+   "in": [
+    "c1",
+    42.12
+   ],
+   "out": [
+    "c1",
+    48.86
+   ]
+  },
+  {
+   "id": "decide",
+   "kind": "raw",
+   "in": [
+    "c1",
+    49.36
+   ],
+   "out": [
+    "c2",
+    13.42
+   ]
+  },
+  {
+   "id": "money",
+   "kind": "raw",
+   "in": [
+    "c2",
+    13.92
+   ],
+   "out": [
+    "c2",
+    28.0
+   ]
+  },
+  {
+   "id": "verdict",
+   "kind": "raw",
+   "in": [
+    "c2",
+    28.56
+   ],
+   "out": [
+    "c1",
+    58.6
+   ]
+  },
+  {
+   "id": "recap",
+   "kind": "raw",
+   "in": [
+    "c1",
+    58.6
+   ],
+   "out": [
+    "c1",
+    61.06
+   ]
+  },
+  {
+   "id": "cta",
+   "kind": "raw",
+   "in": [
+    "c1",
+    61.32
+   ],
+   "out": [
+    "c1",
+    71.52
+   ]
+  },
+  {
+   "id": "endcard",
+   "kind": "raw",
+   "in": [
+    "c1",
+    72.34
+   ],
+   "out": 87.0
+  }
+ ],
+ "sfx": [
+  {
+   "file": "whoosh.mp3",
+   "at": 0.0,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.2
+  },
+  {
+   "file": "pop.mp3",
+   "at": 0.15,
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.2
+  },
+  {
+   "file": "pop.mp3",
+   "at": 2.0,
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.2
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": 4.9,
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.3
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    6.04
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    7.3
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.2
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    12.4
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.24
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    13.32
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    15.95
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.18
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    17.6
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.2
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    19.75
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.18
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    19.85
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.2
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    20.05
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.2
+  },
+  {
+   "file": "impact-bass-2.mp3",
+   "at": [
+    "c1",
+    20.5
+   ],
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.26
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    22.14
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    26.5
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.24
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    28.3
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    28.7
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.18
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    29.05
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.18
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    29.4
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.18
+  },
+  {
+   "file": "sparkle.mp3",
+   "at": [
+    "c1",
+    33.2
+   ],
+   "dur": 1.8,
+   "vol": 0.18
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    33.96
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    34.55
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.2
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    35.7
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    37.0
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    38.0
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    39.7
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.2
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    40.4
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.2
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    42.12
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    46.9
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.24
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    49.36
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    49.5
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.2
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    53.3
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.24
+  },
+  {
+   "file": "impact-bass-2.mp3",
+   "at": [
+    "c1",
+    54.9
+   ],
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c2",
+    9.49
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.2
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c2",
+    9.6
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.24
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c2",
+    13.92
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "sparkle.mp3",
+   "at": [
+    "c2",
+    18.2
+   ],
+   "dur": 1.8,
+   "vol": 0.22
+  },
+  {
+   "file": "sparkle.mp3",
+   "at": [
+    "c2",
+    23.0
+   ],
+   "dur": 1.8,
+   "vol": 0.2
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c2",
+    28.56
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "impact-bass-2.mp3",
+   "at": [
+    "c2",
+    31.55
+   ],
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.32
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    58.6
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    59.3
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.24
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    61.32
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    65.9
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.24
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    69.6
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.26
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    72.34
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "sparkle.mp3",
+   "at": [
+    "c1",
+    72.9
+   ],
+   "dur": 1.8,
+   "vol": 0.18
+  }
+ ],
+ "captionCss": "\n    .grp { position: absolute; left: 120px; right: var(--cap-right, 200px); bottom: 690px; text-align: center; opacity: 0; }\n    .line { display: inline-flex; flex-wrap: wrap; justify-content: center; align-items: baseline; column-gap: 16px; padding: 0 10px; }\n    .w { display: inline-block; font: 800 60px/1.12 var(--sans); color: #ffffff; letter-spacing: -.02em;\n         text-shadow: 0 3px 0 rgba(0,0,0,.35), 0 4px 22px rgba(0,0,0,.75); }\n    .w.em { font: 800 68px/1.05 var(--sans); color: var(--gold); letter-spacing: -.02em; }\n"
+}

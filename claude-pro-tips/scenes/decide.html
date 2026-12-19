@@ -1,0 +1,37 @@
+<style>
+    .panel { position: absolute; left: 120px; right: 192px; top: 300px; border-radius: 28px; padding: 22px 28px 24px;
+             background: rgba(22,22,22,.88); border: 1px solid rgba(255,255,255,.14);
+             box-shadow: 0 26px 70px rgba(0,0,0,.45); color: #fff; font-family: var(--sans); }
+    .phead { display: flex; align-items: center; gap: 14px; font: 700 30px/1 var(--sans); color: rgba(255,255,255,.75); }
+    .spark { width: 38px; height: 38px; color: var(--claude); flex: none; }
+    .pk { font: 800 30px/1 var(--sans); letter-spacing: .16em; color: var(--gold); text-transform: uppercase; }
+    .tagpro { margin-left: auto; font: 800 28px/1 var(--sans); color: #1d1400; background: var(--gold); padding: 8px 14px; border-radius: 999px; }
+    .q { margin-top: 16px; font: 800 46px/1.15 var(--sans); color: #fff; }
+    .q b { color: var(--gold); }
+    .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 20px; }
+    .opt { border-radius: 22px; padding: 18px 18px 20px; text-align: center; background: rgba(255,255,255,.07); opacity: 0; }
+    .opt .h { font: 700 28px/1.1 var(--sans); color: rgba(255,255,255,.75); }
+    .opt .a { margin-top: 10px; font: 800 44px/1.05 var(--sans); }
+    .opt.no { border: 3px solid #ff5a5f; } .opt.no .a { color: #ff7a7f; }
+    .opt.yes { border: 3px solid var(--ok); } .opt.yes .a { color: var(--ok); }
+    .arrow { font: 800 34px/1 var(--sans); color: rgba(255,255,255,.5); margin-top: 6px; }
+</style>
+<body>
+    <div id="{CID}-p" class="panel">
+      <div class="phead"><svg class="spark" viewBox="0 0 24 24"><g stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 2.5v19"/><path d="M2.5 12h19"/><path d="M5.3 5.3l13.4 13.4"/><path d="M18.7 5.3L5.3 18.7"/></g></svg><span class="pk">Bulan 1 · cuba dulu</span></div>
+      <div id="{CID}-q" class="q">Bulan depan masih <b>perlu</b>?</div>
+      <div class="cols">
+        <div id="{CID}-no" class="opt no"><div class="h">Tak perlu</div><div class="arrow">↓</div><div id="{CID}-noa" class="a">STOP bayar</div></div>
+        <div id="{CID}-yes" class="opt yes"><div class="h">Masih guna</div><div class="arrow">↓</div><div class="a">jana untung</div></div>
+      </div>
+    </div>
+</body>
+<script>
+    tl.fromTo("#{CID}-p", {opacity: 0, y: -30, scale: 0.92, filter: "blur(8px)"}, {opacity: 1, y: 0, scale: 1, filter: "blur(0px)", duration: 0.45, ease: "expo.out"}, 0);
+    tl.fromTo("#{CID}-q", {opacity: 0, y: 20}, {opacity: 1, y: 0, duration: 0.3, ease: "expo.out"}, @[c1,49.5]);
+    tl.fromTo("#{CID}-no", {opacity: 0, y: 40, scale: 0.85}, {opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "back.out(1.8)"}, @[c1,53.3]);
+    tl.fromTo("#{CID}-noa", {scale: 1}, {scale: 1.15, duration: 0.15, yoyo: true, repeat: 1, ease: "power2.out"}, @[c1,54.9]);
+    tl.to("#{CID}-no", {opacity: 0.45, duration: 0.3}, @[c2,9.55]);
+    tl.fromTo("#{CID}-yes", {opacity: 0, y: 40, scale: 0.85}, {opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "back.out(1.8)"}, @[c2,9.6]);
+    tl.to("#{CID}-p", {opacity: 0, y: -20, filter: "blur(10px)", duration: 0.22, ease: "power2.in"}, {END});
+</script>

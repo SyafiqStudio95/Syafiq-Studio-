@@ -1,0 +1,68 @@
+<template>
+  <style>
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-600.woff2") format("woff2"); font-weight: 600; }
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-800.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-400.woff2") format("woff2"); font-weight: 400; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-700.woff2") format("woff2"); font-weight: 700; }
+      :root {
+        --ink: #141414;
+        --paper: #ffffff;
+        --gold: #ffe066;
+        --gold-deep: #f2b705;
+        --gold-hi: #fff1a8;
+        --btn-ink: #1d1400;
+        --ember: #ff5a5f;
+        --claude: #d97757;
+        --ok: #5ee38a;
+        --serif: "Poppins", Arial, sans-serif;
+        --sans: "Poppins", Arial, sans-serif;
+        --em-style: normal;
+        --cap-right: 192px;
+        --title-size: 112px;
+        --slam-size: 140px;
+        --hook-scrim: .3;
+        --cta-size: 104px;
+      }
+    #root { position: absolute; inset: 0; overflow: visible; pointer-events: none; }
+
+    .ph { position: absolute; left: 120px; top: 300px; width: 360px; }
+    .pf { position: relative; width: 360px; height: 594px; border-radius: 34px; overflow: hidden; border: 8px solid #1b1b1b;
+          box-shadow: 0 0 0 2px rgba(255,255,255,.3), 0 24px 60px rgba(0,0,0,.5); background: #000; }
+    .zw { position: absolute; left: 0; top: 0; width: 344px; height: 552px; transform-origin: 172px 472px; }
+    .zw img { position: absolute; left: 0; top: 0; width: 344px; height: 552px; }
+    .ring { position: absolute; left: 114px; top: 396px; width: 116px; height: 156px; border: 4px solid var(--gold); border-radius: 8px;
+            box-shadow: 0 0 0 999px rgba(0,0,0,.45); opacity: 0; }
+    .pin { position: absolute; right: 14px; top: 16px; padding: 10px 16px; border-radius: 14px; background: #e8452f; color: #fff;
+           font: 800 28px/1 var(--sans); transform: rotate(8deg); box-shadow: 0 10px 24px rgba(0,0,0,.35); opacity: 0; }
+    .side { position: absolute; left: 510px; right: 192px; top: 330px; }
+    .k { font: 800 28px/1.1 var(--sans); letter-spacing: .14em; color: var(--gold); text-transform: uppercase; text-shadow: 0 2px 14px rgba(0,0,0,.7); }
+    .t { margin-top: 12px; font: 800 48px/1.05 var(--sans); color: #fff; text-shadow: 0 3px 18px rgba(0,0,0,.7); }
+    .t b { color: var(--claude); }
+    .btn { margin-top: 22px; display: inline-block; padding: 16px 24px; border-radius: 999px; background: var(--gold); color: #1d1400; font: 800 34px/1 var(--sans);
+           box-shadow: 0 12px 28px rgba(0,0,0,.35); opacity: 0; }
+
+  </style>
+  <div id="root" data-composition-id="cta" data-start="0" data-duration="8.4667" data-width="1080" data-height="1920">
+
+    <div id="cta-ph" class="ph"><div class="pf"><div id="cta-zw" class="zw"><img src="assets/images/tiktok-profile.jpg" alt=""><div id="cta-ring" class="ring"></div></div></div><div id="cta-pin" class="pin">PINNED</div></div>
+    <div id="cta-sd" class="side">
+      <div class="k">Tutorial penuh</div>
+      <div class="t">Edit video guna <b>Claude</b></div>
+      <div id="cta-btn" class="btn">di profile saya</div>
+    </div>
+
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    tl.fromTo("#cta-ph", {opacity: 0, y: 220, rotation: -4, scale: 0.8}, {opacity: 1, y: 0, rotation: -2, scale: 1, duration: 0.55, ease: "back.out(1.4)"}, 0);
+    tl.fromTo("#cta-sd", {opacity: 0, x: 60}, {opacity: 1, x: 0, duration: 0.4, ease: "expo.out"}, 0.3);
+    tl.to("#cta-ring", {opacity: 1, duration: 0.3}, 4.1);
+    tl.to("#cta-zw", {scale: 2.3, y: -40, duration: 0.9, ease: "power3.inOut"}, 4.4);
+    tl.fromTo("#cta-btn", {opacity: 0, y: 30, scale: 0.85}, {opacity: 1, y: 0, scale: 1, duration: 0.45, ease: "back.out(1.8)"}, 4.1);
+    tl.fromTo("#cta-pin", {opacity: 0, scale: 2}, {opacity: 1, scale: 1, duration: 0.3, ease: "power4.in"}, 6.5667);
+    tl.to(["#cta-ph", "#cta-sd"], {opacity: 0, y: 30, duration: 0.22, ease: "power2.in"}, 8.2333);
+
+    window.__timelines["cta"] = tl;
+  </script>
+</template>

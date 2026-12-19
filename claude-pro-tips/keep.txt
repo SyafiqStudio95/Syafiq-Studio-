@@ -1,0 +1,38 @@
+# src start end [. = sentence end] | caption groups (*word* = emphasis)
+# hook (voice from frame 0; hook text carries it)
+c1 0.36 5.86 . | Saya nak bagi *3* *tips*|untuk anda tak rasa|Claude Pro itu *mahal*.
+# tip 1
+c1 6.04 6.96 | *Pertama* sekali,
+c1 7.20 8.32 | Beli Claude
+c1 8.80 10.36 | Pro, *subscribe*
+c1 10.66 12.12 | Claude Pro dekat
+c1 12.46 12.98 . | *website*.
+c1 13.32 14.80 | Jangan beli dekat
+c1 15.54 18.68 | *App* *Store*.|Sebab dekat sana anda|dapat harga *20*
+c1 19.06 21.98 . | *USD*.|Lebih *murah* berbanding|beli dekat *Play* *Store*.
+# tip 2
+c1 22.14 23.24 | Yang *kedua*,
+c1 23.68 25.88 | bila anda dah beli Claude Pro,
+c1 26.38 30.43 . | tolong *manfaatkan* sebaiknya.|Maksudnya anda kena tengok|banyak *video* *tutorial*,
+c1 30.62 36.26 | cara nak hasilkan video.|Maksudnya, guna *sepenuhnya*.|Bukan sekadar *edit* *video*,|boleh guna untuk *design*
+c1 36.48 41.84 . | dan boleh juga guna|untuk *automation*,|bantu anda buat kerja lain|selain *edit* *video*.
+# tip 3
+c1 42.12 43.16 | Yang *ketiga*,
+c1 43.82 45.98 | bila anda dah beli Claude Pro,
+c1 46.80 48.86 | untuk *bulan* *pertama*,|anda tengok dulu
+c1 49.36 52.78 . | adakah *bulan* *depan*|anda masih *perlu*|Claude Pro?
+c1 53.26 54.28 | Kalau dah *tak* *perlu*,
+c1 54.56 55.70 | maksudnya boleh *stop*
+c1 56.10 57.53 . | beli Claude Pro.
+c2 9.54 13.42 | Cuba hasilkan *konten*|ataupun buat *affiliate*,
+c2 13.92 16.92 | dapatkan *amount*|yang anda boleh
+c2 17.72 19.00 . | dapat *bayar* *balik*.
+c2 22.54 27.94 . | Anda dapat *keuntungan*|untuk *bayar* *balik*|Claude.
+c2 28.56 31.20 | Baru anda akan rasa|penggunaan Claude itu,
+c2 31.60 33.22 . | Claude Pro itu|*berbaloi* bagi anda.
+# wrap + CTA
+c1 57.70 61.06 . | Jadi, dapat *3* *tips* ni.|Boleh *share*|dekat orang lain.
+c1 61.32 65.26 | Kalau anda nak belajar|macam mana nak|*edit* *video* pakai Claude,
+c1 65.88 67.68 . | boleh tengok *video* saya.
+c1 69.13 71.52 . | Saya dah *pin* dekat|*profile* saya kat atas.
+c1 72.34 74.92 . | Terima kasih.|*Share* kepada kawan-kawan.|InsyaAllah.
