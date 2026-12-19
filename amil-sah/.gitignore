@@ -4,3 +4,4 @@ snapshots/
 node_modules/
 preview/film/assets/video/
 *.log
+render.log
