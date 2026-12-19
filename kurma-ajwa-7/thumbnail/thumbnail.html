@@ -1,0 +1,36 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Poppins;src:url(../assets/fonts/Poppins-800.woff2);font-weight:800}
+@font-face{font-family:Poppins;src:url(../assets/fonts/Poppins-600.woff2);font-weight:600}
+@font-face{font-family:Inter;src:url(../assets/fonts/Inter-700.woff2);font-weight:700}
+:root{--y:#ffd23f;--ink:#120a06}
+*{margin:0;box-sizing:border-box}
+body{width:1080px;height:1920px;overflow:hidden;background:var(--ink);position:relative;font-family:Poppins,Arial,sans-serif}
+.bg{position:absolute;inset:0;background:url(macro.jpg) center/cover}
+.shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,10,6,.94) 0%,rgba(18,10,6,.84) 32%,rgba(18,10,6,.3) 50%,rgba(18,10,6,0) 58%,rgba(18,10,6,.6) 82%,rgba(18,10,6,.92) 100%)}
+.top{position:absolute;left:80px;right:80px;top:230px;text-align:center}
+.brand{display:inline-block;font:700 34px/1 Inter;letter-spacing:.42em;color:var(--y);padding-left:.42em}
+.rule{width:380px;height:4px;margin:26px auto;background:linear-gradient(90deg,transparent,var(--y),transparent)}
+.q{font:800 84px/1.05 Poppins;color:#fff;text-shadow:0 6px 30px rgba(0,0,0,.6)}
+.big{margin-top:6px;font:800 132px/.95 Poppins;color:var(--y);letter-spacing:-.02em;text-shadow:0 12px 50px rgba(0,0,0,.7)}
+.sub{margin-top:30px;display:inline-block;padding:14px 34px;border-radius:999px;background:rgba(255,255,255,.12);border:2px solid rgba(255,255,255,.35);font:600 40px/1 Poppins;color:#fff}
+.pack{position:absolute;left:100px;top:1020px;width:400px;height:400px;border-radius:36px;background:url(label.jpg) center 40%/cover;border:8px solid #fff;transform:rotate(-5deg);box-shadow:0 24px 60px rgba(0,0,0,.6)}
+.face{position:absolute;right:100px;top:1040px;width:380px;height:380px;border-radius:50%;background:url(bekal.jpg) 50% 60%/cover;border:10px solid var(--y);box-shadow:0 20px 60px rgba(0,0,0,.55)}
+.facetag{position:absolute;right:80px;top:1380px;padding:12px 26px;border-radius:999px;background:var(--ink);border:3px solid var(--y);font:800 38px/1 Poppins;color:#fff;white-space:nowrap}
+.facetag span{color:var(--y)}
+.cta{position:absolute;left:0;right:0;top:1540px;display:flex;justify-content:center}
+.btn{padding:34px 54px;border-radius:999px;background:linear-gradient(180deg,#ffe45c,#ffb400);color:#1d1400;font:800 58px/1 Poppins;box-shadow:0 18px 50px rgba(0,0,0,.5),0 0 0 4px rgba(255,236,190,.55) inset;white-space:nowrap;text-align:center}
+.btn small{display:block;font:700 30px/1 Inter;letter-spacing:.24em;margin-bottom:10px;opacity:.8}
+</style></head><body>
+<div class="bg"></div><div class="shade"></div>
+<div class="top">
+  <div class="brand">UHUD FOOD</div>
+  <div class="rule"></div>
+  <div class="q">Nak letak apa dalam</div>
+  <div class="big">BEKAL ANAK?</div>
+  <div class="sub">Cuba 2 biji kurma Ajwa</div>
+</div>
+<div class="pack"></div>
+<div class="face"></div><div class="facetag">Bekal <span>sihat</span> 🎒</div>
+<div class="cta"><div class="btn"><small>KURMA AJWA MIX 1 KG</small>TEKAN BEG KUNING</div></div>
+</body></html>
