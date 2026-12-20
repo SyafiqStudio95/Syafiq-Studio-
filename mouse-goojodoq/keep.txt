@@ -1,0 +1,18 @@
+# src start end [. = sentence end] | caption groups (*word* = emphasis)
+# dropped: 4.48-5.24 false start "nak cari...", 36.76-37.16 "berat ni" stumble, 50.80-51.52 "boleh di-" stumble,
+#          53.32-54.32 "dan kabel le-" stumble, 57.24-61.60 first two takes of "cari dan tonton"
+c1 0.62 4.12 . | Kalau anda pengguna|*Smart* *TV*,|mesti faham masalah ini.
+c1 5.80 7.68 . | Nak cari rancangan|pun makan *masa*!
+c1 8.04 10.12 . | *Remote* biasanya lambat|bila kita nak menaip.
+c1 10.62 18.38 . | Nak cari satu tajuk rancangan,|kena tekan *kiri*, *kanan*,|*atas*, *bawah*,|huruf demi huruf.|Kadang-kadang tersilap,|kena *ulang* semula.
+c1 18.60 19.96 . | Cuba guna *mouse* ini.
+c1 20.30 24.64 . | Sambung melalui *Bluetooth*|ke Smart TV|yang ada Bluetooth.
+c1 24.92 31.88 . | Gerakkan mouse,|*klik* huruf pada papan|kekunci di skrin|dan terus cari rancangan|yang anda mahu.|Jauh lebih *cepat* dan *mudah*.
+c1 32.38 36.24 . | Klik pula *tak* *berbunyi*,|jadi tak mengganggu orang lain|walaupun waktu *malam*.
+c1 37.52 39.18 | Beratnya hanya *92* *gram*,
+c1 39.46 44.98 . | dan lampu *LED*|di sekelilingnya|sentiasa *bertukar* warna.
+c1 45.46 50.54 . | Mouse yang sama boleh digunakan|pada *laptop*, *komputer*,|*tablet* dan *telefon*|yang ada Bluetooth.
+c1 51.86 52.94 | Boleh *dicas* semula,
+c1 54.64 56.82 . | dan kabel pengecasan|ada dalam *kotak*.
+c1 62.08 64.90 . | Cari dan tonton|rancangan *kegemaran*|dengan lebih mudah.
+c1 65.26 67.10 . | Tekan *beg* *kuning*|di bawah sekarang!

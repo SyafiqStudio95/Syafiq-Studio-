@@ -1,0 +1,880 @@
+{
+ "sources": {
+  "c1": "assets/video/c1.mp4",
+  "a1": "assets/video/a1.mp4",
+  "a2": "assets/video/a2.mp4",
+  "a3": "assets/video/a3.mp4",
+  "a4": "assets/video/a4.mp4",
+  "a5": "assets/video/a5.mp4",
+  "a6": "assets/video/a6.mp4",
+  "a7": "assets/video/a7.mp4",
+  "a8": "assets/video/a8.mp4",
+  "a9": "assets/video/a9.mp4",
+  "a10": "assets/video/a10.mp4",
+  "a11": "assets/video/a11.mp4",
+  "a12": "assets/video/a12.mp4",
+  "a13": "assets/video/a13.mp4",
+  "s1": "assets/video/s1.mp4"
+ },
+ "theme": {
+  "fonts": [
+   [
+    "Poppins",
+    "assets/fonts/Poppins-600.woff2",
+    600
+   ],
+   [
+    "Poppins",
+    "assets/fonts/Poppins-800.woff2",
+    800
+   ],
+   [
+    "Inter",
+    "assets/fonts/Inter-400.woff2",
+    400
+   ],
+   [
+    "Inter",
+    "assets/fonts/Inter-700.woff2",
+    700
+   ]
+  ],
+  "tokens": {
+   "--ink": "#0b1a12",
+   "--paper": "#ffffff",
+   "--gold": "#5ff0ff",
+   "--gold-deep": "#ffb400",
+   "--gold-hi": "#ffe45c",
+   "--btn-ink": "#1d1400",
+   "--ember": "#ff5a5f",
+   "--serif": "\"Poppins\", Arial, sans-serif",
+   "--sans": "\"Inter\", Arial, sans-serif",
+   "--em-style": "normal",
+   "--cap-right": "300px",
+   "--cta-size": "112px",
+   "--title-size": "112px",
+   "--slam-size": "140px",
+   "--hook-scrim": ".45",
+   "--panel": "440px"
+  }
+ },
+ "grade": {
+  "note": "Silver mouse on a cyan backdrop: teal-amber LUT calms the cyan, laptop clips (darker room) lifted.",
+  "base": {
+   "intensity": 1,
+   "adjust": {
+    "contrast": 0.1,
+    "highlights": -0.14,
+    "shadows": 0.08,
+    "whites": 0.02,
+    "blacks": -0.03,
+    "temperature": 0.02,
+    "vibrance": 0.12,
+    "saturation": 0.03
+   },
+   "wheels": {
+    "highlights": {
+     "hue": 45,
+     "amount": 0.04,
+     "level": 0
+    }
+   },
+   "details": {
+    "vignette": 0.08,
+    "vignetteFeather": 0.75
+   }
+  },
+  "exposure": {
+   "c1": 0,
+   "a1": 0,
+   "a2": 0,
+   "a3": 0,
+   "a4": 0,
+   "a5": 0,
+   "a6": 0,
+   "a7": 0.15,
+   "a8": 0.15,
+   "a9": 0,
+   "a10": 0,
+   "a11": 0,
+   "a12": 0,
+   "a13": 0,
+   "s1": 0
+  },
+  "bakedLut": "grading/teal-amber.cube"
+ },
+ "hook": {
+  "overVoice": true,
+  "clips": [
+   {
+    "src": "a9",
+    "in": 1.0,
+    "out": 1.7
+   },
+   {
+    "src": "a2",
+    "in": 21.0,
+    "out": 21.7
+   },
+   {
+    "src": "a5",
+    "in": 1.0,
+    "out": 1.7
+   }
+  ],
+  "lines": [
+   {
+    "text": "PENGGUNA",
+    "style": "kicker",
+    "y": 560,
+    "in": 0.05,
+    "out": 2.3
+   },
+   {
+    "text": "Smart TV?",
+    "style": "question",
+    "y": 640,
+    "in": 0.1,
+    "out": 2.3
+   },
+   {
+    "text": "MESTI FAHAM!",
+    "style": "slam",
+    "y": 640,
+    "in": 2.3,
+    "out": 3.4
+   }
+  ]
+ },
+ "tail": {
+  "src": "a12",
+  "in": 0.5,
+  "dur": 2.4
+ },
+ "cards": [
+  {
+   "id": "p-masa",
+   "kind": "photo",
+   "in": [
+    "c1",
+    5.8
+   ],
+   "out": [
+    "c1",
+    7.84
+   ],
+   "image": "assets/images/stress.jpg",
+   "pos": "50% 40%",
+   "tag": "Makan masa!"
+  },
+  {
+   "id": "t-remote",
+   "kind": "title",
+   "in": [
+    "c1",
+    8.04
+   ],
+   "out": [
+    "c1",
+    10.3
+   ],
+   "kicker": "Remote biasanya",
+   "title": "Lambat!",
+   "sub": "bila nak menaip",
+   "y": 420
+  },
+  {
+   "id": "t-huruf",
+   "kind": "title",
+   "in": [
+    "c1",
+    10.62
+   ],
+   "out": [
+    "c1",
+    15.86
+   ],
+   "kicker": "kiri · kanan · atas",
+   "title": "Huruf demi huruf",
+   "sub": "nak cari satu tajuk…",
+   "y": 420
+  },
+  {
+   "id": "t-ulang",
+   "kind": "title",
+   "in": [
+    "c1",
+    15.9
+   ],
+   "out": [
+    "c1",
+    18.5
+   ],
+   "kicker": "Tersilap?",
+   "title": "Ulang semula!",
+   "sub": "buang masa…",
+   "y": 420
+  },
+  {
+   "id": "title-main",
+   "kind": "title",
+   "in": [
+    "c1",
+    18.6
+   ],
+   "out": [
+    "c1",
+    20.2
+   ],
+   "kicker": "Cuba guna",
+   "title": "GOOJODOQ",
+   "sub": "Wireless Mouse",
+   "y": 330
+  },
+  {
+   "id": "f-tv",
+   "kind": "feature",
+   "in": [
+    "c1",
+    22.4
+   ],
+   "out": [
+    "c1",
+    24.7
+   ],
+   "image": "assets/images/p-tv.jpg",
+   "pos": "50% 35%",
+   "stat": "Smart TV",
+   "statSize": 104,
+   "label": "sambung terus melalui Bluetooth"
+  },
+  {
+   "id": "t-cepat",
+   "kind": "title",
+   "in": [
+    "c1",
+    30.14
+   ],
+   "out": [
+    "c1",
+    32.0
+   ],
+   "kicker": "Klik terus di skrin",
+   "title": "Cepat!",
+   "sub": "jauh lebih mudah",
+   "y": 330
+  },
+  {
+   "id": "f-click",
+   "kind": "feature",
+   "in": [
+    "c1",
+    32.38
+   ],
+   "out": [
+    "c1",
+    36.3
+   ],
+   "image": "assets/images/p-click.jpg",
+   "pos": "40% 30%",
+   "stat": "Klik senyap",
+   "statSize": 100,
+   "label": "tak ganggu orang lain waktu malam"
+  },
+  {
+   "id": "f-92g",
+   "kind": "feature",
+   "in": [
+    "c1",
+    37.52
+   ],
+   "out": [
+    "c1",
+    39.3
+   ],
+   "image": "assets/images/p-92g.jpg",
+   "pos": "60% 75%",
+   "stat": "92 g",
+   "label": "ringan & nipis"
+  },
+  {
+   "id": "t-led",
+   "kind": "title",
+   "in": [
+    "c1",
+    39.6
+   ],
+   "out": [
+    "c1",
+    44.98
+   ],
+   "kicker": "Lampu LED",
+   "title": "Tukar warna",
+   "sub": "sentiasa bertukar warna",
+   "y": 330
+  },
+  {
+   "id": "f-wide",
+   "kind": "feature",
+   "in": [
+    "c1",
+    45.46
+   ],
+   "out": [
+    "c1",
+    47.6
+   ],
+   "image": "assets/images/p-wide.jpg",
+   "pos": "50% 50%",
+   "stat": "1 mouse",
+   "label": "laptop · komputer · tablet · telefon"
+  },
+  {
+   "id": "t-cas",
+   "kind": "title",
+   "in": [
+    "c1",
+    51.86
+   ],
+   "out": [
+    "c1",
+    56.9
+   ],
+   "kicker": "Boleh dicas semula",
+   "title": "Cas!",
+   "sub": "kabel ada dalam kotak",
+   "y": 330
+  },
+  {
+   "id": "cta",
+   "kind": "cta",
+   "in": [
+    "c1",
+    62.08
+   ],
+   "buttonAt": [
+    "c1",
+    65.26
+   ],
+   "pulseAt": [
+    "c1",
+    66.4
+   ],
+   "kicker": "Tonton lebih mudah",
+   "title": "GOOJODOQ",
+   "by": "Wireless Mouse",
+   "button": "Tekan beg kuning"
+  }
+ ],
+ "sfx": [
+  {
+   "file": "whoosh.mp3",
+   "at": 0.0,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": 2.3,
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    5.8
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    8.04
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    10.62
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    15.9
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": [
+    "c1",
+    18.6
+   ],
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.3
+  },
+  {
+   "file": "sparkle.mp3",
+   "at": [
+    "c1",
+    18.7
+   ],
+   "dur": 1.8,
+   "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    20.3
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    22.4
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    24.92
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    30.14
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    32.38
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    37.52
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "sparkle.mp3",
+   "at": [
+    "c1",
+    39.6
+   ],
+   "dur": 1.8,
+   "vol": 0.25
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    45.46
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    47.68
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    51.86
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    54.64
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    62.08
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    65.26
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  }
+ ],
+ "edl": [
+  {
+   "src": "c1",
+   "in": 0.57,
+   "out": 4.28,
+   "a": 0.62,
+   "b": 4.12,
+   "z": 1.0,
+   "note": "Kalau anda pengguna Smart TV, mesti faham masalah ini.",
+   "cap": "Kalau anda pengguna|*Smart* *TV*,|mesti faham masalah ini."
+  },
+  {
+   "src": "c1",
+   "in": 5.75,
+   "out": 7.84,
+   "a": 5.8,
+   "b": 7.68,
+   "z": 1.08,
+   "note": "Nak cari rancangan pun makan masa!",
+   "cap": "Nak cari rancangan|pun makan *masa*!"
+  },
+  {
+   "src": "c1",
+   "in": 7.99,
+   "out": 10.28,
+   "a": 8.04,
+   "b": 10.12,
+   "z": 1.0,
+   "note": "Remote biasanya lambat bila kita nak menaip.",
+   "cap": "*Remote* biasanya lambat|bila kita nak menaip."
+  },
+  {
+   "src": "c1",
+   "in": 10.57,
+   "out": 18.54,
+   "a": 10.62,
+   "b": 18.38,
+   "z": 1.14,
+   "note": "Nak cari satu tajuk rancangan, kena tekan kiri, kanan, atas, bawah, huruf demi huruf. Kadang-kadang tersilap, kena ulang semula.",
+   "cap": "Nak cari satu tajuk rancangan,|kena tekan *kiri*, *kanan*,|*atas*, *bawah*,|huruf demi huruf.|Kadang-kadang tersilap,|kena *ulang* semula."
+  },
+  {
+   "src": "c1",
+   "in": 18.55,
+   "out": 20.12,
+   "a": 18.6,
+   "b": 19.96,
+   "z": 1.0,
+   "note": "Cuba guna mouse ini.",
+   "cap": "Cuba guna *mouse* ini."
+  },
+  {
+   "src": "c1",
+   "in": 20.25,
+   "out": 24.8,
+   "a": 20.3,
+   "b": 24.64,
+   "z": 1.08,
+   "note": "Sambung melalui Bluetooth ke Smart TV yang ada Bluetooth.",
+   "cap": "Sambung melalui *Bluetooth*|ke Smart TV|yang ada Bluetooth."
+  },
+  {
+   "src": "c1",
+   "in": 24.87,
+   "out": 32.04,
+   "a": 24.92,
+   "b": 31.88,
+   "z": 1.0,
+   "note": "Gerakkan mouse, klik huruf pada papan kekunci di skrin dan terus cari rancangan yang anda mahu. Jauh lebih cepat dan mudah.",
+   "cap": "Gerakkan mouse,|*klik* huruf pada papan|kekunci di skrin|dan terus cari rancangan|yang anda mahu.|Jauh lebih *cepat* dan *mudah*."
+  },
+  {
+   "src": "c1",
+   "in": 32.33,
+   "out": 36.4,
+   "a": 32.38,
+   "b": 36.24,
+   "z": 1.14,
+   "note": "Klik pula tak berbunyi, jadi tak mengganggu orang lain walaupun waktu malam.",
+   "cap": "Klik pula *tak* *berbunyi*,|jadi tak mengganggu orang lain|walaupun waktu *malam*."
+  },
+  {
+   "src": "c1",
+   "in": 37.47,
+   "out": 39.26,
+   "a": 37.52,
+   "b": 39.18,
+   "z": 1.0,
+   "note": "Beratnya hanya 92 gram,",
+   "cap": "Beratnya hanya *92* *gram*,"
+  },
+  {
+   "src": "c1",
+   "in": 39.41,
+   "out": 45.14,
+   "a": 39.46,
+   "b": 44.98,
+   "z": 1.08,
+   "note": "dan lampu LED di sekelilingnya sentiasa bertukar warna.",
+   "cap": "dan lampu *LED*|di sekelilingnya|sentiasa *bertukar* warna."
+  },
+  {
+   "src": "c1",
+   "in": 45.41,
+   "out": 50.7,
+   "a": 45.46,
+   "b": 50.54,
+   "z": 1.0,
+   "note": "Mouse yang sama boleh digunakan pada laptop, komputer, tablet dan telefon yang ada Bluetooth.",
+   "cap": "Mouse yang sama boleh digunakan|pada *laptop*, *komputer*,|*tablet* dan *telefon*|yang ada Bluetooth."
+  },
+  {
+   "src": "c1",
+   "in": 51.81,
+   "out": 53.02,
+   "a": 51.86,
+   "b": 52.94,
+   "z": 1.14,
+   "note": "Boleh dicas semula,",
+   "cap": "Boleh *dicas* semula,"
+  },
+  {
+   "src": "c1",
+   "in": 54.59,
+   "out": 56.98,
+   "a": 54.64,
+   "b": 56.82,
+   "z": 1.0,
+   "note": "dan kabel pengecasan ada dalam kotak.",
+   "cap": "dan kabel pengecasan|ada dalam *kotak*."
+  },
+  {
+   "src": "c1",
+   "in": 62.03,
+   "out": 65.06,
+   "a": 62.08,
+   "b": 64.9,
+   "z": 1.08,
+   "note": "Cari dan tonton rancangan kegemaran dengan lebih mudah.",
+   "cap": "Cari dan tonton|rancangan *kegemaran*|dengan lebih mudah."
+  },
+  {
+   "src": "c1",
+   "in": 65.21,
+   "out": 67.26,
+   "a": 65.26,
+   "b": 67.1,
+   "z": 1.0,
+   "note": "Tekan beg kuning di bawah sekarang!",
+   "cap": "Tekan *beg* *kuning*|di bawah sekarang!"
+  }
+ ],
+ "overlays": [
+  {
+   "mode": "full",
+   "src": "a6",
+   "in": 1.0,
+   "dur": 1.63,
+   "at": 2.1
+  },
+  {
+   "mode": "full",
+   "src": "a4",
+   "in": 0.5,
+   "dur": 2.13,
+   "at": 3.7333
+  },
+  {
+   "mode": "full",
+   "src": "a2",
+   "in": 4.0,
+   "dur": 2.27,
+   "at": 5.8667
+  },
+  {
+   "mode": "full",
+   "src": "a2",
+   "in": 31.0,
+   "dur": 2.67,
+   "at": 8.1333
+  },
+  {
+   "mode": "full",
+   "src": "a3",
+   "in": 6.0,
+   "dur": 2.6,
+   "at": 10.8
+  },
+  {
+   "mode": "full",
+   "src": "a4",
+   "in": 5.0,
+   "dur": 2.67,
+   "at": 13.4
+  },
+  {
+   "mode": "full",
+   "src": "a1",
+   "in": 0.0,
+   "dur": 1.6,
+   "at": 16.0667
+  },
+  {
+   "mode": "full",
+   "src": "s1",
+   "in": 15.0,
+   "dur": 2.1,
+   "at": 17.6667
+  },
+  {
+   "mode": "full",
+   "src": "a2",
+   "in": 12.0,
+   "dur": 2.47,
+   "at": 19.7667
+  },
+  {
+   "mode": "full",
+   "src": "a2",
+   "in": 33.0,
+   "dur": 3.1,
+   "at": 22.2333
+  },
+  {
+   "mode": "full",
+   "src": "a3",
+   "in": 9.0,
+   "dur": 2.1,
+   "at": 25.3333
+  },
+  {
+   "mode": "full",
+   "src": "a8",
+   "in": 8.0,
+   "dur": 1.93,
+   "at": 27.4333
+  },
+  {
+   "mode": "full",
+   "src": "a6",
+   "in": 5.0,
+   "dur": 4.1,
+   "at": 29.3667
+  },
+  {
+   "mode": "full",
+   "src": "a10",
+   "in": 24.0,
+   "dur": 1.8,
+   "at": 33.4667
+  },
+  {
+   "mode": "full",
+   "src": "a9",
+   "in": 2.0,
+   "dur": 2.73,
+   "at": 35.2667
+  },
+  {
+   "mode": "full",
+   "src": "a5",
+   "in": 0.0,
+   "dur": 2.97,
+   "at": 38.0
+  },
+  {
+   "mode": "full",
+   "src": "a8",
+   "in": 2.0,
+   "dur": 2.23,
+   "at": 40.9667
+  },
+  {
+   "mode": "full",
+   "src": "a7",
+   "in": 27.0,
+   "dur": 0.5,
+   "at": 43.2
+  },
+  {
+   "mode": "full",
+   "src": "a2",
+   "in": 37.0,
+   "dur": 2.57,
+   "at": 43.7
+  },
+  {
+   "mode": "full",
+   "src": "a10",
+   "in": 0.0,
+   "dur": 1.27,
+   "at": 46.2667
+  },
+  {
+   "mode": "full",
+   "src": "a1",
+   "in": 13.5,
+   "dur": 2.33,
+   "at": 47.5333
+  },
+  {
+   "mode": "full",
+   "src": "a11",
+   "in": 0.0,
+   "dur": 5.07,
+   "at": 49.8667
+  }
+ ]
+}
