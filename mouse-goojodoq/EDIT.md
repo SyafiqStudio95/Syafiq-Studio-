@@ -1,6 +1,6 @@
 # Alfu Sanatin — edit sheet
 
-Film length: 57.33s (15 cuts)
+Film length: 54.77s (15 cuts)
 
 | # | film in | dur | source | src in | src out | note |
 |---|---|---|---|---|---|---|
@@ -13,9 +13,9 @@ Film length: 57.33s (15 cuts)
 | 6 | 22.17 | 7.17 | c1 | 24.87 | 32.04 | Gerakkan mouse, klik huruf pada papan kekunci di skrin dan terus cari rancangan yang anda mahu. Jauh lebih cepat dan mudah. |
 | 7 | 29.33 | 4.07 | c1 | 32.33 | 36.40 | Klik pula tak berbunyi, jadi tak mengganggu orang lain walaupun waktu malam. |
 | 8 | 33.40 | 1.80 | c1 | 37.47 | 39.26 | Beratnya hanya 92 gram, |
-| 9 | 35.20 | 5.73 | c1 | 39.41 | 45.14 | dan lampu LED di sekelilingnya sentiasa bertukar warna. |
-| 10 | 40.93 | 5.30 | c1 | 45.41 | 50.70 | Mouse yang sama boleh digunakan pada laptop, komputer, tablet dan telefon yang ada Bluetooth. |
-| 11 | 46.23 | 1.23 | c1 | 51.81 | 53.02 | Boleh dicas semula, |
-| 12 | 47.47 | 2.37 | c1 | 54.59 | 56.98 | dan kabel pengecasan ada dalam kotak. |
-| 13 | 49.83 | 3.03 | c1 | 62.03 | 65.06 | Cari dan tonton rancangan kegemaran dengan lebih mudah. |
-| 14 | 52.87 | 2.07 | c1 | 65.21 | 67.26 | Tekan beg kuning di bawah sekarang! |
+| 9 | 35.20 | 3.17 | c1 | 41.98 | 45.14 | dan lampu LED di sekelilingnya sentiasa bertukar warna. |
+| 10 | 38.37 | 5.30 | c1 | 45.41 | 50.70 | Mouse yang sama boleh digunakan pada laptop, komputer, tablet dan telefon yang ada Bluetooth. |
+| 11 | 43.67 | 1.23 | c1 | 51.81 | 53.02 | Boleh dicas semula, |
+| 12 | 44.90 | 2.37 | c1 | 54.59 | 56.98 | dan kabel pengecasan ada dalam kotak. |
+| 13 | 47.27 | 3.03 | c1 | 62.03 | 65.06 | Cari dan tonton rancangan kegemaran dengan lebih mudah. |
+| 14 | 50.30 | 2.07 | c1 | 65.21 | 67.26 | Tekan beg kuning di bawah sekarang! |

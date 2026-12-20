@@ -27,8 +27,8 @@ E["tail"] = {"src": "a12", "in": 0.5, "dur": 2.4}
 # (voice-over anchor, source, in-point)
 SHOTS = [(2.10, "a6", 1.0), (5.80, "a4", 0.5), (8.04, "a2", 4.0), (10.62, "a2", 31.0), (13.30, "a3", 6.0),
          (15.90, "a4", 5.0), (18.60, "a1", 0.0), (20.30, "s1", 15.0), (22.40, "a2", 12.0), (24.92, "a2", 33.0),
-         (28.04, "a3", 9.0), (30.14, "a8", 8.0), (32.38, "a6", 5.0), (37.52, "a10", 24.0), (39.46, "a9", 2.0),
-         (42.20, "a5", 0.0), (45.46, "a8", 2.0), (47.68, "a7", 27.0), (48.18, "a2", 37.0), (51.86, "a10", 0.0),
+         (28.04, "a3", 9.0), (30.14, "a8", 8.0), (32.38, "a6", 5.0), (37.52, "a10", 24.0), (42.03, "a9", 2.0),
+         (43.60, "a5", 0.0), (45.46, "a8", 2.0), (47.68, "a7", 27.0), (48.18, "a2", 37.0), (51.86, "a10", 0.0),
          (54.64, "a1", 13.5), (62.08, "a11", 0.0)]
 if E.get("edl"):
     import importlib.util, sys
@@ -58,7 +58,7 @@ E["cards"] = [
     {"id": "t-cepat", "kind": "title", "in": C(30.14), "out": C(32.0), "kicker": "Klik terus di skrin", "title": "Cepat!", "sub": "jauh lebih mudah", "y": 330},
     {"id": "f-click", "kind": "feature", "in": C(32.38), "out": C(36.3), "image": "assets/images/p-click.jpg", "pos": "40% 30%", "stat": "Klik senyap", "statSize": 100, "label": "tak ganggu orang lain waktu malam"},
     {"id": "f-92g", "kind": "feature", "in": C(37.52), "out": C(39.3), "image": "assets/images/p-92g.jpg", "pos": "60% 75%", "stat": "92 g", "label": "ringan & nipis"},
-    {"id": "t-led", "kind": "title", "in": C(39.6), "out": C(44.98), "kicker": "Lampu LED", "title": "Tukar warna", "sub": "sentiasa bertukar warna", "y": 330},
+    {"id": "t-led", "kind": "title", "in": C(42.1), "out": C(44.98), "kicker": "Lampu LED", "title": "Tukar warna", "sub": "sentiasa bertukar warna", "y": 330},
     {"id": "f-wide", "kind": "feature", "in": C(45.46), "out": C(47.6), "image": "assets/images/p-wide.jpg", "pos": "50% 50%", "stat": "1 mouse", "label": "laptop · komputer · tablet · telefon"},
     {"id": "t-cas", "kind": "title", "in": C(51.86), "out": C(56.9), "kicker": "Boleh dicas semula", "title": "Cas!", "sub": "kabel ada dalam kotak", "y": 330},
     {"id": "cta", "kind": "cta", "in": C(62.08), "buttonAt": C(65.26), "pulseAt": C(66.4), "kicker": "Tonton lebih mudah", "title": "GOOJODOQ", "by": "Wireless Mouse", "button": "Tekan beg kuning"}]
@@ -70,7 +70,7 @@ E["sfx"] = [{"file": "whoosh.mp3", "at": 0.0, "dur": 0.57, "vol": 0.25},
             {"file": "impact-bass-1.mp3", "at": C(18.6), "lead": 0.04, "dur": 2.1, "vol": 0.3},
             {"file": "sparkle.mp3", "at": C(18.7), "dur": 1.8, "vol": 0.25},
             W(20.30), POP(22.4), W(24.92), W(30.14), POP(32.38), POP(37.52),
-            {"file": "sparkle.mp3", "at": C(39.6), "dur": 1.8, "vol": 0.25},
+            {"file": "sparkle.mp3", "at": C(42.1), "dur": 1.8, "vol": 0.25},
             POP(45.46), W(47.68), W(51.86), W(54.64), W(62.08), POP(65.26)]
 json.dump(E, open(EJ, "w"), ensure_ascii=False, indent=1)
 print("edit.json written", "with overlays" if E.get("overlays") else "(run make_edl, then this again)")
