@@ -1,0 +1,500 @@
+{
+ "c1": [
+  {
+   "start": 0.0,
+   "end": 15.96,
+   "text": " Di luar sana, ada anak-anak yang berbuka tanpa ibu atau ayah di sisi. Rasulullah sallallahu alaihi wasallam bersabda bahawa baginda dan penjaga anak yatim akan berada dekat di syurga sambil merapatkan dua jari baginda.",
+   "words": [
+    {
+     "w": " Di",
+     "s": 0.0,
+     "e": 0.1
+    },
+    {
+     "w": " luar",
+     "s": 0.1,
+     "e": 0.4
+    },
+    {
+     "w": " sana,",
+     "s": 0.4,
+     "e": 0.66
+    },
+    {
+     "w": " ada",
+     "s": 0.86,
+     "e": 1.34
+    },
+    {
+     "w": " anak",
+     "s": 1.34,
+     "e": 1.62
+    },
+    {
+     "w": "-anak",
+     "s": 1.62,
+     "e": 1.94
+    },
+    {
+     "w": " yang",
+     "s": 1.94,
+     "e": 2.08
+    },
+    {
+     "w": " berbuka",
+     "s": 2.08,
+     "e": 2.6
+    },
+    {
+     "w": " tanpa",
+     "s": 2.6,
+     "e": 3.12
+    },
+    {
+     "w": " ibu",
+     "s": 3.12,
+     "e": 3.58
+    },
+    {
+     "w": " atau",
+     "s": 3.58,
+     "e": 3.78
+    },
+    {
+     "w": " ayah",
+     "s": 3.78,
+     "e": 4.3
+    },
+    {
+     "w": " di",
+     "s": 4.3,
+     "e": 4.44
+    },
+    {
+     "w": " sisi.",
+     "s": 4.44,
+     "e": 4.78
+    },
+    {
+     "w": " Rasulullah",
+     "s": 5.14,
+     "e": 5.98
+    },
+    {
+     "w": " sallallahu",
+     "s": 5.98,
+     "e": 7.0
+    },
+    {
+     "w": " alaihi",
+     "s": 7.0,
+     "e": 7.42
+    },
+    {
+     "w": " wasallam",
+     "s": 7.42,
+     "e": 8.02
+    },
+    {
+     "w": " bersabda",
+     "s": 8.02,
+     "e": 8.5
+    },
+    {
+     "w": " bahawa",
+     "s": 8.5,
+     "e": 9.5
+    },
+    {
+     "w": " baginda",
+     "s": 9.5,
+     "e": 9.92
+    },
+    {
+     "w": " dan",
+     "s": 9.92,
+     "e": 10.3
+    },
+    {
+     "w": " penjaga",
+     "s": 10.3,
+     "e": 10.86
+    },
+    {
+     "w": " anak",
+     "s": 10.86,
+     "e": 11.12
+    },
+    {
+     "w": " yatim",
+     "s": 11.12,
+     "e": 11.6
+    },
+    {
+     "w": " akan",
+     "s": 11.6,
+     "e": 11.92
+    },
+    {
+     "w": " berada",
+     "s": 11.92,
+     "e": 12.38
+    },
+    {
+     "w": " dekat",
+     "s": 12.38,
+     "e": 12.88
+    },
+    {
+     "w": " di",
+     "s": 12.88,
+     "e": 13.0
+    },
+    {
+     "w": " syurga",
+     "s": 13.0,
+     "e": 13.42
+    },
+    {
+     "w": " sambil",
+     "s": 13.42,
+     "e": 14.24
+    },
+    {
+     "w": " merapatkan",
+     "s": 14.24,
+     "e": 14.86
+    },
+    {
+     "w": " dua",
+     "s": 14.86,
+     "e": 15.16
+    },
+    {
+     "w": " jari",
+     "s": 15.16,
+     "e": 15.6
+    },
+    {
+     "w": " baginda.",
+     "s": 15.6,
+     "e": 15.96
+    }
+   ]
+  },
+  {
+   "start": 15.96,
+   "end": 33.78,
+   "text": " Jadi Ramadan ini, jangan berbuka sendirian dengan kenyang. Sediakan sebekas kurma Ajwa untuk mereka. Manis semula jadi, lembut dan mudah dimakan oleh si kecil. Berilah yang baik, dalam kadar yang sederhana, bersama air kosong dan hidangan seimbang.",
+   "words": [
+    {
+     "w": " Jadi",
+     "s": 15.96,
+     "e": 16.68
+    },
+    {
+     "w": " Ramadan",
+     "s": 16.68,
+     "e": 17.16
+    },
+    {
+     "w": " ini,",
+     "s": 17.16,
+     "e": 17.6
+    },
+    {
+     "w": " jangan",
+     "s": 17.72,
+     "e": 18.28
+    },
+    {
+     "w": " berbuka",
+     "s": 18.28,
+     "e": 18.84
+    },
+    {
+     "w": " sendirian",
+     "s": 18.84,
+     "e": 19.42
+    },
+    {
+     "w": " dengan",
+     "s": 19.42,
+     "e": 19.58
+    },
+    {
+     "w": " kenyang.",
+     "s": 19.58,
+     "e": 20.06
+    },
+    {
+     "w": " Sediakan",
+     "s": 20.46,
+     "e": 21.1
+    },
+    {
+     "w": " sebekas",
+     "s": 21.1,
+     "e": 21.74
+    },
+    {
+     "w": " kurma",
+     "s": 21.74,
+     "e": 21.98
+    },
+    {
+     "w": " Ajwa",
+     "s": 21.98,
+     "e": 22.34
+    },
+    {
+     "w": " untuk",
+     "s": 22.34,
+     "e": 22.6
+    },
+    {
+     "w": " mereka.",
+     "s": 22.6,
+     "e": 22.88
+    },
+    {
+     "w": " Manis",
+     "s": 23.5,
+     "e": 24.14
+    },
+    {
+     "w": " semula",
+     "s": 24.14,
+     "e": 24.42
+    },
+    {
+     "w": " jadi,",
+     "s": 24.42,
+     "e": 24.64
+    },
+    {
+     "w": " lembut",
+     "s": 24.9,
+     "e": 25.74
+    },
+    {
+     "w": " dan",
+     "s": 25.74,
+     "e": 26.1
+    },
+    {
+     "w": " mudah",
+     "s": 26.1,
+     "e": 26.58
+    },
+    {
+     "w": " dimakan",
+     "s": 26.58,
+     "e": 26.96
+    },
+    {
+     "w": " oleh",
+     "s": 26.96,
+     "e": 27.18
+    },
+    {
+     "w": " si",
+     "s": 27.18,
+     "e": 27.32
+    },
+    {
+     "w": " kecil.",
+     "s": 27.32,
+     "e": 27.7
+    },
+    {
+     "w": " Berilah",
+     "s": 27.96,
+     "e": 28.6
+    },
+    {
+     "w": " yang",
+     "s": 28.6,
+     "e": 28.82
+    },
+    {
+     "w": " baik,",
+     "s": 28.82,
+     "e": 29.14
+    },
+    {
+     "w": " dalam",
+     "s": 29.18,
+     "e": 29.66
+    },
+    {
+     "w": " kadar",
+     "s": 29.66,
+     "e": 30.0
+    },
+    {
+     "w": " yang",
+     "s": 30.0,
+     "e": 30.26
+    },
+    {
+     "w": " sederhana,",
+     "s": 30.26,
+     "e": 30.78
+    },
+    {
+     "w": " bersama",
+     "s": 30.9,
+     "e": 31.68
+    },
+    {
+     "w": " air",
+     "s": 31.68,
+     "e": 31.88
+    },
+    {
+     "w": " kosong",
+     "s": 31.88,
+     "e": 32.54
+    },
+    {
+     "w": " dan",
+     "s": 32.54,
+     "e": 32.74
+    },
+    {
+     "w": " hidangan",
+     "s": 32.74,
+     "e": 33.18
+    },
+    {
+     "w": " seimbang.",
+     "s": 33.18,
+     "e": 33.78
+    }
+   ]
+  },
+  {
+   "start": 34.16,
+   "end": 43.96,
+   "text": " Kecil di mata kita, besar di hati mereka. Kurma Ajwa Mix satu kilogram daripada Uhud Food. Tekan beg kuning sekarang, letak dalam troli.",
+   "words": [
+    {
+     "w": " Kecil",
+     "s": 34.16,
+     "e": 34.8
+    },
+    {
+     "w": " di",
+     "s": 34.8,
+     "e": 34.88
+    },
+    {
+     "w": " mata",
+     "s": 34.88,
+     "e": 35.08
+    },
+    {
+     "w": " kita,",
+     "s": 35.08,
+     "e": 35.4
+    },
+    {
+     "w": " besar",
+     "s": 35.58,
+     "e": 36.32
+    },
+    {
+     "w": " di",
+     "s": 36.32,
+     "e": 36.58
+    },
+    {
+     "w": " hati",
+     "s": 36.58,
+     "e": 36.88
+    },
+    {
+     "w": " mereka.",
+     "s": 36.88,
+     "e": 36.98
+    },
+    {
+     "w": " Kurma",
+     "s": 37.64,
+     "e": 38.2
+    },
+    {
+     "w": " Ajwa",
+     "s": 38.2,
+     "e": 38.5
+    },
+    {
+     "w": " Mix",
+     "s": 38.5,
+     "e": 38.76
+    },
+    {
+     "w": " satu",
+     "s": 38.76,
+     "e": 39.12
+    },
+    {
+     "w": " kilogram",
+     "s": 39.12,
+     "e": 39.6
+    },
+    {
+     "w": " daripada",
+     "s": 39.6,
+     "e": 40.56
+    },
+    {
+     "w": " Uhud",
+     "s": 40.56,
+     "e": 40.92
+    },
+    {
+     "w": " Food.",
+     "s": 40.92,
+     "e": 41.08
+    },
+    {
+     "w": " Tekan",
+     "s": 41.34,
+     "e": 41.98
+    },
+    {
+     "w": " beg",
+     "s": 41.98,
+     "e": 42.08
+    },
+    {
+     "w": " kuning",
+     "s": 42.08,
+     "e": 42.4
+    },
+    {
+     "w": " sekarang,",
+     "s": 42.4,
+     "e": 42.58
+    },
+    {
+     "w": " letak",
+     "s": 42.82,
+     "e": 43.48
+    },
+    {
+     "w": " dalam",
+     "s": 43.48,
+     "e": 43.62
+    },
+    {
+     "w": " troli.",
+     "s": 43.62,
+     "e": 43.96
+    }
+   ]
+  }
+ ]
+}
