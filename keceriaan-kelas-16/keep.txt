@@ -1,0 +1,12 @@
+# src start end [. = sentence end] | caption groups (*word* = emphasis)
+c1 0.80 2.22 . | *Cuti* *sekolah*|dah nak habis.
+c1 2.24 4.28 . | Minggu depan|sudah *mula* *kelas*!
+c1 4.58 6.92 . | Hiasan kelas|*belum* *siap*? Tak apa,
+c1 7.34 9.96 . | *Set* *Keceriaan* *Kelas* 2027|*ready* *stock*!
+c1 10.20 12.04 . | Hantar dalam|*1–2* *hari*.
+c1 12.42 16.52 . | Ada *43* pilihan design,|dengan *8* *item* lengkap|untuk kelas cikgu.
+c1 16.84 19.70 . | Bahannya *tebal*,|tahan lasak & *kalis* *air*.
+c1 19.74 25.08 . | Guna duit sendiri boleh,|atau nak kutip yuran|keceriaan kelas tu|*RM2–3* seorang pun boleh.
+c1 25.30 26.78 . | Murid lebih|*bertanggungjawab*!
+c1 27.18 31.14 . | Klik *beg* *kuning* sekarang|atau letak dalam *troli* dulu|sebelum *terlambat*!
+c1 31.82 35.12 . | Kelas *Ceria*,|Anak Murid *Teruja*,|Cikgu *Meroket*!
