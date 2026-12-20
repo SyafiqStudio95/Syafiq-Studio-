@@ -1,0 +1,425 @@
+{
+ "fps": 30,
+ "duration": 139.0,
+ "bounds": [
+  0,
+  9.5,
+  17.0,
+  30.4,
+  40.0,
+  49.2,
+  57.6,
+  75.9,
+  85.0,
+  97.8,
+  106.6,
+  115.5,
+  125.6,
+  139.0
+ ],
+ "vo": [
+  {
+   "id": "n1",
+   "who": "narator",
+   "at": 0.8,
+   "cues": [
+    [
+     0.3,
+     2.8,
+     "Hafiz kehilangan isteri yang dicintai."
+    ],
+    [
+     3.7,
+     8.0,
+     "Kini dia ayah... dan ibu kepada Adam, sekaligus."
+    ]
+   ]
+  },
+  {
+   "id": "h2",
+   "who": "hafiz",
+   "at": 11.0,
+   "cues": [
+    [
+     0.2,
+     2.6,
+     "Syyhh... ayah ada, sayang."
+    ],
+    [
+     3.2,
+     4.2,
+     "Ayah ada."
+    ]
+   ]
+  },
+  {
+   "id": "b3",
+   "who": "bos",
+   "at": 17.8,
+   "cues": [
+    [
+     0.2,
+     1.7,
+     "Kami faham, Hafiz."
+    ],
+    [
+     2.3,
+     4.5,
+     "Tapi kerja tak boleh tunggu."
+    ]
+   ]
+  },
+  {
+   "id": "n3",
+   "who": "narator",
+   "at": 22.8,
+   "cues": [
+    [
+     0.1,
+     3.9,
+     "Terlalu kerap lewat... dan bercuti kerana Adam."
+    ],
+    [
+     4.7,
+     7.0,
+     "Akhirnya, kerja itu hilang."
+    ]
+   ]
+  },
+  {
+   "id": "n4",
+   "who": "narator",
+   "at": 31.2,
+   "cues": [
+    [
+     0.1,
+     3.0,
+     "Tiada pengasuh. Tiada pilihan."
+    ],
+    [
+     3.8,
+     7.9,
+     "Dia menghantar makanan orang... sambil memikul anaknya."
+    ]
+   ]
+  },
+  {
+   "id": "h5",
+   "who": "hafiz",
+   "at": 42.0,
+   "cues": [
+    [
+     0.1,
+     2.9,
+     "Adam... badan adik panas."
+    ],
+    [
+     3.5,
+     6.3,
+     "Sabar ya, sayang. Kita ke klinik sekarang."
+    ]
+   ]
+  },
+  {
+   "id": "h6",
+   "who": "hafiz",
+   "at": 50.4,
+   "cues": [
+    [
+     0.1,
+     4.0,
+     "Ya Allah... kenapa nasib aku macam ni?"
+    ],
+    [
+     4.7,
+     6.3,
+     "Aku dah tak larat."
+    ]
+   ]
+  },
+  {
+   "id": "c7a",
+   "who": "cechwar",
+   "at": 59.2,
+   "cues": [
+    [
+     0.1,
+     2.3,
+     "Fiz, kau tak boleh terus macam ni."
+    ],
+    [
+     2.75,
+     5.07,
+     "Cari kerja yang boleh kau buat sambil jaga Adam."
+    ],
+    [
+     5.45,
+     9.8,
+     "Pasal rezeki, jangan risau. Kita usaha, Allah dah aturkan."
+    ]
+   ]
+  },
+  {
+   "id": "h7",
+   "who": "hafiz",
+   "at": 69.5,
+   "cues": [
+    [
+     0.05,
+     2.45,
+     "Kerja apa yang boleh, Cechwar?"
+    ]
+   ]
+  },
+  {
+   "id": "c7b",
+   "who": "cechwar",
+   "at": 72.6,
+   "cues": [
+    [
+     0.0,
+     1.0,
+     "Cuba affiliate."
+    ],
+    [
+     1.4,
+     2.7,
+     "Boleh buat dari rumah."
+    ]
+   ]
+  },
+  {
+   "id": "h8",
+   "who": "hafiz",
+   "at": 76.8,
+   "cues": [
+    [
+     0.1,
+     2.4,
+     "Malu? Memang malu."
+    ],
+    [
+     3.3,
+     7.5,
+     "Tapi anak aku perlukan susu. Aku mula juga."
+    ]
+   ]
+  },
+  {
+   "id": "c9",
+   "who": "cechwar",
+   "at": 87.0,
+   "cues": [
+    [
+     0.05,
+     2.4,
+     "Kita cari rezeki untuk keluarga, Fiz."
+    ],
+    [
+     2.66,
+     4.8,
+     "Tak payah malu. Jangan mengalah."
+    ]
+   ]
+  },
+  {
+   "id": "n9",
+   "who": "narator",
+   "at": 91.9,
+   "cues": [
+    [
+     0.1,
+     2.3,
+     "Setiap hari dia cuba lagi."
+    ],
+    [
+     2.9,
+     5.8,
+     "Ada hari sunyi... ada hari melonjak."
+    ]
+   ]
+  },
+  {
+   "id": "h10",
+   "who": "hafiz",
+   "at": 99.4,
+   "cues": [
+    [
+     0.1,
+     3.6,
+     "Alhamdulillah... ini bukan hasil kecil."
+    ],
+    [
+     4.0,
+     6.7,
+     "Ini bukti, Adam. Ini bukti."
+    ]
+   ]
+  },
+  {
+   "id": "n11",
+   "who": "narator",
+   "at": 107.0,
+   "cues": [
+    [
+     0.1,
+     3.6,
+     "Dari sifar follower, kini ramai yang menyokong."
+    ],
+    [
+     4.1,
+     7.9,
+     "Bukan sekadar angka... tetapi doa dan semangat."
+    ]
+   ]
+  },
+  {
+   "id": "n12a",
+   "who": "narator",
+   "at": 116.0,
+   "cues": [
+    [
+     0.1,
+     2.8,
+     "Setiap affiliate ada kisah jatuh bangun."
+    ],
+    [
+     3.4,
+     4.3,
+     "Jangan mengalah."
+    ],
+    [
+     4.8,
+     9.2,
+     "Jangan malu... kerana kita mencari rezeki untuk keluarga."
+    ]
+   ]
+  },
+  {
+   "id": "n12b",
+   "who": "narator",
+   "at": 126.0,
+   "cues": [
+    [
+     0.1,
+     2.3,
+     "Nak belajar buat video guna Claude AI?"
+    ],
+    [
+     2.7,
+     6.2,
+     "Tonton video tutorial percuma di pinned profile TikTok saya."
+    ],
+    [
+     6.6,
+     7.9,
+     "Follow Syafiq Studio."
+    ],
+    [
+     8.3,
+     10.7,
+     "Sebarkan manfaat pada orang ramai."
+    ]
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "file": "monitor",
+   "at": 0.0,
+   "gain": 0.35,
+   "dur": 9.6
+  },
+  {
+   "file": "babycry",
+   "at": 0.6,
+   "gain": 0.18,
+   "dur": 4.0
+  },
+  {
+   "file": "clock",
+   "at": 9.5,
+   "gain": 0.5,
+   "dur": 7.6
+  },
+  {
+   "file": "babycry",
+   "at": 9.7,
+   "gain": 0.4,
+   "dur": 5.5
+  },
+  {
+   "file": "ding",
+   "at": 30.9,
+   "gain": 0.5
+  },
+  {
+   "file": "rain",
+   "at": 40.0,
+   "gain": 1.5,
+   "dur": 9.4,
+   "ss": 2.35
+  },
+  {
+   "file": "cough",
+   "at": 41.1,
+   "gain": 0.6
+  },
+  {
+   "file": "clock",
+   "at": 49.2,
+   "gain": 0.3,
+   "dur": 8.4
+  },
+  {
+   "file": "knock",
+   "at": 56.6,
+   "gain": 0.8
+  },
+  {
+   "file": "pop",
+   "at": 93.6,
+   "gain": 0.25
+  },
+  {
+   "file": "pop",
+   "at": 94.6,
+   "gain": 0.25
+  },
+  {
+   "file": "pop",
+   "at": 95.6,
+   "gain": 0.25
+  },
+  {
+   "file": "ding",
+   "at": 98.2,
+   "gain": 0.75
+  },
+  {
+   "file": "sparkle",
+   "at": 98.3,
+   "gain": 0.35
+  },
+  {
+   "file": "babylaugh",
+   "at": 106.2,
+   "gain": 0.55
+  },
+  {
+   "file": "sparkle",
+   "at": 107.0,
+   "gain": 0.25
+  },
+  {
+   "file": "sparkle",
+   "at": 125.8,
+   "gain": 0.35
+  },
+  {
+   "file": "pop",
+   "at": 133.0,
+   "gain": 0.35
+  }
+ ]
+}
