@@ -19,6 +19,7 @@ SFX lain (whoosh, sparkle, pop, impact) dari Pixabay, sama seperti projek lain.
 - `anim/index.html?t=12`: lihat satu bingkai. Buka tanpa parameter untuk main bersama audio
 - `tools/envelope.py`: kekuatan suara setiap bingkai untuk lip-sync → `anim/vo_env.js`
 - `tools/mix.py`: campuran suara + muzik (ducking) + SFX → `out/mix.m4a`
+- `assets/thumb-tutorial-claude.jpg`: thumbnail video tutorial (pinned) untuk kad penutup
 - `tools/render.js`: tangkap setiap bingkai dengan Chromium → `out/video.mp4`
 
 ## Bina semula

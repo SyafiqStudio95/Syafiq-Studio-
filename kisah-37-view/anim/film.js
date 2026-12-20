@@ -636,34 +636,59 @@ function scene6(t) {
     }
     for (let i = 0; i < 2; i++) { const bx = ((t * 120 + i * 500) % 1400) - 200, by = 420 + i * 80 + Math.sin(t * 4 + i) * 20; w += `<path d="M${f1(bx - 20)},${f1(by)} q10,-12 20,0 q10,-12 20,0" stroke="#3A3F55" stroke-width="5" fill="none"/>`; }
     s += G(cam(540, 1100, lerp(1.06, 1.0, eout(p(lt, 0, 4.6)))), w);
-  } else if (t < 84.4) {
-    const lt = t - 80.0;
+  } else if (t < 84.7) {
     let w = `<rect width="1080" height="1920" fill="#000"/>`;
-    const a = fade(t, 80.2, 84.4, .6);
+    const a = fade(t, 80.2, 84.7, .5);
     w += `<g opacity="${f1(a * 100) / 100}">` + eyeIcon(540, 820, 3, '#fff') + txt(540, 1010, '37 view', 120, '#fff', 'filter="url(#glow)"') + `</g>`;
-    const b = fade(t, 80.3, 84.4, .4), c = fade(t, 82.19, 84.4, .4);
+    const b = fade(t, 80.46, 84.7, .4), c = fade(t, 82.22, 84.7, .4);
     w += `<text x="540" y="1200" font-family="Poppins" font-weight="600" font-size="46" fill="#D9DEFF" text-anchor="middle" opacity="${f1(b * 100) / 100}">Setiap kisah besar...</text>`;
     w += `<text x="540" y="1270" font-family="Poppins" font-weight="600" font-size="46" fill="#D9DEFF" text-anchor="middle" opacity="${f1(c * 100) / 100}">bermula dengan 37 view.</text>`;
     s += w;
   } else {
-    const lt = t - 84.4;
-    let w = `<rect width="1080" height="1920" fill="url(#endBG)"/>`;
-    w += bokeh(t, 22, 91, ['#FFD98A', '#E07A97', '#8FA8FF'], [0, 0, 1080, 1920], 20, 80, .25);
-    w += dust(t, 30, 93, [0, 0, 1080, 1920], '#FFE9B8');
-    const k = back(p(t, 84.5, 85.2));
-    w += G(`translate(540,720) scale(${f1(k * 100) / 100})`,
-      `<circle r="150" fill="#fff" opacity=".08"/><circle r="120" fill="none" stroke="#FFD98A" stroke-width="10"/>` +
-      `<path d="M-35,-60 L70,0 L-35,60Z" fill="#FFD98A"/>` + sparkle(95, -95, 30, '#fff'));
-    const a = fade(t, 85.0, 91.5, .5);
-    w += `<g opacity="${f1(a * 100) / 100}">` + txt(540, 1010, 'SYAFIQ STUDIO', 96, '#FFF3DD', 'letter-spacing="10" filter="url(#glow)"') +
-      `<text x="540" y="1110" font-family="Poppins" font-weight="600" font-size="44" fill="#D9DEFF" text-anchor="middle">Setiap kisah besar bermula</text>` +
-      `<text x="540" y="1170" font-family="Poppins" font-weight="600" font-size="44" fill="#D9DEFF" text-anchor="middle">dengan 37 view.</text></g>`;
-    const cb = back(p(t, 85.6, 86.2)), pulse = 1 + .04 * Math.sin(t * 5);
-    w += G(`translate(540,1360) scale(${f1(cb * pulse * 100) / 100})`, `<rect x="-300" y="-62" width="600" height="124" rx="62" fill="#E07A97"/>` + txt(0, 20, '+ FOLLOW', 58, '#fff', 'letter-spacing="6"'));
-    w += `<text x="540" y="1500" font-family="Poppins" font-weight="600" font-size="36" fill="#C9D3FF" text-anchor="middle" opacity="${f1(fade(t, 86.2, 91.5, .5) * 100) / 100}">untuk lebih banyak kisah macam ni</text>`;
-    s += w;
+    s += endCard(t);
   }
   return s;
+}
+
+/* Kad penutup gaya Syafiq Studio: thumbnail tutorial + follow */
+function brandPill(x, y, s) {
+  return G(`translate(${x},${y}) scale(${s})`,
+    `<rect x="-290" y="-50" width="580" height="100" rx="50" fill="#0E0B07" fill-opacity=".85" stroke="#C9A45A" stroke-width="3"/>` +
+    G('translate(-215,0)', `<rect x="-30" y="-20" width="60" height="42" rx="7" fill="none" stroke="url(#gold)" stroke-width="4"/>` +
+      `<path d="M-14,-20 L-8,-30 L8,-30 L14,-20" fill="none" stroke="url(#gold)" stroke-width="4"/>` +
+      `<circle cx="0" cy="1" r="12" fill="none" stroke="url(#gold)" stroke-width="4"/><circle cx="20" cy="-11" r="3" fill="#E8C877"/>`) +
+    `<text x="45" y="15" font-family="Poppins" font-weight="800" font-size="44" fill="url(#gold)" text-anchor="middle" letter-spacing="5">SYAFIQ STUDIO</text>`);
+}
+function endCard(t) {
+  let w = `<rect width="1080" height="1920" fill="url(#endBG)"/>`;
+  w += bokeh(t, 18, 91, ['#E8C877', '#C9A45A', '#8FA8FF'], [0, 0, 1080, 1920], 16, 60, .16);
+  w += dust(t, 30, 93, [0, 0, 1080, 1920], '#FFE9B8');
+  // tajuk
+  const h = fade(t, 84.8, 99, .4);
+  w += `<g opacity="${f1(h * 100) / 100}">` +
+    txt(540, 215, 'Nak buat animasi macam ni?', 58, '#fff') +
+    `<text x="540" y="290" font-family="Poppins" font-weight="800" font-size="58" fill="#fff" text-anchor="middle">Guna <tspan fill="#E07B57">Claude</tspan> je!</text></g>`;
+  // kad thumbnail tutorial (video pinned)
+  const k = back(p(t, 84.75, 85.45)), bob = Math.sin(t * 1.6) * 6;
+  const cw = 450, ch = 800, cx = 540, cy = 760 + bob;
+  w += G(`translate(${cx},${f1(cy)}) rotate(${f1(-3 + Math.sin(t * .9) * 1)}) scale(${f1(k * 100) / 100})`,
+    `<rect x="${-cw / 2 - 30}" y="${-ch / 2 - 30}" width="${cw + 60}" height="${ch + 60}" rx="46" fill="#E8C877" opacity=".25" filter="url(#blur30)"/>` +
+    `<defs><clipPath id="thumbClip"><rect x="${-cw / 2}" y="${-ch / 2}" width="${cw}" height="${ch}" rx="30"/></clipPath></defs>` +
+    `<image href="../assets/thumb-tutorial-claude.jpg" x="${-cw / 2}" y="${-ch / 2}" width="${cw}" height="${ch}" clip-path="url(#thumbClip)" preserveAspectRatio="xMidYMid slice"/>` +
+    `<rect x="${-cw / 2}" y="${-ch / 2}" width="${cw}" height="${ch}" rx="30" fill="none" stroke="url(#gold)" stroke-width="6"/>` +
+    `<rect x="${-cw / 2 + 18}" y="${-ch / 2 + 18}" width="150" height="54" rx="8" fill="#EA4459"/>` +
+    `<text x="${-cw / 2 + 93}" y="${-ch / 2 + 56}" font-family="Poppins" font-weight="800" font-size="32" fill="#fff" text-anchor="middle">Pinned</text>`);
+  w += sparkles(t, 10, 97, [200, 340, 680, 840], '#FFF1C8', 20);
+  // jenama + follow
+  const b = back(p(t, 87.6, 88.2));
+  w += G(`translate(0,0)`, brandPill(540, 1285, f1(b * 100) / 100));
+  const f = back(p(t, 87.9, 88.5)), pulse = 1 + .04 * Math.sin(t * 5);
+  w += G(`translate(540,1430) scale(${f1(f * pulse * 100) / 100})`,
+    `<rect x="-370" y="-60" width="740" height="120" rx="60" fill="#EA4459"/>` + txt(0, 17, '+ FOLLOW @syafiq_studio', 44, '#fff', 'letter-spacing="1"'));
+  const tp = fade(t, 89.1, 99, .4);
+  w += `<g opacity="${f1(tp * 100) / 100}">` +
+    `<text x="540" y="1565" font-family="Poppins" font-weight="600" font-size="38" fill="#E8C877" text-anchor="middle">Tutorial penuh ada di profil ↑</text></g>`;
+  return w;
 }
 
 /* ---------- defs statik ---------- */
@@ -687,6 +712,7 @@ const DEFS = `<defs>
 <radialGradient id="goldBG" cx=".5" cy=".3" r=".9"><stop offset="0" stop-color="#FFE8B0"/><stop offset=".6" stop-color="#F2B670"/><stop offset="1" stop-color="#B86E4A"/></radialGradient>
 <linearGradient id="dawnBG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9FB4FF"/><stop offset="1" stop-color="#FFD3B0"/></linearGradient>
 <linearGradient id="daySky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7FC4F5"/><stop offset="1" stop-color="#D7F0FF"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F6DC8E"/><stop offset="1" stop-color="#C9963E"/></linearGradient>
 <radialGradient id="endBG" cx=".5" cy=".4" r=".9"><stop offset="0" stop-color="#2B2F5E"/><stop offset="1" stop-color="#0B0D1F"/></radialGradient>
 <filter id="blur30" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="30"/></filter>
 <filter id="glow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="10" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
@@ -719,7 +745,7 @@ for (let k = 0; k < 6; k++) {
   grainFrames.push(img);
 }
 
-const BOUNDS = [0, 14.6, 29.0, 48.4, 61.4, 75.4, 91.0];
+const BOUNDS = [0, 14.6, 29.0, 48.4, 61.4, 75.4, DUR];
 const SCENES = [scene1, scene2, scene3, scene4, scene5, scene6];
 function renderFrame(t) {
   let i = BOUNDS.findIndex((b, k) => t >= b && t < BOUNDS[k + 1]);
@@ -728,7 +754,7 @@ function renderFrame(t) {
   // celup hitam di sempadan adegan
   let dip = 0;
   for (const b of BOUNDS.slice(1, -1)) dip = Math.max(dip, 1 - Math.abs(t - b) / .28);
-  dip = Math.max(dip, 1 - t / .5, p(t, 90.3, 91.0));
+  dip = Math.max(dip, 1 - t / .5, p(t, DUR - .7, DUR));
   // kilat putih untuk notifikasi
   const flash = t > 48.68 && t < 48.95 ? 1 - (t - 48.68) / .27 : 0;
   svg.innerHTML = DEFS + body +
@@ -739,7 +765,8 @@ function renderFrame(t) {
 }
 window.renderFrame = renderFrame;
 window.FILM_DURATION = DUR;
-window.FILM_READY = document.fonts.ready.then(() => true);
+const thumbImg = new Image(); thumbImg.src = '../assets/thumb-tutorial-claude.jpg';
+window.FILM_READY = Promise.all([document.fonts.ready, thumbImg.decode().catch(() => null)]).then(() => true);
 
 /* pratonton: ?t=12 untuk satu bingkai, ?play untuk main dengan audio */
 const q = new URLSearchParams(location.search);

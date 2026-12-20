@@ -19,7 +19,7 @@ m = k + len(tl["sfx"])
 ins += ["-i", "audio/music.mp3"]
 D = tl["duration"]
 flt.append("".join(vo_labels) + f"amix=inputs={len(vo_labels)}:normalize=0,volume=1.6,apad,asplit=2[vo][vokey]")
-flt.append(f"[{m}:a]aresample=48000,aformat=channel_layouts=stereo,volume=0.32,afade=t=out:st={D-2.5}:d=2.5[mus]")
+flt.append(f"[{m}:a]aresample=48000,aformat=channel_layouts=stereo,volume=0.32,afade=t=out:st={min(D,92.0)-3.0}:d=3.0[mus]")
 flt.append("[mus][vokey]sidechaincompress=threshold=0.03:ratio=6:attack=40:release=500[musd]")
 flt.append("[vo][musd]" + "".join(sfx_labels) + f"amix=inputs={2+len(sfx_labels)}:normalize=0,atrim=0:{D},alimiter=limit=0.95,loudnorm=I=-14:TP=-1.0:LRA=11[out]")
 os.makedirs(os.path.join(P, "out"), exist_ok=True)
