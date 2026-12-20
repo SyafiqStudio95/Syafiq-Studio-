@@ -1,0 +1,26 @@
+# src start end [. = sentence end] | caption groups (*word* = emphasis)
+c1 0.00 2.04 . | Pernah tak nak buat kerja|di *tablet*?
+c1 2.26 4.30 . | Tapi jari asyik|*tersalah* *tekan*?
+c1 4.64 6.20 . | Saya pun selalu kena.
+c1 6.28 9.54 . | Nak tekan butang kecil,|benda lain pula|yang *terbuka*.
+c1 9.78 13.54 | Nak edit sedikit pun,|kena *zoom*,|kena betulkan semula.
+c1 14.00 14.52 | *Penat*,
+c1 14.82 15.96 . | dan *lama* juga.
+c1 16.20 18.64 . | Sebab itu, saya tukar|guna *mouse* ini.
+c1 19.02 20.40 | Sambung melalui *Bluetooth*,
+c1 20.64 21.48 . | terus boleh guna.
+c1 21.74 23.28 | Pointer nampak *jelas*,
+c1 23.52 24.30 . | klik pun *tepat*.
+c1 24.62 25.58 . | Memang *senang*.
+c1 25.64 26.82 | Kliknya *senyap*,
+c1 27.08 29.84 . | jadi tak mengganggu|orang lain walaupun|waktu *malam*.
+c1 30.20 32.44 . | Beratnya cuma|*92* *gram*.
+c1 32.62 33.56 . | Ringan sahaja.
+c1 33.82 38.02 . | Lampu *LED* di sekelilingnya|pun bertukar-tukar warna.|*Cantik*!
+c1 38.26 40.08 | Boleh digunakan|pada *tablet*,
+c1 40.38 41.68 | *telefon*, *laptop*,
+c1 41.90 44.70 . | *komputer*, malah|*Smart* *TV* yang ada Bluetooth.
+c1 45.02 48.82 . | Boleh *dicas* semula,|dan kabel pengecasan|sudah ada dalam kotak.
+c1 49.16 50.12 . | Tak perlu beli lagi.
+c1 50.52 51.02 . | Nak *cuba*?
+c1 51.44 53.00 . | Tekan *beg* *kuning*|di bawah sekarang!
