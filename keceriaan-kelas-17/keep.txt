@@ -1,0 +1,21 @@
+# src start end [. = sentence end] | caption groups (*word* = emphasis)
+c1 0.40 1.88 . | Banyaknya *43* *design*!
+c1 2.32 3.74 . | Yang mana satu|*Cikgu* suka?
+c1 4.10 5.94 | Ada yang *ceria*,|ada yang *comel*,
+c1 6.14 7.12 | ada yang|penuh *warna*.
+c1 12.80 15.44 . | Semuanya dalam|*Set* *Keceriaan* *Kelas* 2027!
+c1 16.17 18.76 | Setiap set *lengkap*|dengan *Selamat* *Datang*,
+c1 19.48 20.52 | *Peraturan* Kelas,
+c1 20.54 21.16 | *Jadual* *Waktu*,
+c1 21.18 22.48 | *Jadual* *Tugasan*,
+c1 22.54 23.78 | *Carta* *Organisasi*,
+c1 23.80 24.94 | *Carta* *Hari* *Lahir*,
+c1 24.96 25.42 | *Parking* *Lot*
+c1 25.42 26.54 . | dan *Carta* *Ganjaran*.
+c1 26.84 29.34 . | Bahannya *tebal*,|tahan lasak & *kalis* *air*.
+c1 29.90 32.28 . | Kalau tak boleh pilih lagi,|letak dulu dalam *troli*.
+c1 32.74 37.20 . | Bila dah sedia,|guna duit sendiri|atau nak kutip yuran|*RM2–3* seorang pelajar|pun boleh.
+c1 37.54 39.32 . | Jadi pelajar akan rasa|lebih *bertanggungjawab*.
+c1 39.80 40.94 . | Klik *beg* *kuning*|sekarang!
+c1 41.30 42.12 | Kelas *Ceria*,
+c1 42.36 44.92 . | Anak Murid *Teruja*,|Cikgu *Meroket*!

@@ -1,0 +1,55 @@
+<template>
+  <style>
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-600.woff2") format("woff2"); font-weight: 600; }
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-800.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-400.woff2") format("woff2"); font-weight: 400; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-700.woff2") format("woff2"); font-weight: 700; }
+      :root {
+        --ink: #0b1a12;
+        --paper: #ffffff;
+        --gold: #ffd23f;
+        --gold-deep: #ffb400;
+        --gold-hi: #ffe45c;
+        --btn-ink: #1d1400;
+        --ember: #ff4f7b;
+        --serif: "Poppins", Arial, sans-serif;
+        --sans: "Inter", Arial, sans-serif;
+        --em-style: normal;
+        --cap-right: 300px;
+        --cta-size: 104px;
+        --title-size: 112px;
+        --slam-size: 124px;
+        --hook-scrim: .45;
+        --panel: 440px;
+      }
+    #root { position: absolute; inset: 0; overflow: visible; pointer-events: none; }
+
+    .item { position: absolute; left: 120px; right: 192px; top: 330px; display: flex; flex-direction: column; align-items: center; }
+    .icard { width: 640px; border-radius: 30px; overflow: hidden; border: 6px solid #fff; background: #fff;
+             box-shadow: 0 26px 70px rgba(0,0,0,.5); margin-bottom: -36px; }
+    .icard img { width: 100%; display: block; }
+    .ipill { position: relative; display: inline-flex; align-items: center; gap: 22px; padding: 14px 40px 14px 14px; border-radius: 999px;
+             white-space: nowrap; background: var(--ember); color: #fff; box-shadow: 0 14px 40px rgba(0,0,0,.45); }
+    .inum { width: 84px; height: 84px; border-radius: 50%; display: flex; align-items: center; justify-content: center;
+            background: var(--gold); color: var(--btn-ink); font: 800 54px/1 var(--serif); }
+    .iname { font: 800 54px/1 var(--serif); }
+    .idots { display: flex; gap: 12px; margin-top: 22px; padding: 12px 18px; border-radius: 999px; background: rgba(6,12,14,.55); }
+    .idots i { width: 18px; height: 18px; border-radius: 50%; background: rgba(255,255,255,.35); }
+    .idots i.on { background: var(--gold); }
+
+  </style>
+  <div id="root" data-composition-id="i-organisasi" data-start="0" data-duration="1.2667" data-width="1080" data-height="1920">
+    <div id="i-organisasi-wrap" class="item">
+      
+      <div id="i-organisasi-pill" class="ipill"><span class="inum">5</span><span class="iname">Carta Organisasi</span></div>
+      <div class="idots"><i id="i-organisasi-d1" class="on"></i><i id="i-organisasi-d2" class="on"></i><i id="i-organisasi-d3" class="on"></i><i id="i-organisasi-d4" class="on"></i><i id="i-organisasi-d5" class="on"></i><i id="i-organisasi-d6" class=""></i><i id="i-organisasi-d7" class=""></i><i id="i-organisasi-d8" class=""></i></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#i-organisasi-pill", {opacity: 0, y: 30, scale: 0.8}, {opacity: 1, y: 0, scale: 1, duration: 0.32, ease: "back.out(1.7)"}, 0);
+    tl.fromTo("#i-organisasi-d5", {scale: 0}, {scale: 1, duration: 0.35, ease: "back.out(3)"}, 0.1);
+    tl.to("#i-organisasi-wrap", {opacity: 0, duration: 0.1, ease: "power2.in"}, 1.1667);
+    window.__timelines["i-organisasi"] = tl;
+  </script>
+</template>
