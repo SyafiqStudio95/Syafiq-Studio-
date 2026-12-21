@@ -1,0 +1,22 @@
+# src start end [. = sentence end] | caption groups (*word* = emphasis)
+c1 0.10 1.23 . | Kereta *sepah* lagi?
+c1 1.69 2.98 . | Jangan terus *marah*.
+c1 3.41 5.83 . | Anak-anak kecil|mana reti jaga|*kebersihan*.
+c1 6.37 9.10 . | Isteri pula|dah *penat* melayan|mereka seharian.
+c1 9.65 10.73 | Ambil vacuum *Dagmara*,
+c1 10.96 11.91 . | selesaikan *sendiri*.
+c1 12.41 14.15 . | *Cordless*,|tak perlu cari *plug*.
+c1 14.75 16.03 | Motor *200W*,
+c1 16.30 17.57 | bateri *20V*,
+c1 17.92 19.92 . | ringan *650* *gram*.
+c1 20.38 22.61 . | Boleh juga guna untuk|*sofa* dan *meja* kerja.
+c1 23.06 23.98 . | Kotak ni *lengkap*.
+c1 24.40 25.19 | Ada *vacuum*,
+c1 25.43 27.65 | *bateri* DAG-X 20V
+c1 27.78 29.72 | *4.0Ah*,
+c1 30.13 32.02 | *charger* 1.0A
+c1 32.10 33.46 . | dan set *nozzle*.
+c1 33.92 35.40 | Jaga *kebersihan* kereta,
+c1 35.61 37.43 . | jaga mental|*anak* dan *isteri*.
+c1 37.85 39.19 . | Rumah tangga *harmoni*.
+c1 39.71 42.04 . | Tekan *beg* *kuning*|dan letak dalam *troli*.

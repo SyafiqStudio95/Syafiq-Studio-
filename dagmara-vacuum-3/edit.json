@@ -1,0 +1,821 @@
+{
+ "edl": [
+  {
+   "src": "c1",
+   "in": 0.05,
+   "out": 1.39,
+   "a": 0.1,
+   "b": 1.23,
+   "z": 1.0,
+   "note": "Kereta sepah lagi?",
+   "cap": "Kereta *sepah* lagi?"
+  },
+  {
+   "src": "c1",
+   "in": 1.64,
+   "out": 3.14,
+   "a": 1.69,
+   "b": 2.98,
+   "z": 1.08,
+   "note": "Jangan terus marah.",
+   "cap": "Jangan terus *marah*."
+  },
+  {
+   "src": "c1",
+   "in": 3.36,
+   "out": 5.99,
+   "a": 3.41,
+   "b": 5.83,
+   "z": 1.0,
+   "note": "Anak-anak kecil mana reti jaga kebersihan.",
+   "cap": "Anak-anak kecil|mana reti jaga|*kebersihan*."
+  },
+  {
+   "src": "c1",
+   "in": 6.32,
+   "out": 9.26,
+   "a": 6.37,
+   "b": 9.1,
+   "z": 1.14,
+   "note": "Isteri pula dah penat melayan mereka seharian.",
+   "cap": "Isteri pula|dah *penat* melayan|mereka seharian."
+  },
+  {
+   "src": "c1",
+   "in": 9.6,
+   "out": 10.81,
+   "a": 9.65,
+   "b": 10.73,
+   "z": 1.0,
+   "note": "Ambil vacuum Dagmara,",
+   "cap": "Ambil vacuum *Dagmara*,"
+  },
+  {
+   "src": "c1",
+   "in": 10.91,
+   "out": 12.07,
+   "a": 10.96,
+   "b": 11.91,
+   "z": 1.08,
+   "note": "selesaikan sendiri.",
+   "cap": "selesaikan *sendiri*."
+  },
+  {
+   "src": "c1",
+   "in": 12.36,
+   "out": 14.31,
+   "a": 12.41,
+   "b": 14.15,
+   "z": 1.0,
+   "note": "Cordless, tak perlu cari plug.",
+   "cap": "*Cordless*,|tak perlu cari *plug*."
+  },
+  {
+   "src": "c1",
+   "in": 14.7,
+   "out": 16.11,
+   "a": 14.75,
+   "b": 16.03,
+   "z": 1.14,
+   "note": "Motor 200W,",
+   "cap": "Motor *200W*,"
+  },
+  {
+   "src": "c1",
+   "in": 16.25,
+   "out": 17.65,
+   "a": 16.3,
+   "b": 17.57,
+   "z": 1.0,
+   "note": "bateri 20V,",
+   "cap": "bateri *20V*,"
+  },
+  {
+   "src": "c1",
+   "in": 17.87,
+   "out": 20.08,
+   "a": 17.92,
+   "b": 19.92,
+   "z": 1.08,
+   "note": "ringan 650 gram.",
+   "cap": "ringan *650* *gram*."
+  },
+  {
+   "src": "c1",
+   "in": 20.33,
+   "out": 22.77,
+   "a": 20.38,
+   "b": 22.61,
+   "z": 1.0,
+   "note": "Boleh juga guna untuk sofa dan meja kerja.",
+   "cap": "Boleh juga guna untuk|*sofa* dan *meja* kerja."
+  },
+  {
+   "src": "c1",
+   "in": 23.01,
+   "out": 24.14,
+   "a": 23.06,
+   "b": 23.98,
+   "z": 1.14,
+   "note": "Kotak ni lengkap.",
+   "cap": "Kotak ni *lengkap*."
+  },
+  {
+   "src": "c1",
+   "in": 24.35,
+   "out": 25.27,
+   "a": 24.4,
+   "b": 25.19,
+   "z": 1.0,
+   "note": "Ada vacuum,",
+   "cap": "Ada *vacuum*,"
+  },
+  {
+   "src": "c1",
+   "in": 25.38,
+   "out": 27.73,
+   "a": 25.43,
+   "b": 27.65,
+   "z": 1.08,
+   "note": "bateri DAG-X 20V",
+   "cap": "*bateri* DAG-X 20V"
+  },
+  {
+   "src": "c1",
+   "in": 27.73,
+   "out": 29.8,
+   "a": 27.78,
+   "b": 29.72,
+   "z": 1.0,
+   "note": "4.0Ah,",
+   "cap": "*4.0Ah*,"
+  },
+  {
+   "src": "c1",
+   "in": 30.08,
+   "out": 32.05,
+   "a": 30.13,
+   "b": 32.02,
+   "z": 1.14,
+   "note": "charger 1.0A",
+   "cap": "*charger* 1.0A"
+  },
+  {
+   "src": "c1",
+   "in": 32.05,
+   "out": 33.62,
+   "a": 32.1,
+   "b": 33.46,
+   "z": 1.0,
+   "note": "dan set nozzle.",
+   "cap": "dan set *nozzle*."
+  },
+  {
+   "src": "c1",
+   "in": 33.87,
+   "out": 35.48,
+   "a": 33.92,
+   "b": 35.4,
+   "z": 1.08,
+   "note": "Jaga kebersihan kereta,",
+   "cap": "Jaga *kebersihan* kereta,"
+  },
+  {
+   "src": "c1",
+   "in": 35.56,
+   "out": 37.59,
+   "a": 35.61,
+   "b": 37.43,
+   "z": 1.0,
+   "note": "jaga mental anak dan isteri.",
+   "cap": "jaga mental|*anak* dan *isteri*."
+  },
+  {
+   "src": "c1",
+   "in": 37.8,
+   "out": 39.35,
+   "a": 37.85,
+   "b": 39.19,
+   "z": 1.14,
+   "note": "Rumah tangga harmoni.",
+   "cap": "Rumah tangga *harmoni*."
+  },
+  {
+   "src": "c1",
+   "in": 39.66,
+   "out": 42.2,
+   "a": 39.71,
+   "b": 42.04,
+   "z": 1.0,
+   "note": "Tekan beg kuning dan letak dalam troli.",
+   "cap": "Tekan *beg* *kuning*|dan letak dalam *troli*."
+  }
+ ],
+ "sources": {
+  "c1": "assets/video/c1.mp4",
+  "c2": "assets/video/c2.mp4",
+  "c3": "assets/video/c3.mp4",
+  "c4": "assets/video/c4.mp4",
+  "c5": "assets/video/c5.mp4",
+  "c6": "assets/video/c6.mp4",
+  "c7": "assets/video/c7.mp4",
+  "c8": "assets/video/c8.mp4",
+  "c9": "assets/video/c9.mp4",
+  "c10": "assets/video/c10.mp4",
+  "c11": "assets/video/c11.mp4",
+  "c12": "assets/video/c12.mp4"
+ },
+ "theme": {
+  "fonts": [
+   [
+    "Poppins",
+    "assets/fonts/Poppins-600.woff2",
+    600
+   ],
+   [
+    "Poppins",
+    "assets/fonts/Poppins-800.woff2",
+    800
+   ],
+   [
+    "Inter",
+    "assets/fonts/Inter-400.woff2",
+    400
+   ],
+   [
+    "Inter",
+    "assets/fonts/Inter-700.woff2",
+    700
+   ]
+  ],
+  "tokens": {
+   "--ink": "#071417",
+   "--paper": "#ffffff",
+   "--gold": "#ffd23f",
+   "--gold-deep": "#ffb400",
+   "--gold-hi": "#ffe45c",
+   "--btn-ink": "#1d1400",
+   "--ember": "#00a3b4",
+   "--serif": "\"Poppins\", Arial, sans-serif",
+   "--sans": "\"Inter\", Arial, sans-serif",
+   "--em-style": "normal",
+   "--cap-right": "300px",
+   "--cta-size": "112px",
+   "--title-size": "112px",
+   "--slam-size": "118px",
+   "--hook-scrim": ".45",
+   "--panel": "440px",
+   "--vol-w": "205px",
+   "--row-shift": "80px"
+  }
+ },
+ "grade": {
+  "note": "Soft teal-amber; product teal kept (LUT leaves cyan alone)",
+  "base": {
+   "intensity": 1,
+   "adjust": {
+    "contrast": 0.1,
+    "highlights": -0.16,
+    "shadows": 0.07,
+    "whites": -0.02,
+    "blacks": -0.02,
+    "vibrance": 0.05,
+    "saturation": -0.02
+   },
+   "wheels": {
+    "shadows": {
+     "hue": 195,
+     "amount": 0.1,
+     "level": -0.02
+    },
+    "highlights": {
+     "hue": 38,
+     "amount": 0.07,
+     "level": 0
+    }
+   },
+   "details": {
+    "vignette": 0.22,
+    "vignetteFeather": 0.7,
+    "grain": 0.04
+   }
+  },
+  "exposure": {
+   "c1": 0.08,
+   "c2": 0.16,
+   "c3": 0.12,
+   "c4": 0.08,
+   "c5": 0.08,
+   "c6": 0.08,
+   "c7": 0.08,
+   "c8": 0.08,
+   "c9": 0.04,
+   "c10": 0.08,
+   "c11": 0.08,
+   "c12": 0.04
+  },
+  "bakedLut": "grading/teal-amber.cube"
+ },
+ "hook": {
+  "overVoice": true,
+  "clips": [
+   {
+    "src": "c10",
+    "in": 18.2,
+    "out": 19.1333
+   },
+   {
+    "src": "c11",
+    "in": 5.6,
+    "out": 6.5667
+   },
+   {
+    "src": "c4",
+    "in": 47.6,
+    "out": 48.5333
+   }
+  ],
+  "lines": [
+   {
+    "text": "Kereta sepah",
+    "style": "question",
+    "y": 620,
+    "in": 0.05,
+    "out": 1.3333
+   },
+   {
+    "text": "LAGI?",
+    "style": "slam",
+    "y": 900,
+    "in": 0.68,
+    "out": 1.3333
+   },
+   {
+    "text": "Jangan terus",
+    "style": "question",
+    "y": 620,
+    "in": 1.3667,
+    "out": 2.8333
+   },
+   {
+    "text": "MARAH!",
+    "style": "slam",
+    "y": 900,
+    "in": 2.1333,
+    "out": 2.8333
+   }
+  ]
+ },
+ "overlays": [
+  {
+   "mode": "full",
+   "src": "c10",
+   "in": 12.5,
+   "at": 2.8333,
+   "dur": 1.3333
+  },
+  {
+   "mode": "full",
+   "src": "c10",
+   "in": 16.1,
+   "at": 4.1667,
+   "dur": 1.3
+  },
+  {
+   "mode": "full",
+   "src": "c2",
+   "in": 5.5,
+   "at": 5.4667,
+   "dur": 2.9333
+  },
+  {
+   "mode": "full",
+   "src": "c6",
+   "in": 33.4,
+   "at": 8.4,
+   "dur": 1.3
+  },
+  {
+   "mode": "full",
+   "src": "c7",
+   "in": 1.6,
+   "at": 9.7,
+   "dur": 1.0667
+  },
+  {
+   "mode": "full",
+   "src": "c6",
+   "in": 24.0,
+   "at": 10.7667,
+   "dur": 0.7667
+  },
+  {
+   "mode": "full",
+   "src": "c7",
+   "in": 4.0,
+   "at": 11.5333,
+   "dur": 1.1667
+  },
+  {
+   "mode": "full",
+   "src": "c5",
+   "in": 15.0,
+   "at": 12.7,
+   "dur": 1.4
+  },
+  {
+   "mode": "full",
+   "src": "c6",
+   "in": 9.6,
+   "at": 14.1,
+   "dur": 1.4
+  },
+  {
+   "mode": "full",
+   "src": "c6",
+   "in": 26.2,
+   "at": 15.5,
+   "dur": 2.2
+  },
+  {
+   "mode": "full",
+   "src": "c3",
+   "in": 0.3,
+   "at": 17.7,
+   "dur": 2.4333
+  },
+  {
+   "mode": "full",
+   "src": "c5",
+   "in": 10.0,
+   "at": 20.1333,
+   "dur": 1.1333
+  },
+  {
+   "mode": "full",
+   "src": "c5",
+   "in": 16.0,
+   "at": 21.2667,
+   "dur": 0.9333
+  },
+  {
+   "mode": "full",
+   "src": "c6",
+   "in": 9.0,
+   "at": 22.2,
+   "dur": 2.3667
+  },
+  {
+   "mode": "full",
+   "src": "c6",
+   "in": 18.4,
+   "at": 24.5667,
+   "dur": 2.0667
+  },
+  {
+   "mode": "full",
+   "src": "c6",
+   "in": 42.0,
+   "at": 26.6333,
+   "dur": 1.9667
+  },
+  {
+   "mode": "full",
+   "src": "c6",
+   "in": 43.9,
+   "at": 28.6,
+   "dur": 1.6
+  },
+  {
+   "mode": "full",
+   "src": "c7",
+   "in": 11.0,
+   "at": 30.2,
+   "dur": 0.8
+  },
+  {
+   "mode": "full",
+   "src": "c12",
+   "in": 5.6,
+   "at": 31.0,
+   "dur": 0.8
+  },
+  {
+   "mode": "full",
+   "src": "c4",
+   "in": 18.0,
+   "at": 31.8,
+   "dur": 2.0333
+  },
+  {
+   "mode": "full",
+   "src": "c10",
+   "in": 29.1,
+   "at": 33.8333,
+   "dur": 1.5333
+  },
+  {
+   "mode": "full",
+   "src": "c6",
+   "in": 53.6,
+   "at": 35.3667,
+   "dur": 2.5333
+  }
+ ],
+ "tail": {
+  "src": "c5",
+  "in": 3.4,
+  "dur": 1.6
+ },
+ "cards": [
+  {
+   "id": "p-anak",
+   "kind": "photo",
+   "in": 2.8333,
+   "out": 5.4,
+   "image": "assets/images/anak-kereta.jpg",
+   "pos": "50% 60%",
+   "tag": "Mana reti jaga kebersihan"
+  },
+  {
+   "id": "p-isteri",
+   "kind": "photo",
+   "in": 5.4667,
+   "out": 8.3333,
+   "image": "assets/images/isteri-penat.jpg",
+   "pos": "50% 45%",
+   "tag": "Isteri dah penat"
+  },
+  {
+   "id": "title-main",
+   "kind": "title",
+   "in": 8.4,
+   "out": 10.7,
+   "kicker": "Ambil vacuum",
+   "title": "Dagmara",
+   "sub": "selesaikan sendiri",
+   "y": 330
+  },
+  {
+   "id": "t-cordless",
+   "kind": "title",
+   "in": 10.7667,
+   "out": 12.6333,
+   "kicker": "Tanpa wayar",
+   "title": "Cordless",
+   "sub": "tak perlu plug",
+   "y": 330
+  },
+  {
+   "id": "f-200w",
+   "kind": "feature",
+   "in": 12.7,
+   "out": 14.0333,
+   "image": "assets/images/k-motor.jpg",
+   "pos": "50% 40%",
+   "stat": "200W",
+   "label": "motor"
+  },
+  {
+   "id": "f-20v",
+   "kind": "feature",
+   "in": 14.1,
+   "out": 15.4333,
+   "image": "assets/images/k-20v.jpg",
+   "pos": "50% 88%",
+   "stat": "20V",
+   "label": "bateri"
+  },
+  {
+   "id": "f-650g",
+   "kind": "feature",
+   "in": 15.5,
+   "out": 17.6333,
+   "image": "assets/images/k-ringan.jpg",
+   "pos": "50% 45%",
+   "stat": "650g",
+   "label": "ringan, senang dibawa"
+  },
+  {
+   "id": "tri-guna",
+   "kind": "trilogy",
+   "in": 17.7,
+   "out": 20.0667,
+   "head": "Bukan kereta saja",
+   "items": [
+    {
+     "at": 17.7,
+     "num": "1",
+     "label": "Kereta"
+    },
+    {
+     "at": 18.7,
+     "num": "2",
+     "label": "Sofa"
+    },
+    {
+     "at": 19.2,
+     "num": "3",
+     "label": "Meja"
+    }
+   ]
+  },
+  {
+   "id": "f-set",
+   "kind": "feature",
+   "in": 28.6,
+   "out": 30.1333,
+   "image": "assets/images/k-set.jpg",
+   "pos": "50% 45%",
+   "stat": "SET LENGKAP",
+   "statSize": 92,
+   "label": "bateri · charger · nozzle"
+  },
+  {
+   "id": "p-tenang",
+   "kind": "photo",
+   "in": 31.8,
+   "out": 33.7667,
+   "image": "assets/images/anak-lena.jpg",
+   "pos": "50% 60%",
+   "tag": "Anak & isteri tenang"
+  },
+  {
+   "id": "t-harmoni",
+   "kind": "title",
+   "in": 33.8333,
+   "out": 35.3,
+   "kicker": "Rumah tangga",
+   "title": "Harmoni",
+   "sub": "hati tenang",
+   "y": 330
+  },
+  {
+   "id": "cta",
+   "kind": "cta",
+   "in": 35.3667,
+   "buttonAt": 35.8333,
+   "pulseAt": 36.8667,
+   "kicker": "Vacuum kereta",
+   "title": "Dagmara",
+   "by": "cordless · set lengkap",
+   "button": "Tekan beg kuning"
+  }
+ ],
+ "sfx": [
+  {
+   "file": "whoosh.mp3",
+   "at": 0.1333,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": 2.1333,
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.3
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 10.7667,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 20.1333,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 22.2,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 26.6333,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 30.2,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 35.3667,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "pop.mp3",
+   "at": 2.8667,
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": 5.5,
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": 12.7333,
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": 14.1333,
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": 15.5333,
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": 28.6333,
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": 31.8333,
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": 17.7333,
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": 18.7,
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": 19.2,
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.22
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": 8.4,
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.3
+  },
+  {
+   "file": "sparkle.mp3",
+   "at": 8.5,
+   "lead": 0,
+   "dur": 1.8,
+   "vol": 0.22
+  },
+  {
+   "file": "sparkle.mp3",
+   "at": 33.9333,
+   "lead": 0,
+   "dur": 1.8,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": 35.8333,
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  }
+ ]
+}
