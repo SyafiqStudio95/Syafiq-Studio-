@@ -72,23 +72,13 @@
   },
   {
    "src": "c1",
-   "in": 14.7,
-   "out": 16.11,
-   "a": 14.75,
-   "b": 16.03,
-   "z": 1.14,
-   "note": "Motor 200W,",
-   "cap": "Motor *200W*,"
-  },
-  {
-   "src": "c1",
    "in": 16.25,
    "out": 17.65,
    "a": 16.3,
    "b": 17.57,
    "z": 1.0,
-   "note": "bateri 20V,",
-   "cap": "bateri *20V*,"
+   "note": "Bateri 20V,",
+   "cap": "Bateri *20V*,"
   },
   {
    "src": "c1",
@@ -418,107 +408,100 @@
   },
   {
    "mode": "full",
-   "src": "c5",
-   "in": 15.0,
+   "src": "c6",
+   "in": 9.6,
    "at": 12.7,
    "dur": 1.4
   },
   {
    "mode": "full",
    "src": "c6",
-   "in": 9.6,
-   "at": 14.1,
-   "dur": 1.4
-  },
-  {
-   "mode": "full",
-   "src": "c6",
    "in": 26.2,
-   "at": 15.5,
+   "at": 14.1,
    "dur": 2.2
   },
   {
    "mode": "full",
    "src": "c3",
    "in": 0.3,
-   "at": 17.7,
+   "at": 16.3,
    "dur": 2.4333
   },
   {
    "mode": "full",
    "src": "c5",
    "in": 10.0,
-   "at": 20.1333,
+   "at": 18.7333,
    "dur": 1.1333
   },
   {
    "mode": "full",
    "src": "c5",
    "in": 16.0,
-   "at": 21.2667,
+   "at": 19.8667,
    "dur": 0.9333
   },
   {
    "mode": "full",
    "src": "c6",
    "in": 9.0,
-   "at": 22.2,
+   "at": 20.8,
    "dur": 2.3667
   },
   {
    "mode": "full",
    "src": "c6",
    "in": 18.4,
-   "at": 24.5667,
+   "at": 23.1667,
    "dur": 2.0667
   },
   {
    "mode": "full",
    "src": "c6",
    "in": 42.0,
-   "at": 26.6333,
+   "at": 25.2333,
    "dur": 1.9667
   },
   {
    "mode": "full",
    "src": "c6",
    "in": 43.9,
-   "at": 28.6,
+   "at": 27.2,
    "dur": 1.6
   },
   {
    "mode": "full",
    "src": "c7",
    "in": 11.0,
-   "at": 30.2,
+   "at": 28.8,
    "dur": 0.8
   },
   {
    "mode": "full",
    "src": "c12",
    "in": 5.6,
-   "at": 31.0,
+   "at": 29.6,
    "dur": 0.8
   },
   {
    "mode": "full",
    "src": "c4",
    "in": 18.0,
-   "at": 31.8,
+   "at": 30.4,
    "dur": 2.0333
   },
   {
    "mode": "full",
    "src": "c10",
    "in": 29.1,
-   "at": 33.8333,
+   "at": 32.4333,
    "dur": 1.5333
   },
   {
    "mode": "full",
    "src": "c6",
    "in": 53.6,
-   "at": 35.3667,
+   "at": 33.9667,
    "dur": 2.5333
   }
  ],
@@ -567,20 +550,10 @@
    "y": 330
   },
   {
-   "id": "f-200w",
+   "id": "f-20v",
    "kind": "feature",
    "in": 12.7,
    "out": 14.0333,
-   "image": "assets/images/k-motor.jpg",
-   "pos": "50% 40%",
-   "stat": "200W",
-   "label": "motor"
-  },
-  {
-   "id": "f-20v",
-   "kind": "feature",
-   "in": 14.1,
-   "out": 15.4333,
    "image": "assets/images/k-20v.jpg",
    "pos": "50% 88%",
    "stat": "20V",
@@ -589,8 +562,8 @@
   {
    "id": "f-650g",
    "kind": "feature",
-   "in": 15.5,
-   "out": 17.6333,
+   "in": 14.1,
+   "out": 16.2333,
    "image": "assets/images/k-ringan.jpg",
    "pos": "50% 45%",
    "stat": "650g",
@@ -599,22 +572,22 @@
   {
    "id": "tri-guna",
    "kind": "trilogy",
-   "in": 17.7,
-   "out": 20.0667,
+   "in": 16.3,
+   "out": 18.6667,
    "head": "Bukan kereta saja",
    "items": [
     {
-     "at": 17.7,
+     "at": 16.3,
      "num": "1",
      "label": "Kereta"
     },
     {
-     "at": 18.7,
+     "at": 17.3,
      "num": "2",
      "label": "Sofa"
     },
     {
-     "at": 19.2,
+     "at": 17.8,
      "num": "3",
      "label": "Meja"
     }
@@ -623,8 +596,8 @@
   {
    "id": "f-set",
    "kind": "feature",
-   "in": 28.6,
-   "out": 30.1333,
+   "in": 27.2,
+   "out": 28.7333,
    "image": "assets/images/k-set.jpg",
    "pos": "50% 45%",
    "stat": "SET LENGKAP",
@@ -634,8 +607,8 @@
   {
    "id": "p-tenang",
    "kind": "photo",
-   "in": 31.8,
-   "out": 33.7667,
+   "in": 30.4,
+   "out": 32.3667,
    "image": "assets/images/anak-lena.jpg",
    "pos": "50% 60%",
    "tag": "Anak & isteri tenang"
@@ -643,8 +616,8 @@
   {
    "id": "t-harmoni",
    "kind": "title",
-   "in": 33.8333,
-   "out": 35.3,
+   "in": 32.4333,
+   "out": 33.9,
    "kicker": "Rumah tangga",
    "title": "Harmoni",
    "sub": "hati tenang",
@@ -653,9 +626,9 @@
   {
    "id": "cta",
    "kind": "cta",
-   "in": 35.3667,
-   "buttonAt": 35.8333,
-   "pulseAt": 36.8667,
+   "in": 33.9667,
+   "buttonAt": 34.4333,
+   "pulseAt": 35.4667,
    "kicker": "Vacuum kereta",
    "title": "Dagmara",
    "by": "cordless · set lengkap",
@@ -686,35 +659,35 @@
   },
   {
    "file": "whoosh.mp3",
-   "at": 20.1333,
+   "at": 18.7333,
    "lead": 0.13,
    "dur": 0.57,
    "vol": 0.25
   },
   {
    "file": "whoosh.mp3",
-   "at": 22.2,
+   "at": 20.8,
    "lead": 0.13,
    "dur": 0.57,
    "vol": 0.25
   },
   {
    "file": "whoosh.mp3",
-   "at": 26.6333,
+   "at": 25.2333,
    "lead": 0.13,
    "dur": 0.57,
    "vol": 0.25
   },
   {
    "file": "whoosh.mp3",
-   "at": 30.2,
+   "at": 28.8,
    "lead": 0.13,
    "dur": 0.57,
    "vol": 0.25
   },
   {
    "file": "whoosh.mp3",
-   "at": 35.3667,
+   "at": 33.9667,
    "lead": 0.13,
    "dur": 0.57,
    "vol": 0.25
@@ -749,42 +722,35 @@
   },
   {
    "file": "pop.mp3",
-   "at": 15.5333,
+   "at": 27.2333,
    "lead": 0.1,
    "dur": 0.72,
    "vol": 0.3
   },
   {
    "file": "pop.mp3",
-   "at": 28.6333,
+   "at": 30.4333,
    "lead": 0.1,
    "dur": 0.72,
    "vol": 0.3
   },
   {
    "file": "pop.mp3",
-   "at": 31.8333,
-   "lead": 0.1,
-   "dur": 0.72,
-   "vol": 0.3
-  },
-  {
-   "file": "pop.mp3",
-   "at": 17.7333,
+   "at": 16.3333,
    "lead": 0.1,
    "dur": 0.72,
    "vol": 0.22
   },
   {
    "file": "pop.mp3",
-   "at": 18.7,
+   "at": 17.3,
    "lead": 0.1,
    "dur": 0.72,
    "vol": 0.22
   },
   {
    "file": "pop.mp3",
-   "at": 19.2,
+   "at": 17.8,
    "lead": 0.1,
    "dur": 0.72,
    "vol": 0.22
@@ -805,14 +771,14 @@
   },
   {
    "file": "sparkle.mp3",
-   "at": 33.9333,
+   "at": 32.5333,
    "lead": 0,
    "dur": 1.8,
    "vol": 0.22
   },
   {
    "file": "pop.mp3",
-   "at": 35.8333,
+   "at": 34.4333,
    "lead": 0.1,
    "dur": 0.72,
    "vol": 0.3

@@ -6,8 +6,8 @@ c1 6.37 9.10 . | Isteri pula|dah *penat* melayan|mereka seharian.
 c1 9.65 10.73 | Ambil vacuum *Dagmara*,
 c1 10.96 11.91 . | selesaikan *sendiri*.
 c1 12.41 14.15 . | *Cordless*,|tak perlu cari *plug*.
-c1 14.75 16.03 | Motor *200W*,
-c1 16.30 17.57 | bateri *20V*,
+# dropped (unit label says 120W): c1 14.75 16.03 Motor 200W
+c1 16.30 17.57 | Bateri *20V*,
 c1 17.92 19.92 . | ringan *650* *gram*.
 c1 20.38 22.61 . | Boleh juga guna untuk|*sofa* dan *meja* kerja.
 c1 23.06 23.98 . | Kotak ni *lengkap*.
