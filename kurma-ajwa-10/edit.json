@@ -1,0 +1,844 @@
+{
+ "sources": {
+  "c1": "assets/video/c1.mp4",
+  "v1": "assets/video/v1.mp4",
+  "v2": "assets/video/v2.mp4",
+  "v3": "assets/video/v3.mp4",
+  "v4": "assets/video/v4.mp4",
+  "v5": "assets/video/v5.mp4",
+  "v6": "assets/video/v6.mp4",
+  "v7": "assets/video/v7.mp4",
+  "v8": "assets/video/v8.mp4",
+  "v9": "assets/video/v9.mp4",
+  "v10": "assets/video/v10.mp4"
+ },
+ "theme": {
+  "fonts": [
+   [
+    "Poppins",
+    "assets/fonts/Poppins-600.woff2",
+    600
+   ],
+   [
+    "Poppins",
+    "assets/fonts/Poppins-800.woff2",
+    800
+   ],
+   [
+    "Inter",
+    "assets/fonts/Inter-400.woff2",
+    400
+   ],
+   [
+    "Inter",
+    "assets/fonts/Inter-700.woff2",
+    700
+   ]
+  ],
+  "tokens": {
+   "--ink": "#120a06",
+   "--paper": "#ffffff",
+   "--gold": "#ffd23f",
+   "--gold-deep": "#e0a800",
+   "--gold-hi": "#ffe680",
+   "--btn-ink": "#1d1400",
+   "--ember": "#b0412a",
+   "--serif": "\"Poppins\", Arial, sans-serif",
+   "--sans": "\"Inter\", Arial, sans-serif",
+   "--em-style": "normal",
+   "--cap-right": "300px",
+   "--cta-size": "112px",
+   "--title-size": "104px",
+   "--slam-size": "120px",
+   "--hook-scrim": ".45",
+   "--panel": "440px"
+  }
+ },
+ "grade": {
+  "note": "Teal-amber as in the reference: quieter blue table, warmer dates; the dark bag shots lifted.",
+  "base": {
+   "intensity": 1,
+   "adjust": {
+    "contrast": 0.1,
+    "highlights": -0.14,
+    "shadows": 0.08,
+    "whites": 0.02,
+    "blacks": -0.03,
+    "temperature": 0.05,
+    "vibrance": 0.12,
+    "saturation": 0.03
+   },
+   "wheels": {
+    "highlights": {
+     "hue": 45,
+     "amount": 0.04,
+     "level": 0
+    }
+   },
+   "details": {
+    "vignette": 0.08,
+    "vignetteFeather": 0.75
+   }
+  },
+  "exposure": {
+   "c1": 0,
+   "v1": 0.15,
+   "v2": 0.2,
+   "v3": 0.1,
+   "v4": 0,
+   "v5": 0,
+   "v6": 0,
+   "v7": 0,
+   "v8": 0,
+   "v9": 0,
+   "v10": 0
+  },
+  "bakedLut": "grading/teal-amber.cube"
+ },
+ "edl": [
+  {
+   "src": "c1",
+   "in": 0.08,
+   "out": 6.17,
+   "a": 0.13,
+   "b": 6.09,
+   "z": 1.0,
+   "note": "Para sahabat menceritakan bahawa Rasulullah sallallahu alaihi wasallam, ialah manusia yang",
+   "cap": "Para sahabat|menceritakan bahawa|*Rasulullah* sallallahu|alaihi wasallam,|ialah manusia yang"
+  },
+  {
+   "src": "c1",
+   "in": 6.23,
+   "out": 7.51,
+   "a": 6.28,
+   "b": 7.35,
+   "z": 1.08,
+   "note": "paling dermawan.",
+   "cap": "paling *dermawan*."
+  },
+  {
+   "src": "c1",
+   "in": 7.62,
+   "out": 8.83,
+   "a": 7.67,
+   "b": 8.75,
+   "z": 1.0,
+   "note": "Dan baginda",
+   "cap": "Dan baginda"
+  },
+  {
+   "src": "c1",
+   "in": 8.91,
+   "out": 11.38,
+   "a": 8.96,
+   "b": 11.22,
+   "z": 1.14,
+   "note": "paling dermawan pada bulan Ramadan.",
+   "cap": "paling *dermawan*|pada bulan *Ramadan*."
+  },
+  {
+   "src": "c1",
+   "in": 11.61,
+   "out": 14.09,
+   "a": 11.66,
+   "b": 13.93,
+   "z": 1.0,
+   "note": "Ramadan bukan sekadar menahan lapar.",
+   "cap": "Ramadan bukan sekadar|menahan *lapar*."
+  },
+  {
+   "src": "c1",
+   "in": 14.4,
+   "out": 16.44,
+   "a": 14.45,
+   "b": 16.28,
+   "z": 1.08,
+   "note": "Ia bulan untuk memberi.",
+   "cap": "Ia bulan|untuk *memberi*."
+  },
+  {
+   "src": "c1",
+   "in": 16.71,
+   "out": 18.37,
+   "a": 16.76,
+   "b": 18.21,
+   "z": 1.0,
+   "note": "Mulakan dengan perkara kecil.",
+   "cap": "Mulakan dengan|perkara *kecil*."
+  },
+  {
+   "src": "c1",
+   "in": 18.45,
+   "out": 25.81,
+   "a": 18.5,
+   "b": 25.65,
+   "z": 1.14,
+   "note": "Hantarkan 1 pek kurma Ajwa ke surau atau masjid berhampiran, supaya jemaah dapat berbuka dengan manisan yang baik.",
+   "cap": "Hantarkan *1* *pek*|kurma Ajwa ke *surau*|atau *masjid* berhampiran,|supaya jemaah|dapat *berbuka* dengan|manisan yang baik."
+  },
+  {
+   "src": "c1",
+   "in": 25.95,
+   "out": 28.04,
+   "a": 26.0,
+   "b": 27.88,
+   "z": 1.0,
+   "note": "Kurma mudah dikongsi.",
+   "cap": "Kurma mudah|*dikongsi*."
+  },
+  {
+   "src": "c1",
+   "in": 28.23,
+   "out": 30.97,
+   "a": 28.28,
+   "b": 30.89,
+   "z": 1.08,
+   "note": "Tidak perlu dimasak, tidak perlu disejukkan,",
+   "cap": "Tidak perlu *dimasak*,|tidak perlu disejukkan,"
+  },
+  {
+   "src": "c1",
+   "in": 30.97,
+   "out": 34.44,
+   "a": 31.02,
+   "b": 34.28,
+   "z": 1.0,
+   "note": "dan membekalkan tenaga semula jadi serta serat.",
+   "cap": "dan membekalkan|*tenaga* semula jadi|serta *serat*."
+  },
+  {
+   "src": "c1",
+   "in": 34.76,
+   "out": 36.52,
+   "a": 34.81,
+   "b": 36.44,
+   "z": 1.14,
+   "note": "Berbuka secara sederhana,",
+   "cap": "Berbuka secara|*sederhana*,"
+  },
+  {
+   "src": "c1",
+   "in": 36.65,
+   "out": 38.47,
+   "a": 36.7,
+   "b": 38.31,
+   "z": 1.0,
+   "note": "bersedekah dengan ikhlas.",
+   "cap": "bersedekah|dengan *ikhlas*."
+  },
+  {
+   "src": "c1",
+   "in": 38.61,
+   "out": 40.84,
+   "a": 38.66,
+   "b": 40.76,
+   "z": 1.08,
+   "note": "Kurma Ajwa Mix satu kilogram,",
+   "cap": "Kurma *Ajwa* *Mix*|satu kilogram,"
+  },
+  {
+   "src": "c1",
+   "in": 40.87,
+   "out": 42.24,
+   "a": 40.92,
+   "b": 42.08,
+   "z": 1.0,
+   "note": "daripada Uhud Food.",
+   "cap": "daripada *Uhud* *Food*."
+  },
+  {
+   "src": "c1",
+   "in": 42.46,
+   "out": 43.84,
+   "a": 42.51,
+   "b": 43.77,
+   "z": 1.14,
+   "note": "Tekan beg kuning sekarang,",
+   "cap": "Tekan *beg* *kuning*|sekarang,"
+  },
+  {
+   "src": "c1",
+   "in": 43.84,
+   "out": 45.26,
+   "a": 43.89,
+   "b": 45.1,
+   "z": 1.0,
+   "note": "letak dalam troli!",
+   "cap": "letak dalam *troli*!"
+  }
+ ],
+ "hook": {
+  "overVoice": true,
+  "clips": [
+   {
+    "src": "v8",
+    "in": 0.2,
+    "out": 0.8332999999999999
+   },
+   {
+    "src": "v7",
+    "in": 3.4,
+    "out": 4.0333
+   },
+   {
+    "src": "v3",
+    "in": 18.0,
+    "out": 18.6667
+   }
+  ],
+  "lines": [
+   {
+    "text": "SIAPA MANUSIA",
+    "style": "kicker",
+    "y": 560,
+    "in": 0.03,
+    "out": 1.9033
+   },
+   {
+    "text": "PALING",
+    "style": "slam",
+    "y": 640,
+    "in": 0.1,
+    "out": 1.9033
+   },
+   {
+    "text": "DERMAWAN?",
+    "style": "slam",
+    "y": 780,
+    "in": 0.5,
+    "out": 1.9033
+   }
+  ]
+ },
+ "overlays": [
+  {
+   "mode": "full",
+   "src": "v5",
+   "in": 25.4,
+   "dur": 2.7,
+   "at": 1.9333
+  },
+  {
+   "mode": "full",
+   "src": "v6",
+   "in": 5.0,
+   "dur": 1.5,
+   "at": 4.6333
+  },
+  {
+   "mode": "full",
+   "src": "v4",
+   "in": 0.2,
+   "dur": 1.3,
+   "at": 6.1333
+  },
+  {
+   "mode": "full",
+   "src": "v7",
+   "in": 17.4,
+   "dur": 1.2,
+   "at": 7.4333
+  },
+  {
+   "mode": "full",
+   "src": "v9",
+   "in": 44.4,
+   "dur": 2.4333,
+   "at": 8.6333
+  },
+  {
+   "mode": "full",
+   "src": "v6",
+   "in": 0.2,
+   "dur": 2.5,
+   "at": 11.0667
+  },
+  {
+   "mode": "full",
+   "src": "v6",
+   "in": 25.6,
+   "dur": 2.0667,
+   "at": 13.5667
+  },
+  {
+   "mode": "full",
+   "src": "v6",
+   "in": 9.4,
+   "dur": 1.6333,
+   "at": 15.6333
+  },
+  {
+   "mode": "full",
+   "src": "v2",
+   "in": 1.6,
+   "dur": 1.8333,
+   "at": 17.2667
+  },
+  {
+   "mode": "full",
+   "src": "v1",
+   "in": 26.0,
+   "dur": 1.9333,
+   "at": 19.1
+  },
+  {
+   "mode": "full",
+   "src": "v9",
+   "in": 5.6,
+   "dur": 2.3333,
+   "at": 21.0333
+  },
+  {
+   "mode": "full",
+   "src": "v7",
+   "in": 4.6,
+   "dur": 1.2667,
+   "at": 23.3667
+  },
+  {
+   "mode": "full",
+   "src": "v9",
+   "in": 9.0,
+   "dur": 2.1,
+   "at": 24.6333
+  },
+  {
+   "mode": "full",
+   "src": "v5",
+   "in": 24.0,
+   "dur": 2.7333,
+   "at": 26.7333
+  },
+  {
+   "mode": "full",
+   "src": "v8",
+   "in": 3.6,
+   "dur": 2.2667,
+   "at": 29.4667
+  },
+  {
+   "mode": "full",
+   "src": "v7",
+   "in": 29.0,
+   "dur": 1.2,
+   "at": 31.7333
+  },
+  {
+   "mode": "full",
+   "src": "v3",
+   "in": 13.0,
+   "dur": 1.7333,
+   "at": 32.9333
+  },
+  {
+   "mode": "full",
+   "src": "v6",
+   "in": 16.0,
+   "dur": 1.8,
+   "at": 34.6667
+  },
+  {
+   "mode": "full",
+   "src": "v1",
+   "in": 27.6,
+   "dur": 2.2667,
+   "at": 36.4667
+  },
+  {
+   "mode": "full",
+   "src": "v3",
+   "in": 0.4,
+   "dur": 1.3333,
+   "at": 38.7333
+  },
+  {
+   "mode": "full",
+   "src": "v9",
+   "in": 62.2,
+   "dur": 2.7667,
+   "at": 40.0667
+  }
+ ],
+ "cards": [
+  {
+   "id": "t-rasul",
+   "kind": "title",
+   "in": 1.9333,
+   "out": 7.2667,
+   "kicker": "Kata para sahabat",
+   "title": "Rasulullah S.A.W.",
+   "sub": "manusia paling dermawan",
+   "y": 330
+  },
+  {
+   "id": "t-ramadan",
+   "kind": "title",
+   "in": 8.6333,
+   "out": 10.9667,
+   "kicker": "Paling dermawan",
+   "title": "Bulan Ramadan",
+   "sub": "HR Bukhari & Muslim",
+   "y": 330
+  },
+  {
+   "id": "t-lapar",
+   "kind": "title",
+   "in": 11.0667,
+   "out": 13.4333,
+   "kicker": "Bukan sekadar",
+   "title": "Tahan Lapar",
+   "sub": "ia lebih daripada itu",
+   "y": 330
+  },
+  {
+   "id": "t-memberi",
+   "kind": "title",
+   "in": 13.5667,
+   "out": 15.5333,
+   "kicker": "Ramadan ialah",
+   "title": "Bulan Memberi",
+   "sub": "kongsi rezeki",
+   "y": 330
+  },
+  {
+   "id": "p-surau",
+   "kind": "photo",
+   "in": 19.1,
+   "out": 20.9667,
+   "image": "assets/images/surau.jpg",
+   "tag": "Surau & masjid",
+   "pos": "50% 60%"
+  },
+  {
+   "id": "p-berbuka",
+   "kind": "photo",
+   "in": 21.7667,
+   "out": 24.4667,
+   "image": "assets/images/berbuka.jpg",
+   "tag": "Jemaah berbuka",
+   "pos": "50% 40%"
+  },
+  {
+   "id": "p-kongsi",
+   "kind": "photo",
+   "in": 24.6333,
+   "out": 26.5667,
+   "image": "assets/images/kongsi.jpg",
+   "tag": "Mudah dikongsi!",
+   "pos": "50% 60%"
+  },
+  {
+   "id": "f-sedia",
+   "kind": "feature",
+   "in": 26.7333,
+   "out": 29.4,
+   "image": "assets/images/uhud2.jpg",
+   "stat": "Sedia makan",
+   "label": "tak perlu masak, tak perlu disejukkan",
+   "statSize": 82
+  },
+  {
+   "id": "f-tenaga",
+   "kind": "feature",
+   "in": 29.7333,
+   "out": 31.7333,
+   "image": "assets/images/uhud3.jpg",
+   "stat": "Tenaga",
+   "label": "semula jadi",
+   "statSize": 104
+  },
+  {
+   "id": "f-serat",
+   "kind": "feature",
+   "in": 31.7333,
+   "out": 32.8333,
+   "image": "assets/images/isi.jpg",
+   "stat": "Serat",
+   "label": "buah kurma",
+   "statSize": 104
+  },
+  {
+   "id": "t-sederhana",
+   "kind": "title",
+   "in": 32.9333,
+   "out": 34.6,
+   "kicker": "Berbuka secara",
+   "title": "Sederhana",
+   "sub": "cukup dengan kurma",
+   "y": 330
+  },
+  {
+   "id": "p-ikhlas",
+   "kind": "photo",
+   "in": 34.6667,
+   "out": 36.3667,
+   "image": "assets/images/sedekah.jpg",
+   "tag": "Sedekah dengan ikhlas",
+   "pos": "50% 50%"
+  },
+  {
+   "id": "t-produk",
+   "kind": "title",
+   "in": 36.4667,
+   "out": 40.0,
+   "kicker": "Uhud Food",
+   "title": "Ajwa Mix 1 kg",
+   "sub": "Asli dan Berpatutan!",
+   "y": 330
+  },
+  {
+   "id": "cta",
+   "kind": "cta",
+   "in": 40.0667,
+   "buttonAt": 40.3667,
+   "pulseAt": 41.5667,
+   "kicker": "Kurma Ajwa Mix 1 kg",
+   "title": "UHUD FOOD",
+   "by": "Asli dan Berpatutan!",
+   "button": "Tekan beg kuning"
+  }
+ ],
+ "sfx": [
+  {
+   "file": "whoosh.mp3",
+   "at": 0,
+   "lead": 0,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": 0.5,
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.3
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 1.9333,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.2
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 4.6333,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.2
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 6.1333,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.2
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 7.4333,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.2
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 8.6333,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.2
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 11.0667,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.2
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 13.5667,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.2
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 15.6333,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.2
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 17.2667,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.2
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 19.1,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.2
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 21.0333,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.2
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 23.3667,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.2
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 24.6333,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.2
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 26.7333,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.2
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 29.4667,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.2
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 31.7333,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.2
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 32.9333,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.2
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 34.6667,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.2
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 36.4667,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.2
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 38.7333,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.2
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 40.0667,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.2
+  },
+  {
+   "file": "pop.mp3",
+   "at": 19.1,
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": 21.7667,
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": 24.6333,
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": 26.7333,
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": 29.7333,
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": 31.7333,
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": 34.6667,
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "sparkle.mp3",
+   "at": 13.7333,
+   "dur": 1.8,
+   "vol": 0.25
+  },
+  {
+   "file": "sparkle.mp3",
+   "at": 36.6333,
+   "dur": 1.8,
+   "vol": 0.25
+  },
+  {
+   "file": "pop.mp3",
+   "at": 40.3667,
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.35
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": 41.5667,
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.35
+  }
+ ],
+ "tail": {
+  "src": "v9",
+  "in": 68.4,
+  "dur": 2.2
+ }
+}
