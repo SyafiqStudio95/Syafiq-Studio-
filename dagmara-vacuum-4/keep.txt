@@ -1,0 +1,21 @@
+# src start end [. = sentence end] | caption groups (*word* = emphasis)
+# "motor 200W" (16.63-17.92) is left out: the product label reads "Rated power: 120W"
+v1 0.08 1.16 . | Ada *anak-anak* kecil?
+v1 1.59 3.30 | Dalam kereta|*wajib* ada
+v1 3.34 4.10 | *tisu* *basah*,
+v1 4.32 5.20 | *plastik* *sampah*
+v1 5.27 6.62 . | dan vacuum *Dagmara*.
+v1 7.00 7.89 . | Kenapa *vacuum?*
+v1 8.21 11.14 . | Sebab *sepah*|dalam kereta tu|tak boleh *elak*.
+v1 11.64 14.62 . | Dan isteri kita|dah cukup *penat*|uruskan anak-anak kecil.
+v1 15.03 16.47 | Vacuum ni *cordless*,
+v1 18.07 19.55 . | bateri *20V*.
+v1 19.95 21.92 | Berat *650* *gram*,
+v1 22.07 23.51 . | muat *simpan*|dalam kereta.
+v1 23.98 25.96 | Dalam kotak ada|*vacuum* cleaner,
+v1 26.10 26.80 | *bateri*,
+v1 26.88 28.54 . | *charger*|dan set *nozzle*.
+v1 29.05 30.27 | Kereta kekal *bersih*,
+v1 30.52 32.64 . | mental anak dan isteri|pun *terjaga*.
+v1 33.05 34.30 . | Rumah tangga *harmoni*.
+v1 34.80 37.13 . | Tekan *beg* *kuning*|dan letak dalam *troli*|sekarang.
