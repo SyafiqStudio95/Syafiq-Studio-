@@ -1,0 +1,23 @@
+# src start end [. = sentence end] | caption groups (*word* = emphasis)
+# dropped: 34.38-35.72 "Murid akan mu..." (false start; the full retake follows)
+c1 0.50 1.62 | Setiap *pagi*,
+c1 1.90 4.88 | cikgu melangkah masuk|ke kelas dengan|satu *harapan*:
+c1 5.18 7.68 . | melihat murid *belajar*|dengan *gembira*.
+c1 7.90 10.08 . | Kelas yang *ceria*|boleh jadi *permulaan*.
+c1 10.66 12.94 | *Set* *Keceriaan*|*Kelas* 2027
+c1 13.30 15.10 | dengan *43*|pilihan *design*,
+c1 15.16 18.24 . | membantu cikgu|mewujudkan suasana|yang lebih *ceria*.
+c1 18.70 19.95 | Ada *Selamat* *Datang*,
+c1 19.95 20.80 | *Peraturan* *Kelas*,
+c1 20.80 21.50 | *Jadual* *Waktu*,
+c1 21.50 22.42 | *Jadual* *Tugasan*,
+c1 22.42 23.96 | *Carta* *Organisasi*,
+c1 23.96 25.16 | *Carta* *Hari* *Lahir*,
+c1 25.16 25.74 | *Parking* *Lot*
+c1 25.74 26.92 . | dan *Carta* *Ganjaran*.
+c1 27.14 29.98 . | Bahannya *tebal*,|tahan lasak|dan *kalis* *air*.
+c1 30.12 34.06 . | Guna duit sendiri|atau nak kutip yuran|*RM2–3* pun boleh.
+c1 35.74 38.38 . | Murid akan belajar|untuk lebih|*bertanggungjawab*.
+c1 38.98 41.68 . | Klik *beg* *kuning*|atau letak dulu|dalam *troli*.
+c1 42.10 42.92 | Kelas *Ceria*,
+c1 42.98 45.76 . | Anak Murid *Teruja*,|Cikgu *Meroket*!

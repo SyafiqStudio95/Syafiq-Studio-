@@ -1,0 +1,542 @@
+{
+ "c1": [
+  {
+   "start": 0.0,
+   "end": 7.12,
+   "text": " Setiap pagi, Cikgu melangkah masuk ke kelas dengan satu harapan, melihat murid belajar dengan gembira.",
+   "words": [
+    {
+     "w": " Setiap",
+     "s": 0.0,
+     "e": 0.94
+    },
+    {
+     "w": " pagi,",
+     "s": 0.94,
+     "e": 1.46
+    },
+    {
+     "w": " Cikgu",
+     "s": 1.5,
+     "e": 2.16
+    },
+    {
+     "w": " melangkah",
+     "s": 2.16,
+     "e": 2.56
+    },
+    {
+     "w": " masuk",
+     "s": 2.56,
+     "e": 2.94
+    },
+    {
+     "w": " ke",
+     "s": 2.94,
+     "e": 3.16
+    },
+    {
+     "w": " kelas",
+     "s": 3.16,
+     "e": 3.54
+    },
+    {
+     "w": " dengan",
+     "s": 3.54,
+     "e": 3.7
+    },
+    {
+     "w": " satu",
+     "s": 3.7,
+     "e": 4.06
+    },
+    {
+     "w": " harapan,",
+     "s": 4.06,
+     "e": 4.54
+    },
+    {
+     "w": " melihat",
+     "s": 4.78,
+     "e": 5.58
+    },
+    {
+     "w": " murid",
+     "s": 5.58,
+     "e": 5.88
+    },
+    {
+     "w": " belajar",
+     "s": 5.88,
+     "e": 6.38
+    },
+    {
+     "w": " dengan",
+     "s": 6.38,
+     "e": 6.6
+    },
+    {
+     "w": " gembira.",
+     "s": 6.6,
+     "e": 7.12
+    }
+   ]
+  },
+  {
+   "start": 7.42,
+   "end": 10.0,
+   "text": " Kelas yang ceria boleh jadi permulaan.",
+   "words": [
+    {
+     "w": " Kelas",
+     "s": 7.42,
+     "e": 8.14
+    },
+    {
+     "w": " yang",
+     "s": 8.14,
+     "e": 8.24
+    },
+    {
+     "w": " ceria",
+     "s": 8.24,
+     "e": 8.58
+    },
+    {
+     "w": " boleh",
+     "s": 8.58,
+     "e": 8.88
+    },
+    {
+     "w": " jadi",
+     "s": 8.88,
+     "e": 9.2
+    },
+    {
+     "w": " permulaan.",
+     "s": 9.2,
+     "e": 10.0
+    }
+   ]
+  },
+  {
+   "start": 10.78,
+   "end": 18.02,
+   "text": " Set Keceriaan Kelas 2027, dengan 43 pilihan design, membantu Cikgu mewujudkan suasana yang lebih ceria.",
+   "words": [
+    {
+     "w": " Set",
+     "s": 10.520000000000001,
+     "e": 10.88
+    },
+    {
+     "w": " Keceriaan",
+     "s": 10.88,
+     "e": 11.5
+    },
+    {
+     "w": " Kelas",
+     "s": 11.5,
+     "e": 11.88
+    },
+    {
+     "w": " 2027,",
+     "s": 11.88,
+     "e": 12.4
+    },
+    {
+     "w": " dengan",
+     "s": 12.74,
+     "e": 13.38
+    },
+    {
+     "w": " 43",
+     "s": 13.38,
+     "e": 13.8
+    },
+    {
+     "w": " pilihan",
+     "s": 13.8,
+     "e": 14.46
+    },
+    {
+     "w": " design,",
+     "s": 14.46,
+     "e": 14.8
+    },
+    {
+     "w": " membantu",
+     "s": 15.0,
+     "e": 15.62
+    },
+    {
+     "w": " Cikgu",
+     "s": 15.62,
+     "e": 16.02
+    },
+    {
+     "w": " mewujudkan",
+     "s": 16.02,
+     "e": 16.7
+    },
+    {
+     "w": " suasana",
+     "s": 16.7,
+     "e": 17.26
+    },
+    {
+     "w": " yang",
+     "s": 17.26,
+     "e": 17.46
+    },
+    {
+     "w": " lebih",
+     "s": 17.46,
+     "e": 17.64
+    },
+    {
+     "w": " ceria.",
+     "s": 17.64,
+     "e": 18.02
+    }
+   ]
+  },
+  {
+   "start": 18.72,
+   "end": 26.82,
+   "text": " Ada Selamat Datang, Peraturan Kelas, Jadual Waktu, Jadual Tugasan, Carta Organisasi, Carta Hari Lahir, Parking Lot dan Carta Ganjaran.",
+   "words": [
+    {
+     "w": " Ada",
+     "s": 18.5,
+     "e": 18.86
+    },
+    {
+     "w": " Selamat",
+     "s": 18.86,
+     "e": 19.28
+    },
+    {
+     "w": " Datang,",
+     "s": 19.28,
+     "e": 19.82
+    },
+    {
+     "w": " Peraturan",
+     "s": 19.88,
+     "e": 20.3
+    },
+    {
+     "w": " Kelas,",
+     "s": 20.3,
+     "e": 20.8
+    },
+    {
+     "w": " Jadual",
+     "s": 20.84,
+     "e": 21.08
+    },
+    {
+     "w": " Waktu,",
+     "s": 21.08,
+     "e": 21.54
+    },
+    {
+     "w": " Jadual",
+     "s": 21.68,
+     "e": 21.94
+    },
+    {
+     "w": " Tugasan,",
+     "s": 21.94,
+     "e": 22.38
+    },
+    {
+     "w": " Carta",
+     "s": 22.66,
+     "e": 22.92
+    },
+    {
+     "w": " Organisasi,",
+     "s": 22.92,
+     "e": 23.86
+    },
+    {
+     "w": " Carta",
+     "s": 24.02,
+     "e": 24.3
+    },
+    {
+     "w": " Hari",
+     "s": 24.3,
+     "e": 24.6
+    },
+    {
+     "w": " Lahir,",
+     "s": 24.6,
+     "e": 25.06
+    },
+    {
+     "w": " Parking",
+     "s": 25.2,
+     "e": 25.56
+    },
+    {
+     "w": " Lot",
+     "s": 25.56,
+     "e": 25.72
+    },
+    {
+     "w": " dan",
+     "s": 25.72,
+     "e": 25.88
+    },
+    {
+     "w": " Carta",
+     "s": 25.88,
+     "e": 26.22
+    },
+    {
+     "w": " Ganjaran.",
+     "s": 26.22,
+     "e": 26.82
+    }
+   ]
+  },
+  {
+   "start": 26.82,
+   "end": 29.7,
+   "text": " Bahannya tebal, tahan lasak dan kalis air.",
+   "words": [
+    {
+     "w": " Bahannya",
+     "s": 26.82,
+     "e": 27.66
+    },
+    {
+     "w": " tebal,",
+     "s": 27.66,
+     "e": 28.12
+    },
+    {
+     "w": " tahan",
+     "s": 28.14,
+     "e": 28.46
+    },
+    {
+     "w": " lasak",
+     "s": 28.46,
+     "e": 28.9
+    },
+    {
+     "w": " dan",
+     "s": 28.9,
+     "e": 29.06
+    },
+    {
+     "w": " kalis",
+     "s": 29.06,
+     "e": 29.52
+    },
+    {
+     "w": " air.",
+     "s": 29.52,
+     "e": 29.7
+    }
+   ]
+  },
+  {
+   "start": 30.14,
+   "end": 33.96,
+   "text": " Guna duit sendiri atau nak kutip iuran 2-3 ringgit pun boleh.",
+   "words": [
+    {
+     "w": " Guna",
+     "s": 30.14,
+     "e": 30.78
+    },
+    {
+     "w": " duit",
+     "s": 30.78,
+     "e": 31.08
+    },
+    {
+     "w": " sendiri",
+     "s": 31.08,
+     "e": 31.32
+    },
+    {
+     "w": " atau",
+     "s": 31.32,
+     "e": 31.72
+    },
+    {
+     "w": " nak",
+     "s": 31.72,
+     "e": 32.04
+    },
+    {
+     "w": " kutip",
+     "s": 32.04,
+     "e": 32.38
+    },
+    {
+     "w": " iuran",
+     "s": 32.38,
+     "e": 32.66
+    },
+    {
+     "w": " 2",
+     "s": 32.66,
+     "e": 32.9
+    },
+    {
+     "w": "-3",
+     "s": 32.9,
+     "e": 33.24
+    },
+    {
+     "w": " ringgit",
+     "s": 33.24,
+     "e": 33.56
+    },
+    {
+     "w": " pun",
+     "s": 33.56,
+     "e": 33.68
+    },
+    {
+     "w": " boleh.",
+     "s": 33.68,
+     "e": 33.96
+    }
+   ]
+  },
+  {
+   "start": 34.14,
+   "end": 38.4,
+   "text": " Murid akan belajar untuk lebih bertanggungjawab.",
+   "words": [
+    {
+     "w": " Murid",
+     "s": 34.14,
+     "e": 34.6
+    },
+    {
+     "w": " akan",
+     "s": 34.6,
+     "e": 34.7
+    },
+    {
+     "w": " belajar",
+     "s": 34.7,
+     "e": 36.82
+    },
+    {
+     "w": " untuk",
+     "s": 36.82,
+     "e": 37.16
+    },
+    {
+     "w": " lebih",
+     "s": 37.16,
+     "e": 37.44
+    },
+    {
+     "w": " bertanggungjawab.",
+     "s": 37.44,
+     "e": 38.4
+    }
+   ]
+  },
+  {
+   "start": 38.52,
+   "end": 41.4,
+   "text": " Klik beg kuning atau letak dulu dalam troli.",
+   "words": [
+    {
+     "w": " Klik",
+     "s": 38.52,
+     "e": 39.16
+    },
+    {
+     "w": " beg",
+     "s": 39.16,
+     "e": 39.32
+    },
+    {
+     "w": " kuning",
+     "s": 39.32,
+     "e": 39.86
+    },
+    {
+     "w": " atau",
+     "s": 39.86,
+     "e": 40.2
+    },
+    {
+     "w": " letak",
+     "s": 40.2,
+     "e": 40.66
+    },
+    {
+     "w": " dulu",
+     "s": 40.66,
+     "e": 40.8
+    },
+    {
+     "w": " dalam",
+     "s": 40.8,
+     "e": 41.06
+    },
+    {
+     "w": " troli.",
+     "s": 41.06,
+     "e": 41.4
+    }
+   ]
+  },
+  {
+   "start": 41.68,
+   "end": 45.58,
+   "text": " Kelas ceria, anak murid teruja, Cikgu meroket!",
+   "words": [
+    {
+     "w": " Kelas",
+     "s": 41.68,
+     "e": 42.32
+    },
+    {
+     "w": " ceria,",
+     "s": 42.32,
+     "e": 42.74
+    },
+    {
+     "w": " anak",
+     "s": 42.82,
+     "e": 43.14
+    },
+    {
+     "w": " murid",
+     "s": 43.14,
+     "e": 43.64
+    },
+    {
+     "w": " teruja,",
+     "s": 43.64,
+     "e": 43.98
+    },
+    {
+     "w": " Cikgu",
+     "s": 44.2,
+     "e": 44.72
+    },
+    {
+     "w": " meroket!",
+     "s": 44.72,
+     "e": 45.58
+    }
+   ]
+  }
+ ]
+}
