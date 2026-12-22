@@ -1,0 +1,806 @@
+{
+ "edl": [
+  {
+   "src": "c1",
+   "in": 0.0,
+   "out": 1.19,
+   "a": 0.02,
+   "b": 1.12,
+   "z": 1.0,
+   "note": "Kerja welding,",
+   "cap": "Kerja *welding*,"
+  },
+  {
+   "src": "c1",
+   "in": 1.19,
+   "out": 2.72,
+   "a": 1.24,
+   "b": 2.56,
+   "z": 1.08,
+   "note": "mata kena jaga.",
+   "cap": "mata kena *jaga*."
+  },
+  {
+   "src": "c1",
+   "in": 2.75,
+   "out": 4.45,
+   "a": 2.8,
+   "b": 4.37,
+   "z": 1.0,
+   "note": "Ini Spek Mata Solar,",
+   "cap": "Ini *Spek* *Mata* *Solar*,"
+  },
+  {
+   "src": "c1",
+   "in": 4.53,
+   "out": 6.65,
+   "a": 4.58,
+   "b": 6.5,
+   "z": 1.14,
+   "note": "auto gelap untuk kerja welding.",
+   "cap": "*auto* *gelap*|untuk kerja welding."
+  },
+  {
+   "src": "c1",
+   "in": 6.65,
+   "out": 8.1,
+   "a": 6.7,
+   "b": 7.94,
+   "z": 1.0,
+   "note": "Guna kuasa solar.",
+   "cap": "Guna *kuasa* *solar*."
+  },
+  {
+   "src": "c1",
+   "in": 8.15,
+   "out": 9.18,
+   "a": 8.2,
+   "b": 9.02,
+   "z": 1.08,
+   "note": "Tak payah cas.",
+   "cap": "Tak payah *cas*."
+  },
+  {
+   "src": "c1",
+   "in": 9.37,
+   "out": 11.54,
+   "a": 9.42,
+   "b": 11.42,
+   "z": 1.0,
+   "note": "Ni contoh masa buat kerja welding.",
+   "cap": "Ni contoh masa|buat kerja *welding*."
+  },
+  {
+   "src": "c1",
+   "in": 11.54,
+   "out": 12.84,
+   "a": 11.59,
+   "b": 12.77,
+   "z": 1.14,
+   "note": "Mata tu aset,",
+   "cap": "Mata tu *aset*,"
+  },
+  {
+   "src": "c1",
+   "in": 12.84,
+   "out": 14.18,
+   "a": 12.89,
+   "b": 14.02,
+   "z": 1.0,
+   "note": "jangan ambil mudah.",
+   "cap": "jangan ambil *mudah*."
+  },
+  {
+   "src": "c1",
+   "in": 14.24,
+   "out": 17.38,
+   "a": 14.29,
+   "b": 17.22,
+   "z": 1.08,
+   "note": "Tengok ni. Masa welding, kanta terus gelap.",
+   "cap": "*Tengok* ni.|Masa welding,|kanta terus *gelap*."
+  },
+  {
+   "src": "c1",
+   "in": 17.51,
+   "out": 20.89,
+   "a": 17.56,
+   "b": 20.73,
+   "z": 1.0,
+   "note": "Tangkai dia boleh laras, ikut selesa kepala masing-masing.",
+   "cap": "Tangkai dia boleh *laras*,|ikut selesa kepala|masing-masing."
+  },
+  {
+   "src": "c1",
+   "in": 21.06,
+   "out": 22.06,
+   "a": 21.11,
+   "b": 21.98,
+   "z": 1.14,
+   "note": "Tak nak pakai tangkai?",
+   "cap": "Tak nak pakai *tangkai?*"
+  },
+  {
+   "src": "c1",
+   "in": 22.19,
+   "out": 23.5,
+   "a": 22.24,
+   "b": 23.42,
+   "z": 1.0,
+   "note": "Boleh tukar pakai tali,",
+   "cap": "Boleh tukar pakai *tali*,"
+  },
+  {
+   "src": "c1",
+   "in": 23.53,
+   "out": 25.21,
+   "a": 23.58,
+   "b": 25.05,
+   "z": 1.08,
+   "note": "ikut kesesuaian anda.",
+   "cap": "ikut *kesesuaian* anda."
+  },
+  {
+   "src": "c1",
+   "in": 25.44,
+   "out": 26.11,
+   "a": 25.49,
+   "b": 26.03,
+   "z": 1.0,
+   "note": "Pakai,",
+   "cap": "*Pakai*,"
+  },
+  {
+   "src": "c1",
+   "in": 26.16,
+   "out": 26.9,
+   "a": 26.21,
+   "b": 26.82,
+   "z": 1.14,
+   "note": "laras,",
+   "cap": "*laras*,"
+  },
+  {
+   "src": "c1",
+   "in": 26.93,
+   "out": 27.85,
+   "a": 26.98,
+   "b": 27.73,
+   "z": 1.0,
+   "note": "terus kerja.",
+   "cap": "terus *kerja*."
+  },
+  {
+   "src": "c1",
+   "in": 27.85,
+   "out": 30.51,
+   "a": 27.9,
+   "b": 30.35,
+   "z": 1.08,
+   "note": "Sesuai untuk bengkel dan DIY.",
+   "cap": "Sesuai untuk|*bengkel* dan *DIY*."
+  },
+  {
+   "src": "c1",
+   "in": 30.62,
+   "out": 33.59,
+   "a": 30.67,
+   "b": 33.43,
+   "z": 1.0,
+   "note": "Harga murah, tapi berbaloi untuk jaga mata.",
+   "cap": "Harga *murah*,|tapi *berbaloi*|untuk jaga mata."
+  },
+  {
+   "src": "c1",
+   "in": 33.66,
+   "out": 34.33,
+   "a": 33.71,
+   "b": 34.25,
+   "z": 1.14,
+   "note": "Nak cuba?",
+   "cap": "Nak *cuba?*"
+  },
+  {
+   "src": "c1",
+   "in": 34.5,
+   "out": 35.95,
+   "a": 34.55,
+   "b": 35.79,
+   "z": 1.0,
+   "note": "Tekan beg kuning sekarang!",
+   "cap": "Tekan *beg* *kuning*|sekarang!"
+  }
+ ],
+ "sources": {
+  "c1": "assets/video/c1.mp4",
+  "c2": "assets/video/c2.mp4",
+  "c3": "assets/video/c3.mp4",
+  "c4": "assets/video/c4.mp4",
+  "c5": "assets/video/c5.mp4",
+  "c6": "assets/video/c6.mp4",
+  "c7": "assets/video/c7.mp4",
+  "c8": "assets/video/c8.mp4",
+  "c9": "assets/video/c9.mp4",
+  "c10": "assets/video/c10.mp4",
+  "c11": "assets/video/c11.mp4",
+  "c12": "assets/video/c12.mp4",
+  "c13": "assets/video/c13.mp4",
+  "c14": "assets/video/c14.mp4",
+  "c15": "assets/video/c15.mp4",
+  "c16": "assets/video/c16.mp4"
+ },
+ "theme": {
+  "fonts": [
+   [
+    "Poppins",
+    "assets/fonts/Poppins-600.woff2",
+    600
+   ],
+   [
+    "Poppins",
+    "assets/fonts/Poppins-800.woff2",
+    800
+   ],
+   [
+    "Inter",
+    "assets/fonts/Inter-400.woff2",
+    400
+   ],
+   [
+    "Inter",
+    "assets/fonts/Inter-700.woff2",
+    700
+   ]
+  ],
+  "tokens": {
+   "--ink": "#0b0f14",
+   "--paper": "#ffffff",
+   "--gold": "#ffd23f",
+   "--gold-deep": "#ffb400",
+   "--gold-hi": "#ffe45c",
+   "--btn-ink": "#1d1400",
+   "--ember": "#e8622a",
+   "--serif": "\"Poppins\", Arial, sans-serif",
+   "--sans": "\"Inter\", Arial, sans-serif",
+   "--em-style": "normal",
+   "--cap-right": "300px",
+   "--cta-size": "112px",
+   "--title-size": "112px",
+   "--slam-size": "118px",
+   "--hook-scrim": ".22",
+   "--panel": "440px",
+   "--vol-w": "205px",
+   "--row-shift": "80px"
+  }
+ },
+ "grade": {
+  "note": "Soft teal-amber; green lens kept",
+  "base": {
+   "intensity": 1,
+   "adjust": {
+    "contrast": 0.1,
+    "highlights": -0.16,
+    "shadows": 0.07,
+    "whites": -0.02,
+    "blacks": -0.02,
+    "vibrance": 0.05,
+    "saturation": -0.02
+   },
+   "wheels": {
+    "shadows": {
+     "hue": 195,
+     "amount": 0.1,
+     "level": -0.02
+    },
+    "highlights": {
+     "hue": 38,
+     "amount": 0.07,
+     "level": 0
+    }
+   },
+   "details": {
+    "vignette": 0.22,
+    "vignetteFeather": 0.7,
+    "grain": 0.04
+   }
+  },
+  "exposure": {
+   "c1": 0.06,
+   "c2": 0.06,
+   "c3": 0.08,
+   "c4": 0.14,
+   "c5": 0.06,
+   "c6": 0.06,
+   "c7": 0.06,
+   "c8": 0.16,
+   "c9": 0.06,
+   "c10": 0.06,
+   "c11": 0.06,
+   "c12": 0.06,
+   "c13": 0,
+   "c14": 0,
+   "c15": 0,
+   "c16": 0.06
+  },
+  "bakedLut": "grading/teal-amber.cube"
+ },
+ "hook": {
+  "overVoice": true,
+  "clips": [
+   {
+    "src": "c15",
+    "in": 2.9,
+    "out": 3.8
+   },
+   {
+    "src": "c14",
+    "in": 5.2,
+    "out": 6.1333
+   },
+   {
+    "src": "c15",
+    "in": 4.6,
+    "out": 5.5
+   }
+  ],
+  "lines": [
+   {
+    "text": "Kerja",
+    "style": "question",
+    "y": 620,
+    "in": 0.05,
+    "out": 1.2
+   },
+   {
+    "text": "WELDING",
+    "style": "slam",
+    "y": 760,
+    "in": 0.35,
+    "out": 1.2
+   },
+   {
+    "text": "Mata kena",
+    "style": "question",
+    "y": 620,
+    "in": 1.2333,
+    "out": 2.7333
+   },
+   {
+    "text": "JAGA!",
+    "style": "slam",
+    "y": 760,
+    "in": 1.9333,
+    "out": 2.7333
+   }
+  ]
+ },
+ "overlays": [
+  {
+   "mode": "full",
+   "src": "c9",
+   "in": 6.4,
+   "at": 2.7333,
+   "dur": 1.7333,
+   "crop": [
+    1.25,
+    0.2,
+    1
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c16",
+   "in": 12.0,
+   "at": 4.4667,
+   "dur": 2.1333
+  },
+  {
+   "mode": "full",
+   "src": "c10",
+   "in": 2.4,
+   "at": 6.6,
+   "dur": 1.4333
+  },
+  {
+   "mode": "full",
+   "src": "c10",
+   "in": 7.0,
+   "at": 8.0333,
+   "dur": 1.0333
+  },
+  {
+   "mode": "full",
+   "src": "c14",
+   "in": 3.7,
+   "at": 9.0667,
+   "dur": 2.1667
+  },
+  {
+   "mode": "full",
+   "src": "c15",
+   "in": 0.1,
+   "at": 11.2333,
+   "dur": 1.3
+  },
+  {
+   "mode": "full",
+   "src": "c13",
+   "in": 22.2,
+   "at": 12.5333,
+   "dur": 1.3333,
+   "crop": [
+    1.15,
+    0,
+    0.8
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c13",
+   "in": 0,
+   "at": 13.8667,
+   "dur": 3.1333,
+   "speed": 0.78,
+   "crop": [
+    1.2,
+    0,
+    1
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c12",
+   "in": 2.6,
+   "at": 17.0,
+   "dur": 1.7
+  },
+  {
+   "mode": "full",
+   "src": "c4",
+   "in": 3.6,
+   "at": 18.7,
+   "dur": 1.7
+  },
+  {
+   "mode": "full",
+   "src": "c10",
+   "in": 4.8,
+   "at": 20.4,
+   "dur": 1.0
+  },
+  {
+   "mode": "full",
+   "src": "c7",
+   "in": 4.0,
+   "at": 21.4,
+   "dur": 1.3
+  },
+  {
+   "mode": "full",
+   "src": "c8",
+   "in": 3.6,
+   "at": 22.7,
+   "dur": 1.6667
+  },
+  {
+   "mode": "full",
+   "src": "c4",
+   "in": 2.0,
+   "at": 24.3667,
+   "dur": 0.6667
+  },
+  {
+   "mode": "full",
+   "src": "c11",
+   "in": 2.2,
+   "at": 25.0333,
+   "dur": 0.7333
+  },
+  {
+   "mode": "full",
+   "src": "c15",
+   "in": 3.6,
+   "at": 25.7667,
+   "dur": 0.9333
+  },
+  {
+   "mode": "full",
+   "src": "c14",
+   "in": 7.4,
+   "at": 26.7,
+   "dur": 2.6333
+  },
+  {
+   "mode": "full",
+   "src": "c9",
+   "in": 2.0,
+   "at": 29.3333,
+   "dur": 1.4667
+  },
+  {
+   "mode": "full",
+   "src": "c15",
+   "in": 0.6,
+   "at": 30.8,
+   "dur": 1.5
+  },
+  {
+   "mode": "full",
+   "src": "c10",
+   "in": 2.4,
+   "at": 32.3,
+   "dur": 0.6333
+  },
+  {
+   "mode": "full",
+   "src": "c9",
+   "in": 6.4,
+   "at": 32.9333,
+   "dur": 1.4667
+  }
+ ],
+ "tail": {
+  "src": "c13",
+  "in": 0.95,
+  "dur": 1.6
+ },
+ "cards": [
+  {
+   "id": "title-main",
+   "kind": "title",
+   "in": 2.7333,
+   "out": 4.4,
+   "kicker": "Jaga mata",
+   "title": "Spek Mata Solar",
+   "sub": "untuk welding",
+   "y": 330
+  },
+  {
+   "id": "f-auto",
+   "kind": "feature",
+   "in": 4.4667,
+   "out": 6.5333,
+   "image": "assets/images/k-auto.jpg",
+   "pos": "50% 50%",
+   "stat": "AUTO GELAP",
+   "statSize": 92,
+   "label": "cerah jadi gelap sendiri"
+  },
+  {
+   "id": "t-solar",
+   "kind": "title",
+   "in": 6.6,
+   "out": 9.0,
+   "kicker": "Tak payah cas",
+   "title": "Kuasa Solar",
+   "sub": "panel di atas kanta",
+   "y": 330
+  },
+  {
+   "id": "p-demo",
+   "kind": "phase",
+   "in": 13.8667,
+   "out": 16.9333,
+   "switch": 14.8,
+   "kicker": "Demo sebenar",
+   "before": "Kanta cerah",
+   "after": "Terus gelap"
+  },
+  {
+   "id": "t-laras",
+   "kind": "title",
+   "in": 17.0,
+   "out": 20.3333,
+   "kicker": "Tangkai",
+   "title": "Boleh Laras",
+   "sub": "ikut selesa kepala",
+   "y": 330
+  },
+  {
+   "id": "t-tali",
+   "kind": "title",
+   "in": 21.4,
+   "out": 24.3,
+   "kicker": "Tak nak tangkai?",
+   "title": "Tukar Tali",
+   "sub": "ikut kesesuaian anda",
+   "y": 330
+  },
+  {
+   "id": "tri-guna",
+   "kind": "trilogy",
+   "in": 24.3667,
+   "out": 26.6333,
+   "head": "Senang guna",
+   "items": [
+    {
+     "at": 24.3667,
+     "num": "1",
+     "label": "Pakai"
+    },
+    {
+     "at": 25.0333,
+     "num": "2",
+     "label": "Laras"
+    },
+    {
+     "at": 25.7667,
+     "num": "3",
+     "label": "Kerja"
+    }
+   ]
+  },
+  {
+   "id": "p-bengkel",
+   "kind": "photo",
+   "in": 26.7,
+   "out": 29.2667,
+   "image": "assets/images/bengkel.jpg",
+   "pos": "50% 50%",
+   "tag": "Bengkel & DIY"
+  },
+  {
+   "id": "t-berbaloi",
+   "kind": "title",
+   "in": 29.3333,
+   "out": 32.2333,
+   "kicker": "Harga murah",
+   "title": "Berbaloi",
+   "sub": "untuk jaga mata",
+   "y": 330
+  },
+  {
+   "id": "cta",
+   "kind": "cta",
+   "in": 32.3,
+   "buttonAt": 32.9667,
+   "pulseAt": 33.9667,
+   "kicker": "Nak cuba?",
+   "title": "Spek Mata Solar",
+   "by": "auto gelap · tak payah cas",
+   "button": "Tekan beg kuning"
+  }
+ ],
+ "sfx": [
+  {
+   "file": "whoosh.mp3",
+   "at": 0.1333,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": 1.9333,
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.3
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": 2.7333,
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.3
+  },
+  {
+   "file": "sparkle.mp3",
+   "at": 2.8333,
+   "lead": 0,
+   "dur": 1.8,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 6.6,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 9.0667,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 17.0,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 21.4,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 29.3333,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 32.3,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "pop.mp3",
+   "at": 4.5,
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": 26.7333,
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": 24.4,
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": 25.0667,
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": 25.8,
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.22
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": 14.8,
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.3
+  },
+  {
+   "file": "sparkle.mp3",
+   "at": 29.4333,
+   "lead": 0,
+   "dur": 1.8,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": 32.9667,
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "arka-contoh.mp3",
+   "at": 9.0667,
+   "lead": 0,
+   "dur": 2.1667,
+   "vol": 0.5
+  },
+  {
+   "file": "arka-demo.mp3",
+   "at": 13.8667,
+   "lead": 0,
+   "dur": 3.1333,
+   "vol": 0.5
+  }
+ ]
+}
