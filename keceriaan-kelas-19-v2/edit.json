@@ -1,0 +1,1272 @@
+{
+ "sources": {
+  "c1": "assets/video/c1.mp4",
+  "a1": "assets/video/a1.mp4",
+  "a2": "assets/video/a2.mp4",
+  "a3": "assets/video/a3.mp4",
+  "a4": "assets/video/a4.mp4",
+  "a5": "assets/video/a5.mp4",
+  "a6": "assets/video/a6.mp4",
+  "a7": "assets/video/a7.mp4",
+  "a8": "assets/video/a8.mp4",
+  "a9": "assets/video/a9.mp4",
+  "a10": "assets/video/a10.mp4"
+ },
+ "theme": {
+  "fonts": [
+   [
+    "Poppins",
+    "assets/fonts/Poppins-600.woff2",
+    600
+   ],
+   [
+    "Poppins",
+    "assets/fonts/Poppins-800.woff2",
+    800
+   ],
+   [
+    "Inter",
+    "assets/fonts/Inter-400.woff2",
+    400
+   ],
+   [
+    "Inter",
+    "assets/fonts/Inter-700.woff2",
+    700
+   ]
+  ],
+  "tokens": {
+   "--ink": "#0b1a12",
+   "--paper": "#ffffff",
+   "--gold": "#ffd23f",
+   "--gold-deep": "#ffb400",
+   "--gold-hi": "#ffe45c",
+   "--btn-ink": "#1d1400",
+   "--ember": "#ff4f7b",
+   "--serif": "\"Poppins\", Arial, sans-serif",
+   "--sans": "\"Inter\", Arial, sans-serif",
+   "--em-style": "normal",
+   "--cap-right": "300px",
+   "--cta-size": "104px",
+   "--title-size": "112px",
+   "--slam-size": "124px",
+   "--hook-scrim": ".12",
+   "--panel": "440px"
+  }
+ },
+ "grade": {
+  "note": "Cheerful classroom posters on cream walls: gentle teal-amber LUT (cyan pull reduced), warm poster colours kept rich; darker clips lifted.",
+  "base": {
+   "intensity": 1,
+   "adjust": {
+    "contrast": 0.1,
+    "highlights": -0.14,
+    "shadows": 0.08,
+    "whites": 0.02,
+    "blacks": -0.03,
+    "temperature": 0.02,
+    "vibrance": 0.12,
+    "saturation": 0.03
+   },
+   "wheels": {
+    "highlights": {
+     "hue": 45,
+     "amount": 0.04,
+     "level": 0
+    }
+   },
+   "details": {
+    "vignette": 0.08,
+    "vignetteFeather": 0.75
+   }
+  },
+  "exposure": {
+   "c1": 0,
+   "a1": 0,
+   "a2": 0.1,
+   "a3": 0.08,
+   "a4": 0.03,
+   "a5": 0,
+   "a6": 0.03,
+   "a7": -0.05,
+   "a8": 0,
+   "a9": 0,
+   "a10": 0
+  },
+  "bakedLut": "grading/teal-amber.cube"
+ },
+ "edl": [
+  {
+   "src": "c1",
+   "in": 0.65,
+   "out": 1.9,
+   "a": 0.7,
+   "b": 1.74,
+   "z": 1.0,
+   "note": "Cuti sekolah.",
+   "cap": "Cuti *sekolah*."
+  },
+  {
+   "src": "c1",
+   "in": 1.95,
+   "out": 4.01,
+   "a": 2.0,
+   "b": 3.98,
+   "z": 1.08,
+   "note": "Cikgu baring di sofa, minum teh,",
+   "cap": "Cikgu baring di *sofa*,|minum teh,"
+  },
+  {
+   "src": "c1",
+   "in": 4.01,
+   "out": 6.42,
+   "a": 4.06,
+   "b": 6.26,
+   "z": 1.0,
+   "note": "akhirnya boleh bernafas lega.",
+   "cap": "akhirnya boleh|bernafas *lega*."
+  },
+  {
+   "src": "c1",
+   "in": 6.57,
+   "out": 8.42,
+   "a": 6.62,
+   "b": 8.34,
+   "z": 1.14,
+   "note": "Tiba-tiba terlintas di fikiran…",
+   "cap": "Tiba-tiba terlintas|di *fikiran*…"
+  },
+  {
+   "src": "c1",
+   "in": 8.53,
+   "out": 9.1,
+   "a": 8.58,
+   "b": 9.02,
+   "z": 1.0,
+   "note": "Alamak!",
+   "cap": "*Alamak!*"
+  },
+  {
+   "src": "c1",
+   "in": 9.63,
+   "out": 11.66,
+   "a": 9.68,
+   "b": 11.5,
+   "z": 1.08,
+   "note": "Hiasan kelas belum beli!",
+   "cap": "Hiasan kelas|*belum* *beli!*"
+  },
+  {
+   "src": "c1",
+   "in": 11.73,
+   "out": 13.18,
+   "a": 11.78,
+   "b": 13.02,
+   "z": 1.0,
+   "note": "Jangan panik, Cikgu!",
+   "cap": "Jangan *panik*, Cikgu!"
+  },
+  {
+   "src": "c1",
+   "in": 13.61,
+   "out": 16.07,
+   "a": 13.66,
+   "b": 16.06,
+   "z": 1.14,
+   "note": "Set Keceriaan Kelas 2027, ready stock,",
+   "cap": "*Set* *Keceriaan* *Kelas*|2027, *ready* *stock*,"
+  },
+  {
+   "src": "c1",
+   "in": 16.07,
+   "out": 18.4,
+   "a": 16.12,
+   "b": 18.4,
+   "z": 1.0,
+   "note": "ada 43 pilihan design",
+   "cap": "ada *43* pilihan *design*"
+  },
+  {
+   "src": "c1",
+   "in": 18.4,
+   "out": 20.68,
+   "a": 18.4,
+   "b": 20.52,
+   "z": 1.08,
+   "note": "dan dihantar dalam 1 hingga 2 hari.",
+   "cap": "dan dihantar dalam|*1* *hingga* *2* *hari*."
+  },
+  {
+   "src": "c1",
+   "in": 20.69,
+   "out": 22.16,
+   "a": 20.74,
+   "b": 22.16,
+   "z": 1.0,
+   "note": "Ada Selamat Datang,",
+   "cap": ""
+  },
+  {
+   "src": "c1",
+   "in": 22.16,
+   "out": 23.04,
+   "a": 22.16,
+   "b": 23.04,
+   "z": 1.14,
+   "note": "Peraturan Kelas,",
+   "cap": ""
+  },
+  {
+   "src": "c1",
+   "in": 23.04,
+   "out": 23.72,
+   "a": 23.04,
+   "b": 23.72,
+   "z": 1.0,
+   "note": "Jadual Waktu,",
+   "cap": ""
+  },
+  {
+   "src": "c1",
+   "in": 23.72,
+   "out": 24.62,
+   "a": 23.72,
+   "b": 24.62,
+   "z": 1.08,
+   "note": "Jadual Tugasan,",
+   "cap": ""
+  },
+  {
+   "src": "c1",
+   "in": 24.62,
+   "out": 26.1,
+   "a": 24.62,
+   "b": 26.1,
+   "z": 1.0,
+   "note": "Carta Organisasi,",
+   "cap": ""
+  },
+  {
+   "src": "c1",
+   "in": 26.1,
+   "out": 27.12,
+   "a": 26.1,
+   "b": 27.12,
+   "z": 1.14,
+   "note": "Carta Hari Lahir,",
+   "cap": ""
+  },
+  {
+   "src": "c1",
+   "in": 27.12,
+   "out": 27.64,
+   "a": 27.12,
+   "b": 27.64,
+   "z": 1.0,
+   "note": "Parking Lot",
+   "cap": ""
+  },
+  {
+   "src": "c1",
+   "in": 27.64,
+   "out": 29.25,
+   "a": 27.64,
+   "b": 29.16,
+   "z": 1.08,
+   "note": "dan Carta Ganjaran.",
+   "cap": ""
+  },
+  {
+   "src": "c1",
+   "in": 29.25,
+   "out": 32.3,
+   "a": 29.3,
+   "b": 32.14,
+   "z": 1.0,
+   "note": "Bahannya tebal, tahan lasak dan kalis air.",
+   "cap": "Bahannya *tebal*,|tahan lasak|dan *kalis* *air*."
+  },
+  {
+   "src": "c1",
+   "in": 32.59,
+   "out": 36.62,
+   "a": 32.64,
+   "b": 36.46,
+   "z": 1.14,
+   "note": "Guna duit sendiri boleh, atau nak kutip yuran RM2–3 pun boleh.",
+   "cap": "Guna duit sendiri boleh,|atau nak kutip yuran|*RM2–3* pun boleh."
+  },
+  {
+   "src": "c1",
+   "in": 36.65,
+   "out": 38.52,
+   "a": 36.7,
+   "b": 38.36,
+   "z": 1.0,
+   "note": "Murid pun lebih bertanggungjawab.",
+   "cap": "Murid pun lebih|*bertanggungjawab*."
+  },
+  {
+   "src": "c1",
+   "in": 38.55,
+   "out": 40.24,
+   "a": 38.6,
+   "b": 40.08,
+   "z": 1.08,
+   "note": "Klik beg kuning sekarang!",
+   "cap": "Klik *beg* *kuning*|sekarang!"
+  },
+  {
+   "src": "c1",
+   "in": 40.27,
+   "out": 41.19,
+   "a": 40.32,
+   "b": 41.12,
+   "z": 1.0,
+   "note": "Kelas Ceria,",
+   "cap": "Kelas *Ceria*,"
+  },
+  {
+   "src": "c1",
+   "in": 41.19,
+   "out": 43.84,
+   "a": 41.24,
+   "b": 43.68,
+   "z": 1.14,
+   "note": "Anak Murid Teruja, Cikgu Meroket!",
+   "cap": "Anak Murid *Teruja*,|Cikgu *Meroket*!"
+  }
+ ],
+ "hook": {
+  "overVoice": true,
+  "clips": [
+   {
+    "src": "a9",
+    "in": 0.0,
+    "out": 1.2333
+   },
+   {
+    "src": "a10",
+    "in": 0.0,
+    "out": 2.0667
+   }
+  ],
+  "lines": [
+   {
+    "text": "Cuti sekolah…",
+    "style": "slam",
+    "y": 620,
+    "in": 0.03,
+    "out": 1.23
+   },
+   {
+    "text": "Baring di sofa,",
+    "style": "sub",
+    "y": 450,
+    "in": 1.28,
+    "out": 3.3
+   },
+   {
+    "text": "Minum teh",
+    "style": "slam",
+    "y": 550,
+    "in": 2.33,
+    "out": 3.3
+   }
+  ]
+ },
+ "overlays": [
+  {
+   "mode": "full",
+   "src": "a9",
+   "in": 1.3,
+   "dur": 2.4333,
+   "at": [
+    "c1",
+    4.01
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "a7",
+   "in": 2.4,
+   "dur": 1.8667,
+   "at": [
+    "c1",
+    6.57
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "a8",
+   "in": 3.0,
+   "dur": 2.6,
+   "at": [
+    "c1",
+    8.53
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "a6",
+   "in": 3.1,
+   "dur": 1.4333,
+   "at": [
+    "c1",
+    11.73
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "a1",
+   "in": 0.0,
+   "dur": 2.4667,
+   "at": [
+    "c1",
+    13.61
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "a2",
+   "in": 0.5,
+   "dur": 2.3333,
+   "at": [
+    "c1",
+    16.07
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "a3",
+   "in": 3.4,
+   "dur": 2.2667,
+   "at": [
+    "c1",
+    18.4
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "a1",
+   "in": 4.6,
+   "dur": 1.4667,
+   "at": [
+    "c1",
+    20.69
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "a2",
+   "in": 0.2,
+   "dur": 0.8667,
+   "at": [
+    "c1",
+    22.16
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "a4",
+   "in": 5.4,
+   "dur": 0.7,
+   "at": [
+    "c1",
+    23.04
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "a4",
+   "in": 0.2,
+   "dur": 0.9,
+   "at": [
+    "c1",
+    23.72
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "a3",
+   "in": 0.3,
+   "dur": 1.4667,
+   "at": [
+    "c1",
+    24.62
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "a5",
+   "in": 4.6,
+   "dur": 1.0333,
+   "at": [
+    "c1",
+    26.1
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "a6",
+   "in": 0.0,
+   "dur": 2.1333,
+   "at": [
+    "c1",
+    27.12
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "a3",
+   "in": 2.0,
+   "dur": 3.0333,
+   "at": [
+    "c1",
+    29.25
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "a4",
+   "in": 12.0,
+   "dur": 4.0333,
+   "at": [
+    "c1",
+    32.59
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "a1",
+   "in": 0.6,
+   "dur": 1.8667,
+   "at": [
+    "c1",
+    36.65
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "a2",
+   "in": 2.2,
+   "dur": 1.7,
+   "at": [
+    "c1",
+    38.55
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "a1",
+   "in": 3.4,
+   "dur": 3.5667,
+   "at": [
+    "c1",
+    40.27
+   ]
+  }
+ ],
+ "tail": {
+  "src": "a6",
+  "in": 0.3,
+  "dur": 2.4
+ },
+ "cards": [
+  {
+   "id": "p-kosong",
+   "kind": "photo",
+   "in": [
+    "c1",
+    6.57
+   ],
+   "out": [
+    "c1",
+    8.4
+   ],
+   "image": "assets/images/kelas-kosong.jpg",
+   "tag": "Eh… kelas 2027?"
+  },
+  {
+   "id": "t-alamak",
+   "kind": "title",
+   "in": [
+    "c1",
+    8.53
+   ],
+   "out": [
+    "c1",
+    11.64
+   ],
+   "kicker": "Baru teringat",
+   "title": "Alamak!",
+   "sub": "hiasan kelas belum beli!",
+   "y": 420
+  },
+  {
+   "id": "t-panik",
+   "kind": "title",
+   "in": [
+    "c1",
+    11.73
+   ],
+   "out": [
+    "c1",
+    13.16
+   ],
+   "kicker": "Tenang…",
+   "title": "Jangan Panik!",
+   "sub": "masih sempat",
+   "y": 330
+  },
+  {
+   "id": "title-main",
+   "kind": "title",
+   "in": [
+    "c1",
+    13.61
+   ],
+   "out": [
+    "c1",
+    16.05
+   ],
+   "kicker": "Ready stock",
+   "title": "Set Keceriaan Kelas",
+   "sub": "edisi 2027",
+   "y": 330
+  },
+  {
+   "id": "f-design",
+   "kind": "feature",
+   "in": [
+    "c1",
+    16.07
+   ],
+   "out": [
+    "c1",
+    18.38
+   ],
+   "image": "assets/images/pilihan43.jpg",
+   "pos": "0% 0%",
+   "stat": "43",
+   "label": "pilihan design"
+  },
+  {
+   "id": "f-hantar",
+   "kind": "feature",
+   "in": [
+    "c1",
+    18.4
+   ],
+   "out": [
+    "c1",
+    20.66
+   ],
+   "image": "assets/images/garden-pintu.jpg",
+   "pos": "50% 50%",
+   "stat": "1–2 hari",
+   "statSize": 104,
+   "label": "ready stock, terus hantar"
+  },
+  {
+   "id": "i-datang",
+   "kind": "item",
+   "in": [
+    "c1",
+    20.69
+   ],
+   "out": [
+    "c1",
+    22.14
+   ],
+   "n": 1,
+   "name": "Selamat Datang"
+  },
+  {
+   "id": "i-peraturan",
+   "kind": "item",
+   "in": [
+    "c1",
+    22.16
+   ],
+   "out": [
+    "c1",
+    23.02
+   ],
+   "n": 2,
+   "name": "Peraturan Kelas"
+  },
+  {
+   "id": "i-waktu",
+   "kind": "item",
+   "in": [
+    "c1",
+    23.04
+   ],
+   "out": [
+    "c1",
+    23.7
+   ],
+   "n": 3,
+   "name": "Jadual Waktu"
+  },
+  {
+   "id": "i-tugasan",
+   "kind": "item",
+   "in": [
+    "c1",
+    23.72
+   ],
+   "out": [
+    "c1",
+    24.6
+   ],
+   "n": 4,
+   "name": "Jadual Tugasan"
+  },
+  {
+   "id": "i-organisasi",
+   "kind": "item",
+   "in": [
+    "c1",
+    24.62
+   ],
+   "out": [
+    "c1",
+    26.08
+   ],
+   "n": 5,
+   "name": "Carta Organisasi"
+  },
+  {
+   "id": "i-lahir",
+   "kind": "item",
+   "in": [
+    "c1",
+    26.1
+   ],
+   "out": [
+    "c1",
+    27.1
+   ],
+   "n": 6,
+   "name": "Carta Hari Lahir"
+  },
+  {
+   "id": "i-parking",
+   "kind": "item",
+   "in": [
+    "c1",
+    27.12
+   ],
+   "out": [
+    "c1",
+    27.62
+   ],
+   "n": 7,
+   "name": "Parking Lot",
+   "image": "assets/images/parking.jpg"
+  },
+  {
+   "id": "i-ganjaran",
+   "kind": "item",
+   "in": [
+    "c1",
+    27.64
+   ],
+   "out": [
+    "c1",
+    29.23
+   ],
+   "n": 8,
+   "name": "Carta Ganjaran",
+   "image": "assets/images/ganjaran.jpg"
+  },
+  {
+   "id": "f-kalis",
+   "kind": "feature",
+   "in": [
+    "c1",
+    29.25
+   ],
+   "out": [
+    "c1",
+    32.28
+   ],
+   "image": "assets/images/space-pintu.jpg",
+   "pos": "50% 50%",
+   "stat": "Kalis air",
+   "statSize": 104,
+   "label": "tebal & tahan lasak"
+  },
+  {
+   "id": "f-yuran",
+   "kind": "feature",
+   "in": [
+    "c1",
+    34.1
+   ],
+   "out": [
+    "c1",
+    36.6
+   ],
+   "image": "assets/images/cikgu-murid.jpg",
+   "pos": "50% 50%",
+   "stat": "RM2–3",
+   "label": "kutip yuran pun boleh"
+  },
+  {
+   "id": "p-tanggung",
+   "kind": "photo",
+   "in": [
+    "c1",
+    36.65
+   ],
+   "out": [
+    "c1",
+    38.5
+   ],
+   "image": "assets/images/hari-pertama.jpg",
+   "pos": "50% 50%",
+   "tag": "Lebih bertanggungjawab"
+  },
+  {
+   "id": "cta",
+   "kind": "cta",
+   "in": [
+    "c1",
+    38.55
+   ],
+   "buttonAt": [
+    "c1",
+    38.75
+   ],
+   "pulseAt": [
+    "c1",
+    42.45
+   ],
+   "kicker": "Keceriaan Kelas 2027",
+   "title": "Kelas Ceria!",
+   "by": "murid teruja · cikgu meroket",
+   "button": "Klik beg kuning"
+  }
+ ],
+ "sfx": [
+  {
+   "file": "whoosh.mp3",
+   "at": 0.0,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": 0.1,
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 1.23,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "pop.mp3",
+   "at": 2.33,
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    4.01
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    6.57
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    9.63
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    11.73
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    13.61
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    16.07
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    18.4
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    20.69
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    29.25
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    32.59
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    36.65
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    38.55
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    40.27
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    22.16
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.14
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    23.04
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.14
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    23.72
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.14
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    24.62
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.14
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    26.1
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.14
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    27.12
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.14
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    27.64
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.14
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    6.57
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    16.07
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    18.4
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    20.69
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    22.16
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    23.04
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    23.72
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    24.62
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    26.1
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    27.12
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    27.64
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    29.25
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    34.1
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    36.65
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": [
+    "c1",
+    8.53
+   ],
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.4
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": [
+    "c1",
+    13.61
+   ],
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.3
+  },
+  {
+   "file": "sparkle.mp3",
+   "at": [
+    "c1",
+    13.86
+   ],
+   "dur": 1.8,
+   "vol": 0.25
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    38.75
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.35
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": [
+    "c1",
+    42.45
+   ],
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.32
+  }
+ ]
+}
