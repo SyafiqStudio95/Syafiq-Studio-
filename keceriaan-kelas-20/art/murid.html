@@ -1,0 +1,48 @@
+<!doctype html><meta charset="utf-8"><style>@font-face{font-family:P;src:url(../assets/fonts/Poppins-800.woff2)}body{margin:0;overflow:hidden}svg{display:block}</style>
+<!-- Own illustration: pupils' faces on the first school day, nervous then relieved. render.cjs steps window.at(t, shot). -->
+<svg width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg"><g id="cam"></g></svg>
+<script>
+const NAVY='#1f3a6e',SK=['#e8b083','#c98a5c','#f3c9a0'],X=[215,540,865];
+const lerp=(a,b,k)=>a+(b-a)*k,cl=x=>Math.max(0,Math.min(1,x)),ease=x=>{x=cl(x);return x*x*(3-2*x)};
+const back=x=>{x=cl(x)-1;return 1+2.7*x*x*x+1.7*x*x};
+function pupil(i,t,m,look,up=0){            // m: 0 worried .. 1 happy
+ const x=X[i],s=SK[i],hop=m*Math.abs(Math.sin(t*5.5+i*.9))*26,shake=(1-m)*Math.sin(t*17+i*2)*2.4,y=940-hop+Math.sin(t*2+i)*4;
+ const ex=(1-m)*Math.sin(t*2.1+i*1.7)*13*look,blink=(t*.45+i*.37)%1<.045?.1:1,girl=i===1;
+ let g=`<g transform="translate(${x+shake} ${y})">`;
+ // body, bag straps
+ g+=`<ellipse cx="-60" cy="${girl?800:792}" rx="62" ry="26" fill="#17181c"/><ellipse cx="60" cy="${girl?800:792}" rx="62" ry="26" fill="#17181c"/>`;
+ g+=`<path d="M-128 760V262Q-128 146 0 146T128 262V760z" fill="#fff"/><path d="M-128 540H128V760H-128z" fill="${girl?'#2f6fb5':NAVY}"/>${girl?'':'<path d="M0 610V760" stroke="#142850" stroke-width="8"/>'}<path d="M-78 162V430M78 162V430" stroke="${['#ff4f7b','#ffb400','#23a094'][i]}" stroke-width="34" stroke-linecap="round"/>`;
+ g+=`<g fill="none" stroke-linecap="round" stroke-width="50"><path d="M-124 270Q${-168-m*22} ${lerp(390,250,m)} ${lerp(-92,-176,m)} ${lerp(420,120,m)}" stroke="#eef1f5"/><path d="M124 270Q${168+m*22} ${lerp(390,250,m)} ${lerp(92,176,m)} ${lerp(420,120,m)}" stroke="#eef1f5"/></g><circle cx="${lerp(-84,-178,m)}" cy="${lerp(430,92,m)}" r="30" fill="${s}"/><circle cx="${lerp(84,178,m)}" cy="${lerp(430,92,m)}" r="30" fill="${s}"/>`;
+ // head
+ if(girl)g+=`<path d="M-150 10Q-150-160 0-160T150 10Q152 190 96 262H-96Q-152 190-150 10z" fill="#fdfdfd" stroke="#dfe5ec" stroke-width="5"/><ellipse cx="0" cy="8" rx="112" ry="120" fill="${s}"/>`;
+ else g+=`<rect x="-36" y="96" width="72" height="66" fill="${s}"/><circle cx="-134" cy="12" r="27" fill="${s}"/><circle cx="134" cy="12" r="27" fill="${s}"/><ellipse cx="0" cy="0" rx="134" ry="138" fill="${s}"/><path d="${i?'M-138-14Q-146-158 0-160T138-14Q104-66 40-76Q-60-66-138-14z':'M-138-10Q-150-160 6-162T138-10Q118-74 60-92Q20-52-60-62Q-112-56-138-10z'}" fill="#2a1a14"/>`;
+ g+=`<g opacity="${m*.75}" fill="#ff8d8d"><ellipse cx="-74" cy="52" rx="24" ry="15"/><ellipse cx="74" cy="52" rx="24" ry="15"/></g>`;
+ // eyes: open when nervous, happy arcs when relieved
+ for(const d of [-48,48]){
+  if(m<.6)g+=`<g transform="translate(${d} 6) scale(1 ${blink})"><ellipse rx="25" ry="31" fill="#fff"/><circle cx="${ex*(1-up)}" cy="${3-up*15}" r="${13+up*3}" fill="#241712"/></g>`;
+  else g+=`<path d="M${d-24} 14Q${d} -26 ${d+24} 14" fill="none" stroke="#241712" stroke-width="11" stroke-linecap="round"/>`;
+  const sg=Math.sign(d),in_=d-sg*26,out=d+sg*26;
+  g+=`<path d="M${in_} ${lerp(-58,-44,m)}L${out} ${lerp(-36,-44,m)}" stroke="#2a1a14" stroke-width="10" stroke-linecap="round"/>`}
+ // mouth
+ if(m<.5)g+=`<path d="M-30 82q10-${14+3*Math.sin(t*9)} 20 0t20 0t20 0" fill="none" stroke="#6b2f22" stroke-width="9" stroke-linecap="round"/>`;
+ else{const w=lerp(20,54,(m-.5)*2);g+=`<path d="M${-w} 58H${w}Q${w*.9} ${58+w*1.15} 0 ${58+w*1.15}T${-w} 58z" fill="#7c1f2c"/><path d="M${-w*.86} 58H${w*.86}V${58+w*.24}H${-w*.86}z" fill="#fff"/>`}
+ if(m<.4){const k=(t*.7+i*.33)%1;g+=`<path transform="translate(${girl?88:104} ${-66+k*70})" opacity="${1-k*k}" d="M0-22Q19 6 0 18Q-19 6 0-22z" fill="#5cc3f2"/>`}
+ return g+'</g>'}
+const BG={cold:['#8fa3b5','#7a8fa3','#66503f'],warm:['#ffe9b8','#ffd98a','#b9743f']};
+function wall(k){const L=(a,b)=>{const p=h=>[1,3,5].map(i=>parseInt(h.substr(i,2),16)),A=p(a),B=p(b);return `rgb(${A.map((v,i)=>Math.round(lerp(v,B[i],k)))})`};
+ return `<rect x="-300" y="-300" width="1700" height="2600" fill="${L(BG.cold[0],BG.warm[0])}"/><g fill="${L(BG.cold[1],BG.warm[1])}">${[0,1,2,3,4,5,6].map(i=>`<rect x="${-240+i*240}" y="-300" width="110" height="2000"/>`).join('')}</g><rect x="-300" y="1610" width="1700" height="700" fill="${L(BG.cold[2],BG.warm[2])}"/>`}
+const COL=['#ff4f7b','#ffd23f','#23a094','#5cc3f2','#f08a4b'];
+const conf=T=>{let g='';for(let i=0;i<46;i++){const r=(i*7919%1000)/1000,q=(i*104729%1000)/1000,a=T-q*.5;if(a<0)continue;g+=`<rect transform="translate(${r*1080+Math.sin(a*3+i)*34} ${(-60+a*(560+q*420))%2000}) rotate(${a*300+i*40})" width="26" height="16" rx="4" fill="${COL[i%5]}"/>`}return g};
+window.at=(t,shot)=>{let g='',z=1,cx=540,cy=960,ty=960;
+ if(shot==='dekat'){g=wall(0)+pupil(0,t,0,1)+pupil(2,t,0,1)+pupil(1,t,0,1);z=1.95+t*.05;cy=930;ty=1130}
+ else if(shot==='debar'){g=wall(0)+[0,2,1].map(i=>pupil(i,t,0,1.2)).join('');
+  X.forEach((x,i)=>{const k=back((t-2.5-i*.38)/.35);if(k>0)g+=`<text transform="translate(${x+(i-1)*14} ${735+Math.sin(t*3+i)*9}) rotate(${(i-1)*10}) scale(${Math.max(0,k)})" text-anchor="middle" font-family="P" font-size="150" fill="#fff" stroke="#33475b" stroke-width="16" paint-order="stroke">?</text>`});z=1.02+t*.018}
+ else if(shot==='pandang'){const k=ease((t-.25)/.5);g=wall(k*.8)+pupil(1,t,0,1,k)+pupil(2,t,0,1,k)+pupil(0,t,k*.25,1,k);z=1.95+t*.06;cx=330;cy=930;ty=790}
+ else if(shot==='sorak'){g=wall(1)+[0,2,1].map(i=>pupil(i,t,1,1)).join('')+conf(t+.6);z=1.02+t*.012}
+ else{const m=ease((t-.35)/.4),k=back(t/.42);g=wall(ease(t/.7));
+  g+=`<g transform="translate(540 470) scale(${Math.max(.01,k)}) rotate(${Math.sin(t*2.2)*1.1})"><rect x="-440" y="-190" width="880" height="380" rx="46" fill="#14233f" stroke="#fff" stroke-width="16"/><g text-anchor="middle" font-family="P" stroke="#fff" stroke-width="18" paint-order="stroke" stroke-linejoin="round"><text y="-14" font-size="158" fill="#ff4f3f">SELAMAT</text><text y="138" font-size="158" fill="#ffab1f">DATANG</text></g></g>`;
+  g+=[0,2,1].map(i=>pupil(i,t,m,1)).join('');
+  if(t>.5)g+=conf(t-.5);
+  z=1+t*.012}
+ document.getElementById('cam').innerHTML=g;document.getElementById('cam').setAttribute('transform',`translate(540 ${ty}) scale(${z}) translate(${-cx} ${-cy})`)};at(0,'dekat')
+</script>

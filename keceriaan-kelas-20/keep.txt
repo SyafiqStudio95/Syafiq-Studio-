@@ -1,0 +1,21 @@
+# src start end [. = sentence end] | caption groups (*word* = emphasis)
+# 11.14-14.14 "tapi bila mata mereka terpandang tulisan" is said twice: the first take is dropped
+c1 0.56 1.26 | *Cikgu*,
+c1 1.54 5.45 . | cuba bayangkan|wajah murid-murid|pada hari pertama|sekolah nanti.
+c1 5.62 7.98 . | Mereka masuk kelas|dengan *debaran*.
+c1 8.34 10.76 . | Tak kenal *sesiapa*,|tak tahu apa nak buat.
+c1 14.40 17.06 | Tapi bila mata mereka|terpandang tulisan
+c1 17.30 19.47 | *Selamat* *Datang*|yang *besar* dan *ceria*,
+c1 19.47 21.18 . | hati mereka pun|*lega*.
+c1 21.62 23.90 . | Cikgu *masih* *ada* *masa*|untuk sediakannya!
+c1 24.16 26.30 | *Set* *Keceriaan* *Kelas*|2027,
+c1 26.72 28.38 | *43* *design*|untuk dipilih,
+c1 28.64 29.24 . | *ready* *stock*.
+c1 29.66 32.02 . | Bahannya *tebal*,|tahan lasak|dan *kalis* *air*.
+c1 32.44 33.60 | Duit sendiri *boleh*,
+c1 33.60 35.86 | atau nak kutip yuran|*RM2–3* pun boleh,
+c1 35.86 37.66 . | supaya murid lebih|*bertanggungjawab*.
+c1 37.88 39.16 . | Klik *beg* *kuning*.
+c1 39.48 41.78 . | Kalau belum pasti,|letak dalam *troli* dulu.
+c1 42.20 43.17 | Kelas *Ceria*,
+c1 43.17 45.94 . | Anak Murid *Teruja*,|Cikgu *Meroket*!
