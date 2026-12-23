@@ -1,0 +1,23 @@
+# src start end [. = sentence end] | caption groups (*word* = emphasis)
+# "motor 200W" (15.50-16.70) is left out: the product label reads "Rated power: 120W" (same as Video 3 and 4)
+v1 0.03 1.90 . | Ramai suami|*salah* *faham.*
+v1 2.05 2.85 | Kereta *sepah*
+v1 3.00 4.51 . | bukan salah *isteri.*
+v1 4.74 6.92 . | Anak-anak kecil|memang *macam* *tu.*
+v1 7.37 9.45 | Isteri dah *penat*|uruskan mereka,
+v1 9.57 11.10 . | jangan ditambah|dengan *marah.*
+v1 11.57 12.94 | Penyelesaiannya|*senang,*
+v1 13.11 14.33 . | vacuum *Dagmara.*
+v1 14.72 15.40 | *Cordless,*
+v1 16.95 18.40 . | bateri *20V.*
+v1 18.77 20.85 . | Ringan,|*650* *gram* je.
+v1 21.25 23.20 | Dalam kotak ada|*vacuum* cleaner,
+v1 23.48 26.06 | bateri *DAG-X*|*20V*
+v1 26.16 28.07 | *4.0Ah,*
+v1 28.48 30.36 | charger *1.0A*
+v1 30.38 31.87 . | dan set *nozzle.*
+v1 32.27 33.16 | Kereta *bersih,*
+v1 33.41 34.86 . | anak dan isteri|*tenang.*
+v1 35.12 36.59 . | Rumah tangga|*harmoni.*
+v1 37.11 40.47 . | Antara perkara *wajib*|bagi anda yang ada|*anak-anak* *kecil.*
+v1 41.02 43.40 . | Tekan *beg* *kuning*|dan letak dalam *troli.*
