@@ -1,0 +1,1126 @@
+{
+ "sources": {
+  "c1": "assets/video/c1.mp4",
+  "c2": "assets/video/c2.mp4",
+  "c4": "assets/video/c4.mp4",
+  "c5": "assets/video/c5.mp4",
+  "c6": "assets/video/c6.mp4",
+  "c8": "assets/video/c8.mp4",
+  "c9": "assets/video/c9.mp4",
+  "c11": "assets/video/c11.mp4",
+  "c12": "assets/video/c12.mp4",
+  "c13": "assets/video/c13.mp4",
+  "c16": "assets/video/c16.mp4",
+  "c17": "assets/video/c17.mp4"
+ },
+ "theme": {
+  "fonts": [
+   [
+    "Poppins",
+    "assets/fonts/Poppins-600.woff2",
+    600
+   ],
+   [
+    "Poppins",
+    "assets/fonts/Poppins-800.woff2",
+    800
+   ],
+   [
+    "Inter",
+    "assets/fonts/Inter-400.woff2",
+    400
+   ],
+   [
+    "Inter",
+    "assets/fonts/Inter-700.woff2",
+    700
+   ]
+  ],
+  "tokens": {
+   "--ink": "#0b1a12",
+   "--paper": "#ffffff",
+   "--gold": "#5ff0ff",
+   "--gold-deep": "#ffb400",
+   "--gold-hi": "#ffe45c",
+   "--btn-ink": "#1d1400",
+   "--ember": "#ff5a5f",
+   "--serif": "\"Poppins\", Arial, sans-serif",
+   "--sans": "\"Inter\", Arial, sans-serif",
+   "--em-style": "normal",
+   "--cap-right": "300px",
+   "--cta-size": "112px",
+   "--title-size": "108px",
+   "--slam-size": "102px",
+   "--hook-scrim": ".45",
+   "--panel": "440px"
+  }
+ },
+ "grade": {
+  "note": "Same look as the first mouse ad: teal-amber LUT + light contrast/vibrance.",
+  "base": {
+   "intensity": 1,
+   "adjust": {
+    "contrast": 0.1,
+    "highlights": -0.14,
+    "shadows": 0.08,
+    "whites": 0.02,
+    "blacks": -0.03,
+    "temperature": 0.02,
+    "vibrance": 0.12,
+    "saturation": 0.03
+   },
+   "wheels": {
+    "highlights": {
+     "hue": 45,
+     "amount": 0.04,
+     "level": 0
+    }
+   },
+   "details": {
+    "vignette": 0.08,
+    "vignetteFeather": 0.75
+   }
+  },
+  "exposure": {
+   "c1": 0.05,
+   "c2": 0.05,
+   "c4": 0.05,
+   "c5": 0.05,
+   "c6": 0.05,
+   "c8": 0.05,
+   "c9": 0.05,
+   "c11": 0.12,
+   "c12": 0.12,
+   "c13": 0.05,
+   "c16": 0.05,
+   "c17": 0.05
+  },
+  "bakedLut": "grading/teal-amber.cube"
+ },
+ "hook": {
+  "overVoice": true,
+  "clips": [
+   {
+    "src": "c8",
+    "in": 4.8,
+    "out": 5.73
+   },
+   {
+    "src": "c6",
+    "in": 0.4,
+    "out": 1.33
+   },
+   {
+    "src": "c9",
+    "in": 10.2,
+    "out": 11.2
+   }
+  ],
+  "lines": [
+   {
+    "text": "PENIAGA",
+    "style": "kicker",
+    "y": 560,
+    "in": 0.05,
+    "out": 1.3
+   },
+   {
+    "text": "dalam talian?",
+    "style": "question",
+    "y": 640,
+    "in": 0.1,
+    "out": 1.3
+   },
+   {
+    "text": "MESEJ",
+    "style": "question",
+    "y": 580,
+    "in": 1.35,
+    "out": 2.8667
+   },
+   {
+    "text": "BERTIMBUN!",
+    "style": "slam",
+    "y": 710,
+    "in": 1.75,
+    "out": 2.8667
+   }
+  ]
+ },
+ "edl": [
+  {
+   "src": "c1",
+   "in": 0.0,
+   "out": 1.32,
+   "a": 0.0,
+   "b": 1.16,
+   "z": 1.0,
+   "note": "Peniaga dalam talian?",
+   "cap": "Peniaga dalam talian?"
+  },
+  {
+   "src": "c1",
+   "in": 1.53,
+   "out": 4.6,
+   "a": 1.58,
+   "b": 4.44,
+   "z": 1.08,
+   "note": "Mesej masuk bertimbun, pesanan pun banyak.",
+   "cap": "*Mesej* masuk bertimbun,|*pesanan* pun banyak."
+  },
+  {
+   "src": "c1",
+   "in": 4.65,
+   "out": 7.04,
+   "a": 4.7,
+   "b": 6.88,
+   "z": 1.0,
+   "note": "Saya faham betapa sibuknya.",
+   "cap": "Saya faham|betapa *sibuknya*."
+  },
+  {
+   "src": "c1",
+   "in": 7.05,
+   "out": 10.48,
+   "a": 7.1,
+   "b": 10.4,
+   "z": 1.14,
+   "note": "Nak balas satu per satu, nak susun pesanan,",
+   "cap": "Nak *balas*|satu per satu,|nak *susun* pesanan,"
+  },
+  {
+   "src": "c1",
+   "in": 10.69,
+   "out": 12.36,
+   "a": 10.74,
+   "b": 12.2,
+   "z": 1.0,
+   "note": "kursor pula lambat bergerak.",
+   "cap": "kursor pula|*lambat* bergerak."
+  },
+  {
+   "src": "c1",
+   "in": 12.81,
+   "out": 13.96,
+   "a": 12.86,
+   "b": 13.88,
+   "z": 1.08,
+   "note": "Pelanggan menunggu,",
+   "cap": "Pelanggan *menunggu*,"
+  },
+  {
+   "src": "c1",
+   "in": 14.05,
+   "out": 15.48,
+   "a": 14.1,
+   "b": 15.32,
+   "z": 1.0,
+   "note": "kerja pun tertunda.",
+   "cap": "kerja pun *tertunda*."
+  },
+  {
+   "src": "c1",
+   "in": 15.59,
+   "out": 17.82,
+   "a": 15.64,
+   "b": 17.66,
+   "z": 1.14,
+   "note": "Sebab itu saya guna mouse ini.",
+   "cap": "Sebab itu saya guna|*mouse* ini."
+  },
+  {
+   "src": "c1",
+   "in": 18.01,
+   "out": 19.54,
+   "a": 18.06,
+   "b": 19.46,
+   "z": 1.0,
+   "note": "Sambung melalui Bluetooth,",
+   "cap": "Sambung melalui *Bluetooth*,"
+  },
+  {
+   "src": "c1",
+   "in": 19.63,
+   "out": 20.68,
+   "a": 19.68,
+   "b": 20.52,
+   "z": 1.08,
+   "note": "terus boleh guna.",
+   "cap": "*terus* boleh guna."
+  },
+  {
+   "src": "c1",
+   "in": 20.97,
+   "out": 22.68,
+   "a": 21.02,
+   "b": 22.6,
+   "z": 1.0,
+   "note": "Kursor lebih mudah dikawal,",
+   "cap": "Kursor lebih *mudah*|dikawal,"
+  },
+  {
+   "src": "c1",
+   "in": 22.79,
+   "out": 24.48,
+   "a": 22.84,
+   "b": 24.32,
+   "z": 1.14,
+   "note": "urusan pun jadi lebih cepat.",
+   "cap": "urusan pun jadi|lebih *cepat*."
+  },
+  {
+   "src": "c1",
+   "in": 24.63,
+   "out": 25.8,
+   "a": 24.68,
+   "b": 25.72,
+   "z": 1.0,
+   "note": "Kliknya senyap,",
+   "cap": "Kliknya *senyap*,"
+  },
+  {
+   "src": "c1",
+   "in": 25.95,
+   "out": 28.88,
+   "a": 26.0,
+   "b": 28.72,
+   "z": 1.08,
+   "note": "jadi tak mengganggu orang lain walaupun waktu malam.",
+   "cap": "jadi tak mengganggu|orang lain walaupun|waktu *malam*."
+  },
+  {
+   "src": "c1",
+   "in": 28.97,
+   "out": 31.52,
+   "a": 29.02,
+   "b": 31.44,
+   "z": 1.0,
+   "note": "Beratnya cuma 92 gram,",
+   "cap": "Beratnya cuma *92* *gram*,"
+  },
+  {
+   "src": "c1",
+   "in": 31.61,
+   "out": 32.74,
+   "a": 31.66,
+   "b": 32.58,
+   "z": 1.14,
+   "note": "ringan sahaja.",
+   "cap": "*ringan* sahaja."
+  },
+  {
+   "src": "c1",
+   "in": 32.81,
+   "out": 36.3,
+   "a": 32.86,
+   "b": 36.22,
+   "z": 1.0,
+   "note": "Lampu LED di sekelilingnya pun bertukar-tukar warna,",
+   "cap": "Lampu *LED* di sekelilingnya|pun bertukar-tukar *warna*,"
+  },
+  {
+   "src": "c1",
+   "in": 36.41,
+   "out": 37.2,
+   "a": 36.46,
+   "b": 37.04,
+   "z": 1.08,
+   "note": "cantik!",
+   "cap": "*cantik*!"
+  },
+  {
+   "src": "c1",
+   "in": 37.25,
+   "out": 39.14,
+   "a": 37.3,
+   "b": 39.06,
+   "z": 1.0,
+   "note": "Boleh digunakan pada laptop,",
+   "cap": "Boleh digunakan pada *laptop*,"
+  },
+  {
+   "src": "c1",
+   "in": 39.35,
+   "out": 40.2,
+   "a": 39.4,
+   "b": 40.12,
+   "z": 1.14,
+   "note": "komputer,",
+   "cap": "*komputer*,"
+  },
+  {
+   "src": "c1",
+   "in": 40.33,
+   "out": 40.9,
+   "a": 40.38,
+   "b": 40.82,
+   "z": 1.0,
+   "note": "tablet,",
+   "cap": "*tablet*,"
+  },
+  {
+   "src": "c1",
+   "in": 41.03,
+   "out": 43.8,
+   "a": 41.08,
+   "b": 43.64,
+   "z": 1.08,
+   "note": "telefon, malah Smart TV yang ada Bluetooth.",
+   "cap": "*telefon*, malah *Smart* *TV*|yang ada Bluetooth."
+  },
+  {
+   "src": "c1",
+   "in": 43.87,
+   "out": 45.3,
+   "a": 43.92,
+   "b": 45.22,
+   "z": 1.0,
+   "note": "Boleh dicas semula,",
+   "cap": "Boleh *dicas* semula,"
+  },
+  {
+   "src": "c1",
+   "in": 45.39,
+   "out": 48.0,
+   "a": 45.44,
+   "b": 47.84,
+   "z": 1.14,
+   "note": "dan kabel pengecasan sudah ada dalam kotak.",
+   "cap": "dan *kabel* pengecasan|sudah ada dalam kotak."
+  },
+  {
+   "src": "c1",
+   "in": 48.29,
+   "out": 48.98,
+   "a": 48.34,
+   "b": 48.82,
+   "z": 1.0,
+   "note": "Nak cuba?",
+   "cap": "Nak *cuba*?"
+  },
+  {
+   "src": "c1",
+   "in": 49.23,
+   "out": 51.03,
+   "a": 49.28,
+   "b": 50.95,
+   "z": 1.08,
+   "note": "Tekan beg kuning di bawah sekarang!",
+   "cap": "Tekan *beg* *kuning*|di bawah sekarang!"
+  }
+ ],
+ "overlays": [
+  {
+   "mode": "full",
+   "src": "c6",
+   "in": 7.6,
+   "dur": 1.6,
+   "at": 2.8667
+  },
+  {
+   "mode": "full",
+   "src": "c11",
+   "in": 9.0,
+   "dur": 2.3667,
+   "at": [
+    "c1",
+    4.7
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c6",
+   "in": 1.4,
+   "dur": 1.6,
+   "at": [
+    "c1",
+    7.1
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c11",
+   "in": 14.6,
+   "dur": 1.8,
+   "at": [
+    "c1",
+    8.7
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c11",
+   "in": 1.0,
+   "dur": 1.6333,
+   "at": [
+    "c1",
+    10.74
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c12",
+   "in": 1.2,
+   "dur": 2.6,
+   "at": [
+    "c1",
+    12.86
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c2",
+   "in": 22.6,
+   "dur": 2.2,
+   "at": [
+    "c1",
+    15.64
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c5",
+   "in": 11.8,
+   "dur": 1.5667,
+   "at": [
+    "c1",
+    18.06
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c5",
+   "in": 14.9,
+   "dur": 1.0333,
+   "at": [
+    "c1",
+    19.68
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c11",
+   "in": 5.0,
+   "dur": 1.6667,
+   "at": [
+    "c1",
+    21.02
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c6",
+   "in": 4.4,
+   "dur": 1.7,
+   "at": [
+    "c1",
+    22.84
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c16",
+   "in": 35.0,
+   "dur": 4.1,
+   "at": [
+    "c1",
+    24.68
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c9",
+   "in": 1.8,
+   "dur": 2.5333,
+   "at": [
+    "c1",
+    29.02
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c16",
+   "in": 48.0,
+   "dur": 1.1667,
+   "at": [
+    "c1",
+    31.66
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c13",
+   "in": 4.6,
+   "dur": 1.8333,
+   "at": [
+    "c1",
+    32.86
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c8",
+   "in": 3.6,
+   "dur": 1.6667,
+   "at": [
+    "c1",
+    34.7
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c9",
+   "in": 10.4,
+   "dur": 0.8,
+   "at": [
+    "c1",
+    36.46
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c11",
+   "in": 6.6,
+   "dur": 1.8333,
+   "at": [
+    "c1",
+    37.3
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c5",
+   "in": 32.4,
+   "dur": 1.4667,
+   "at": [
+    "c1",
+    39.4
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c5",
+   "in": 36.6,
+   "dur": 0.9667,
+   "at": [
+    "c1",
+    41.08
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c9",
+   "in": 14.0,
+   "dur": 1.7667,
+   "at": [
+    "c1",
+    42.05
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c16",
+   "in": 4.4,
+   "dur": 1.4667,
+   "at": [
+    "c1",
+    43.92
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c2",
+   "in": 12.0,
+   "dur": 2.6,
+   "at": [
+    "c1",
+    45.44
+   ]
+  },
+  {
+   "mode": "full",
+   "src": "c17",
+   "in": 4.8,
+   "dur": 2.4,
+   "at": [
+    "c1",
+    48.34
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "p-pesanan",
+   "kind": "photo",
+   "in": 2.8667,
+   "out": [
+    "c1",
+    4.58
+   ],
+   "image": "assets/images/sibuk.jpg",
+   "tag": "Pesanan banyak!",
+   "pos": "50% 40%"
+  },
+  {
+   "id": "p-sibuk",
+   "kind": "photo",
+   "in": [
+    "c1",
+    4.7
+   ],
+   "out": [
+    "c1",
+    7.0
+   ],
+   "image": "assets/images/timbun.jpg",
+   "tag": "Sibuknya!",
+   "pos": "50% 50%"
+  },
+  {
+   "id": "t-susun",
+   "kind": "title",
+   "in": [
+    "c1",
+    7.1
+   ],
+   "out": [
+    "c1",
+    10.44
+   ],
+   "kicker": "Balas & susun",
+   "title": "Satu-satu",
+   "sub": "mesej & pesanan",
+   "y": 330
+  },
+  {
+   "id": "t-lambat",
+   "kind": "title",
+   "in": [
+    "c1",
+    10.74
+   ],
+   "out": [
+    "c1",
+    12.3
+   ],
+   "kicker": "Kursor pula",
+   "title": "Lambat!",
+   "sub": "bila bergerak",
+   "y": 330
+  },
+  {
+   "id": "p-tunda",
+   "kind": "photo",
+   "in": [
+    "c1",
+    12.86
+   ],
+   "out": [
+    "c1",
+    15.4
+   ],
+   "image": "assets/images/stress.jpg",
+   "tag": "Kerja tertunda!",
+   "pos": "50% 40%"
+  },
+  {
+   "id": "title-main",
+   "kind": "title",
+   "in": [
+    "c1",
+    15.64
+   ],
+   "out": [
+    "c1",
+    17.75
+   ],
+   "kicker": "Saya guna",
+   "title": "GOOJODOQ",
+   "sub": "Wireless Mouse",
+   "y": 330
+  },
+  {
+   "id": "t-cepat",
+   "kind": "title",
+   "in": [
+    "c1",
+    22.84
+   ],
+   "out": [
+    "c1",
+    24.4
+   ],
+   "kicker": "Urusan jadi",
+   "title": "Lebih cepat",
+   "sub": "lebih mudah",
+   "y": 330
+  },
+  {
+   "id": "f-click",
+   "kind": "feature",
+   "in": [
+    "c1",
+    24.68
+   ],
+   "out": [
+    "c1",
+    28.8
+   ],
+   "image": "assets/images/p-click.jpg",
+   "pos": "35% 15%",
+   "stat": "Klik senyap",
+   "label": "tak ganggu orang lain",
+   "statSize": 92
+  },
+  {
+   "id": "f-92g",
+   "kind": "feature",
+   "in": [
+    "c1",
+    29.02
+   ],
+   "out": [
+    "c1",
+    31.5
+   ],
+   "image": "assets/images/p-ringan.jpg",
+   "pos": "50% 50%",
+   "stat": "92 g",
+   "label": "ringan sahaja"
+  },
+  {
+   "id": "t-led",
+   "kind": "title",
+   "in": [
+    "c1",
+    32.86
+   ],
+   "out": [
+    "c1",
+    36.28
+   ],
+   "kicker": "Lampu LED",
+   "title": "Tukar warna",
+   "sub": "di sekeliling mouse",
+   "y": 330
+  },
+  {
+   "id": "f-wide",
+   "kind": "feature",
+   "in": [
+    "c1",
+    37.3
+   ],
+   "out": [
+    "c1",
+    40.86
+   ],
+   "image": "assets/images/p-wide.jpg",
+   "pos": "50% 60%",
+   "stat": "1 mouse",
+   "label": "laptop · komputer · tablet",
+   "statSize": 104
+  },
+  {
+   "id": "f-tv",
+   "kind": "feature",
+   "in": [
+    "c1",
+    42.05
+   ],
+   "out": [
+    "c1",
+    43.72
+   ],
+   "image": "assets/images/p-tv.jpg",
+   "pos": "50% 40%",
+   "stat": "Smart TV",
+   "label": "yang ada Bluetooth",
+   "statSize": 104
+  },
+  {
+   "id": "t-cas",
+   "kind": "title",
+   "in": [
+    "c1",
+    43.92
+   ],
+   "out": [
+    "c1",
+    47.9
+   ],
+   "kicker": "Cas semula",
+   "title": "Boleh dicas",
+   "sub": "kabel ada dalam kotak",
+   "y": 330
+  },
+  {
+   "id": "cta",
+   "kind": "cta",
+   "in": [
+    "c1",
+    48.34
+   ],
+   "buttonAt": [
+    "c1",
+    49.28
+   ],
+   "pulseAt": [
+    "c1",
+    50.3
+   ],
+   "kicker": "Nak cuba?",
+   "title": "GOOJODOQ",
+   "by": "Wireless Mouse",
+   "button": "Tekan beg kuning"
+  }
+ ],
+ "sfx": [
+  {
+   "file": "whoosh.mp3",
+   "at": 0.0,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": 1.75,
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": 2.8667,
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    7.1
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    8.7
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    18.06
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    21.02
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    22.84
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    39.4
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    43.92
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    45.44
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": [
+    "c1",
+    48.34
+   ],
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    4.7
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    12.86
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    19.68
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    24.68
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    29.02
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    37.3
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    42.05
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": [
+    "c1",
+    49.28
+   ],
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": [
+    "c1",
+    10.74
+   ],
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.3
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": [
+    "c1",
+    15.64
+   ],
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.3
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": [
+    "c1",
+    50.3
+   ],
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.3
+  },
+  {
+   "file": "sparkle.mp3",
+   "at": [
+    "c1",
+    15.75
+   ],
+   "lead": 0,
+   "dur": 1.8,
+   "vol": 0.25
+  },
+  {
+   "file": "sparkle.mp3",
+   "at": [
+    "c1",
+    32.86
+   ],
+   "lead": 0,
+   "dur": 1.8,
+   "vol": 0.25
+  }
+ ],
+ "tail": {
+  "src": "c8",
+  "in": 5.0,
+  "dur": 2.4
+ }
+}

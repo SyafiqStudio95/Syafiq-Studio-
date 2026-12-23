@@ -1,0 +1,27 @@
+# src start end [. = sentence end] | caption groups (*word* = emphasis)
+c1 0.00 1.16 . | Peniaga dalam talian?
+c1 1.58 4.44 . | *Mesej* masuk bertimbun,|*pesanan* pun banyak.
+c1 4.70 6.88 . | Saya faham|betapa *sibuknya*.
+c1 7.10 10.40 | Nak *balas*|satu per satu,|nak *susun* pesanan,
+c1 10.74 12.20 . | kursor pula|*lambat* bergerak.
+c1 12.86 13.88 | Pelanggan *menunggu*,
+c1 14.10 15.32 . | kerja pun *tertunda*.
+c1 15.64 17.66 . | Sebab itu saya guna|*mouse* ini.
+c1 18.06 19.46 | Sambung melalui *Bluetooth*,
+c1 19.68 20.52 . | *terus* boleh guna.
+c1 21.02 22.60 | Kursor lebih *mudah*|dikawal,
+c1 22.84 24.32 . | urusan pun jadi|lebih *cepat*.
+c1 24.68 25.72 | Kliknya *senyap*,
+c1 26.00 28.72 . | jadi tak mengganggu|orang lain walaupun|waktu *malam*.
+c1 29.02 31.44 | Beratnya cuma *92* *gram*,
+c1 31.66 32.58 . | *ringan* sahaja.
+c1 32.86 36.22 | Lampu *LED* di sekelilingnya|pun bertukar-tukar *warna*,
+c1 36.46 37.04 . | *cantik*!
+c1 37.30 39.06 | Boleh digunakan pada *laptop*,
+c1 39.40 40.12 | *komputer*,
+c1 40.38 40.82 | *tablet*,
+c1 41.08 43.64 . | *telefon*, malah *Smart* *TV*|yang ada Bluetooth.
+c1 43.92 45.22 | Boleh *dicas* semula,
+c1 45.44 47.84 . | dan *kabel* pengecasan|sudah ada dalam kotak.
+c1 48.34 48.82 . | Nak *cuba*?
+c1 49.28 50.95 | Tekan *beg* *kuning*|di bawah sekarang!
