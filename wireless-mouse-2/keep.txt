@@ -1,0 +1,25 @@
+# src start end [. = sentence end] | caption groups (*word* = emphasis)
+c1 0.08 1.41 . | Tahun baru|tak lama lagi.
+c1 1.82 5.62 . | Azam anda tahun depan|kerja lebih *lancar*|dan tak lagi *bertangguh*.
+c1 6.04 7.23 . | Saya pun begitu.
+c1 7.40 12.00 . | Tapi kalau alatan sendiri|*menyusahkan*,|semangat pun|cepat *padam*.
+c1 12.50 13.45 | *Kursor* lambat,
+c1 13.70 14.73 | klik *tersasar*,
+c1 15.03 16.00 . | kerja jadi *lama*.
+c1 16.53 19.44 . | Sebab itu,|saya mulakan tahun baru|dengan *mouse* ini.
+c1 19.91 21.14 | Sambung melalui|*Bluetooth*,
+c1 21.43 22.24 . | terus boleh *guna*.
+c1 22.72 25.18 . | Kerja lebih mudah,|hati pun lebih *tenang*.
+c1 25.41 26.44 | Kliknya *senyap*,
+c1 26.73 29.38 . | jadi tak mengganggu|orang lain walaupun|*waktu* *malam*.
+c1 29.76 31.79 | Beratnya cuma|*92* *gram*,
+c1 32.02 32.95 . | *ringan* sahaja.
+c1 33.22 36.53 . | Lampu *LED*|di sekelilingnya pun|bertukar-tukar *warna*.
+c1 36.78 37.35 . | *Cantik!*
+c1 37.62 39.38 | Boleh digunakan|pada *laptop*,
+c1 39.63 41.73 | komputer, *tablet*,|telefon,
+c1 41.85 43.75 . | malah *Smart* *TV*|yang ada Bluetooth.
+c1 44.25 45.33 | Boleh *dicas* semula
+c1 45.43 47.89 . | dan kabel pengecasan|sudah ada dalam *kotak*.
+c1 48.35 48.80 . | Nak *cuba*?
+c1 49.25 50.90 . | Tekan *beg* *kuning*|di bawah sekarang!

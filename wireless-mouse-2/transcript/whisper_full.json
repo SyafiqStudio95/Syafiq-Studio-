@@ -1,0 +1,653 @@
+{
+ "c1": [
+  {
+   "start": 0.0,
+   "end": 5.48,
+   "text": " Tahun baru tak lama lagi. Azam anda tahun depan kerja lebih lancar dan tak lagi bertangguh?",
+   "words": [
+    {
+     "w": " Tahun",
+     "s": 0.0,
+     "e": 0.22
+    },
+    {
+     "w": " baru",
+     "s": 0.22,
+     "e": 0.48
+    },
+    {
+     "w": " tak",
+     "s": 0.48,
+     "e": 0.68
+    },
+    {
+     "w": " lama",
+     "s": 0.68,
+     "e": 0.84
+    },
+    {
+     "w": " lagi.",
+     "s": 0.84,
+     "e": 1.18
+    },
+    {
+     "w": " Azam",
+     "s": 1.68,
+     "e": 2.1
+    },
+    {
+     "w": " anda",
+     "s": 2.1,
+     "e": 2.28
+    },
+    {
+     "w": " tahun",
+     "s": 2.28,
+     "e": 2.56
+    },
+    {
+     "w": " depan",
+     "s": 2.56,
+     "e": 3.08
+    },
+    {
+     "w": " kerja",
+     "s": 3.08,
+     "e": 3.6
+    },
+    {
+     "w": " lebih",
+     "s": 3.6,
+     "e": 3.72
+    },
+    {
+     "w": " lancar",
+     "s": 3.72,
+     "e": 4.28
+    },
+    {
+     "w": " dan",
+     "s": 4.28,
+     "e": 4.44
+    },
+    {
+     "w": " tak",
+     "s": 4.44,
+     "e": 4.78
+    },
+    {
+     "w": " lagi",
+     "s": 4.78,
+     "e": 5.0
+    },
+    {
+     "w": " bertangguh?",
+     "s": 5.0,
+     "e": 5.48
+    }
+   ]
+  },
+  {
+   "start": 5.62,
+   "end": 11.88,
+   "text": " Saya pun begitu. Tapi kalau alatan sendiri menyusahkan, semangat pun cepat padam.",
+   "words": [
+    {
+     "w": " Saya",
+     "s": 5.62,
+     "e": 6.26
+    },
+    {
+     "w": " pun",
+     "s": 6.26,
+     "e": 6.54
+    },
+    {
+     "w": " begitu.",
+     "s": 6.54,
+     "e": 6.86
+    },
+    {
+     "w": " Tapi",
+     "s": 7.24,
+     "e": 7.88
+    },
+    {
+     "w": " kalau",
+     "s": 7.88,
+     "e": 8.4
+    },
+    {
+     "w": " alatan",
+     "s": 8.4,
+     "e": 8.88
+    },
+    {
+     "w": " sendiri",
+     "s": 8.88,
+     "e": 9.16
+    },
+    {
+     "w": " menyusahkan,",
+     "s": 9.16,
+     "e": 10.04
+    },
+    {
+     "w": " semangat",
+     "s": 10.2,
+     "e": 11.02
+    },
+    {
+     "w": " pun",
+     "s": 11.02,
+     "e": 11.14
+    },
+    {
+     "w": " cepat",
+     "s": 11.14,
+     "e": 11.48
+    },
+    {
+     "w": " padam.",
+     "s": 11.48,
+     "e": 11.88
+    }
+   ]
+  },
+  {
+   "start": 12.1,
+   "end": 15.72,
+   "text": " Kursa lambat, klik tersasar, kerja jadi lama.",
+   "words": [
+    {
+     "w": " Kursa",
+     "s": 12.1,
+     "e": 12.74
+    },
+    {
+     "w": " lambat,",
+     "s": 12.74,
+     "e": 13.42
+    },
+    {
+     "w": " klik",
+     "s": 13.52,
+     "e": 13.84
+    },
+    {
+     "w": " tersasar,",
+     "s": 13.84,
+     "e": 14.62
+    },
+    {
+     "w": " kerja",
+     "s": 14.62,
+     "e": 15.34
+    },
+    {
+     "w": " jadi",
+     "s": 15.34,
+     "e": 15.46
+    },
+    {
+     "w": " lama.",
+     "s": 15.46,
+     "e": 15.72
+    }
+   ]
+  },
+  {
+   "start": 16.06,
+   "end": 19.24,
+   "text": " Sebab itu, saya mulakan tahun baru dengan mouse ini.",
+   "words": [
+    {
+     "w": " Sebab",
+     "s": 16.06,
+     "e": 16.7
+    },
+    {
+     "w": " itu,",
+     "s": 16.7,
+     "e": 16.9
+    },
+    {
+     "w": " saya",
+     "s": 16.98,
+     "e": 17.28
+    },
+    {
+     "w": " mulakan",
+     "s": 17.28,
+     "e": 17.7
+    },
+    {
+     "w": " tahun",
+     "s": 17.7,
+     "e": 17.96
+    },
+    {
+     "w": " baru",
+     "s": 17.96,
+     "e": 18.32
+    },
+    {
+     "w": " dengan",
+     "s": 18.32,
+     "e": 18.54
+    },
+    {
+     "w": " mouse",
+     "s": 18.54,
+     "e": 19.0
+    },
+    {
+     "w": " ini.",
+     "s": 19.0,
+     "e": 19.24
+    }
+   ]
+  },
+  {
+   "start": 19.64,
+   "end": 22.2,
+   "text": " Sambung melalui Bluetooth, terus boleh guna.",
+   "words": [
+    {
+     "w": " Sambung",
+     "s": 19.64,
+     "e": 20.28
+    },
+    {
+     "w": " melalui",
+     "s": 20.28,
+     "e": 20.58
+    },
+    {
+     "w": " Bluetooth,",
+     "s": 20.58,
+     "e": 20.88
+    },
+    {
+     "w": " terus",
+     "s": 21.16,
+     "e": 21.52
+    },
+    {
+     "w": " boleh",
+     "s": 21.52,
+     "e": 21.78
+    },
+    {
+     "w": " guna.",
+     "s": 21.78,
+     "e": 22.2
+    }
+   ]
+  },
+  {
+   "start": 22.32,
+   "end": 25.06,
+   "text": " Kerja lebih mudah, hati pun lebih tenang.",
+   "words": [
+    {
+     "w": " Kerja",
+     "s": 22.32,
+     "e": 22.96
+    },
+    {
+     "w": " lebih",
+     "s": 22.96,
+     "e": 23.08
+    },
+    {
+     "w": " mudah,",
+     "s": 23.08,
+     "e": 23.64
+    },
+    {
+     "w": " hati",
+     "s": 23.66,
+     "e": 24.32
+    },
+    {
+     "w": " pun",
+     "s": 24.32,
+     "e": 24.44
+    },
+    {
+     "w": " lebih",
+     "s": 24.44,
+     "e": 24.62
+    },
+    {
+     "w": " tenang.",
+     "s": 24.62,
+     "e": 25.06
+    }
+   ]
+  },
+  {
+   "start": 25.26,
+   "end": 29.34,
+   "text": " Kliknya senyap, jadi tak mengganggu orang lain walaupun waktu malam.",
+   "words": [
+    {
+     "w": " Kliknya",
+     "s": 25.26,
+     "e": 25.9
+    },
+    {
+     "w": " senyap,",
+     "s": 25.9,
+     "e": 26.44
+    },
+    {
+     "w": " jadi",
+     "s": 26.46,
+     "e": 26.84
+    },
+    {
+     "w": " tak",
+     "s": 26.84,
+     "e": 27.06
+    },
+    {
+     "w": " mengganggu",
+     "s": 27.06,
+     "e": 27.58
+    },
+    {
+     "w": " orang",
+     "s": 27.58,
+     "e": 27.7
+    },
+    {
+     "w": " lain",
+     "s": 27.7,
+     "e": 28.02
+    },
+    {
+     "w": " walaupun",
+     "s": 28.02,
+     "e": 28.62
+    },
+    {
+     "w": " waktu",
+     "s": 28.62,
+     "e": 28.88
+    },
+    {
+     "w": " malam.",
+     "s": 28.88,
+     "e": 29.34
+    }
+   ]
+  },
+  {
+   "start": 29.34,
+   "end": 32.78,
+   "text": " Beratnya cuma 92 gram, ringan sahaja.",
+   "words": [
+    {
+     "w": " Beratnya",
+     "s": 29.34,
+     "e": 30.26
+    },
+    {
+     "w": " cuma",
+     "s": 30.26,
+     "e": 30.48
+    },
+    {
+     "w": " 92",
+     "s": 30.48,
+     "e": 31.12
+    },
+    {
+     "w": " gram,",
+     "s": 31.12,
+     "e": 31.58
+    },
+    {
+     "w": " ringan",
+     "s": 31.74,
+     "e": 32.42
+    },
+    {
+     "w": " sahaja.",
+     "s": 32.42,
+     "e": 32.78
+    }
+   ]
+  },
+  {
+   "start": 33.08,
+   "end": 37.26,
+   "text": " Lampu LED di sekelilingnya pun bertukar-tukar warna. Cantik!",
+   "words": [
+    {
+     "w": " Lampu",
+     "s": 33.08,
+     "e": 33.76
+    },
+    {
+     "w": " LED",
+     "s": 33.76,
+     "e": 34.12
+    },
+    {
+     "w": " di",
+     "s": 34.12,
+     "e": 34.46
+    },
+    {
+     "w": " sekelilingnya",
+     "s": 34.46,
+     "e": 35.0
+    },
+    {
+     "w": " pun",
+     "s": 35.0,
+     "e": 35.24
+    },
+    {
+     "w": " bertukar",
+     "s": 35.24,
+     "e": 35.78
+    },
+    {
+     "w": "-tukar",
+     "s": 35.78,
+     "e": 36.0
+    },
+    {
+     "w": " warna.",
+     "s": 36.0,
+     "e": 36.42
+    },
+    {
+     "w": " Cantik!",
+     "s": 36.58,
+     "e": 37.26
+    }
+   ]
+  },
+  {
+   "start": 37.92,
+   "end": 43.46,
+   "text": " Boleh digunakan pada laptop, komputer, tablet, telefon, malah smart TV yang ada Bluetooth.",
+   "words": [
+    {
+     "w": " Boleh",
+     "s": 37.739999999999995,
+     "e": 38.08
+    },
+    {
+     "w": " digunakan",
+     "s": 38.08,
+     "e": 38.5
+    },
+    {
+     "w": " pada",
+     "s": 38.5,
+     "e": 38.76
+    },
+    {
+     "w": " laptop,",
+     "s": 38.76,
+     "e": 39.12
+    },
+    {
+     "w": " komputer,",
+     "s": 39.42,
+     "e": 40.02
+    },
+    {
+     "w": " tablet,",
+     "s": 40.24,
+     "e": 40.74
+    },
+    {
+     "w": " telefon,",
+     "s": 40.98,
+     "e": 41.32
+    },
+    {
+     "w": " malah",
+     "s": 41.66,
+     "e": 42.26
+    },
+    {
+     "w": " smart",
+     "s": 42.26,
+     "e": 42.42
+    },
+    {
+     "w": " TV",
+     "s": 42.42,
+     "e": 42.8
+    },
+    {
+     "w": " yang",
+     "s": 42.8,
+     "e": 43.06
+    },
+    {
+     "w": " ada",
+     "s": 43.06,
+     "e": 43.22
+    },
+    {
+     "w": " Bluetooth.",
+     "s": 43.22,
+     "e": 43.46
+    }
+   ]
+  },
+  {
+   "start": 43.78,
+   "end": 47.88,
+   "text": " Boleh dicas semula dan kabel pengecasan sudah ada dalam kotak.",
+   "words": [
+    {
+     "w": " Boleh",
+     "s": 43.78,
+     "e": 44.44
+    },
+    {
+     "w": " dicas",
+     "s": 44.44,
+     "e": 44.66
+    },
+    {
+     "w": " semula",
+     "s": 44.66,
+     "e": 45.16
+    },
+    {
+     "w": " dan",
+     "s": 45.16,
+     "e": 45.48
+    },
+    {
+     "w": " kabel",
+     "s": 45.48,
+     "e": 45.98
+    },
+    {
+     "w": " pengecasan",
+     "s": 45.98,
+     "e": 46.56
+    },
+    {
+     "w": " sudah",
+     "s": 46.56,
+     "e": 46.82
+    },
+    {
+     "w": " ada",
+     "s": 46.82,
+     "e": 47.14
+    },
+    {
+     "w": " dalam",
+     "s": 47.14,
+     "e": 47.44
+    },
+    {
+     "w": " kotak.",
+     "s": 47.44,
+     "e": 47.88
+    }
+   ]
+  },
+  {
+   "start": 47.98,
+   "end": 50.44,
+   "text": " Nak cuba? Tekan beg kuning di bawah sekarang!",
+   "words": [
+    {
+     "w": " Nak",
+     "s": 47.98,
+     "e": 48.38
+    },
+    {
+     "w": " cuba?",
+     "s": 48.38,
+     "e": 48.74
+    },
+    {
+     "w": " Tekan",
+     "s": 48.8,
+     "e": 49.48
+    },
+    {
+     "w": " beg",
+     "s": 49.48,
+     "e": 49.56
+    },
+    {
+     "w": " kuning",
+     "s": 49.56,
+     "e": 49.92
+    },
+    {
+     "w": " di",
+     "s": 49.92,
+     "e": 49.98
+    },
+    {
+     "w": " bawah",
+     "s": 49.98,
+     "e": 50.32
+    },
+    {
+     "w": " sekarang!",
+     "s": 50.32,
+     "e": 50.44
+    }
+   ]
+  }
+ ]
+}
