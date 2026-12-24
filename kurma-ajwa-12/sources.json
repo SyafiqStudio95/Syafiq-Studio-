@@ -1,0 +1,5 @@
+{"c1": {"file": "assets/video/c1.mp4", "original": "Video 12/Video 12.mp3 (voice-over on black)"},
+ "v1..v10": {"file": "assets/video/vN.mp4", "original": "VID_20261213_*.mp4 in filename order, normalised to 1080x1920 30fps, muted"},
+ "g1,g2": {"file": "assets/video/g1.mp4, g2.mp4", "original": "obj44188770_1688007261.jpg (night jam), slow zoom; made by tools/prep_photos.py"},
+ "g3": {"file": "assets/video/g3.mp4", "original": "TRAFIK_DEEPAVALI-0711_1794013340.jpg (rain jam)"},
+ "g4,g5": {"file": "assets/video/g4.mp4, g5.mp4", "original": "depositphotos_536283962 table / sejumlah-anak-yatim children, blurred backdrops"}}

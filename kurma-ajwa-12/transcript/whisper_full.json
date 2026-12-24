@@ -1,0 +1,533 @@
+{
+ "c1": [
+  {
+   "start": 0.0,
+   "end": 5.62,
+   "text": " Azan Maghrib berkumandang, dan anda masih terperangkap dalam kesesakan",
+   "words": [
+    {
+     "w": " Azan",
+     "s": 0.0,
+     "e": 0.5
+    },
+    {
+     "w": " Maghrib",
+     "s": 0.5,
+     "e": 0.9
+    },
+    {
+     "w": " berkumandang,",
+     "s": 0.9,
+     "e": 2.12
+    },
+    {
+     "w": " dan",
+     "s": 2.4,
+     "e": 2.52
+    },
+    {
+     "w": " anda",
+     "s": 2.52,
+     "e": 3.04
+    },
+    {
+     "w": " masih",
+     "s": 3.04,
+     "e": 3.64
+    },
+    {
+     "w": " terperangkap",
+     "s": 3.64,
+     "e": 4.28
+    },
+    {
+     "w": " dalam",
+     "s": 4.28,
+     "e": 4.54
+    },
+    {
+     "w": " kesesakan",
+     "s": 4.54,
+     "e": 5.62
+    }
+   ]
+  },
+  {
+   "start": 5.62,
+   "end": 8.88,
+   "text": " Di rumah, anak-anak sudah duduk di meja",
+   "words": [
+    {
+     "w": " Di",
+     "s": 5.62,
+     "e": 5.96
+    },
+    {
+     "w": " rumah,",
+     "s": 5.96,
+     "e": 6.4
+    },
+    {
+     "w": " anak",
+     "s": 6.84,
+     "e": 7.02
+    },
+    {
+     "w": "-anak",
+     "s": 7.02,
+     "e": 7.22
+    },
+    {
+     "w": " sudah",
+     "s": 7.22,
+     "e": 7.54
+    },
+    {
+     "w": " duduk",
+     "s": 7.54,
+     "e": 7.94
+    },
+    {
+     "w": " di",
+     "s": 7.94,
+     "e": 8.1
+    },
+    {
+     "w": " meja",
+     "s": 8.1,
+     "e": 8.88
+    }
+   ]
+  },
+  {
+   "start": 8.88,
+   "end": 12.46,
+   "text": " Mereka menunggu dan memandang pintu",
+   "words": [
+    {
+     "w": " Mereka",
+     "s": 8.88,
+     "e": 9.38
+    },
+    {
+     "w": " menunggu",
+     "s": 9.38,
+     "e": 10.34
+    },
+    {
+     "w": " dan",
+     "s": 10.34,
+     "e": 11.04
+    },
+    {
+     "w": " memandang",
+     "s": 11.04,
+     "e": 11.56
+    },
+    {
+     "w": " pintu",
+     "s": 11.56,
+     "e": 12.46
+    }
+   ]
+  },
+  {
+   "start": 12.46,
+   "end": 16.26,
+   "text": " Tiada kuih, tiada air, perut pula kosong",
+   "words": [
+    {
+     "w": " Tiada",
+     "s": 12.46,
+     "e": 12.8
+    },
+    {
+     "w": " kuih,",
+     "s": 12.8,
+     "e": 13.5
+    },
+    {
+     "w": " tiada",
+     "s": 13.62,
+     "e": 13.96
+    },
+    {
+     "w": " air,",
+     "s": 13.96,
+     "e": 14.64
+    },
+    {
+     "w": " perut",
+     "s": 15.0,
+     "e": 15.2
+    },
+    {
+     "w": " pula",
+     "s": 15.2,
+     "e": 15.44
+    },
+    {
+     "w": " kosong",
+     "s": 15.44,
+     "e": 16.26
+    }
+   ]
+  },
+  {
+   "start": 16.26,
+   "end": 18.76,
+   "text": " Tahun ini, bersedia lebih awal",
+   "words": [
+    {
+     "w": " Tahun",
+     "s": 16.26,
+     "e": 16.7
+    },
+    {
+     "w": " ini,",
+     "s": 16.7,
+     "e": 17.22
+    },
+    {
+     "w": " bersedia",
+     "s": 17.52,
+     "e": 17.84
+    },
+    {
+     "w": " lebih",
+     "s": 17.84,
+     "e": 18.1
+    },
+    {
+     "w": " awal",
+     "s": 18.1,
+     "e": 18.76
+    }
+   ]
+  },
+  {
+   "start": 18.76,
+   "end": 21.66,
+   "text": " Simpan sebekas kurma Ajwa di dalam kereta",
+   "words": [
+    {
+     "w": " Simpan",
+     "s": 18.76,
+     "e": 19.34
+    },
+    {
+     "w": " sebekas",
+     "s": 19.34,
+     "e": 19.82
+    },
+    {
+     "w": " kurma",
+     "s": 19.82,
+     "e": 20.16
+    },
+    {
+     "w": " Ajwa",
+     "s": 20.16,
+     "e": 20.6
+    },
+    {
+     "w": " di",
+     "s": 20.6,
+     "e": 20.76
+    },
+    {
+     "w": " dalam",
+     "s": 20.76,
+     "e": 21.0
+    },
+    {
+     "w": " kereta",
+     "s": 21.0,
+     "e": 21.66
+    }
+   ]
+  },
+  {
+   "start": 21.66,
+   "end": 28.22,
+   "text": " Kurma ialah makanan pertama yang Rasulullah sallallahu alaihi wasallam pilih untuk berbuka",
+   "words": [
+    {
+     "w": " Kurma",
+     "s": 21.66,
+     "e": 22.4
+    },
+    {
+     "w": " ialah",
+     "s": 22.4,
+     "e": 22.72
+    },
+    {
+     "w": " makanan",
+     "s": 22.72,
+     "e": 23.12
+    },
+    {
+     "w": " pertama",
+     "s": 23.12,
+     "e": 23.7
+    },
+    {
+     "w": " yang",
+     "s": 23.7,
+     "e": 24.02
+    },
+    {
+     "w": " Rasulullah",
+     "s": 24.02,
+     "e": 24.76
+    },
+    {
+     "w": " sallallahu",
+     "s": 24.76,
+     "e": 25.56
+    },
+    {
+     "w": " alaihi",
+     "s": 25.56,
+     "e": 26.02
+    },
+    {
+     "w": " wasallam",
+     "s": 26.02,
+     "e": 26.64
+    },
+    {
+     "w": " pilih",
+     "s": 26.64,
+     "e": 27.18
+    },
+    {
+     "w": " untuk",
+     "s": 27.18,
+     "e": 27.4
+    },
+    {
+     "w": " berbuka",
+     "s": 27.4,
+     "e": 28.22
+    }
+   ]
+  },
+  {
+   "start": 28.22,
+   "end": 32.24,
+   "text": " Manis semula jadi, mudah ditelan, tanpa perlu risau",
+   "words": [
+    {
+     "w": " Manis",
+     "s": 28.22,
+     "e": 28.74
+    },
+    {
+     "w": " semula",
+     "s": 28.74,
+     "e": 29.06
+    },
+    {
+     "w": " jadi,",
+     "s": 29.06,
+     "e": 29.56
+    },
+    {
+     "w": " mudah",
+     "s": 29.86,
+     "e": 30.24
+    },
+    {
+     "w": " ditelan,",
+     "s": 30.24,
+     "e": 30.84
+    },
+    {
+     "w": " tanpa",
+     "s": 31.04,
+     "e": 31.4
+    },
+    {
+     "w": " perlu",
+     "s": 31.4,
+     "e": 31.58
+    },
+    {
+     "w": " risau",
+     "s": 31.58,
+     "e": 32.24
+    }
+   ]
+  },
+  {
+   "start": 32.24,
+   "end": 35.64,
+   "text": " Berbukalah dengan tenang, walaupun di tengah jalan raya",
+   "words": [
+    {
+     "w": " Berbukalah",
+     "s": 32.24,
+     "e": 32.98
+    },
+    {
+     "w": " dengan",
+     "s": 32.98,
+     "e": 33.32
+    },
+    {
+     "w": " tenang,",
+     "s": 33.32,
+     "e": 33.88
+    },
+    {
+     "w": " walaupun",
+     "s": 34.16,
+     "e": 34.52
+    },
+    {
+     "w": " di",
+     "s": 34.52,
+     "e": 34.62
+    },
+    {
+     "w": " tengah",
+     "s": 34.62,
+     "e": 34.84
+    },
+    {
+     "w": " jalan",
+     "s": 34.84,
+     "e": 35.08
+    },
+    {
+     "w": " raya",
+     "s": 35.08,
+     "e": 35.64
+    }
+   ]
+  },
+  {
+   "start": 35.64,
+   "end": 38.32,
+   "text": " Pulang nanti, makan secara sederhana",
+   "words": [
+    {
+     "w": " Pulang",
+     "s": 35.64,
+     "e": 36.04
+    },
+    {
+     "w": " nanti,",
+     "s": 36.04,
+     "e": 36.64
+    },
+    {
+     "w": " makan",
+     "s": 37.06,
+     "e": 37.2
+    },
+    {
+     "w": " secara",
+     "s": 37.2,
+     "e": 37.54
+    },
+    {
+     "w": " sederhana",
+     "s": 37.54,
+     "e": 38.32
+    }
+   ]
+  },
+  {
+   "start": 38.32,
+   "end": 41.98,
+   "text": " Kurma Ajwa mix 1 kilogram daripada Uhud Food",
+   "words": [
+    {
+     "w": " Kurma",
+     "s": 38.32,
+     "e": 38.84
+    },
+    {
+     "w": " Ajwa",
+     "s": 38.84,
+     "e": 39.24
+    },
+    {
+     "w": " mix",
+     "s": 39.24,
+     "e": 39.56
+    },
+    {
+     "w": " 1",
+     "s": 39.56,
+     "e": 40.06
+    },
+    {
+     "w": " kilogram",
+     "s": 40.06,
+     "e": 40.48
+    },
+    {
+     "w": " daripada",
+     "s": 40.48,
+     "e": 41.28
+    },
+    {
+     "w": " Uhud",
+     "s": 41.28,
+     "e": 41.68
+    },
+    {
+     "w": " Food",
+     "s": 41.68,
+     "e": 41.98
+    }
+   ]
+  },
+  {
+   "start": 41.98,
+   "end": 44.7,
+   "text": " Tekan beg kuning sekarang, letak dalam trolley",
+   "words": [
+    {
+     "w": " Tekan",
+     "s": 41.98,
+     "e": 42.46
+    },
+    {
+     "w": " beg",
+     "s": 42.46,
+     "e": 42.62
+    },
+    {
+     "w": " kuning",
+     "s": 42.62,
+     "e": 42.86
+    },
+    {
+     "w": " sekarang,",
+     "s": 42.86,
+     "e": 43.46
+    },
+    {
+     "w": " letak",
+     "s": 43.74,
+     "e": 44.0
+    },
+    {
+     "w": " dalam",
+     "s": 44.0,
+     "e": 44.24
+    },
+    {
+     "w": " trolley",
+     "s": 44.24,
+     "e": 44.7
+    }
+   ]
+  }
+ ]
+}
