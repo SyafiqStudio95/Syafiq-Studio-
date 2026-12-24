@@ -1,0 +1,26 @@
+# src start end [. = sentence end] | caption groups (*word* = emphasis). List items carry no caption: the 1/8 counter card names them.
+c1 0.08 2.96 . | Tinggal beberapa hari sahaja|sebelum *sekolah* *dibuka!*
+c1 3.42 5.22 . | Senarai persediaan|cikgu dah *tick* *semua?*
+c1 5.64 7.10 . | Jangan lupa|*hiasan* *kelas!*
+c1 7.50 9.29 | *Set* *Keceriaan* *Kelas* 2027
+c1 9.34 11.69 | ada *43*|pilihan design,
+c1 12.08 12.59 | *ready* *stock,*
+c1 12.88 14.62 . | hantar *1–2* *hari.*
+c1 15.06 16.10 |
+c1 16.22 17.10 |
+c1 17.24 18.20 |
+c1 18.30 19.28 |
+c1 19.56 20.76 |
+c1 20.90 21.89 |
+c1 22.19 22.70 |
+c1 22.80 23.92 . |
+c1 24.50 25.20 | Bahan *tebal,*
+c1 25.40 26.94 . | tahan lasak|& *kalis* *air.*
+c1 27.41 28.56 | Guna duit sendiri boleh,
+c1 28.80 30.60 | kutip yuran *RM2–3*|pun boleh,
+c1 30.96 32.36 . | murid lebih|*bertanggungjawab.*
+c1 32.88 33.57 | Klik *beg* *kuning,*
+c1 33.84 35.34 . | atau letak dalam|*troli* dulu.
+c1 35.80 36.56 | *Kelas* *Ceria,*
+c1 36.80 37.84 | Anak Murid *Teruja,*
+c1 38.06 39.26 . | Cikgu *Meroket!*

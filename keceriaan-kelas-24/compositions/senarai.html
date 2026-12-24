@@ -1,0 +1,65 @@
+<template>
+  <style>
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-600.woff2") format("woff2"); font-weight: 600; }
+      @font-face { font-family: "Poppins"; src: url("assets/fonts/Poppins-800.woff2") format("woff2"); font-weight: 800; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-400.woff2") format("woff2"); font-weight: 400; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-700.woff2") format("woff2"); font-weight: 700; }
+      :root {
+        --ink: #0b1a12;
+        --paper: #ffffff;
+        --gold: #ffd23f;
+        --gold-deep: #ffb400;
+        --gold-hi: #ffe45c;
+        --btn-ink: #1d1400;
+        --ember: #ff4f7b;
+        --serif: "Poppins", Arial, sans-serif;
+        --sans: "Inter", Arial, sans-serif;
+        --em-style: normal;
+        --cap-right: 300px;
+        --cta-size: 104px;
+        --title-size: 112px;
+        --slam-size: 116px;
+        --hook-scrim: .45;
+        --panel: 440px;
+      }
+    #root { position: absolute; inset: 0; overflow: visible; pointer-events: none; }
+
+    .todo { position: absolute; left: 140px; right: 212px; top: 330px; padding: 38px 40px 30px; border-radius: 34px; background: #fffdf6;
+            box-shadow: 0 30px 80px rgba(0,0,0,.45); color: #17211c; }
+    .hd { font: 800 46px/1.1 var(--serif); padding-bottom: 20px; margin-bottom: 14px; border-bottom: 5px solid var(--gold); }
+    .row { position: relative; display: flex; align-items: center; gap: 26px; padding: 15px 18px; font: 600 44px/1.15 var(--serif); }
+    .row span, .row .box { position: relative; }
+    .hl { position: absolute; inset: 0; border-radius: 20px; background: var(--ember); }
+    .box { flex: none; width: 58px; height: 58px; border-radius: 14px; border: 5px solid #17211c; background: #fff; }
+    .tk { position: absolute; inset: -5px; border-radius: 14px; background: var(--gold); display: flex; align-items: center; justify-content: center; }
+    .miss .tk { background: #17211c; color: #fff; } .miss .tk b { font: 800 44px/1 var(--serif); }
+    .miss { font-weight: 800; }
+
+  </style>
+  <div id="root" data-composition-id="senarai" data-start="0" data-duration="3.6" data-width="1080" data-height="1920">
+    <div id="senarai-card" class="todo">
+      <div class="hd">Persediaan Cikgu</div>
+      <div id="senarai-r0" class="row"><div class="box"><div class="tk"><svg viewBox="0 0 24 24" width="44" height="44"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="#1d1400" stroke-width="3.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div><span>Buku rekod</span></div>
+      <div id="senarai-r1" class="row"><div class="box"><div class="tk"><svg viewBox="0 0 24 24" width="44" height="44"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="#1d1400" stroke-width="3.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div><span>Alat tulis</span></div>
+      <div id="senarai-r2" class="row"><div class="box"><div class="tk"><svg viewBox="0 0 24 24" width="44" height="44"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="#1d1400" stroke-width="3.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div><span>Meja &amp; kerusi</span></div>
+      <div id="senarai-r3" class="row miss"><div id="senarai-hl" class="hl"></div><div class="box"><div class="tk"><b>!</b></div></div><span>Hiasan kelas?</span></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#senarai-card", {opacity: 0, y: 60, scale: 0.88, rotation: -2}, {opacity: 1, y: 0, scale: 1, rotation: 0, duration: 0.45, ease: "back.out(1.5)"}, 0);
+    tl.fromTo("#senarai-r0", {opacity: 0, x: -30}, {opacity: 1, x: 0, duration: 0.3, ease: "expo.out"}, 0.1333);
+    tl.fromTo("#senarai-r0 .tk", {opacity: 0, scale: 0.2}, {opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2.2)"}, 0.5333);
+    tl.fromTo("#senarai-r1", {opacity: 0, x: -30}, {opacity: 1, x: 0, duration: 0.3, ease: "expo.out"}, 0.2);
+    tl.fromTo("#senarai-r1 .tk", {opacity: 0, scale: 0.2}, {opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2.2)"}, 0.9333);
+    tl.fromTo("#senarai-r2", {opacity: 0, x: -30}, {opacity: 1, x: 0, duration: 0.3, ease: "expo.out"}, 0.2667);
+    tl.fromTo("#senarai-r2 .tk", {opacity: 0, scale: 0.2}, {opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2.2)"}, 1.3333);
+    tl.fromTo("#senarai-r3", {opacity: 0, x: -30}, {opacity: 1, x: 0, duration: 0.3, ease: "expo.out"}, 0.3333);
+    tl.fromTo("#senarai-r3 .tk", {opacity: 0, scale: 0.2}, {opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2.2)"}, 2.1333);
+    tl.fromTo("#senarai-hl", {opacity: 0}, {opacity: 1, duration: 0.2, ease: "power2.out"}, 2.1333);
+    tl.to("#senarai-r3", {scale: 1.05, duration: 0.15, ease: "power2.out"}, 2.1333);
+    tl.to("#senarai-r3", {scale: 1, duration: 0.35, ease: "power2.inOut"}, 2.3);
+    tl.to("#senarai-card", {opacity: 0, scale: 0.9, duration: 0.2, ease: "power2.in"}, 3.3667);
+    window.__timelines["senarai"] = tl;
+  </script>
+</template>
