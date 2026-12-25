@@ -15,3 +15,4 @@ transcript/audio/
 # photos and seller images: re-download from the Drive folder
 assets/images/
 preview/film/assets/images/
+thumbnail/*.png
