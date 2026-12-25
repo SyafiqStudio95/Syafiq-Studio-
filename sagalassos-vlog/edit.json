@@ -31,18 +31,18 @@
   "clips": [
    {
     "src": "c1",
-    "in": 0,
-    "out": 1
+    "in": 0.0,
+    "out": 0.9
    },
    {
     "src": "c1",
-    "in": 1,
-    "out": 2
+    "in": 0.9,
+    "out": 1.8
    },
    {
     "src": "c1",
-    "in": 2,
-    "out": 3
+    "in": 1.8,
+    "out": 2.7
    }
   ],
   "lines": [
@@ -51,28 +51,28 @@
     "style": "kicker",
     "y": 600,
     "in": 0.1,
-    "out": 1.95
+    "out": 1.76
    },
    {
     "text": "yang tersembunyi",
     "style": "question",
     "y": 680,
     "in": 0.3,
-    "out": 1.95
+    "out": 1.76
    },
    {
     "text": "DI PERGUNUNGAN",
     "style": "kicker",
     "y": 600,
-    "in": 2.0,
-    "out": 3.0
+    "in": 1.8,
+    "out": 2.7
    },
    {
     "text": "Türkiye",
     "style": "slam",
     "y": 680,
-    "in": 2.05,
-    "out": 3.0
+    "in": 1.85,
+    "out": 2.7
    }
   ]
  },
@@ -84,303 +84,333 @@
    "a": 0,
    "b": 79,
    "z": 1.0,
-   "note": "Voice-over penuh; montaj 41 syot dalam shots.json"
+   "note": "Voice-over penuh; montaj 45 syot dalam shots.json"
   }
  ],
  "captions": [
   [
-   3.0,
-   3.55,
+   2.7,
+   3.266,
    "bandar *Isparta,*"
   ],
   [
-   3.58,
-   4.8,
+   3.293,
+   4.416,
    "yang terkenal dengan"
   ],
   [
-   4.8,
-   5.65,
+   4.416,
+   5.198,
    "*bunga* *ros.*"
   ],
   [
-   5.8,
-   7.15,
+   5.336,
+   6.577,
    "Destinasi kami ialah"
   ],
   [
-   7.2,
-   8.3,
+   6.623,
+   7.635,
    "*Sagalassos,*"
   ],
   [
-   8.5,
-   9.5,
+   7.819,
+   8.739,
    "sebuah kota purba"
   ],
   [
-   9.56,
-   10.6,
+   8.794,
+   9.751,
    "yang *tersembunyi*"
   ],
   [
-   10.66,
-   12.0,
+   9.806,
+   11.039,
    "di Pergunungan Taurus."
   ],
   [
-   12.32,
-   13.26,
+   11.333,
+   12.198,
    "Jaraknya kira-kira"
   ],
   [
-   13.26,
-   14.15,
+   12.198,
+   13.017,
    "*40* *kilometer,*"
   ],
   [
-   14.26,
-   15.06,
+   13.118,
+   13.854,
    "atau hampir"
   ],
   [
-   15.06,
-   16.6,
+   13.854,
+   15.271,
    "*satu* *jam* memandu,"
   ],
   [
-   16.82,
-   18.3,
+   15.473,
+   16.834,
    "merentasi jalan berbukit"
   ],
   [
-   18.32,
-   19.7,
+   16.853,
+   18.122,
    "dan pemandangan desa"
   ],
   [
-   19.74,
-   20.7,
+   18.159,
+   19.042,
    "yang *mendamaikan.*"
   ],
   [
-   21.8,
-   23.2,
+   19.785,
+   21.018,
+   "*Sagalassos* terletak"
+  ],
+  [
+   21.037,
+   22.104,
+   "di daerah *Ağlasun,*"
+  ],
+  [
+   22.14,
+   23.18,
+   "wilayah *Burdur,*"
+  ],
+  [
+   23.428,
+   24.459,
+   "antara tarikan bersejarah"
+  ],
+  [
+   24.495,
+   25.691,
+   "yang *wajib* *dilawati*"
+  ],
+  [
+   25.747,
+   26.63,
+   "di *Türkiye!*"
+  ],
+  [
+   27.253,
+   28.541,
    "Setibanya di pintu masuk,"
   ],
   [
-   23.32,
-   24.26,
+   28.652,
+   29.516,
    "kami mendaftar dan"
   ],
   [
-   24.26,
-   25.1,
+   29.516,
+   30.289,
    "membeli *tiket.*"
   ],
   [
-   25.28,
-   26.45,
+   30.455,
+   31.531,
    "Bagi pelawat asing,"
   ],
   [
-   26.56,
-   28.2,
+   31.632,
+   33.141,
    "harganya *lapan* *euro* seorang."
   ],
   [
-   28.6,
-   29.2,
+   33.509,
+   34.061,
    "Sekarang,"
   ],
   [
-   29.36,
-   30.23,
+   34.208,
+   35.008,
    "mari kita melangkah"
   ],
   [
-   30.23,
-   31.0,
+   35.008,
+   35.716,
    "ke *masa* *lalu!*"
   ],
   [
-   32.0,
-   33.0,
+   36.414,
+   37.334,
    "Sagalassos pernah menjadi"
   ],
   [
-   33.5,
-   34.95,
+   37.794,
+   39.127,
    "antara kota *terkaya*"
   ],
   [
-   35.0,
-   36.2,
+   39.173,
+   40.277,
    "di wilayah Pisidia."
   ],
   [
-   36.42,
-   38.01,
+   40.48,
+   41.942,
    "Pada tahun *333*"
   ],
   [
-   38.01,
-   39.5,
+   41.942,
+   43.313,
    "sebelum Masihi,"
   ],
   [
-   39.72,
-   41.3,
+   43.515,
+   44.969,
    "*Alexander* *Agung* menawannya."
   ],
   [
-   41.6,
-   42.3,
+   45.245,
+   45.889,
    "Kemudian,"
   ],
   [
-   42.4,
-   43.8,
+   45.981,
+   47.269,
    "di bawah *empayar* *Rom,*"
   ],
   [
-   43.88,
-   45.25,
+   47.342,
+   48.603,
    "kota ini berkembang pesat"
   ],
   [
-   45.32,
-   46.37,
+   48.667,
+   49.633,
    "dan terkenal dengan"
   ],
   [
-   46.37,
-   47.3,
+   49.633,
+   50.488,
    "hasil *pertanian*"
   ],
   [
-   47.36,
-   49.1,
+   50.544,
+   52.144,
    "serta *tembikar* *merahnya.*"
   ],
   [
-   50.17,
-   51.25,
+   52.851,
+   53.844,
    "Di sini berdirinya"
   ],
   [
-   51.3,
-   52.69,
+   53.89,
+   55.169,
    "*Air* *Pancut* *Antonine*"
   ],
   [
-   52.69,
-   53.3,
+   55.169,
+   55.73,
    "yang megah,"
   ],
   [
-   53.38,
-   54.27,
+   55.804,
+   56.622,
    "dengan air yang"
   ],
   [
-   54.27,
-   55.4,
+   56.622,
+   57.662,
    "kembali *mengalir.*"
   ],
   [
-   55.56,
-   56.45,
+   57.809,
+   58.628,
    "Ada juga teater"
   ],
   [
-   56.48,
-   57.95,
+   58.655,
+   60.008,
    "yang mampu memuatkan"
   ],
   [
-   57.95,
-   59.2,
+   60.008,
+   61.158,
    "*9,000* penonton,"
   ],
   [
-   59.46,
-   60.7,
+   61.397,
+   62.537,
    "*Perpustakaan* *Neon,*"
   ],
   [
-   60.76,
-   61.65,
+   62.593,
+   63.411,
    "tempat mandian *Rom,*"
   ],
   [
-   61.7,
-   63.14,
+   63.457,
+   64.782,
    "serta *dataran* *kota*"
   ],
   [
-   63.14,
-   63.8,
+   64.782,
+   65.389,
    "yang luas."
   ],
   [
-   64.83,
-   65.6,
+   66.188,
+   66.896,
    "Namun…"
   ],
   [
-   65.84,
-   66.75,
+   67.117,
+   67.954,
    "*gempa* *bumi,*"
   ],
   [
-   66.84,
-   67.72,
+   68.037,
+   68.846,
    "wabak penyakit"
   ],
   [
-   67.78,
-   69.3,
+   68.901,
+   70.3,
    "dan kemerosotan ekonomi"
   ],
   [
-   69.38,
-   70.44,
+   70.373,
+   71.348,
    "akhirnya memaksa"
   ],
   [
-   70.44,
-   71.7,
+   71.348,
+   72.507,
    "penduduknya *pergi*"
   ],
   [
-   71.76,
-   73.0,
+   72.563,
+   73.703,
    "pada abad *ketujuh.*"
   ],
   [
-   73.81,
-   74.6,
+   74.318,
+   75.044,
    "Hari ini,"
   ],
   [
-   74.7,
-   75.74,
+   75.136,
+   76.093,
    "Sagalassos masih"
   ],
   [
-   75.74,
-   76.9,
+   76.093,
+   77.16,
    "*teguh* *berdiri,*"
   ],
   [
-   77.08,
-   78.18,
+   77.326,
+   78.338,
    "setia menceritakan"
   ],
   [
-   78.18,
-   78.85,
+   78.338,
+   78.954,
    "*kisahnya.*"
   ]
  ],
@@ -394,8 +424,8 @@
   {
    "id": "title-main",
    "kind": "title",
-   "in": 7.15,
-   "out": 12.2,
+   "in": 6.577,
+   "out": 11.223,
    "kicker": "Pergunungan Taurus",
    "title": "Sagalassos",
    "sub": "kota purba yang tersembunyi",
@@ -404,45 +434,63 @@
   {
    "id": "jalan",
    "kind": "chapter",
-   "in": 12.4,
-   "out": 21.0,
+   "in": 11.407,
+   "out": 19.18,
    "num": "",
    "name": "Isparta ke Sagalassos",
    "tag": "Perjalanan pagi",
    "nodes": [
     {
-     "at": 12.85,
+     "at": 11.821,
      "label": "Isparta",
      "sub": "mula"
     },
     {
-     "at": 13.4,
+     "at": 12.327,
      "label": "40 km",
      "sub": "jarak"
     },
     {
-     "at": 15.32,
+     "at": 14.093,
      "label": "± 1 jam",
      "sub": "memandu"
     }
    ]
   },
   {
+   "id": "lokasi",
+   "kind": "place",
+   "in": 20.926,
+   "out": 23.272,
+   "kicker": "Lokasi",
+   "title": "Ağlasun, Burdur",
+   "sub": "barat daya Türkiye"
+  },
+  {
+   "id": "tarikan",
+   "kind": "place",
+   "in": 23.41,
+   "out": 26.63,
+   "kicker": "Tarikan bersejarah",
+   "title": "Wajib dilawati",
+   "sub": "Senarai Sementara UNESCO, 2009"
+  },
+  {
    "id": "sejarah",
    "kind": "chapter",
-   "in": 36.4,
-   "out": 47.2,
+   "in": 40.461,
+   "out": 50.396,
    "num": "",
    "name": "Jejak Sejarah",
    "tag": "Wilayah Pisidia",
    "nodes": [
     {
-     "at": 37.1,
+     "at": 41.105,
      "label": "333 SM",
      "sub": "Alexander Agung"
     },
     {
-     "at": 42.9,
+     "at": 46.441,
      "label": "Empayar Rom",
      "sub": "kota berkembang"
     }
@@ -451,8 +499,8 @@
   {
    "id": "t-pancut",
    "kind": "place",
-   "in": 51.25,
-   "out": 55.45,
+   "in": 53.844,
+   "out": 57.708,
    "kicker": "01",
    "title": "Air Pancut Antonine",
    "sub": "airnya kembali mengalir"
@@ -460,8 +508,8 @@
   {
    "id": "t-teater",
    "kind": "place",
-   "in": 56.05,
-   "out": 59.35,
+   "in": 58.26,
+   "out": 61.295,
    "kicker": "02",
    "title": "Teater",
    "sub": "9,000 penonton"
@@ -469,8 +517,8 @@
   {
    "id": "t-neon",
    "kind": "place",
-   "in": 59.42,
-   "out": 60.68,
+   "in": 61.36,
+   "out": 62.519,
    "kicker": "03",
    "title": "Perpustakaan Neon",
    "sub": ""
@@ -478,8 +526,8 @@
   {
    "id": "t-mandian",
    "kind": "place",
-   "in": 60.72,
-   "out": 61.68,
+   "in": 62.556,
+   "out": 63.439,
    "kicker": "04",
    "title": "Mandian Rom",
    "sub": ""
@@ -487,8 +535,8 @@
   {
    "id": "t-dataran",
    "kind": "place",
-   "in": 61.75,
-   "out": 64.3,
+   "in": 63.503,
+   "out": 65.662,
    "kicker": "05",
    "title": "Dataran Kota",
    "sub": ""
@@ -496,8 +544,8 @@
   {
    "id": "abad",
    "kind": "title",
-   "in": 71.72,
-   "out": 73.48,
+   "in": 72.526,
+   "out": 73.992,
    "kicker": "Ditinggalkan",
    "title": "Abad ke-7",
    "sub": "penduduknya pergi",
@@ -506,11 +554,11 @@
   {
    "id": "penutup",
    "kind": "title",
-   "in": 77.02,
+   "in": 77.271,
    "out": 80.0,
-   "kicker": "Vlog Türkiye",
+   "kicker": "Ağlasun, Burdur",
    "title": "Sagalassos",
-   "sub": "oleh Syafiq Studio",
+   "sub": "Vlog Türkiye oleh Syafiq Studio",
    "y": 330,
    "hold": true
   }
@@ -518,177 +566,205 @@
  "sfx": [
   {
    "file": "impact-bass-1.mp3",
-   "at": 0.04,
+   "at": 0.036,
    "lead": 0.04,
    "dur": 2.1,
    "vol": 0.24
   },
   {
    "file": "whoosh.mp3",
-   "at": 1,
+   "at": 0.9,
    "lead": 0.13,
    "dur": 0.57,
    "vol": 0.22
   },
   {
    "file": "whoosh.mp3",
-   "at": 2,
+   "at": 1.8,
    "lead": 0.13,
    "dur": 0.57,
    "vol": 0.22
   },
   {
    "file": "impact-bass-1.mp3",
-   "at": 2.05,
+   "at": 1.845,
    "lead": 0.04,
    "dur": 2.1,
    "vol": 0.24
   },
   {
    "file": "whoosh.mp3",
-   "at": 3,
+   "at": 2.7,
    "lead": 0.13,
    "dur": 0.57,
    "vol": 0.22
   },
   {
    "file": "impact-bass-1.mp3",
-   "at": 7.2,
+   "at": 6.623,
    "lead": 0.04,
    "dur": 2.1,
    "vol": 0.26
   },
   {
    "file": "whoosh.mp3",
-   "at": 12.3,
+   "at": 11.315,
    "lead": 0.13,
    "dur": 0.57,
    "vol": 0.22
   },
   {
    "file": "pop.mp3",
-   "at": 12.85,
+   "at": 11.821,
    "lead": 0.1,
    "dur": 0.72,
    "vol": 0.26
   },
   {
    "file": "pop.mp3",
-   "at": 13.4,
+   "at": 12.327,
    "lead": 0.1,
    "dur": 0.72,
    "vol": 0.26
   },
   {
    "file": "pop.mp3",
-   "at": 15.32,
+   "at": 14.093,
    "lead": 0.1,
    "dur": 0.72,
    "vol": 0.26
   },
   {
    "file": "whoosh.mp3",
-   "at": 21.2,
+   "at": 26.66,
    "lead": 0.13,
    "dur": 0.57,
    "vol": 0.22
   },
   {
    "file": "whoosh.mp3",
-   "at": 32,
+   "at": 36.414,
    "lead": 0.13,
    "dur": 0.57,
    "vol": 0.22
   },
   {
    "file": "whoosh.mp3",
-   "at": 36.4,
+   "at": 40.461,
    "lead": 0.13,
    "dur": 0.57,
    "vol": 0.22
   },
   {
    "file": "pop.mp3",
-   "at": 37.1,
+   "at": 41.105,
    "lead": 0.1,
    "dur": 0.72,
    "vol": 0.26
   },
   {
    "file": "impact-bass-1.mp3",
-   "at": 39.72,
+   "at": 43.515,
    "lead": 0.04,
    "dur": 2.1,
    "vol": 0.24
   },
   {
    "file": "pop.mp3",
-   "at": 42.9,
+   "at": 46.441,
    "lead": 0.1,
    "dur": 0.72,
    "vol": 0.26
   },
   {
    "file": "whoosh.mp3",
-   "at": 49.9,
+   "at": 52.585,
    "lead": 0.13,
    "dur": 0.57,
    "vol": 0.22
   },
   {
    "file": "sparkle.mp3",
-   "at": 51.3,
+   "at": 53.89,
    "dur": 1.8,
    "vol": 0.2
   },
   {
    "file": "whoosh.mp3",
-   "at": 55.5,
+   "at": 57.754,
    "lead": 0.13,
    "dur": 0.57,
    "vol": 0.22
   },
   {
    "file": "whoosh.mp3",
-   "at": 59.4,
+   "at": 61.341,
    "lead": 0.13,
    "dur": 0.57,
    "vol": 0.22
   },
   {
    "file": "whoosh.mp3",
-   "at": 60.7,
+   "at": 62.537,
    "lead": 0.13,
    "dur": 0.57,
    "vol": 0.22
   },
   {
    "file": "whoosh.mp3",
-   "at": 61.7,
+   "at": 63.457,
    "lead": 0.13,
    "dur": 0.57,
    "vol": 0.22
   },
   {
    "file": "impact-bass-1.mp3",
-   "at": 64.8,
+   "at": 66.16,
    "lead": 0.04,
    "dur": 2.1,
    "vol": 0.3
   },
   {
    "file": "whoosh.mp3",
-   "at": 73.5,
+   "at": 74.012,
    "lead": 0.13,
    "dur": 0.57,
    "vol": 0.22
   },
   {
    "file": "impact-bass-1.mp3",
-   "at": 77.05,
+   "at": 77.298,
    "lead": 0.04,
    "dur": 2.1,
    "vol": 0.26
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 19.73,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": 21.11,
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.26
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 23.318,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": 24.79,
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.2
   }
  ]
 }

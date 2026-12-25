@@ -44,7 +44,7 @@ for r, (src, segs) in enumerate(runs):
     parts.append(f"{labels}concat=n={len(segs)}:v=1:a=1[vc][a]")
     parts.append(f"[vc]{VF_LUT}[v]")
     cmd = ["ffmpeg", "-v", "error", "-y", "-i", path, "-filter_complex", ";".join(parts),
-           "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "medium", "-crf", "17", "-g", "30",
+           "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "17", "-g", "30",
            "-pix_fmt", "yuv420p", "-color_primaries", "bt709", "-color_trc", "bt709", "-colorspace", "bt709",
            "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", out]
     subprocess.run(cmd, check=True)
@@ -62,7 +62,7 @@ for name, src, a, b in broll:
         continue
     out = os.path.join(ROOT, "assets", "video", f"{name}.mp4")
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(fr(a)), "-i", os.path.join(ROOT, E["sources"][src]),
-                    "-t", str(fr(b) - fr(a)), "-vf", VF_LUT, "-an", "-c:v", "libx264", "-preset", "medium", "-crf", "17",
+                    "-t", str(fr(b) - fr(a)), "-vf", VF_LUT, "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "17",
                     "-g", "15", "-pix_fmt", "yuv420p", "-color_primaries", "bt709", "-color_trc", "bt709",
                     "-colorspace", "bt709", "-movflags", "+faststart", out], check=True)
     print(f"broll {name}: {src} {a}-{b} -> {os.path.relpath(out, ROOT)}")

@@ -80,6 +80,11 @@ FONT_FACE = """
       @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-400.woff2") format("woff2"); font-weight: 400; }
       @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-700.woff2") format("woff2"); font-weight: 700; }"""
 
+# Turkish letters (ğ, İ, ş) live in the latin-ext files
+FONT_FACE += "".join(f"""
+      @font-face {{ font-family: "{fam}"; src: url("assets/fonts/{f}Ext-{w}.woff2") format("woff2"); font-weight: {w}; unicode-range: U+0100-02BA, U+1E00-1E9F; }}"""
+                     for fam, f in (("EB Garamond", "EBGaramond"), ("Inter", "Inter")) for w in (400, 700))
+
 TOKENS = """
       :root {
         --ink: #0b1418;

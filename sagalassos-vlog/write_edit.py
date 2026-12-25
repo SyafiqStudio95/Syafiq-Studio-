@@ -1,4 +1,6 @@
-import json
+import json,sys
+sys.path.insert(0,"tools")
+from retime import film
 W=lambda t,v=.22:dict(file="whoosh.mp3",at=t,lead=.13,dur=.57,vol=v)
 Pp=lambda t:dict(file="pop.mp3",at=t,lead=.1,dur=.72,vol=.26)
 I=lambda t,v=.3:dict(file="impact-bass-1.mp3",at=t,lead=.04,dur=2.1,vol=v)
@@ -19,8 +21,8 @@ grade=dict(note="Syafiq Studio Cinematic: Anatolia LUT (honey marble, teal shado
  base=dict(intensity=1,adjust=dict(contrast=.06,highlights=-.12,shadows=.09,whites=0,blacks=-.03,vibrance=.08,saturation=0),details=dict(vignette=.22,vignetteFeather=.7,grain=.04)),
  exposure={"c1":.12},bakedLut="grading/teal-amber.cube"),
 hook=dict(overVoice=True,clips=[{"src":"c1","in":i,"out":i+1} for i in (0,1,2)],lines=[
- dict(text="KOTA PURBA",style="kicker",y=600,**{"in":.1,"out":1.95}),dict(text="yang tersembunyi",style="question",y=680,**{"in":.3,"out":1.95}),
- dict(text="DI PERGUNUNGAN",style="kicker",y=600,**{"in":2.0,"out":3.0}),dict(text="Türkiye",style="slam",y=680,**{"in":2.05,"out":3.0})]),
+ dict(text="KOTA PURBA",style="kicker",y=600,**{"in":.1,"out":1.76}),dict(text="yang tersembunyi",style="question",y=680,**{"in":.3,"out":1.76}),
+ dict(text="DI PERGUNUNGAN",style="kicker",y=600,**{"in":1.8,"out":2.7}),dict(text="Türkiye",style="slam",y=680,**{"in":1.85,"out":2.7})]),
 edl=[{"src":"c1","in":0,"out":79.5,"a":0,"b":79,"z":1.0,"note":"Voice-over penuh; montaj 41 syot dalam shots.json"}],
 captions=C,tail={"src":"c1","in":79.5,"dur":.5,"hold":True},
 cards=[dict(id="title-main",kind="title",**{"in":7.15,"out":12.2},kicker="Pergunungan Taurus",title="Sagalassos",sub="kota purba yang tersembunyi",y=330),
@@ -29,6 +31,20 @@ cards=[dict(id="title-main",kind="title",**{"in":7.15,"out":12.2},kicker="Pergun
  pl("t-pancut",51.25,55.45,"01","Air Pancut Antonine","airnya kembali mengalir"),pl("t-teater",56.05,59.35,"02","Teater","9,000 penonton"),
  pl("t-neon",59.42,60.68,"03","Perpustakaan Neon",""),pl("t-mandian",60.72,61.68,"04","Mandian Rom",""),pl("t-dataran",61.75,64.3,"05","Dataran Kota",""),
  dict(id="abad",kind="title",**{"in":71.72,"out":73.48},kicker="Ditinggalkan",title="Abad ke-7",sub="penduduknya pergi",y=330),
- dict(id="penutup",kind="title",**{"in":77.02,"out":80.0},kicker="Vlog Türkiye",title="Sagalassos",sub="oleh Syafiq Studio",y=330,hold=True)],
+ dict(id="penutup",kind="title",**{"in":77.02,"out":80.0},kicker="Ağlasun, Burdur",title="Sagalassos",sub="Vlog Türkiye oleh Syafiq Studio",y=330,hold=True)],
 sfx=[I(.04,.24),W(1),W(2),I(2.05,.24),W(3),I(7.2,.26),W(12.3),Pp(12.85),Pp(13.4),Pp(15.32),W(21.2),W(32),W(36.4),Pp(37.1),I(39.72,.24),Pp(42.9),W(49.9),dict(file="sparkle.mp3",at=51.3,dur=1.8,vol=.2),W(55.5),W(59.4),W(60.7),W(61.7),I(64.8,.3),W(73.5),I(77.05,.26)])
+# ---- raw-take times -> film times, then the location section (times from take e)
+for c in E["cards"]:
+    c["in"],c["out"]=film(c["in"]),(80.0 if c["out"]==80 else film(c["out"]))
+    for n in c.get("nodes",[]): n["at"]=film(n["at"])
+E["captions"]=[[film(a),film(b),p] for a,b,p in C]
+for x in E["sfx"]: x["at"]=film(x["at"])
+e=lambda t:film(t,"e")
+loc=[(.16,1.5,"*Sagalassos* terletak"),(1.52,2.68,"di daerah *Ağlasun,*"),(2.72,3.85,"wilayah *Burdur,*"),(4.12,5.24,"antara tarikan bersejarah"),(5.28,6.58,"yang *wajib* *dilawati*"),(6.64,7.6,"di *Türkiye!*")]
+E["captions"]=sorted(E["captions"]+[[e(a),e(b),p] for a,b,p in loc])
+E["cards"][2:2]=[pl("lokasi",e(1.4),e(3.95),"Lokasi","Ağlasun, Burdur","barat daya Türkiye"),pl("tarikan",e(4.1),e(7.6),"Tarikan bersejarah","Wajib dilawati","Senarai Sementara UNESCO, 2009")]
+E["sfx"]+=[W(e(.1)),Pp(e(1.6)),W(e(4.0)),I(e(5.6),.2)]
+H=[film(i) for i in (0,1,2,3)]
+E["hook"]["clips"]=[{"src":"c1","in":H[i],"out":H[i+1]} for i in range(3)]
+E["edl"][0]["note"]="Voice-over penuh; montaj 45 syot dalam shots.json"
 json.dump(E,open("edit.json","w"),ensure_ascii=False,indent=1);print(len(C),"captions")

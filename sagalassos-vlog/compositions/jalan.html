@@ -4,6 +4,10 @@
       @font-face { font-family: "EB Garamond"; src: url("assets/fonts/EBGaramond-700.woff2") format("woff2"); font-weight: 700; }
       @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-400.woff2") format("woff2"); font-weight: 400; }
       @font-face { font-family: "Inter"; src: url("assets/fonts/Inter-700.woff2") format("woff2"); font-weight: 700; }
+      @font-face { font-family: "EB Garamond"; src: url("assets/fonts/EBGaramondExt-400.woff2") format("woff2"); font-weight: 400; unicode-range: U+0100-02BA, U+1E00-1E9F; }
+      @font-face { font-family: "EB Garamond"; src: url("assets/fonts/EBGaramondExt-700.woff2") format("woff2"); font-weight: 700; unicode-range: U+0100-02BA, U+1E00-1E9F; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/InterExt-400.woff2") format("woff2"); font-weight: 400; unicode-range: U+0100-02BA, U+1E00-1E9F; }
+      @font-face { font-family: "Inter"; src: url("assets/fonts/InterExt-700.woff2") format("woff2"); font-weight: 700; unicode-range: U+0100-02BA, U+1E00-1E9F; }
       :root {
         --ink: #0b1418;
         --paper: #f6ecd6;
@@ -34,7 +38,7 @@
     .lbl b { font: 700 34px/1.1 var(--serif); color: var(--paper); }
 
   </style>
-  <div id="root" data-composition-id="jalan" data-start="0" data-duration="8.6" data-width="1080" data-height="1920">
+  <div id="root" data-composition-id="jalan" data-start="0" data-duration="7.7667" data-width="1080" data-height="1920">
     <div id="jalan-card" class="card">
       <div id="jalan-num"></div>
       <div class="meta">
@@ -59,13 +63,13 @@
     tl.fromTo("#jalan-rail", {opacity: 0}, {opacity: 1, duration: 0.3, ease: "power2.out"}, 0.35);
     tl.fromTo("#jalan-n0 .dot", {scale: 0}, {scale: 1, duration: 0.45, ease: "back.out(2)"}, 0.4667);
     tl.fromTo("#jalan-n0 .lbl", {opacity: 0, y: 14, filter: "blur(6px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.35, ease: "expo.out"}, 0.5333);
-    tl.fromTo("#jalan-n1 .dot", {scale: 0}, {scale: 1, duration: 0.45, ease: "back.out(2)"}, 1.0);
-    tl.fromTo("#jalan-n1 .lbl", {opacity: 0, y: 14, filter: "blur(6px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.35, ease: "expo.out"}, 1.0667);
-    tl.fromTo("#jalan-fill", {scaleX: 0.000}, {scaleX: 0.500, duration: 0.51, ease: "power2.inOut", immediateRender: false}, 0.4667);
-    tl.fromTo("#jalan-n2 .dot", {scale: 0}, {scale: 1, duration: 0.45, ease: "back.out(2)"}, 2.9333);
-    tl.fromTo("#jalan-n2 .lbl", {opacity: 0, y: 14, filter: "blur(6px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.35, ease: "expo.out"}, 3.0);
-    tl.fromTo("#jalan-fill", {scaleX: 0.500}, {scaleX: 1.000, duration: 0.60, ease: "power2.inOut", immediateRender: false}, 2.3333);
-    tl.to(["#jalan-card", "#jalan-rail"], {opacity: 0, filter: "blur(10px)", duration: 0.22, ease: "power2.in"}, 8.3667);
+    tl.fromTo("#jalan-n1 .dot", {scale: 0}, {scale: 1, duration: 0.45, ease: "back.out(2)"}, 0.9333);
+    tl.fromTo("#jalan-n1 .lbl", {opacity: 0, y: 14, filter: "blur(6px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.35, ease: "expo.out"}, 1.0);
+    tl.fromTo("#jalan-fill", {scaleX: 0.000}, {scaleX: 0.500, duration: 0.45, ease: "power2.inOut", immediateRender: false}, 0.4667);
+    tl.fromTo("#jalan-n2 .dot", {scale: 0}, {scale: 1, duration: 0.45, ease: "back.out(2)"}, 2.7);
+    tl.fromTo("#jalan-n2 .lbl", {opacity: 0, y: 14, filter: "blur(6px)"}, {opacity: 1, y: 0, filter: "blur(0px)", duration: 0.35, ease: "expo.out"}, 2.7667);
+    tl.fromTo("#jalan-fill", {scaleX: 0.500}, {scaleX: 1.000, duration: 0.60, ease: "power2.inOut", immediateRender: false}, 2.1);
+    tl.to(["#jalan-card", "#jalan-rail"], {opacity: 0, filter: "blur(10px)", duration: 0.22, ease: "power2.in"}, 7.5333);
     window.__timelines["jalan"] = tl;
   </script>
 </template>
