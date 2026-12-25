@@ -147,7 +147,7 @@ css = """
             text-shadow: 0 10px 50px rgba(0,0,0,.6), 0 0 80px rgba(232,184,92,.25); }
     .sub { font: var(--em-style, italic) 400 84px/1.05 var(--serif); }
     #hook-scrim { position: absolute; inset: 0;
-      background: radial-gradient(120% 70% at 50% 40%, rgba(5,10,12,var(--hook-scrim, .15)), rgba(5,10,12,.78)); }
+      background: radial-gradient(120% 70% at 50% 40%, rgba(5,10,12,var(--hook-scrim, .15)), rgba(5,10,12,var(--hook-edge, .78))); }
 """
 body.insert(0, '    <div id="hook-scrim"></div>')
 js.append(f'    tl.to("#hook-scrim", {{opacity: 0, duration: 0.25, ease: "power2.in"}}, {fr(hook_dur - 0.25)});')
@@ -575,7 +575,7 @@ open(os.path.join(ROOT, "index.html"), "w", encoding="utf8").write(index)
 
 # a readable cut sheet
 with open(os.path.join(ROOT, "EDIT.md"), "w", encoding="utf8") as f:
-    f.write(f"# Kurma Ajwa Mix 1 kg (Video 11) — edit sheet\n\nFilm length: {TOTAL:.2f}s ({len(segs)} cuts)\n\n")
+    f.write(f"# Kurma Ajwa Mix 1 kg (Video 13) — edit sheet\n\nFilm length: {TOTAL:.2f}s ({len(segs)} cuts)\n\n")
     f.write("| # | film in | dur | source | src in | src out | note |\n|---|---|---|---|---|---|---|\n")
     for s in segs:
         f.write(f"| {s['i']} | {s['start']:.2f} | {s['dur']:.2f} | {s['src']} | {s['in']:.2f} | {s['out']:.2f} | {s.get('note','')} |\n")

@@ -14,8 +14,7 @@
   "g1": "assets/video/g1.mp4",
   "g2": "assets/video/g2.mp4",
   "g3": "assets/video/g3.mp4",
-  "g4": "assets/video/g4.mp4",
-  "g5": "assets/video/g5.mp4"
+  "g4": "assets/video/g4.mp4"
  },
  "theme": {
   "fonts": [
@@ -54,9 +53,10 @@
    "--cap-right": "300px",
    "--cta-size": "112px",
    "--title-size": "104px",
-   "--slam-size": "118px",
-   "--hook-scrim": ".45",
-   "--panel": "440px"
+   "--slam-size": "190px",
+   "--hook-scrim": ".05",
+   "--panel": "440px",
+   "--hook-edge": ".3"
   }
  },
  "grade": {
@@ -100,8 +100,7 @@
    "g1": 0,
    "g2": 0,
    "g3": 0,
-   "g4": 0,
-   "g5": 0
+   "g4": 0
   },
   "bakedLut": "grading/teal-amber.cube"
  },
@@ -109,262 +108,202 @@
   {
    "src": "c1",
    "in": 0.0,
-   "out": 1.99,
-   "a": 0.03,
-   "b": 1.83,
+   "out": 1.78,
+   "a": 0.0,
+   "b": 1.62,
    "z": 1.0,
-   "note": "Azan Maghrib berkumandang.",
-   "cap": "*Azan* *Maghrib* berkumandang."
+   "note": "Jam 5:40.",
+   "cap": "Jam *5:40*."
   },
   {
    "src": "c1",
-   "in": 2.22,
-   "out": 5.39,
-   "a": 2.27,
-   "b": 5.23,
+   "in": 1.97,
+   "out": 3.06,
+   "a": 2.02,
+   "b": 2.98,
    "z": 1.08,
-   "note": "Dan anda masih terperangkap dalam kesesakan.",
-   "cap": "Dan anda masih|*terperangkap*|dalam *kesesakan*."
+   "note": "Anda tersedar.",
+   "cap": "Anda *tersedar*."
   },
   {
    "src": "c1",
-   "in": 5.71,
-   "out": 6.56,
-   "a": 5.76,
-   "b": 6.48,
+   "in": 3.23,
+   "out": 5.34,
+   "a": 3.28,
+   "b": 5.18,
    "z": 1.0,
-   "note": "Di rumah,",
-   "cap": "Di rumah,"
+   "note": "Dan jantung berdegup kencang.",
+   "cap": "Dan *jantung*|berdegup *kencang*."
   },
   {
    "src": "c1",
-   "in": 6.66,
-   "out": 8.65,
-   "a": 6.71,
-   "b": 8.49,
+   "in": 5.51,
+   "out": 6.94,
+   "a": 5.56,
+   "b": 6.78,
    "z": 1.14,
-   "note": "anak-anak sudah duduk di meja.",
-   "cap": "*anak-anak* sudah|duduk di meja."
+   "note": "Subuh hampir masuk.",
+   "cap": "*Subuh* hampir masuk."
   },
   {
    "src": "c1",
-   "in": 8.99,
-   "out": 10.14,
-   "a": 9.04,
-   "b": 10.06,
+   "in": 7.17,
+   "out": 8.0,
+   "a": 7.22,
+   "b": 7.92,
    "z": 1.0,
-   "note": "Mereka menunggu...",
-   "cap": "Mereka *menunggu*..."
+   "note": "Dapur gelap.",
+   "cap": "Dapur *gelap*."
   },
   {
    "src": "c1",
-   "in": 10.46,
-   "out": 12.23,
-   "a": 10.51,
-   "b": 12.07,
+   "in": 8.29,
+   "out": 9.8,
+   "a": 8.34,
+   "b": 9.64,
    "z": 1.08,
-   "note": "dan memandang pintu.",
-   "cap": "dan memandang *pintu*."
+   "note": "Nasi pun belum dimasak.",
+   "cap": "*Nasi* pun|belum dimasak."
   },
   {
    "src": "c1",
-   "in": 12.48,
-   "out": 13.45,
-   "a": 12.53,
-   "b": 13.37,
+   "in": 10.03,
+   "out": 11.5,
+   "a": 10.08,
+   "b": 11.42,
    "z": 1.0,
-   "note": "Tiada kuih,",
-   "cap": "Tiada *kuih*,"
+   "note": "Anda hampir mengalah.",
+   "cap": "Anda hampir *mengalah*."
   },
   {
    "src": "c1",
-   "in": 13.54,
-   "out": 14.54,
-   "a": 13.59,
-   "b": 14.46,
+   "in": 11.63,
+   "out": 14.26,
+   "a": 11.68,
+   "b": 14.1,
    "z": 1.14,
-   "note": "tiada air,",
-   "cap": "tiada *air*,"
+   "note": "Dan terfikir untuk berpuasa tanpa sahur.",
+   "cap": "Dan terfikir untuk|berpuasa *tanpa* *sahur*."
   },
   {
    "src": "c1",
-   "in": 14.75,
-   "out": 16.05,
-   "a": 14.8,
-   "b": 15.89,
-   "z": 1.14,
-   "note": "perut pula kosong.",
-   "cap": "perut pula *kosong*."
-  },
-  {
-   "src": "c1",
-   "in": 16.33,
-   "out": 17.14,
-   "a": 16.38,
-   "b": 17.06,
+   "in": 14.51,
+   "out": 15.21,
+   "a": 14.56,
+   "b": 15.05,
    "z": 1.0,
-   "note": "Tahun ini,",
-   "cap": "Tahun ini,"
+   "note": "Tunggu.",
+   "cap": "*Tunggu*."
   },
   {
    "src": "c1",
-   "in": 17.16,
-   "out": 18.63,
-   "a": 17.21,
-   "b": 18.47,
+   "in": 15.31,
+   "out": 18.18,
+   "a": 15.36,
+   "b": 18.1,
    "z": 1.08,
-   "note": "bersedia lebih awal.",
-   "cap": "*bersedia* lebih awal."
+   "note": "Rasulullah sallallahu alaihi wasallam",
+   "cap": "*Rasulullah* sallallahu|alaihi wasallam"
   },
   {
    "src": "c1",
-   "in": 18.81,
-   "out": 21.59,
-   "a": 18.86,
-   "b": 21.43,
+   "in": 18.19,
+   "out": 22.58,
+   "a": 18.24,
+   "b": 22.42,
    "z": 1.0,
-   "note": "Simpan sebekas kurma Ajwa di dalam kereta.",
-   "cap": "Simpan *sebekas*|kurma Ajwa|di dalam *kereta*."
+   "note": "bersabda bahawa sebaik-baik sahur orang beriman ialah kurma.",
+   "cap": "bersabda bahawa|*sebaik-baik* *sahur*|orang beriman|ialah *kurma*."
   },
   {
    "src": "c1",
-   "in": 21.76,
-   "out": 23.3,
-   "a": 21.81,
-   "b": 23.26,
+   "in": 22.65,
+   "out": 24.18,
+   "a": 22.7,
+   "b": 24.1,
    "z": 1.14,
-   "note": "Kurma ialah makanan pertama",
-   "cap": "Kurma ialah|makanan *pertama*"
+   "note": "Hadis riwayat Abu Daud,",
+   "cap": "*Hadis* riwayat|*Abu* *Daud*,"
   },
   {
    "src": "c1",
-   "in": 23.3,
-   "out": 26.66,
-   "a": 23.35,
-   "b": 26.58,
-   "z": 1.08,
-   "note": "yang Rasulullah sallallahu alaihi wasallam,",
-   "cap": "yang *Rasulullah*|sallallahu alaihi wasallam,"
+   "in": 24.19,
+   "out": 26.86,
+   "a": 24.24,
+   "b": 26.7,
+   "z": 1.0,
+   "note": "No. 2345.",
+   "cap": "No. *2345*."
   },
   {
    "src": "c1",
-   "in": 26.71,
+   "in": 27.01,
    "out": 28.1,
-   "a": 26.76,
-   "b": 27.94,
+   "a": 27.06,
+   "b": 28.02,
    "z": 1.0,
-   "note": "pilih untuk berbuka.",
-   "cap": "pilih untuk *berbuka*."
+   "note": "Tidak perlu memasak.",
+   "cap": "Tidak perlu *memasak*."
   },
   {
    "src": "c1",
-   "in": 28.28,
-   "out": 29.62,
-   "a": 28.33,
-   "b": 29.54,
+   "in": 28.24,
+   "out": 31.49,
+   "a": 28.29,
+   "b": 31.33,
    "z": 1.08,
-   "note": "Manis semula jadi,",
-   "cap": "*Manis* semula jadi,"
+   "note": "Cukup beberapa biji kurma Ajwa dan seteguk air.",
+   "cap": "Cukup *beberapa* *biji*|kurma Ajwa|dan *seteguk* *air*."
   },
   {
    "src": "c1",
-   "in": 29.77,
-   "out": 30.79,
-   "a": 29.82,
-   "b": 30.71,
+   "in": 31.6,
+   "out": 34.7,
+   "a": 31.65,
+   "b": 34.62,
    "z": 1.0,
-   "note": "mudah ditelan,",
-   "cap": "*mudah* ditelan,"
+   "note": "Tahun ini, jangan biarkan sahur anda terlepas.",
+   "cap": "Tahun ini, jangan|biarkan *sahur* anda|*terlepas*."
   },
   {
    "src": "c1",
-   "in": 30.89,
-   "out": 32.16,
-   "a": 30.94,
-   "b": 32.0,
+   "in": 34.77,
+   "out": 36.6,
+   "a": 34.82,
+   "b": 36.44,
    "z": 1.14,
-   "note": "tanpa perlu risau.",
-   "cap": "tanpa perlu risau."
+   "note": "Sediakan kurma di tepi katil.",
+   "cap": "Sediakan kurma|di *tepi* *katil*."
   },
   {
    "src": "c1",
-   "in": 32.29,
-   "out": 33.8,
-   "a": 32.34,
-   "b": 33.72,
+   "in": 36.6,
+   "out": 40.0,
+   "a": 36.65,
+   "b": 39.84,
    "z": 1.0,
-   "note": "Berbukalah dengan tenang,",
-   "cap": "Berbukalah dengan *tenang*,"
+   "note": "Kurma Ajwa Mix 1 kg daripada Uhud Food.",
+   "cap": "Kurma *Ajwa* *Mix*|1 kg daripada|*Uhud* *Food*."
   },
   {
    "src": "c1",
-   "in": 33.83,
-   "out": 35.58,
-   "a": 33.88,
-   "b": 35.42,
+   "in": 40.04,
+   "out": 41.44,
+   "a": 40.09,
+   "b": 41.36,
    "z": 1.08,
-   "note": "walau di tengah jalan raya.",
-   "cap": "walau di tengah|*jalan* *raya*."
+   "note": "Tekan beg kuning sekarang.",
+   "cap": "Tekan *beg* *kuning*|sekarang."
   },
   {
    "src": "c1",
-   "in": 35.73,
-   "out": 36.64,
-   "a": 35.78,
-   "b": 36.56,
+   "in": 41.52,
+   "out": 42.91,
+   "a": 41.57,
+   "b": 42.75,
    "z": 1.0,
-   "note": "Pulang nanti,",
-   "cap": "Pulang nanti,"
-  },
-  {
-   "src": "c1",
-   "in": 36.69,
-   "out": 38.26,
-   "a": 36.74,
-   "b": 38.1,
-   "z": 1.14,
-   "note": "makan secara sederhana.",
-   "cap": "makan secara *sederhana*."
-  },
-  {
-   "src": "c1",
-   "in": 38.38,
-   "out": 40.62,
-   "a": 38.43,
-   "b": 40.54,
-   "z": 1.0,
-   "note": "Kurma Ajwa Mix satu kilogram,",
-   "cap": "Kurma *Ajwa* *Mix*|satu kilogram,"
-  },
-  {
-   "src": "c1",
-   "in": 40.68,
-   "out": 41.98,
-   "a": 40.73,
-   "b": 41.82,
-   "z": 1.08,
-   "note": "daripada Uhud Food.",
-   "cap": "daripada *Uhud* *Food*."
-  },
-  {
-   "src": "c1",
-   "in": 42.08,
-   "out": 43.42,
-   "a": 42.13,
-   "b": 43.34,
-   "z": 1.0,
-   "note": "Tekan beg kuning sekarang,",
-   "cap": "Tekan *beg* *kuning*|sekarang,"
-  },
-  {
-   "src": "c1",
-   "in": 43.57,
-   "out": 44.83,
-   "a": 43.62,
-   "b": 44.67,
-   "z": 1.14,
-   "note": "letak dalam troli!",
-   "cap": "letak dalam *troli*!"
+   "note": "Letak dalam troli!",
+   "cap": "Letak dalam *troli*!"
   }
  ],
  "hook": {
@@ -373,313 +312,311 @@
    {
     "src": "g1",
     "in": 0,
-    "out": 1.0
+    "out": 1.8333
    },
    {
-    "src": "g2",
-    "in": 0.5,
-    "out": 1.5333
+    "src": "g1",
+    "in": 3.0,
+    "out": 4.1
    }
   ],
   "lines": [
    {
-    "text": "Azan",
+    "text": "Jam",
     "style": "question",
-    "y": 600,
+    "y": 430,
     "in": 0.03,
-    "out": 2.0033000000000003
+    "out": 1.8033
    },
    {
-    "text": "MAGHRIB",
+    "text": "5:40",
     "style": "slam",
-    "y": 690,
-    "in": 0.4,
-    "out": 2.0033000000000003
+    "y": 540,
+    "in": 0.3,
+    "out": 1.8033
    },
    {
-    "text": "berkumandang…",
-    "style": "kicker",
-    "y": 860,
-    "in": 1.0,
-    "out": 2.0033000000000003
+    "text": "Anda",
+    "style": "question",
+    "y": 450,
+    "in": 1.8333,
+    "out": 2.9033
+   },
+   {
+    "text": "tersedar…",
+    "style": "question",
+    "y": 565,
+    "in": 2.1332999999999998,
+    "out": 2.9033
    }
   ]
  },
  "overlays": [
   {
    "mode": "full",
+   "src": "g2",
+   "in": 0,
+   "dur": 2.1,
+   "at": 2.9333
+  },
+  {
+   "mode": "full",
    "src": "g3",
    "in": 0,
-   "dur": 3.2,
-   "at": 2.0333
+   "dur": 2.2333,
+   "at": 5.0333
   },
   {
    "mode": "full",
    "src": "g4",
    "in": 0,
-   "dur": 2.8333,
-   "at": 5.2333
-  },
-  {
-   "mode": "full",
-   "src": "g5",
-   "in": 0,
-   "dur": 2.9,
-   "at": 8.0667
+   "dur": 1.5,
+   "at": 7.2667
   },
   {
    "mode": "full",
    "src": "g2",
-   "in": 1.2,
-   "dur": 3.3667,
-   "at": 10.9667
+   "in": 2.4,
+   "dur": 1.4667,
+   "at": 8.7667
   },
   {
    "mode": "full",
-   "src": "v4",
-   "in": 0.6,
-   "dur": 2.2333,
-   "at": 14.3333
-  },
-  {
-   "mode": "full",
-   "src": "v9",
-   "in": 45.2,
-   "dur": 1.3667,
-   "at": 16.5667
-  },
-  {
-   "mode": "full",
-   "src": "v9",
-   "in": 63.0,
-   "dur": 1.4333,
-   "at": 17.9333
+   "src": "g3",
+   "in": 3.0,
+   "dur": 2.6333,
+   "at": 10.2333
   },
   {
    "mode": "full",
    "src": "v8",
    "in": 5.7,
-   "dur": 1.5667,
-   "at": 19.3667
+   "dur": 0.7,
+   "at": 12.8667
   },
   {
    "mode": "full",
    "src": "v6",
    "in": 5.6,
-   "dur": 1.6333,
-   "at": 20.9333
+   "dur": 1.5667,
+   "at": 13.5667
+  },
+  {
+   "mode": "full",
+   "src": "v4",
+   "in": 0.6,
+   "dur": 1.3333,
+   "at": 15.1333
   },
   {
    "mode": "full",
    "src": "v6",
    "in": 26.0,
-   "dur": 1.7,
-   "at": 22.5667
-  },
-  {
-   "mode": "full",
-   "src": "v6",
-   "in": 0.4,
-   "dur": 1.4,
-   "at": 24.2667
-  },
-  {
-   "mode": "full",
-   "src": "v7",
-   "in": 18.4,
-   "dur": 1.4,
-   "at": 25.6667
-  },
-  {
-   "mode": "full",
-   "src": "v7",
-   "in": 5.1,
-   "dur": 1.0,
-   "at": 27.0667
-  },
-  {
-   "mode": "full",
-   "src": "v7",
-   "in": 29.7,
-   "dur": 1.2667,
-   "at": 28.0667
+   "dur": 1.9333,
+   "at": 16.4667
   },
   {
    "mode": "full",
    "src": "v3",
    "in": 16.6,
-   "dur": 1.5333,
-   "at": 29.3333
+   "dur": 2.4333,
+   "at": 18.4
   },
   {
    "mode": "full",
-   "src": "g1",
-   "in": 1.5,
-   "dur": 1.7,
-   "at": 30.8667
+   "src": "v7",
+   "in": 18.4,
+   "dur": 2.1333,
+   "at": 20.8333
   },
   {
    "mode": "full",
    "src": "v5",
    "in": 26.0,
-   "dur": 0.9,
-   "at": 32.5667
+   "dur": 2.0,
+   "at": 22.9667
+  },
+  {
+   "mode": "full",
+   "src": "v9",
+   "in": 46.0,
+   "dur": 1.1,
+   "at": 24.9667
+  },
+  {
+   "mode": "full",
+   "src": "v6",
+   "in": 0.4,
+   "dur": 1.6333,
+   "at": 26.0667
+  },
+  {
+   "mode": "full",
+   "src": "v7",
+   "in": 5.1,
+   "dur": 1.6333,
+   "at": 27.7
+  },
+  {
+   "mode": "full",
+   "src": "v9",
+   "in": 57.6,
+   "dur": 1.6667,
+   "at": 29.3333
   },
   {
    "mode": "full",
    "src": "v8",
    "in": 0.2,
-   "dur": 1.6,
-   "at": 33.4667
+   "dur": 1.4333,
+   "at": 31.0
+  },
+  {
+   "mode": "full",
+   "src": "v9",
+   "in": 63.0,
+   "dur": 1.8333,
+   "at": 32.4333
   },
   {
    "mode": "full",
    "src": "v10",
    "in": 1.6,
-   "dur": 2.2667,
-   "at": 35.0667
+   "dur": 1.8667,
+   "at": 34.2667
   },
   {
    "mode": "full",
    "src": "v2",
    "in": 2.8,
-   "dur": 1.3,
-   "at": 37.3333
+   "dur": 1.5333,
+   "at": 36.1333
   },
   {
    "mode": "full",
    "src": "v1",
    "in": 26.2,
-   "dur": 2.5667,
-   "at": 38.6333
+   "dur": 2.7333,
+   "at": 37.6667
   }
  ],
  "cards": [
   {
-   "id": "t-jem",
+   "id": "t-jantung",
    "kind": "title",
-   "in": 2.0333,
-   "out": 5.0333,
-   "kicker": "Dan anda masih",
-   "title": "Terperangkap",
-   "sub": "dalam kesesakan jalan raya",
+   "in": 2.9333,
+   "out": 4.9333,
+   "kicker": "Jantung berdegup",
+   "title": "Kencang",
+   "sub": "terlambat bangun sahur",
    "y": 330
   },
   {
-   "id": "p-rumah",
-   "kind": "photo",
-   "in": 5.2333,
-   "out": 7.9333,
-   "image": "assets/images/hidangan.jpg",
-   "tag": "Di rumah…",
-   "pos": "50% 50%"
-  },
-  {
-   "id": "p-tunggu",
-   "kind": "photo",
-   "in": 8.0667,
-   "out": 10.8667,
-   "image": "assets/images/tunggu.jpg",
-   "tag": "Mereka menunggu…",
-   "pos": "45% 40%"
-  },
-  {
-   "id": "k-tiada",
+   "id": "k-dapur",
    "kind": "chapter",
-   "in": 10.9667,
-   "out": 14.1667,
-   "name": "Dalam kereta",
-   "tag": "waktu berbuka dah masuk",
+   "in": 5.0333,
+   "out": 8.7,
+   "name": "Waktu sahur",
+   "tag": "tinggal sekejap lagi",
    "nodes": [
     {
-     "label": "Tiada kuih",
-     "at": 11.2
+     "label": "Subuh hampir",
+     "at": 5.2667
     },
     {
-     "label": "Tiada air",
-     "at": 12.1
+     "label": "Dapur gelap",
+     "at": 6.6333
     },
     {
-     "label": "Perut kosong",
-     "at": 13.2667
+     "label": "Belum masak",
+     "at": 7.4333
     }
    ]
   },
   {
-   "id": "t-awal",
+   "id": "t-tanpa",
    "kind": "title",
-   "in": 14.3333,
-   "out": 16.4667,
-   "kicker": "Tahun ini",
-   "title": "Bersedia Awal",
-   "sub": "sebelum terperangkap lagi",
-   "y": 330
-  },
-  {
-   "id": "t-kereta",
-   "kind": "title",
-   "in": 16.5667,
-   "out": 19.2333,
-   "kicker": "Simpan di dalam kereta",
-   "title": "Sebekas Kurma",
-   "sub": "Ajwa dari Uhud Food",
+   "in": 8.7667,
+   "out": 12.7667,
+   "kicker": "Anda hampir mengalah",
+   "title": "Tanpa Sahur?",
+   "sub": "terfikir untuk terus berpuasa",
    "y": 330
   },
   {
    "id": "t-rasul",
    "kind": "title",
-   "in": 19.3667,
-   "out": 25.5333,
-   "kicker": "Pilihan pertama",
+   "in": 13.5667,
+   "out": 16.2667,
+   "kicker": "Sabda",
    "title": "Rasulullah S.A.W.",
-   "sub": "untuk berbuka puasa",
+   "sub": "tentang sahur orang beriman",
    "y": 330
   },
   {
-   "id": "f-manis",
+   "id": "t-sahur",
+   "kind": "title",
+   "in": 16.4667,
+   "out": 20.7667,
+   "kicker": "Sebaik-baik sahur",
+   "title": "Ialah Kurma",
+   "sub": "bagi orang beriman",
+   "y": 330
+  },
+  {
+   "id": "t-hadis",
+   "kind": "title",
+   "in": 20.8333,
+   "out": 24.8667,
+   "kicker": "Hadis riwayat",
+   "title": "Abu Daud",
+   "sub": "No. 2345",
+   "y": 330
+  },
+  {
+   "id": "f-biji",
    "kind": "feature",
-   "in": 25.6667,
-   "out": 26.9667,
+   "in": 24.9667,
+   "out": 27.6,
    "image": "assets/images/uhud3.jpg",
-   "stat": "Manis",
-   "label": "semula jadi",
-   "statSize": 104
+   "stat": "Beberapa biji",
+   "label": "tidak perlu memasak",
+   "statSize": 76
   },
   {
-   "id": "f-mudah",
-   "kind": "feature",
-   "in": 27.0667,
-   "out": 29.2,
-   "image": "assets/images/isi.jpg",
-   "stat": "Mudah",
-   "label": "ditelan, tanpa risau",
-   "statSize": 104
+   "id": "p-air",
+   "kind": "photo",
+   "in": 27.7,
+   "out": 29.2667,
+   "image": "assets/images/airsuam.jpg",
+   "tag": "…dan seteguk air",
+   "pos": "30% 50%"
   },
   {
-   "id": "t-tenang",
+   "id": "t-tahun",
    "kind": "title",
    "in": 29.3333,
-   "out": 32.4667,
-   "kicker": "Berbukalah dengan",
-   "title": "Tenang",
-   "sub": "walau di tengah jalan raya",
+   "out": 32.3333,
+   "kicker": "Tahun ini",
+   "title": "Jangan Terlepas",
+   "sub": "sahur anda",
    "y": 330
   },
   {
-   "id": "f-sederhana",
-   "kind": "feature",
-   "in": 32.5667,
-   "out": 34.9333,
-   "image": "assets/images/uhud2.jpg",
-   "stat": "Sederhana",
-   "label": "bila pulang nanti",
-   "statSize": 96
+   "id": "t-katil",
+   "kind": "title",
+   "in": 32.4333,
+   "out": 34.1333,
+   "kicker": "Sediakan kurma",
+   "title": "Di Tepi Katil",
+   "sub": "sebelum tidur",
+   "y": 330
   },
   {
    "id": "t-produk",
    "kind": "title",
-   "in": 35.0667,
-   "out": 38.5,
+   "in": 34.2667,
+   "out": 37.5667,
    "kicker": "Uhud Food",
    "title": "Ajwa Mix 1 kg",
    "sub": "Asli dan Berpatutan!",
@@ -688,9 +625,9 @@
   {
    "id": "cta",
    "kind": "cta",
-   "in": 38.6333,
-   "buttonAt": 38.9333,
-   "pulseAt": 40.0,
+   "in": 37.6667,
+   "buttonAt": 37.9667,
+   "pulseAt": 39.1,
    "kicker": "Kurma Ajwa Mix 1 kg",
    "title": "UHUD FOOD",
    "by": "Asli dan Berpatutan!",
@@ -707,112 +644,140 @@
   },
   {
    "file": "impact-bass-1.mp3",
-   "at": 0.4,
+   "at": 0.3,
    "lead": 0.04,
    "dur": 2.1,
    "vol": 0.3
   },
   {
    "file": "impact-bass-1.mp3",
-   "at": 2.3667,
+   "at": 2.9333,
    "lead": 0.04,
    "dur": 2.1,
-   "vol": 0.25
+   "vol": 0.22
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": 3.5333,
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.22
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": 4.1333,
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.22
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": 12.8667,
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.45
   },
   {
    "file": "whoosh.mp3",
-   "at": 2.0333,
+   "at": 2.9333,
    "lead": 0.13,
    "dur": 0.57,
    "vol": 0.2
   },
   {
    "file": "whoosh.mp3",
-   "at": 5.2333,
+   "at": 5.0333,
    "lead": 0.13,
    "dur": 0.57,
    "vol": 0.2
   },
   {
    "file": "whoosh.mp3",
-   "at": 8.0667,
+   "at": 7.2667,
    "lead": 0.13,
    "dur": 0.57,
    "vol": 0.2
   },
   {
    "file": "whoosh.mp3",
-   "at": 10.9667,
+   "at": 8.7667,
    "lead": 0.13,
    "dur": 0.57,
    "vol": 0.2
   },
   {
    "file": "whoosh.mp3",
-   "at": 14.3333,
+   "at": 10.2333,
    "lead": 0.13,
    "dur": 0.57,
    "vol": 0.2
   },
   {
    "file": "whoosh.mp3",
-   "at": 16.5667,
+   "at": 12.8667,
    "lead": 0.13,
    "dur": 0.57,
    "vol": 0.2
   },
   {
    "file": "whoosh.mp3",
-   "at": 17.9333,
+   "at": 13.5667,
    "lead": 0.13,
    "dur": 0.57,
    "vol": 0.2
   },
   {
    "file": "whoosh.mp3",
-   "at": 19.3667,
+   "at": 15.1333,
    "lead": 0.13,
    "dur": 0.57,
    "vol": 0.2
   },
   {
    "file": "whoosh.mp3",
-   "at": 20.9333,
+   "at": 16.4667,
    "lead": 0.13,
    "dur": 0.57,
    "vol": 0.2
   },
   {
    "file": "whoosh.mp3",
-   "at": 22.5667,
+   "at": 18.4,
    "lead": 0.13,
    "dur": 0.57,
    "vol": 0.2
   },
   {
    "file": "whoosh.mp3",
-   "at": 24.2667,
+   "at": 20.8333,
    "lead": 0.13,
    "dur": 0.57,
    "vol": 0.2
   },
   {
    "file": "whoosh.mp3",
-   "at": 25.6667,
+   "at": 22.9667,
    "lead": 0.13,
    "dur": 0.57,
    "vol": 0.2
   },
   {
    "file": "whoosh.mp3",
-   "at": 27.0667,
+   "at": 24.9667,
    "lead": 0.13,
    "dur": 0.57,
    "vol": 0.2
   },
   {
    "file": "whoosh.mp3",
-   "at": 28.0667,
+   "at": 26.0667,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.2
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 27.7,
    "lead": 0.13,
    "dur": 0.57,
    "vol": 0.2
@@ -826,124 +791,96 @@
   },
   {
    "file": "whoosh.mp3",
-   "at": 30.8667,
+   "at": 31.0,
    "lead": 0.13,
    "dur": 0.57,
    "vol": 0.2
   },
   {
    "file": "whoosh.mp3",
-   "at": 32.5667,
+   "at": 32.4333,
    "lead": 0.13,
    "dur": 0.57,
    "vol": 0.2
   },
   {
    "file": "whoosh.mp3",
-   "at": 33.4667,
+   "at": 34.2667,
    "lead": 0.13,
    "dur": 0.57,
    "vol": 0.2
   },
   {
    "file": "whoosh.mp3",
-   "at": 35.0667,
+   "at": 36.1333,
    "lead": 0.13,
    "dur": 0.57,
    "vol": 0.2
   },
   {
    "file": "whoosh.mp3",
-   "at": 37.3333,
-   "lead": 0.13,
-   "dur": 0.57,
-   "vol": 0.2
-  },
-  {
-   "file": "whoosh.mp3",
-   "at": 38.6333,
+   "at": 37.6667,
    "lead": 0.13,
    "dur": 0.57,
    "vol": 0.2
   },
   {
    "file": "pop.mp3",
-   "at": 5.2333,
+   "at": 24.9667,
    "lead": 0.1,
    "dur": 0.72,
    "vol": 0.3
   },
   {
    "file": "pop.mp3",
-   "at": 8.0667,
-   "lead": 0.1,
-   "dur": 0.72,
-   "vol": 0.3
-  },
-  {
-   "file": "pop.mp3",
-   "at": 25.6667,
-   "lead": 0.1,
-   "dur": 0.72,
-   "vol": 0.3
-  },
-  {
-   "file": "pop.mp3",
-   "at": 27.0667,
-   "lead": 0.1,
-   "dur": 0.72,
-   "vol": 0.3
-  },
-  {
-   "file": "pop.mp3",
-   "at": 32.5667,
+   "at": 27.7,
    "lead": 0.1,
    "dur": 0.72,
    "vol": 0.3
   },
   {
    "file": "sparkle.mp3",
-   "at": 20.9667,
+   "at": 13.7333,
    "dur": 1.8,
    "vol": 0.25
   },
   {
    "file": "sparkle.mp3",
-   "at": 35.2333,
+   "at": 34.4333,
    "dur": 1.8,
    "vol": 0.25
   },
   {
    "file": "pop.mp3",
-   "at": 11.2,
+   "at": 5.2667,
    "lead": 0.1,
    "dur": 0.72,
    "vol": 0.3
   },
   {
    "file": "pop.mp3",
-   "at": 12.1,
+   "at": 6.6333,
    "lead": 0.1,
    "dur": 0.72,
    "vol": 0.3
   },
   {
    "file": "pop.mp3",
-   "at": 13.2667,
+   "at": 7.4333,
    "lead": 0.1,
    "dur": 0.72,
    "vol": 0.3
   },
   {
    "file": "pop.mp3",
-   "at": 38.9333,
+   "at": 37.9667,
    "lead": 0.1,
    "dur": 0.72,
    "vol": 0.35
   },
   {
    "file": "impact-bass-1.mp3",
-   "at": 40.0,
+   "at": 39.1,
    "lead": 0.04,
    "dur": 2.1,
    "vol": 0.35

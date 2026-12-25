@@ -1,0 +1,5 @@
+{"c1": {"file": "assets/video/c1.mp4", "original": "Video 13/video 13.mp3 (voice-over on black)"},
+ "v1..v10": {"file": "assets/video/vN.mp4", "original": "VID_20261213_*.mp4 in filename order, normalised to 1080x1920 30fps, muted"},
+ "g1,g2": {"file": "assets/video/g1.mp4, g2.mp4", "original": "digital clock 5:40, drawn by tools/prep_photos.py"},
+ "g3": {"file": "assets/video/g3.mp4", "original": "images (1) (16).jpeg (glass jug), night grade"},
+ "g4": {"file": "assets/video/g4.mp4", "original": "depositphotos_536283962 (table), blurred, night grade"}}
