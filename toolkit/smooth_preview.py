@@ -10,7 +10,7 @@ The final render still uses the real HyperFrames grade.
 import html, json, os, re, subprocess, sys
 P = os.path.abspath(sys.argv[1]); PV = os.path.join(P, "preview", "film")
 idx = open(os.path.join(PV, "index.html"), encoding="utf8").read()
-done = set()
+done = set(); jobs = []
 for m in re.finditer(r'<video [^>]*src="(assets/video/[^"]+)"[^>]*data-color-grading="([^"]+)"', idx):
     src, g = m.group(1), json.loads(html.unescape(m.group(2)))
     if src in done: continue
@@ -29,10 +29,13 @@ for m in re.finditer(r'<video [^>]*src="(assets/video/[^"]+)"[^>]*data-color-gra
     if subprocess.run(["ffprobe", "-v", "error", "-select_streams", "a", "-show_entries", "stream=index", "-of", "csv=p=0", full],
                       capture_output=True, text=True).stdout.strip():
         A = ["-c:a", "aac", "-b:a", "96k", "-ac", "1"]
-    subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", full, "-vf", "scale=540:960:flags=lanczos," + ",".join(vf),
+    jobs.append(["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", full, "-vf", "scale=540:960:flags=lanczos," + ",".join(vf),
                     "-c:v", "libx264", "-preset", "slow", "-crf", "26", "-maxrate", "1600k", "-bufsize", "3200k", "-g", "15",
-                    "-pix_fmt", "yuv420p", *A, "-movflags", "+faststart", out], check=True)
-    print("baked", src, vf)
+                    "-pix_fmt", "yuv420p", *A, "-movflags", "+faststart", out])
+    print("bake", src, vf)
+from concurrent.futures import ThreadPoolExecutor
+with ThreadPoolExecutor(3) as ex:
+    list(ex.map(lambda c: subprocess.run(c, check=True), jobs))
 idx = re.sub(r' data-color-grading="[^"]*"', "", idx)
 open(os.path.join(PV, "index.html"), "w", encoding="utf8").write(idx)
 print("grading attributes removed from preview/film/index.html")
