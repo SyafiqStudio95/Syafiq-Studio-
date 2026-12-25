@@ -1,0 +1,22 @@
+# src start end [. = sentence end] | caption groups (*word* = emphasis)
+# Clean read (45.9 s): nothing dropped, only the pauses are tightened. Times are the -35 dB speech edges.
+c1 0.05 1.02 | *Hujung* tahun,
+c1 1.20 3.66 . | masa untuk kemas rumah|dan *kemas* *meja*.
+c1 4.18 6.93 . | Tapi, *mouse* *lama* anda|masih dipakai juga.
+c1 7.50 8.69 | Klik dah *tak* *selesa*,
+c1 8.98 9.82 | bunyinya *kuat*,
+c1 10.20 12.16 . | sambungan pun|kadang-kadang *tersangkut*.
+c1 12.63 14.81 . | *Tahun* *baru*,|elok juga *ditukar*.
+c1 15.23 16.00 . | Cuba *mouse* ini.
+c1 16.32 17.87 | Sambung melalui *Bluetooth*,
+c1 18.13 18.96 . | terus boleh *guna*.
+c1 19.51 20.37 | Kliknya *senyap*,
+c1 20.61 23.45 . | jadi tak mengganggu sesiapa|walaupun waktu *malam*.
+c1 23.75 29.77 . | Beratnya cuma *92* *gram*|dan lampu *LED*|di sekelilingnya|bertukar-tukar *warna*.
+c1 30.06 31.94 . | Meja pun nampak|lebih *segar*.
+c1 32.17 33.83 | Boleh digunakan|pada *laptop*,
+c1 34.17 35.44 | *komputer*, *tablet*,
+c1 35.79 38.42 . | *telefon*,|malah *Smart* *TV*|yang ada Bluetooth.
+c1 38.69 42.61 . | Boleh *dicas* semula|dan kabel pengecasan|sudah ada dalam *kotak*.
+c1 43.03 43.54 . | Nak *cuba*?
+c1 44.01 45.65 . | Tekan *beg* *kuning*|di bawah sekarang!
