@@ -1,0 +1,694 @@
+{
+ "sources": {
+  "c1": "assets/video/c1.mp4"
+ },
+ "grade": {
+  "note": "Syafiq Studio Cinematic: Anatolia LUT (honey marble, teal shadows, steel sky, autumn gold) + soft contrast, vignette, fine grain",
+  "base": {
+   "intensity": 1,
+   "adjust": {
+    "contrast": 0.06,
+    "highlights": -0.12,
+    "shadows": 0.09,
+    "whites": 0,
+    "blacks": -0.03,
+    "vibrance": 0.08,
+    "saturation": 0
+   },
+   "details": {
+    "vignette": 0.22,
+    "vignetteFeather": 0.7,
+    "grain": 0.04
+   }
+  },
+  "exposure": {
+   "c1": 0.12
+  },
+  "bakedLut": "grading/teal-amber.cube"
+ },
+ "hook": {
+  "overVoice": true,
+  "clips": [
+   {
+    "src": "c1",
+    "in": 0,
+    "out": 1
+   },
+   {
+    "src": "c1",
+    "in": 1,
+    "out": 2
+   },
+   {
+    "src": "c1",
+    "in": 2,
+    "out": 3
+   }
+  ],
+  "lines": [
+   {
+    "text": "KOTA PURBA",
+    "style": "kicker",
+    "y": 600,
+    "in": 0.1,
+    "out": 1.95
+   },
+   {
+    "text": "yang tersembunyi",
+    "style": "question",
+    "y": 680,
+    "in": 0.3,
+    "out": 1.95
+   },
+   {
+    "text": "DI PERGUNUNGAN",
+    "style": "kicker",
+    "y": 600,
+    "in": 2.0,
+    "out": 3.0
+   },
+   {
+    "text": "Türkiye",
+    "style": "slam",
+    "y": 680,
+    "in": 2.05,
+    "out": 3.0
+   }
+  ]
+ },
+ "edl": [
+  {
+   "src": "c1",
+   "in": 0,
+   "out": 79.5,
+   "a": 0,
+   "b": 79,
+   "z": 1.0,
+   "note": "Voice-over penuh; montaj 41 syot dalam shots.json"
+  }
+ ],
+ "captions": [
+  [
+   3.0,
+   3.55,
+   "bandar *Isparta,*"
+  ],
+  [
+   3.58,
+   4.8,
+   "yang terkenal dengan"
+  ],
+  [
+   4.8,
+   5.65,
+   "*bunga* *ros.*"
+  ],
+  [
+   5.8,
+   7.15,
+   "Destinasi kami ialah"
+  ],
+  [
+   7.2,
+   8.3,
+   "*Sagalassos,*"
+  ],
+  [
+   8.5,
+   9.5,
+   "sebuah kota purba"
+  ],
+  [
+   9.56,
+   10.6,
+   "yang *tersembunyi*"
+  ],
+  [
+   10.66,
+   12.0,
+   "di Pergunungan Taurus."
+  ],
+  [
+   12.32,
+   13.26,
+   "Jaraknya kira-kira"
+  ],
+  [
+   13.26,
+   14.15,
+   "*40* *kilometer,*"
+  ],
+  [
+   14.26,
+   15.06,
+   "atau hampir"
+  ],
+  [
+   15.06,
+   16.6,
+   "*satu* *jam* memandu,"
+  ],
+  [
+   16.82,
+   18.3,
+   "merentasi jalan berbukit"
+  ],
+  [
+   18.32,
+   19.7,
+   "dan pemandangan desa"
+  ],
+  [
+   19.74,
+   20.7,
+   "yang *mendamaikan.*"
+  ],
+  [
+   21.8,
+   23.2,
+   "Setibanya di pintu masuk,"
+  ],
+  [
+   23.32,
+   24.26,
+   "kami mendaftar dan"
+  ],
+  [
+   24.26,
+   25.1,
+   "membeli *tiket.*"
+  ],
+  [
+   25.28,
+   26.45,
+   "Bagi pelawat asing,"
+  ],
+  [
+   26.56,
+   28.2,
+   "harganya *lapan* *euro* seorang."
+  ],
+  [
+   28.6,
+   29.2,
+   "Sekarang,"
+  ],
+  [
+   29.36,
+   30.23,
+   "mari kita melangkah"
+  ],
+  [
+   30.23,
+   31.0,
+   "ke *masa* *lalu!*"
+  ],
+  [
+   32.0,
+   33.0,
+   "Sagalassos pernah menjadi"
+  ],
+  [
+   33.5,
+   34.95,
+   "antara kota *terkaya*"
+  ],
+  [
+   35.0,
+   36.2,
+   "di wilayah Pisidia."
+  ],
+  [
+   36.42,
+   38.01,
+   "Pada tahun *333*"
+  ],
+  [
+   38.01,
+   39.5,
+   "sebelum Masihi,"
+  ],
+  [
+   39.72,
+   41.3,
+   "*Alexander* *Agung* menawannya."
+  ],
+  [
+   41.6,
+   42.3,
+   "Kemudian,"
+  ],
+  [
+   42.4,
+   43.8,
+   "di bawah *empayar* *Rom,*"
+  ],
+  [
+   43.88,
+   45.25,
+   "kota ini berkembang pesat"
+  ],
+  [
+   45.32,
+   46.37,
+   "dan terkenal dengan"
+  ],
+  [
+   46.37,
+   47.3,
+   "hasil *pertanian*"
+  ],
+  [
+   47.36,
+   49.1,
+   "serta *tembikar* *merahnya.*"
+  ],
+  [
+   50.17,
+   51.25,
+   "Di sini berdirinya"
+  ],
+  [
+   51.3,
+   52.69,
+   "*Air* *Pancut* *Antonine*"
+  ],
+  [
+   52.69,
+   53.3,
+   "yang megah,"
+  ],
+  [
+   53.38,
+   54.27,
+   "dengan air yang"
+  ],
+  [
+   54.27,
+   55.4,
+   "kembali *mengalir.*"
+  ],
+  [
+   55.56,
+   56.45,
+   "Ada juga teater"
+  ],
+  [
+   56.48,
+   57.95,
+   "yang mampu memuatkan"
+  ],
+  [
+   57.95,
+   59.2,
+   "*9,000* penonton,"
+  ],
+  [
+   59.46,
+   60.7,
+   "*Perpustakaan* *Neon,*"
+  ],
+  [
+   60.76,
+   61.65,
+   "tempat mandian *Rom,*"
+  ],
+  [
+   61.7,
+   63.14,
+   "serta *dataran* *kota*"
+  ],
+  [
+   63.14,
+   63.8,
+   "yang luas."
+  ],
+  [
+   64.83,
+   65.6,
+   "Namun…"
+  ],
+  [
+   65.84,
+   66.75,
+   "*gempa* *bumi,*"
+  ],
+  [
+   66.84,
+   67.72,
+   "wabak penyakit"
+  ],
+  [
+   67.78,
+   69.3,
+   "dan kemerosotan ekonomi"
+  ],
+  [
+   69.38,
+   70.44,
+   "akhirnya memaksa"
+  ],
+  [
+   70.44,
+   71.7,
+   "penduduknya *pergi*"
+  ],
+  [
+   71.76,
+   73.0,
+   "pada abad *ketujuh.*"
+  ],
+  [
+   73.81,
+   74.6,
+   "Hari ini,"
+  ],
+  [
+   74.7,
+   75.74,
+   "Sagalassos masih"
+  ],
+  [
+   75.74,
+   76.9,
+   "*teguh* *berdiri,*"
+  ],
+  [
+   77.08,
+   78.18,
+   "setia menceritakan"
+  ],
+  [
+   78.18,
+   78.85,
+   "*kisahnya.*"
+  ]
+ ],
+ "tail": {
+  "src": "c1",
+  "in": 79.5,
+  "dur": 0.5,
+  "hold": true
+ },
+ "cards": [
+  {
+   "id": "title-main",
+   "kind": "title",
+   "in": 7.15,
+   "out": 12.2,
+   "kicker": "Pergunungan Taurus",
+   "title": "Sagalassos",
+   "sub": "kota purba yang tersembunyi",
+   "y": 330
+  },
+  {
+   "id": "jalan",
+   "kind": "chapter",
+   "in": 12.4,
+   "out": 21.0,
+   "num": "",
+   "name": "Isparta ke Sagalassos",
+   "tag": "Perjalanan pagi",
+   "nodes": [
+    {
+     "at": 12.85,
+     "label": "Isparta",
+     "sub": "mula"
+    },
+    {
+     "at": 13.4,
+     "label": "40 km",
+     "sub": "jarak"
+    },
+    {
+     "at": 15.32,
+     "label": "± 1 jam",
+     "sub": "memandu"
+    }
+   ]
+  },
+  {
+   "id": "sejarah",
+   "kind": "chapter",
+   "in": 36.4,
+   "out": 47.2,
+   "num": "",
+   "name": "Jejak Sejarah",
+   "tag": "Wilayah Pisidia",
+   "nodes": [
+    {
+     "at": 37.1,
+     "label": "333 SM",
+     "sub": "Alexander Agung"
+    },
+    {
+     "at": 42.9,
+     "label": "Empayar Rom",
+     "sub": "kota berkembang"
+    }
+   ]
+  },
+  {
+   "id": "t-pancut",
+   "kind": "place",
+   "in": 51.25,
+   "out": 55.45,
+   "kicker": "01",
+   "title": "Air Pancut Antonine",
+   "sub": "airnya kembali mengalir"
+  },
+  {
+   "id": "t-teater",
+   "kind": "place",
+   "in": 56.05,
+   "out": 59.35,
+   "kicker": "02",
+   "title": "Teater",
+   "sub": "9,000 penonton"
+  },
+  {
+   "id": "t-neon",
+   "kind": "place",
+   "in": 59.42,
+   "out": 60.68,
+   "kicker": "03",
+   "title": "Perpustakaan Neon",
+   "sub": ""
+  },
+  {
+   "id": "t-mandian",
+   "kind": "place",
+   "in": 60.72,
+   "out": 61.68,
+   "kicker": "04",
+   "title": "Mandian Rom",
+   "sub": ""
+  },
+  {
+   "id": "t-dataran",
+   "kind": "place",
+   "in": 61.75,
+   "out": 64.3,
+   "kicker": "05",
+   "title": "Dataran Kota",
+   "sub": ""
+  },
+  {
+   "id": "abad",
+   "kind": "title",
+   "in": 71.72,
+   "out": 73.48,
+   "kicker": "Ditinggalkan",
+   "title": "Abad ke-7",
+   "sub": "penduduknya pergi",
+   "y": 330
+  },
+  {
+   "id": "penutup",
+   "kind": "title",
+   "in": 77.02,
+   "out": 80.0,
+   "kicker": "Vlog Türkiye",
+   "title": "Sagalassos",
+   "sub": "oleh Syafiq Studio",
+   "y": 330,
+   "hold": true
+  }
+ ],
+ "sfx": [
+  {
+   "file": "impact-bass-1.mp3",
+   "at": 0.04,
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.24
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 1,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 2,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": 2.05,
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.24
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 3,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": 7.2,
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.26
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 12.3,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": 12.85,
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.26
+  },
+  {
+   "file": "pop.mp3",
+   "at": 13.4,
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.26
+  },
+  {
+   "file": "pop.mp3",
+   "at": 15.32,
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.26
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 21.2,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 32,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 36.4,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "pop.mp3",
+   "at": 37.1,
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.26
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": 39.72,
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.24
+  },
+  {
+   "file": "pop.mp3",
+   "at": 42.9,
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.26
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 49.9,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "sparkle.mp3",
+   "at": 51.3,
+   "dur": 1.8,
+   "vol": 0.2
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 55.5,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 59.4,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 60.7,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 61.7,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": 64.8,
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.3
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 73.5,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.22
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": 77.05,
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.26
+  }
+ ]
+}
