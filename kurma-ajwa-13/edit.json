@@ -1,0 +1,957 @@
+{
+ "sources": {
+  "c1": "assets/video/c1.mp4",
+  "v1": "assets/video/v1.mp4",
+  "v2": "assets/video/v2.mp4",
+  "v3": "assets/video/v3.mp4",
+  "v4": "assets/video/v4.mp4",
+  "v5": "assets/video/v5.mp4",
+  "v6": "assets/video/v6.mp4",
+  "v7": "assets/video/v7.mp4",
+  "v8": "assets/video/v8.mp4",
+  "v9": "assets/video/v9.mp4",
+  "v10": "assets/video/v10.mp4",
+  "g1": "assets/video/g1.mp4",
+  "g2": "assets/video/g2.mp4",
+  "g3": "assets/video/g3.mp4",
+  "g4": "assets/video/g4.mp4",
+  "g5": "assets/video/g5.mp4"
+ },
+ "theme": {
+  "fonts": [
+   [
+    "Poppins",
+    "assets/fonts/Poppins-600.woff2",
+    600
+   ],
+   [
+    "Poppins",
+    "assets/fonts/Poppins-800.woff2",
+    800
+   ],
+   [
+    "Inter",
+    "assets/fonts/Inter-400.woff2",
+    400
+   ],
+   [
+    "Inter",
+    "assets/fonts/Inter-700.woff2",
+    700
+   ]
+  ],
+  "tokens": {
+   "--ink": "#120a06",
+   "--paper": "#ffffff",
+   "--gold": "#ffd23f",
+   "--gold-deep": "#e0a800",
+   "--gold-hi": "#ffe680",
+   "--btn-ink": "#1d1400",
+   "--ember": "#b0412a",
+   "--serif": "\"Poppins\", Arial, sans-serif",
+   "--sans": "\"Inter\", Arial, sans-serif",
+   "--em-style": "normal",
+   "--cap-right": "300px",
+   "--cta-size": "112px",
+   "--title-size": "104px",
+   "--slam-size": "118px",
+   "--hook-scrim": ".45",
+   "--panel": "440px"
+  }
+ },
+ "grade": {
+  "note": "Teal-amber as in the reference: quieter blue table, warmer dates; the dark bag shots lifted.",
+  "base": {
+   "intensity": 1,
+   "adjust": {
+    "contrast": 0.1,
+    "highlights": -0.14,
+    "shadows": 0.08,
+    "whites": 0.02,
+    "blacks": -0.03,
+    "temperature": 0.05,
+    "vibrance": 0.12,
+    "saturation": 0.03
+   },
+   "wheels": {
+    "highlights": {
+     "hue": 45,
+     "amount": 0.04,
+     "level": 0
+    }
+   },
+   "details": {
+    "vignette": 0.08,
+    "vignetteFeather": 0.75
+   }
+  },
+  "exposure": {
+   "c1": 0,
+   "v1": 0.15,
+   "v2": 0.2,
+   "v3": 0.1,
+   "v4": 0,
+   "v5": 0,
+   "v6": 0,
+   "v7": 0,
+   "v8": 0,
+   "v9": 0,
+   "v10": 0,
+   "g1": 0,
+   "g2": 0,
+   "g3": 0,
+   "g4": 0,
+   "g5": 0
+  },
+  "bakedLut": "grading/teal-amber.cube"
+ },
+ "edl": [
+  {
+   "src": "c1",
+   "in": 0.0,
+   "out": 1.99,
+   "a": 0.03,
+   "b": 1.83,
+   "z": 1.0,
+   "note": "Azan Maghrib berkumandang.",
+   "cap": "*Azan* *Maghrib* berkumandang."
+  },
+  {
+   "src": "c1",
+   "in": 2.22,
+   "out": 5.39,
+   "a": 2.27,
+   "b": 5.23,
+   "z": 1.08,
+   "note": "Dan anda masih terperangkap dalam kesesakan.",
+   "cap": "Dan anda masih|*terperangkap*|dalam *kesesakan*."
+  },
+  {
+   "src": "c1",
+   "in": 5.71,
+   "out": 6.56,
+   "a": 5.76,
+   "b": 6.48,
+   "z": 1.0,
+   "note": "Di rumah,",
+   "cap": "Di rumah,"
+  },
+  {
+   "src": "c1",
+   "in": 6.66,
+   "out": 8.65,
+   "a": 6.71,
+   "b": 8.49,
+   "z": 1.14,
+   "note": "anak-anak sudah duduk di meja.",
+   "cap": "*anak-anak* sudah|duduk di meja."
+  },
+  {
+   "src": "c1",
+   "in": 8.99,
+   "out": 10.14,
+   "a": 9.04,
+   "b": 10.06,
+   "z": 1.0,
+   "note": "Mereka menunggu...",
+   "cap": "Mereka *menunggu*..."
+  },
+  {
+   "src": "c1",
+   "in": 10.46,
+   "out": 12.23,
+   "a": 10.51,
+   "b": 12.07,
+   "z": 1.08,
+   "note": "dan memandang pintu.",
+   "cap": "dan memandang *pintu*."
+  },
+  {
+   "src": "c1",
+   "in": 12.48,
+   "out": 13.45,
+   "a": 12.53,
+   "b": 13.37,
+   "z": 1.0,
+   "note": "Tiada kuih,",
+   "cap": "Tiada *kuih*,"
+  },
+  {
+   "src": "c1",
+   "in": 13.54,
+   "out": 14.54,
+   "a": 13.59,
+   "b": 14.46,
+   "z": 1.14,
+   "note": "tiada air,",
+   "cap": "tiada *air*,"
+  },
+  {
+   "src": "c1",
+   "in": 14.75,
+   "out": 16.05,
+   "a": 14.8,
+   "b": 15.89,
+   "z": 1.14,
+   "note": "perut pula kosong.",
+   "cap": "perut pula *kosong*."
+  },
+  {
+   "src": "c1",
+   "in": 16.33,
+   "out": 17.14,
+   "a": 16.38,
+   "b": 17.06,
+   "z": 1.0,
+   "note": "Tahun ini,",
+   "cap": "Tahun ini,"
+  },
+  {
+   "src": "c1",
+   "in": 17.16,
+   "out": 18.63,
+   "a": 17.21,
+   "b": 18.47,
+   "z": 1.08,
+   "note": "bersedia lebih awal.",
+   "cap": "*bersedia* lebih awal."
+  },
+  {
+   "src": "c1",
+   "in": 18.81,
+   "out": 21.59,
+   "a": 18.86,
+   "b": 21.43,
+   "z": 1.0,
+   "note": "Simpan sebekas kurma Ajwa di dalam kereta.",
+   "cap": "Simpan *sebekas*|kurma Ajwa|di dalam *kereta*."
+  },
+  {
+   "src": "c1",
+   "in": 21.76,
+   "out": 23.3,
+   "a": 21.81,
+   "b": 23.26,
+   "z": 1.14,
+   "note": "Kurma ialah makanan pertama",
+   "cap": "Kurma ialah|makanan *pertama*"
+  },
+  {
+   "src": "c1",
+   "in": 23.3,
+   "out": 26.66,
+   "a": 23.35,
+   "b": 26.58,
+   "z": 1.08,
+   "note": "yang Rasulullah sallallahu alaihi wasallam,",
+   "cap": "yang *Rasulullah*|sallallahu alaihi wasallam,"
+  },
+  {
+   "src": "c1",
+   "in": 26.71,
+   "out": 28.1,
+   "a": 26.76,
+   "b": 27.94,
+   "z": 1.0,
+   "note": "pilih untuk berbuka.",
+   "cap": "pilih untuk *berbuka*."
+  },
+  {
+   "src": "c1",
+   "in": 28.28,
+   "out": 29.62,
+   "a": 28.33,
+   "b": 29.54,
+   "z": 1.08,
+   "note": "Manis semula jadi,",
+   "cap": "*Manis* semula jadi,"
+  },
+  {
+   "src": "c1",
+   "in": 29.77,
+   "out": 30.79,
+   "a": 29.82,
+   "b": 30.71,
+   "z": 1.0,
+   "note": "mudah ditelan,",
+   "cap": "*mudah* ditelan,"
+  },
+  {
+   "src": "c1",
+   "in": 30.89,
+   "out": 32.16,
+   "a": 30.94,
+   "b": 32.0,
+   "z": 1.14,
+   "note": "tanpa perlu risau.",
+   "cap": "tanpa perlu risau."
+  },
+  {
+   "src": "c1",
+   "in": 32.29,
+   "out": 33.8,
+   "a": 32.34,
+   "b": 33.72,
+   "z": 1.0,
+   "note": "Berbukalah dengan tenang,",
+   "cap": "Berbukalah dengan *tenang*,"
+  },
+  {
+   "src": "c1",
+   "in": 33.83,
+   "out": 35.58,
+   "a": 33.88,
+   "b": 35.42,
+   "z": 1.08,
+   "note": "walau di tengah jalan raya.",
+   "cap": "walau di tengah|*jalan* *raya*."
+  },
+  {
+   "src": "c1",
+   "in": 35.73,
+   "out": 36.64,
+   "a": 35.78,
+   "b": 36.56,
+   "z": 1.0,
+   "note": "Pulang nanti,",
+   "cap": "Pulang nanti,"
+  },
+  {
+   "src": "c1",
+   "in": 36.69,
+   "out": 38.26,
+   "a": 36.74,
+   "b": 38.1,
+   "z": 1.14,
+   "note": "makan secara sederhana.",
+   "cap": "makan secara *sederhana*."
+  },
+  {
+   "src": "c1",
+   "in": 38.38,
+   "out": 40.62,
+   "a": 38.43,
+   "b": 40.54,
+   "z": 1.0,
+   "note": "Kurma Ajwa Mix satu kilogram,",
+   "cap": "Kurma *Ajwa* *Mix*|satu kilogram,"
+  },
+  {
+   "src": "c1",
+   "in": 40.68,
+   "out": 41.98,
+   "a": 40.73,
+   "b": 41.82,
+   "z": 1.08,
+   "note": "daripada Uhud Food.",
+   "cap": "daripada *Uhud* *Food*."
+  },
+  {
+   "src": "c1",
+   "in": 42.08,
+   "out": 43.42,
+   "a": 42.13,
+   "b": 43.34,
+   "z": 1.0,
+   "note": "Tekan beg kuning sekarang,",
+   "cap": "Tekan *beg* *kuning*|sekarang,"
+  },
+  {
+   "src": "c1",
+   "in": 43.57,
+   "out": 44.83,
+   "a": 43.62,
+   "b": 44.67,
+   "z": 1.14,
+   "note": "letak dalam troli!",
+   "cap": "letak dalam *troli*!"
+  }
+ ],
+ "hook": {
+  "overVoice": true,
+  "clips": [
+   {
+    "src": "g1",
+    "in": 0,
+    "out": 1.0
+   },
+   {
+    "src": "g2",
+    "in": 0.5,
+    "out": 1.5333
+   }
+  ],
+  "lines": [
+   {
+    "text": "Azan",
+    "style": "question",
+    "y": 600,
+    "in": 0.03,
+    "out": 2.0033000000000003
+   },
+   {
+    "text": "MAGHRIB",
+    "style": "slam",
+    "y": 690,
+    "in": 0.4,
+    "out": 2.0033000000000003
+   },
+   {
+    "text": "berkumandang…",
+    "style": "kicker",
+    "y": 860,
+    "in": 1.0,
+    "out": 2.0033000000000003
+   }
+  ]
+ },
+ "overlays": [
+  {
+   "mode": "full",
+   "src": "g3",
+   "in": 0,
+   "dur": 3.2,
+   "at": 2.0333
+  },
+  {
+   "mode": "full",
+   "src": "g4",
+   "in": 0,
+   "dur": 2.8333,
+   "at": 5.2333
+  },
+  {
+   "mode": "full",
+   "src": "g5",
+   "in": 0,
+   "dur": 2.9,
+   "at": 8.0667
+  },
+  {
+   "mode": "full",
+   "src": "g2",
+   "in": 1.2,
+   "dur": 3.3667,
+   "at": 10.9667
+  },
+  {
+   "mode": "full",
+   "src": "v4",
+   "in": 0.6,
+   "dur": 2.2333,
+   "at": 14.3333
+  },
+  {
+   "mode": "full",
+   "src": "v9",
+   "in": 45.2,
+   "dur": 1.3667,
+   "at": 16.5667
+  },
+  {
+   "mode": "full",
+   "src": "v9",
+   "in": 63.0,
+   "dur": 1.4333,
+   "at": 17.9333
+  },
+  {
+   "mode": "full",
+   "src": "v8",
+   "in": 5.7,
+   "dur": 1.5667,
+   "at": 19.3667
+  },
+  {
+   "mode": "full",
+   "src": "v6",
+   "in": 5.6,
+   "dur": 1.6333,
+   "at": 20.9333
+  },
+  {
+   "mode": "full",
+   "src": "v6",
+   "in": 26.0,
+   "dur": 1.7,
+   "at": 22.5667
+  },
+  {
+   "mode": "full",
+   "src": "v6",
+   "in": 0.4,
+   "dur": 1.4,
+   "at": 24.2667
+  },
+  {
+   "mode": "full",
+   "src": "v7",
+   "in": 18.4,
+   "dur": 1.4,
+   "at": 25.6667
+  },
+  {
+   "mode": "full",
+   "src": "v7",
+   "in": 5.1,
+   "dur": 1.0,
+   "at": 27.0667
+  },
+  {
+   "mode": "full",
+   "src": "v7",
+   "in": 29.7,
+   "dur": 1.2667,
+   "at": 28.0667
+  },
+  {
+   "mode": "full",
+   "src": "v3",
+   "in": 16.6,
+   "dur": 1.5333,
+   "at": 29.3333
+  },
+  {
+   "mode": "full",
+   "src": "g1",
+   "in": 1.5,
+   "dur": 1.7,
+   "at": 30.8667
+  },
+  {
+   "mode": "full",
+   "src": "v5",
+   "in": 26.0,
+   "dur": 0.9,
+   "at": 32.5667
+  },
+  {
+   "mode": "full",
+   "src": "v8",
+   "in": 0.2,
+   "dur": 1.6,
+   "at": 33.4667
+  },
+  {
+   "mode": "full",
+   "src": "v10",
+   "in": 1.6,
+   "dur": 2.2667,
+   "at": 35.0667
+  },
+  {
+   "mode": "full",
+   "src": "v2",
+   "in": 2.8,
+   "dur": 1.3,
+   "at": 37.3333
+  },
+  {
+   "mode": "full",
+   "src": "v1",
+   "in": 26.2,
+   "dur": 2.5667,
+   "at": 38.6333
+  }
+ ],
+ "cards": [
+  {
+   "id": "t-jem",
+   "kind": "title",
+   "in": 2.0333,
+   "out": 5.0333,
+   "kicker": "Dan anda masih",
+   "title": "Terperangkap",
+   "sub": "dalam kesesakan jalan raya",
+   "y": 330
+  },
+  {
+   "id": "p-rumah",
+   "kind": "photo",
+   "in": 5.2333,
+   "out": 7.9333,
+   "image": "assets/images/hidangan.jpg",
+   "tag": "Di rumah…",
+   "pos": "50% 50%"
+  },
+  {
+   "id": "p-tunggu",
+   "kind": "photo",
+   "in": 8.0667,
+   "out": 10.8667,
+   "image": "assets/images/tunggu.jpg",
+   "tag": "Mereka menunggu…",
+   "pos": "45% 40%"
+  },
+  {
+   "id": "k-tiada",
+   "kind": "chapter",
+   "in": 10.9667,
+   "out": 14.1667,
+   "name": "Dalam kereta",
+   "tag": "waktu berbuka dah masuk",
+   "nodes": [
+    {
+     "label": "Tiada kuih",
+     "at": 11.2
+    },
+    {
+     "label": "Tiada air",
+     "at": 12.1
+    },
+    {
+     "label": "Perut kosong",
+     "at": 13.2667
+    }
+   ]
+  },
+  {
+   "id": "t-awal",
+   "kind": "title",
+   "in": 14.3333,
+   "out": 16.4667,
+   "kicker": "Tahun ini",
+   "title": "Bersedia Awal",
+   "sub": "sebelum terperangkap lagi",
+   "y": 330
+  },
+  {
+   "id": "t-kereta",
+   "kind": "title",
+   "in": 16.5667,
+   "out": 19.2333,
+   "kicker": "Simpan di dalam kereta",
+   "title": "Sebekas Kurma",
+   "sub": "Ajwa dari Uhud Food",
+   "y": 330
+  },
+  {
+   "id": "t-rasul",
+   "kind": "title",
+   "in": 19.3667,
+   "out": 25.5333,
+   "kicker": "Pilihan pertama",
+   "title": "Rasulullah S.A.W.",
+   "sub": "untuk berbuka puasa",
+   "y": 330
+  },
+  {
+   "id": "f-manis",
+   "kind": "feature",
+   "in": 25.6667,
+   "out": 26.9667,
+   "image": "assets/images/uhud3.jpg",
+   "stat": "Manis",
+   "label": "semula jadi",
+   "statSize": 104
+  },
+  {
+   "id": "f-mudah",
+   "kind": "feature",
+   "in": 27.0667,
+   "out": 29.2,
+   "image": "assets/images/isi.jpg",
+   "stat": "Mudah",
+   "label": "ditelan, tanpa risau",
+   "statSize": 104
+  },
+  {
+   "id": "t-tenang",
+   "kind": "title",
+   "in": 29.3333,
+   "out": 32.4667,
+   "kicker": "Berbukalah dengan",
+   "title": "Tenang",
+   "sub": "walau di tengah jalan raya",
+   "y": 330
+  },
+  {
+   "id": "f-sederhana",
+   "kind": "feature",
+   "in": 32.5667,
+   "out": 34.9333,
+   "image": "assets/images/uhud2.jpg",
+   "stat": "Sederhana",
+   "label": "bila pulang nanti",
+   "statSize": 96
+  },
+  {
+   "id": "t-produk",
+   "kind": "title",
+   "in": 35.0667,
+   "out": 38.5,
+   "kicker": "Uhud Food",
+   "title": "Ajwa Mix 1 kg",
+   "sub": "Asli dan Berpatutan!",
+   "y": 330
+  },
+  {
+   "id": "cta",
+   "kind": "cta",
+   "in": 38.6333,
+   "buttonAt": 38.9333,
+   "pulseAt": 40.0,
+   "kicker": "Kurma Ajwa Mix 1 kg",
+   "title": "UHUD FOOD",
+   "by": "Asli dan Berpatutan!",
+   "button": "Tekan beg kuning"
+  }
+ ],
+ "sfx": [
+  {
+   "file": "whoosh.mp3",
+   "at": 0,
+   "lead": 0,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": 0.4,
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.3
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": 2.3667,
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 2.0333,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.2
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 5.2333,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.2
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 8.0667,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.2
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 10.9667,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.2
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 14.3333,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.2
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 16.5667,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.2
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 17.9333,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.2
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 19.3667,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.2
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 20.9333,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.2
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 22.5667,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.2
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 24.2667,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.2
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 25.6667,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.2
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 27.0667,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.2
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 28.0667,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.2
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 29.3333,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.2
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 30.8667,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.2
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 32.5667,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.2
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 33.4667,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.2
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 35.0667,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.2
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 37.3333,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.2
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 38.6333,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.2
+  },
+  {
+   "file": "pop.mp3",
+   "at": 5.2333,
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": 8.0667,
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": 25.6667,
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": 27.0667,
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": 32.5667,
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "sparkle.mp3",
+   "at": 20.9667,
+   "dur": 1.8,
+   "vol": 0.25
+  },
+  {
+   "file": "sparkle.mp3",
+   "at": 35.2333,
+   "dur": 1.8,
+   "vol": 0.25
+  },
+  {
+   "file": "pop.mp3",
+   "at": 11.2,
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": 12.1,
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": 13.2667,
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": 38.9333,
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.35
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": 40.0,
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.35
+  }
+ ],
+ "tail": {
+  "src": "v9",
+  "in": 68.4,
+  "dur": 2.2
+ }
+}
