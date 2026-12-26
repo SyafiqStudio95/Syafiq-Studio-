@@ -17,10 +17,11 @@ c = fr(a + 3.66 - src1)             # "lupa jaga"
 E["hook"] = {"overVoice": True, "clips": [
     {"src": "c15", "in": 2.95, "out": fr(2.95 + n)}, {"src": "c14", "in": fr(4.2 - (w - n)), "out": fr(4.2 - (w - n) + a - n)},
     {"src": "c15", "in": .5, "out": fr(.5 + c - a)}, {"src": "c13", "in": 1.35, "out": fr(1.35 + h - c), "crop": [1.35, 0, .55]}],
-  "lines": [{"text": "Hujung minggu", "style": "question", "y": 500, "in": .05, "out": a},
-            {"text": "WELDING PAGAR?", "style": "slam", "y": 760, "in": w, "out": a},
+  "lines": [{"text": "Hujung minggu", "style": "question", "y": 790, "in": .05, "out": a},
+            {"text": "WELDING PAGAR?", "style": "slam", "y": 1020, "in": w, "out": a},
             {"text": "Mata jangan", "style": "question", "y": 560, "in": fr(a + .03), "out": h},
             {"text": "LUPA JAGA!", "style": "slam", "y": 690, "in": c, "out": h}]}
+E["hook"]["photo"] = {"image": "assets/images/pagar.jpg", "in": 0, "out": a, "pulse": fr(1.68 - src0), "y": 296}  # client's gate photo; pulse on "pagar"
 # main demo = the clip the client asked for (c13 = VID_20261222_103704): lens clear, arc strikes at ARC, lens goes black
 DEMO_SPEED, IN, ARC = .78, .05, .75
 dm = {"speed": DEMO_SPEED, "crop": [1.35, 0, .55]}

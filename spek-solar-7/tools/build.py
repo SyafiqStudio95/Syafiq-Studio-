@@ -151,6 +151,16 @@ css = """
 """
 body.insert(0, '    <div id="hook-scrim"></div>')
 js.append(f'    tl.to("#hook-scrim", {{opacity: 0, duration: 0.25, ease: "power2.in"}}, {fr(hook_dur - 0.25)});')
+if hk.get("photo"):  # still photo card over the hook footage: {"image", "in", "out", "pulse", "y"}
+    ph = hk["photo"]; a, b, pu = fr(ph["in"]), fr(ph["out"]), fr(ph["pulse"])
+    css += f"""    #hook-ph {{ position: absolute; left: 204px; width: 600px; height: 450px; top: {ph["y"]}px; border-radius: 30px; overflow: hidden;
+      border: 6px solid #fff; box-shadow: 0 26px 70px rgba(0,0,0,.5); }}
+    #hook-ph img {{ width: 100%; height: 100%; object-fit: cover; display: block; }}
+"""
+    body.insert(1, f'    <div id="hook-ph"><img id="hook-phi" src="{ph["image"]}" alt=""></div>')
+    js.append(f'    tl.fromTo("#hook-ph", {{opacity: 0, y: 50, scale: 0.88, rotation: -2}}, {{opacity: 1, y: 0, scale: 1, rotation: 0, duration: 0.3, ease: "back.out(1.5)"}}, {a});')
+    js.append(f'    tl.fromTo("#hook-phi", {{scale: 1.0}}, {{scale: 1.14, duration: 0.45, ease: "expo.out"}}, {pu});')
+    js.append(f'    tl.to("#hook-ph", {{opacity: 0, scale: 0.92, duration: 0.16, ease: "power2.in"}}, {fr(b - 0.16)});')
 scenes["hook"] = (0, hook_dur, scene("hook", css, "\n".join(body), "\n".join(js), hook_dur))
 
 # ---------------------------------------------------------------- generic cards

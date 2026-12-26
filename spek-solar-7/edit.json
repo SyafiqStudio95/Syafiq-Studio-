@@ -357,14 +357,14 @@
    {
     "text": "Hujung minggu",
     "style": "question",
-    "y": 500,
+    "y": 790,
     "in": 0.05,
     "out": 2.3667
    },
    {
     "text": "WELDING PAGAR?",
     "style": "slam",
-    "y": 760,
+    "y": 1020,
     "in": 1.3,
     "out": 2.3667
    },
@@ -382,7 +382,14 @@
     "in": 3.4333,
     "out": 4.2667
    }
-  ]
+  ],
+  "photo": {
+   "image": "assets/images/pagar.jpg",
+   "in": 0,
+   "out": 2.3667,
+   "pulse": 1.6667,
+   "y": 296
+  }
  },
  "overlays": [
   {
