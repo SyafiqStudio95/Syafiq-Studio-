@@ -489,8 +489,10 @@ for i, o in enumerate(OV):
         wraps_js.append(f'    tl.to("#{wid}", {{opacity: 0, scale: 0.9, duration: 0.2, ease: "power2.in"}}, {fr(st + d - 0.2)});')
         continue
     if o.get("mode", "pip") == "full":
+        # start a hair early: a start rounded up past its frame (10.1667 > 305/30) left one black frame between shots
+        st0, d0 = round(st - 0.0002, 4), round(d + 0.0001, 4)
         vids.append(f'      <div id="{wid}" class="cam ovfull"><video id="ovv{i}" class="clip footage" src="assets/video/ov_{i}.mp4" '
-                    f'data-start="{st}" data-duration="{d}" data-media-start="0" data-track-index="1" muted '
+                    f'data-start="{st0}" data-duration="{d0}" data-media-start="0" data-track-index="1" muted '
                     f'data-color-grading="{grade_attr(o["src"])}" playsinline></video></div>')
         wraps_js.append(f'    tl.fromTo("#{wid}", {{scale: 1.12}}, {{scale: 1.0, duration: 0.5, ease: "expo.out", immediateRender: false}}, {st});')
     else:
