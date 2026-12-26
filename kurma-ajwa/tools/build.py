@@ -370,9 +370,24 @@ def photo_scene(cid, c):
     scenes[cid] = (a, d, scene(cid, css, body, js, d))
 
 
+def face_scene(cid, c):
+    """Illustrated character (tools/<art>.svg) with its own timeline (tools/<art>.js), lower half of frame."""
+    a, b = T(c["in"]), T(c["out"])
+    d = fr(b - a)
+    read = lambda ext: open(os.path.join(ROOT, "tools", c["art"] + ext), encoding="utf8").read()
+    body = f'    <div id="ibu-box">{read(".svg")}</div>'
+    css = f"""
+    #ibu-box {{ position: absolute; left: 170px; top: {c.get("y", 640)}px; width: 740px; height: 832px; transform-origin: 50% 100%;
+               filter: drop-shadow(0 24px 40px rgba(0,0,0,.45)); }}
+    #ibu {{ display: block; overflow: visible; }}
+"""
+    js = f"    const REVEAL = {fr(T(c['revealAt']) - a)}, D = {d};\n" + read(".js")
+    scenes[cid] = (a, d, scene(cid, css, body, js, d))
+
+
 for c in E["cards"]:
     {"title": title_scene, "chapter": chapter_scene, "trilogy": trilogy_scene, "cta": cta_scene,
-     "feature": feature_scene, "photo": photo_scene}[c["kind"]](c["id"], c)
+     "feature": feature_scene, "photo": photo_scene, "face": face_scene}[c["kind"]](c["id"], c)
 
 # ---------------------------------------------------------------- captions
 cap_start = hook_dur
@@ -518,7 +533,7 @@ for k, x in enumerate(sorted(E["sfx"], key=lambda x: T(x["at"]) - x.get("lead", 
 hosts = []
 for cid, (st, d, _) in scenes.items():
     kind = "captions" if cid == "captions" else "graphics"
-    lane = 11 if cid == "captions" else 10
+    lane = {"captions": 11, "ibu-muka": 9}.get(cid, 10)
     hosts.append(f'      <div id="{cid}" class="layer" data-composition-id="{cid}" data-composition-src="compositions/{cid}.html" '
                  f'data-start="{st}" data-duration="{d}" data-track-index="{lane}" data-track-kind="{kind}" data-width="{W}" data-height="{H}"></div>')
 
@@ -552,6 +567,7 @@ index = f"""<!doctype html>
                 background: var(--pip-tag-bg, #ffd23f); color: var(--pip-tag-ink, #1d1400); font: 800 32px/1 "Poppins", Arial, sans-serif;
                 box-shadow: 0 10px 24px rgba(0,0,0,.3); }}
       #captions {{ z-index: 20; }}
+      #ibu-muka {{ z-index: 11; }}
     </style>
   </head>
   <body>

@@ -1,6 +1,6 @@
 # src start end [. = sentence end] | caption groups (*word* = emphasis)
 c1 0.00 3.78 . | Setiap *Ramadan*,|siapa yang paling lewat|duduk di *meja* *berbuka*?
-c1 4.28 4.88 . | *Ibu.*
+c1 4.28 4.88 . |
 c1 5.16 6.76 | Ketika kita|sudah *menunggu*,
 c1 7.02 8.50 . | ibu masih di *dapur*.
 c1 8.76 11.64 . | *Berpeluh*, berdiri|dan *tersenyum*.

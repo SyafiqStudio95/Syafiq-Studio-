@@ -5,7 +5,7 @@ Film length: 39.13s (16 cuts)
 | # | film in | dur | source | src in | src out | note |
 |---|---|---|---|---|---|---|
 | 0 | 0.00 | 3.93 | c1 | 0.00 | 3.94 | Setiap Ramadan, siapa yang paling lewat duduk di meja berbuka? |
-| 1 | 3.93 | 1.07 | c1 | 4.02 | 5.10 | Ibu. |
+| 1 | 3.93 | 1.07 | c1 | 4.02 | 5.10 |  |
 | 2 | 5.00 | 1.73 | c1 | 5.11 | 6.84 | Ketika kita sudah menunggu, |
 | 3 | 6.73 | 1.70 | c1 | 6.97 | 8.66 | ibu masih di dapur. |
 | 4 | 8.43 | 3.10 | c1 | 8.71 | 11.80 | Berpeluh, berdiri dan tersenyum. |
