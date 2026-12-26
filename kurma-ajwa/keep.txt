@@ -1,0 +1,17 @@
+# src start end [. = sentence end] | caption groups (*word* = emphasis)
+c1 0.00 3.78 . | Setiap *Ramadan*,|siapa yang paling lewat|duduk di *meja* *berbuka*?
+c1 4.28 4.88 . | *Ibu.*
+c1 5.16 6.76 | Ketika kita|sudah *menunggu*,
+c1 7.02 8.50 . | ibu masih di *dapur*.
+c1 8.76 11.64 . | *Berpeluh*, berdiri|dan *tersenyum*.
+c1 12.04 12.99 | *Ramadan* ini,
+c1 12.99 14.52 . | *ringankan*|beban *ibu*.
+c1 14.88 16.74 . | Sediakan *sendiri*|hidangan pembuka.
+c1 17.10 21.17 | Letakkan|beberapa biji|*kurma* *Ajwa*|dan *segelas* *air*|di atas meja,
+c1 21.17 24.30 . | supaya waktu|*berbuka* dapat|bermula dengan *tenang*.
+c1 24.64 25.30 | Kemudian,
+c1 25.30 27.66 . | *tarik* *tangan* *ibu*|dan suruh dia *duduk*.
+c1 28.06 31.68 . | Pemakanan *sihat*|bermula dengan|*keluarga* yang|*saling* *menjaga*.
+c1 32.02 35.44 . | *Kurma* *Ajwa*|*Mix* *1* *kg*|daripada|*Uhud* *Food*.
+c1 35.76 37.04 . | Tekan *beg* *kuning*|sekarang.
+c1 37.30 38.58 . | Letak dalam *troli*.

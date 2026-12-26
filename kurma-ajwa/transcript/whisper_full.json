@@ -1,0 +1,486 @@
+{
+ "c1": [
+  {
+   "start": 0.0,
+   "end": 3.52,
+   "text": " Setiap Ramadan, siapa yang paling lewat duduk di meja berbuka?",
+   "words": [
+    {
+     "w": " Setiap",
+     "s": 0.0,
+     "e": 0.38
+    },
+    {
+     "w": " Ramadan,",
+     "s": 0.38,
+     "e": 0.68
+    },
+    {
+     "w": " siapa",
+     "s": 0.98,
+     "e": 1.56
+    },
+    {
+     "w": " yang",
+     "s": 1.56,
+     "e": 1.8
+    },
+    {
+     "w": " paling",
+     "s": 1.8,
+     "e": 2.02
+    },
+    {
+     "w": " lewat",
+     "s": 2.02,
+     "e": 2.48
+    },
+    {
+     "w": " duduk",
+     "s": 2.48,
+     "e": 2.84
+    },
+    {
+     "w": " di",
+     "s": 2.84,
+     "e": 2.88
+    },
+    {
+     "w": " meja",
+     "s": 2.88,
+     "e": 3.14
+    },
+    {
+     "w": " berbuka?",
+     "s": 3.14,
+     "e": 3.52
+    }
+   ]
+  },
+  {
+   "start": 3.78,
+   "end": 4.5,
+   "text": " Ibu.",
+   "words": [
+    {
+     "w": " Ibu.",
+     "s": 3.78,
+     "e": 4.5
+    }
+   ]
+  },
+  {
+   "start": 4.74,
+   "end": 11.52,
+   "text": " Ketika kita sudah menunggu, ibu masih di dapur, berpeluh, berdiri dan tersenyum.",
+   "words": [
+    {
+     "w": " Ketika",
+     "s": 4.74,
+     "e": 5.46
+    },
+    {
+     "w": " kita",
+     "s": 5.46,
+     "e": 5.62
+    },
+    {
+     "w": " sudah",
+     "s": 5.62,
+     "e": 5.86
+    },
+    {
+     "w": " menunggu,",
+     "s": 5.86,
+     "e": 6.5
+    },
+    {
+     "w": " ibu",
+     "s": 6.66,
+     "e": 7.26
+    },
+    {
+     "w": " masih",
+     "s": 7.26,
+     "e": 7.56
+    },
+    {
+     "w": " di",
+     "s": 7.56,
+     "e": 7.94
+    },
+    {
+     "w": " dapur,",
+     "s": 7.94,
+     "e": 8.42
+    },
+    {
+     "w": " berpeluh,",
+     "s": 8.46,
+     "e": 9.58
+    },
+    {
+     "w": " berdiri",
+     "s": 9.66,
+     "e": 10.4
+    },
+    {
+     "w": " dan",
+     "s": 10.4,
+     "e": 10.8
+    },
+    {
+     "w": " tersenyum.",
+     "s": 10.8,
+     "e": 11.52
+    }
+   ]
+  },
+  {
+   "start": 11.62,
+   "end": 14.34,
+   "text": " Ramadan ini ringankan beban ibu.",
+   "words": [
+    {
+     "w": " Ramadan",
+     "s": 11.62,
+     "e": 12.2
+    },
+    {
+     "w": " ini",
+     "s": 12.2,
+     "e": 12.62
+    },
+    {
+     "w": " ringankan",
+     "s": 12.62,
+     "e": 13.74
+    },
+    {
+     "w": " beban",
+     "s": 13.74,
+     "e": 14.0
+    },
+    {
+     "w": " ibu.",
+     "s": 14.0,
+     "e": 14.34
+    }
+   ]
+  },
+  {
+   "start": 14.48,
+   "end": 16.48,
+   "text": " Sediakan sendiri hidangan pembuka.",
+   "words": [
+    {
+     "w": " Sediakan",
+     "s": 14.48,
+     "e": 15.14
+    },
+    {
+     "w": " sendiri",
+     "s": 15.14,
+     "e": 15.54
+    },
+    {
+     "w": " hidangan",
+     "s": 15.54,
+     "e": 16.04
+    },
+    {
+     "w": " pembuka.",
+     "s": 16.04,
+     "e": 16.48
+    }
+   ]
+  },
+  {
+   "start": 16.84,
+   "end": 20.94,
+   "text": " Letakkan beberapa biji kurma ajwa dan segelas air di atas meja,",
+   "words": [
+    {
+     "w": " Letakkan",
+     "s": 16.84,
+     "e": 17.56
+    },
+    {
+     "w": " beberapa",
+     "s": 17.56,
+     "e": 18.04
+    },
+    {
+     "w": " biji",
+     "s": 18.04,
+     "e": 18.3
+    },
+    {
+     "w": " kurma",
+     "s": 18.3,
+     "e": 18.62
+    },
+    {
+     "w": " ajwa",
+     "s": 18.62,
+     "e": 19.0
+    },
+    {
+     "w": " dan",
+     "s": 19.0,
+     "e": 19.38
+    },
+    {
+     "w": " segelas",
+     "s": 19.38,
+     "e": 19.84
+    },
+    {
+     "w": " air",
+     "s": 19.84,
+     "e": 20.16
+    },
+    {
+     "w": " di",
+     "s": 20.16,
+     "e": 20.34
+    },
+    {
+     "w": " atas",
+     "s": 20.34,
+     "e": 20.58
+    },
+    {
+     "w": " meja,",
+     "s": 20.58,
+     "e": 20.94
+    }
+   ]
+  },
+  {
+   "start": 21.04,
+   "end": 24.2,
+   "text": " supaya waktu berbuka dapat bermula dengan tenang.",
+   "words": [
+    {
+     "w": " supaya",
+     "s": 21.04,
+     "e": 21.74
+    },
+    {
+     "w": " waktu",
+     "s": 21.74,
+     "e": 21.94
+    },
+    {
+     "w": " berbuka",
+     "s": 21.94,
+     "e": 22.6
+    },
+    {
+     "w": " dapat",
+     "s": 22.6,
+     "e": 22.92
+    },
+    {
+     "w": " bermula",
+     "s": 22.92,
+     "e": 23.52
+    },
+    {
+     "w": " dengan",
+     "s": 23.52,
+     "e": 23.7
+    },
+    {
+     "w": " tenang.",
+     "s": 23.7,
+     "e": 24.2
+    }
+   ]
+  },
+  {
+   "start": 24.34,
+   "end": 27.62,
+   "text": " Kemudian, tarik tangan ibu dan suruh dia duduk.",
+   "words": [
+    {
+     "w": " Kemudian,",
+     "s": 24.34,
+     "e": 25.06
+    },
+    {
+     "w": " tarik",
+     "s": 25.06,
+     "e": 25.62
+    },
+    {
+     "w": " tangan",
+     "s": 25.62,
+     "e": 25.92
+    },
+    {
+     "w": " ibu",
+     "s": 25.92,
+     "e": 26.24
+    },
+    {
+     "w": " dan",
+     "s": 26.24,
+     "e": 26.6
+    },
+    {
+     "w": " suruh",
+     "s": 26.6,
+     "e": 27.14
+    },
+    {
+     "w": " dia",
+     "s": 27.14,
+     "e": 27.26
+    },
+    {
+     "w": " duduk.",
+     "s": 27.26,
+     "e": 27.62
+    }
+   ]
+  },
+  {
+   "start": 27.62,
+   "end": 31.46,
+   "text": " Pemakanan sihat bermula dengan keluarga yang saling menjaga.",
+   "words": [
+    {
+     "w": " Pemakanan",
+     "s": 27.62,
+     "e": 28.46
+    },
+    {
+     "w": " sihat",
+     "s": 28.46,
+     "e": 28.92
+    },
+    {
+     "w": " bermula",
+     "s": 28.92,
+     "e": 29.52
+    },
+    {
+     "w": " dengan",
+     "s": 29.52,
+     "e": 29.68
+    },
+    {
+     "w": " keluarga",
+     "s": 29.68,
+     "e": 30.36
+    },
+    {
+     "w": " yang",
+     "s": 30.36,
+     "e": 30.52
+    },
+    {
+     "w": " saling",
+     "s": 30.52,
+     "e": 31.04
+    },
+    {
+     "w": " menjaga.",
+     "s": 31.04,
+     "e": 31.46
+    }
+   ]
+  },
+  {
+   "start": 31.64,
+   "end": 35.32,
+   "text": " Kurma ajwa Mix 1 kg daripada Uhud Food.",
+   "words": [
+    {
+     "w": " Kurma",
+     "s": 31.64,
+     "e": 32.32
+    },
+    {
+     "w": " ajwa",
+     "s": 32.32,
+     "e": 32.68
+    },
+    {
+     "w": " Mix",
+     "s": 32.68,
+     "e": 32.86
+    },
+    {
+     "w": " 1",
+     "s": 32.86,
+     "e": 33.26
+    },
+    {
+     "w": " kg",
+     "s": 33.26,
+     "e": 33.72
+    },
+    {
+     "w": " daripada",
+     "s": 33.72,
+     "e": 34.7
+    },
+    {
+     "w": " Uhud",
+     "s": 34.7,
+     "e": 35.14
+    },
+    {
+     "w": " Food.",
+     "s": 35.14,
+     "e": 35.32
+    }
+   ]
+  },
+  {
+   "start": 35.46,
+   "end": 38.2,
+   "text": " Tekan beg kuning sekarang. Letak dalam troli.",
+   "words": [
+    {
+     "w": " Tekan",
+     "s": 35.46,
+     "e": 36.02
+    },
+    {
+     "w": " beg",
+     "s": 36.02,
+     "e": 36.1
+    },
+    {
+     "w": " kuning",
+     "s": 36.1,
+     "e": 36.46
+    },
+    {
+     "w": " sekarang.",
+     "s": 36.46,
+     "e": 36.64
+    },
+    {
+     "w": " Letak",
+     "s": 36.86,
+     "e": 37.66
+    },
+    {
+     "w": " dalam",
+     "s": 37.66,
+     "e": 37.8
+    },
+    {
+     "w": " troli.",
+     "s": 37.8,
+     "e": 38.2
+    }
+   ]
+  }
+ ]
+}
