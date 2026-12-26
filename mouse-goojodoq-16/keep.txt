@@ -1,0 +1,26 @@
+# src start end [. = sentence end] | caption groups (*word* = emphasis)
+# Clean read (50.8 s): nothing dropped, only the pauses are tightened. Times are the -35 dB speech edges.
+c1 0.05 3.51 . | *Sesi* *persekolahan*|dan *semester* baharu|sudah hampir tiba.
+c1 4.02 5.94 . | *Anak* atau *adik* anda|dah *bersedia?*
+c1 6.48 8.45 . | *Beg* baharu,|*buku* baharu.
+c1 8.77 11.30 . | Tapi peralatan belajar|masih yang *lama*.
+c1 11.60 13.76 | Bila mula buat|*tugasan* dan *nota*,
+c1 13.86 15.70 . | barulah terasa *susahnya*.
+c1 16.18 17.56 . | Cuba sediakan|*mouse* ini.
+c1 17.89 19.22 | Sambung melalui *Bluetooth*,
+c1 19.44 20.26 . | terus boleh *guna*.
+c1 20.77 22.38 | *Cursor* lebih|mudah *dikawal*,
+c1 22.57 24.06 . | kerja pun lebih|*cepat* *siap*.
+c1 24.38 25.40 | Kliknya *senyap*,
+c1 25.75 28.48 . | jadi tak mengganggu orang lain|walaupun waktu *malam*.
+c1 28.80 31.22 | Beratnya cuma|*92* *gram*,
+c1 31.48 32.32 . | ringan dalam *beg*.
+c1 32.65 35.99 . | Lampu *LED*|di sekelilingnya pun|bertukar-tukar *warna*.
+c1 36.21 36.89 . | *Menarik!*
+c1 37.10 38.85 | Boleh digunakan|pada *laptop*,
+c1 39.08 40.98 | *komputer*, *tablet*,|*telefon*,
+c1 41.00 43.30 . | malah *Smart* *TV*|yang ada Bluetooth.
+c1 43.71 44.83 | Boleh *dicas* semula
+c1 45.10 47.59 . | dan kabel pengecasan|sudah ada dalam *kotak*.
+c1 47.95 48.44 . | Nak *cuba?*
+c1 48.88 50.61 . | Tekan *beg* *kuning*|di bawah sekarang!
