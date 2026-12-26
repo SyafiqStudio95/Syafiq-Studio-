@@ -1,0 +1,827 @@
+{
+ "edl": [
+  {
+   "src": "v1",
+   "in": 0.0,
+   "out": 0.99,
+   "a": 0.0,
+   "b": 0.88,
+   "z": 1.0,
+   "note": "Cuti sekolah?",
+   "cap": "Cuti *sekolah?*"
+  },
+  {
+   "src": "v1",
+   "in": 0.99,
+   "out": 2.01,
+   "a": 1.04,
+   "b": 1.85,
+   "z": 1.08,
+   "note": "Nak balik kampung?",
+   "cap": "Nak balik *kampung?*"
+  },
+  {
+   "src": "v1",
+   "in": 2.25,
+   "out": 4.53,
+   "a": 2.3,
+   "b": 4.45,
+   "z": 1.0,
+   "note": "Siap sedia dengan anak-anak kecil yang makan",
+   "cap": "Siap sedia|dengan *anak-anak* *kecil*|yang makan"
+  },
+  {
+   "src": "v1",
+   "in": 4.55,
+   "out": 5.78,
+   "a": 4.6,
+   "b": 5.62,
+   "z": 1.14,
+   "note": "sepanjang jalan.",
+   "cap": "*sepanjang* *jalan.*"
+  },
+  {
+   "src": "v1",
+   "in": 5.98,
+   "out": 8.57,
+   "a": 6.03,
+   "b": 8.46,
+   "z": 1.0,
+   "note": "Biskut, roti, air manis.",
+   "cap": "*Biskut,* *roti,*|*air* *manis.*"
+  },
+  {
+   "src": "v1",
+   "in": 8.57,
+   "out": 10.56,
+   "a": 8.62,
+   "b": 10.4,
+   "z": 1.08,
+   "note": "Memang tak boleh elak sepah.",
+   "cap": "Memang tak boleh|elak *sepah.*"
+  },
+  {
+   "src": "v1",
+   "in": 10.86,
+   "out": 12.9,
+   "a": 10.91,
+   "b": 12.74,
+   "z": 1.0,
+   "note": "Jangan marah, jangan bising.",
+   "cap": "*Jangan* *marah,*|*jangan* *bising.*"
+  },
+  {
+   "src": "v1",
+   "in": 13.11,
+   "out": 16.22,
+   "a": 13.16,
+   "b": 16.06,
+   "z": 1.14,
+   "note": "Isteri dah banyak bantu uruskan anak-anak kecil kita.",
+   "cap": "Isteri dah|*banyak* bantu uruskan|*anak-anak* *kecil* kita."
+  },
+  {
+   "src": "v1",
+   "in": 16.48,
+   "out": 17.9,
+   "a": 16.53,
+   "b": 17.82,
+   "z": 1.0,
+   "note": "Bawa vacuum Dagmara,",
+   "cap": "Bawa|vacuum *Dagmara,*"
+  },
+  {
+   "src": "v1",
+   "in": 18.17,
+   "out": 18.92,
+   "a": 18.22,
+   "b": 18.84,
+   "z": 1.08,
+   "note": "cordless,",
+   "cap": "*cordless,*"
+  },
+  {
+   "src": "v1",
+   "in": 20.38,
+   "out": 21.84,
+   "a": 20.43,
+   "b": 21.76,
+   "z": 1.0,
+   "note": "bateri 20V,",
+   "cap": "bateri *20V,*"
+  },
+  {
+   "src": "v1",
+   "in": 21.91,
+   "out": 24.1,
+   "a": 21.96,
+   "b": 23.94,
+   "z": 1.14,
+   "note": "berat 650 gram.",
+   "cap": "berat *650* *gram.*"
+  },
+  {
+   "src": "v1",
+   "in": 24.16,
+   "out": 26.33,
+   "a": 24.21,
+   "b": 26.25,
+   "z": 1.0,
+   "note": "Dalam kotak ada vacuum cleaner,",
+   "cap": "Dalam *kotak* ada|vacuum cleaner,"
+  },
+  {
+   "src": "v1",
+   "in": 26.43,
+   "out": 27.15,
+   "a": 26.48,
+   "b": 27.07,
+   "z": 1.08,
+   "note": "bateri,",
+   "cap": "*bateri,*"
+  },
+  {
+   "src": "v1",
+   "in": 27.28,
+   "out": 29.17,
+   "a": 27.33,
+   "b": 29.01,
+   "z": 1.0,
+   "note": "charger dan set nozzle.",
+   "cap": "charger dan|set *nozzle.*"
+  },
+  {
+   "src": "v1",
+   "in": 29.21,
+   "out": 30.59,
+   "a": 29.26,
+   "b": 30.51,
+   "z": 1.14,
+   "note": "Sampai destinasi,",
+   "cap": "*Sampai* *destinasi,*"
+  },
+  {
+   "src": "v1",
+   "in": 30.66,
+   "out": 32.02,
+   "a": 30.71,
+   "b": 31.86,
+   "z": 1.0,
+   "note": "kereta bersih balik.",
+   "cap": "kereta *bersih* balik."
+  },
+  {
+   "src": "v1",
+   "in": 32.2,
+   "out": 33.85,
+   "a": 32.25,
+   "b": 33.69,
+   "z": 1.08,
+   "note": "Rumah tangga pun harmoni.",
+   "cap": "Rumah tangga|pun *harmoni.*"
+  },
+  {
+   "src": "v1",
+   "in": 33.9,
+   "out": 36.77,
+   "a": 33.95,
+   "b": 36.61,
+   "z": 1.0,
+   "note": "Tekan beg kuning dan letak dalam troli sekarang.",
+   "cap": "Tekan *beg* *kuning*|dan letak|dalam *troli* sekarang."
+  }
+ ],
+ "sources": {
+  "v1": "assets/video/v1.mp4",
+  "c1": "assets/video/c1.mp4",
+  "c2": "assets/video/c2.mp4",
+  "c3": "assets/video/c3.mp4",
+  "c4": "assets/video/c4.mp4",
+  "c5": "assets/video/c5.mp4",
+  "c6": "assets/video/c6.mp4",
+  "c7": "assets/video/c7.mp4",
+  "c8": "assets/video/c8.mp4",
+  "c9": "assets/video/c9.mp4",
+  "c10": "assets/video/c10.mp4",
+  "c11": "assets/video/c11.mp4"
+ },
+ "theme": {
+  "fonts": [
+   [
+    "Poppins",
+    "assets/fonts/Poppins-600.woff2",
+    600
+   ],
+   [
+    "Poppins",
+    "assets/fonts/Poppins-800.woff2",
+    800
+   ],
+   [
+    "Inter",
+    "assets/fonts/Inter-400.woff2",
+    400
+   ],
+   [
+    "Inter",
+    "assets/fonts/Inter-700.woff2",
+    700
+   ]
+  ],
+  "tokens": {
+   "--ink": "#071417",
+   "--paper": "#ffffff",
+   "--gold": "#ffd23f",
+   "--gold-deep": "#ffb400",
+   "--gold-hi": "#ffe45c",
+   "--btn-ink": "#1d1400",
+   "--ember": "#00a3b4",
+   "--serif": "\"Poppins\", Arial, sans-serif",
+   "--sans": "\"Inter\", Arial, sans-serif",
+   "--em-style": "normal",
+   "--cap-right": "300px",
+   "--cta-size": "112px",
+   "--title-size": "112px",
+   "--slam-size": "108px",
+   "--vol-w": "236px",
+   "--row-shift": "80px",
+   "--hook-scrim": ".45",
+   "--panel": "440px"
+  }
+ },
+ "grade": {
+  "note": "Soft teal-amber, product teal kept (LUT cyan pull reduced); bright rear-floor clip c7 pulled down a touch.",
+  "base": {
+   "intensity": 1,
+   "adjust": {
+    "contrast": 0.1,
+    "highlights": -0.14,
+    "shadows": 0.1,
+    "whites": 0.02,
+    "blacks": -0.03,
+    "temperature": 0.02,
+    "vibrance": 0.12,
+    "saturation": 0.03
+   },
+   "wheels": {
+    "highlights": {
+     "hue": 45,
+     "amount": 0.04,
+     "level": 0
+    }
+   },
+   "details": {
+    "vignette": 0.08,
+    "vignetteFeather": 0.75
+   }
+  },
+  "exposure": {
+   "v1": 0,
+   "c1": 0,
+   "c2": 0.05,
+   "c3": 0,
+   "c4": 0,
+   "c5": 0.05,
+   "c6": 0.05,
+   "c7": -0.05,
+   "c8": 0,
+   "c9": 0,
+   "c10": 0,
+   "c11": 0
+  },
+  "bakedLut": "grading/teal-amber.cube"
+ },
+ "hook": {
+  "overVoice": true,
+  "clips": [
+   {
+    "src": "c9",
+    "in": 17.7,
+    "out": 18.2333
+   },
+   {
+    "src": "c2",
+    "in": 0.3,
+    "out": 0.8333
+   },
+   {
+    "src": "c3",
+    "in": 46.0,
+    "out": 46.4667
+   },
+   {
+    "src": "c1",
+    "in": 22.3,
+    "out": 22.8
+   }
+  ],
+  "lines": [
+   {
+    "text": "Cuti",
+    "style": "question",
+    "y": 640,
+    "in": 0.03,
+    "out": 1.0667
+   },
+   {
+    "text": "SEKOLAH?",
+    "style": "slam",
+    "y": 800,
+    "in": 0.2667,
+    "out": 1.0667
+   },
+   {
+    "text": "Nak balik",
+    "style": "question",
+    "y": 640,
+    "in": 1.0667,
+    "out": 2.0333
+   },
+   {
+    "text": "KAMPUNG?",
+    "style": "slam",
+    "y": 800,
+    "in": 1.3667,
+    "out": 2.0333
+   }
+  ]
+ },
+ "overlays": [
+  {
+   "mode": "full",
+   "src": "c9",
+   "in": 29.4,
+   "dur": 3.5333,
+   "at": 2.0333
+  },
+  {
+   "mode": "full",
+   "src": "c1",
+   "in": 0.4,
+   "dur": 2.5667,
+   "at": 5.5667
+  },
+  {
+   "mode": "full",
+   "src": "c1",
+   "in": 34.0,
+   "dur": 2.0,
+   "at": 8.1333
+  },
+  {
+   "mode": "full",
+   "src": "c9",
+   "in": 11.6,
+   "dur": 2.0333,
+   "at": 10.1333
+  },
+  {
+   "mode": "full",
+   "src": "c2",
+   "in": 0.2,
+   "dur": 3.1667,
+   "at": 12.1667
+  },
+  {
+   "mode": "full",
+   "src": "c5",
+   "in": 24.4,
+   "dur": 1.4,
+   "at": 15.3333
+  },
+  {
+   "mode": "full",
+   "src": "c5",
+   "in": 0.2,
+   "dur": 0.8,
+   "at": 16.7333
+  },
+  {
+   "mode": "full",
+   "src": "c5",
+   "in": 17.9,
+   "dur": 1.4333,
+   "at": 17.5333
+  },
+  {
+   "mode": "full",
+   "src": "c5",
+   "in": 27.0,
+   "dur": 2.2,
+   "at": 18.9667
+  },
+  {
+   "mode": "full",
+   "src": "c4",
+   "in": 10.2,
+   "dur": 2.1667,
+   "at": 21.1667
+  },
+  {
+   "mode": "full",
+   "src": "c5",
+   "in": 9.4,
+   "dur": 0.7,
+   "at": 23.3333
+  },
+  {
+   "mode": "full",
+   "src": "c5",
+   "in": 44.3,
+   "dur": 1.9,
+   "at": 24.0333
+  },
+  {
+   "mode": "full",
+   "src": "c8",
+   "in": 2.4,
+   "dur": 1.4333,
+   "at": 25.9333
+  },
+  {
+   "mode": "full",
+   "src": "c6",
+   "in": 2.4,
+   "dur": 1.3667,
+   "at": 27.3667
+  },
+  {
+   "mode": "full",
+   "src": "c6",
+   "in": 9.8,
+   "dur": 1.6333,
+   "at": 28.7333
+  },
+  {
+   "mode": "full",
+   "src": "c5",
+   "in": 29.2,
+   "dur": 2.8333,
+   "at": 30.3667
+  }
+ ],
+ "tail": {
+  "src": "c5",
+  "in": 32.0333,
+  "dur": 1.8
+ },
+ "cards": [
+  {
+   "id": "p-anak",
+   "kind": "photo",
+   "in": [
+    "v1",
+    2.3
+   ],
+   "out": [
+    "v1",
+    5.72
+   ],
+   "image": "assets/photos/anak-kereta.jpg",
+   "pos": "50% 60%",
+   "tag": "Makan sepanjang jalan"
+  },
+  {
+   "id": "tri-makan",
+   "kind": "trilogy",
+   "in": [
+    "v1",
+    6.03
+   ],
+   "out": [
+    "v1",
+    8.5
+   ],
+   "head": "Bekal anak",
+   "items": [
+    {
+     "at": [
+      "v1",
+      6.03
+     ],
+     "num": "1",
+     "label": "Biskut"
+    },
+    {
+     "at": [
+      "v1",
+      6.84
+     ],
+     "num": "2",
+     "label": "Roti"
+    },
+    {
+     "at": [
+      "v1",
+      7.44
+     ],
+     "num": "3",
+     "label": "Air manis"
+    }
+   ]
+  },
+  {
+   "id": "t-marah",
+   "kind": "title",
+   "in": [
+    "v1",
+    10.91
+   ],
+   "out": [
+    "v1",
+    12.85
+   ],
+   "kicker": "Abang-abang",
+   "title": "Jangan marah",
+   "sub": "jangan bising",
+   "y": 330
+  },
+  {
+   "id": "p-isteri",
+   "kind": "photo",
+   "in": [
+    "v1",
+    13.16
+   ],
+   "out": [
+    "v1",
+    16.15
+   ],
+   "image": "assets/photos/isteri-penat.jpg",
+   "pos": "50% 45%",
+   "tag": "Isteri dah banyak bantu"
+  },
+  {
+   "id": "title-main",
+   "kind": "title",
+   "in": [
+    "v1",
+    16.53
+   ],
+   "out": [
+    "v1",
+    18.88
+   ],
+   "kicker": "Vacuum kereta",
+   "title": "Dagmara",
+   "sub": "cordless, tanpa wayar",
+   "y": 330
+  },
+  {
+   "id": "f-20v",
+   "kind": "feature",
+   "in": [
+    "v1",
+    20.43
+   ],
+   "out": [
+    "v1",
+    21.8
+   ],
+   "image": "assets/images/k-20v.jpg",
+   "pos": "50% 78%",
+   "stat": "20V",
+   "label": "bateri lithium"
+  },
+  {
+   "id": "f-650g",
+   "kind": "feature",
+   "in": [
+    "v1",
+    21.96
+   ],
+   "out": [
+    "v1",
+    24.0
+   ],
+   "image": "assets/images/k-ringan.jpg",
+   "pos": "50% 40%",
+   "stat": "650g",
+   "label": "ringan, senang bawa"
+  },
+  {
+   "id": "f-set",
+   "kind": "feature",
+   "in": [
+    "v1",
+    27.33
+   ],
+   "out": [
+    "v1",
+    29.1
+   ],
+   "image": "assets/images/k-set.jpg",
+   "pos": "50% 45%",
+   "stat": "SET LENGKAP",
+   "statSize": 92,
+   "label": "bateri · charger · nozzle"
+  },
+  {
+   "id": "p-sampai",
+   "kind": "photo",
+   "in": [
+    "v1",
+    29.26
+   ],
+   "out": [
+    "v1",
+    30.55
+   ],
+   "image": "assets/photos/anak-tidur.jpg",
+   "pos": "50% 40%",
+   "tag": "Sampai destinasi"
+  },
+  {
+   "id": "t-harmoni",
+   "kind": "title",
+   "in": [
+    "v1",
+    32.25
+   ],
+   "out": [
+    "v1",
+    33.8
+   ],
+   "kicker": "Rumah tangga",
+   "title": "Harmoni",
+   "sub": "hati tenang",
+   "y": 330
+  },
+  {
+   "id": "cta",
+   "kind": "cta",
+   "in": [
+    "v1",
+    33.95
+   ],
+   "buttonAt": [
+    "v1",
+    34.4
+   ],
+   "pulseAt": [
+    "v1",
+    35.7
+   ],
+   "kicker": "Vacuum kereta",
+   "title": "Dagmara",
+   "by": "cordless · 20V · 650g",
+   "button": "Tekan beg kuning"
+  }
+ ],
+ "sfx": [
+  {
+   "file": "whoosh.mp3",
+   "at": 0.0,
+   "lead": 0,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": 1.3667,
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": 2.0333,
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": 5.5667,
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": 6.3667,
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": 6.9667,
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 8.1333,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": 10.1333,
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": 12.1667,
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "impact-bass-1.mp3",
+   "at": 15.3333,
+   "lead": 0.04,
+   "dur": 2.1,
+   "vol": 0.3
+  },
+  {
+   "file": "sparkle.mp3",
+   "at": 15.5,
+   "lead": 0,
+   "dur": 1.8,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 16.7333,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "pop.mp3",
+   "at": 17.5333,
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": 18.9667,
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 21.1667,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 23.3333,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "pop.mp3",
+   "at": 24.0333,
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "pop.mp3",
+   "at": 25.9333,
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 27.3667,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "sparkle.mp3",
+   "at": 28.7667,
+   "lead": 0,
+   "dur": 1.8,
+   "vol": 0.22
+  },
+  {
+   "file": "whoosh.mp3",
+   "at": 30.3667,
+   "lead": 0.13,
+   "dur": 0.57,
+   "vol": 0.25
+  },
+  {
+   "file": "pop.mp3",
+   "at": 30.8333,
+   "lead": 0.1,
+   "dur": 0.72,
+   "vol": 0.3
+  }
+ ]
+}
