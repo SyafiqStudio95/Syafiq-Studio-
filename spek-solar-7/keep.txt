@@ -1,0 +1,22 @@
+# src start end [. = sentence end] | caption groups (*word* = emphasis)
+c1 0.08 2.25 . | Hujung *minggu*,|nak *welding* pagar rumah?
+c1 2.64 4.35 . | Mata jangan|lupa *jaga*.
+c1 4.76 6.21 | Ini *Spek* *Mata* *Solar*,
+c1 6.55 8.30 . | *auto* *gelap*|untuk kerja welding.
+c1 8.64 9.78 . | Guna *kuasa* *solar*.
+c1 10.05 10.84 . | Tak payah *cas*.
+c1 11.27 13.12 . | Ni contoh masa|buat kerja *welding*.
+c1 13.57 14.65 | Mata tu *aset*,
+c1 14.84 15.86 . | jangan ambil *mudah*.
+c1 16.24 19.16 . | *Tengok* ni.|Masa welding,|kanta terus *gelap*.
+c1 19.65 22.79 . | Tangkai dia boleh *laras*,|ikut selesa kepala|masing-masing.
+c1 23.23 24.03 | Tak nak pakai *tangkai?*
+c1 24.45 25.54 | Boleh tukar pakai *tali*,
+c1 25.84 27.19 . | ikut *kesesuaian* anda.
+c1 27.63 28.17 | *Pakai*,
+c1 28.48 29.03 | *laras*,
+c1 29.28 29.93 . | terus *kerja*.
+c1 30.37 32.55 . | Sesuai untuk|*bengkel* dan *DIY*.
+c1 32.94 35.68 . | Harga *murah*,|tapi *berbaloi*|untuk jaga mata.
+c1 36.09 36.50 | Nak *cuba?*
+c1 36.93 38.04 . | Tekan *beg* *kuning*|sekarang!
