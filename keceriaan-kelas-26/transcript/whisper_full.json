@@ -1,0 +1,462 @@
+{
+ "c1": [
+  {
+   "start": 0.0,
+   "end": 7.46,
+   "text": " Cikgu, sudah bersedia untuk 2027? Kelas sudah dikemas? Jadual sudah dibuat? Hiasan sudah ada?",
+   "words": [
+    {
+     "w": " Cikgu,",
+     "s": 0.0,
+     "e": 0.36
+    },
+    {
+     "w": " sudah",
+     "s": 0.4,
+     "e": 0.84
+    },
+    {
+     "w": " bersedia",
+     "s": 0.84,
+     "e": 1.44
+    },
+    {
+     "w": " untuk",
+     "s": 1.44,
+     "e": 1.68
+    },
+    {
+     "w": " 2027?",
+     "s": 1.68,
+     "e": 2.52
+    },
+    {
+     "w": " Kelas",
+     "s": 2.96,
+     "e": 3.66
+    },
+    {
+     "w": " sudah",
+     "s": 3.66,
+     "e": 3.84
+    },
+    {
+     "w": " dikemas?",
+     "s": 3.84,
+     "e": 4.36
+    },
+    {
+     "w": " Jadual",
+     "s": 4.52,
+     "e": 5.24
+    },
+    {
+     "w": " sudah",
+     "s": 5.24,
+     "e": 5.52
+    },
+    {
+     "w": " dibuat?",
+     "s": 5.52,
+     "e": 6.02
+    },
+    {
+     "w": " Hiasan",
+     "s": 6.26,
+     "e": 6.78
+    },
+    {
+     "w": " sudah",
+     "s": 6.78,
+     "e": 7.16
+    },
+    {
+     "w": " ada?",
+     "s": 7.16,
+     "e": 7.46
+    }
+   ]
+  },
+  {
+   "start": 7.7,
+   "end": 10.58,
+   "text": " Kalau yang terakhir belum, ini penyelesaiannya",
+   "words": [
+    {
+     "w": " Kalau",
+     "s": 7.7,
+     "e": 8.1
+    },
+    {
+     "w": " yang",
+     "s": 8.1,
+     "e": 8.3
+    },
+    {
+     "w": " terakhir",
+     "s": 8.3,
+     "e": 8.72
+    },
+    {
+     "w": " belum,",
+     "s": 8.72,
+     "e": 8.92
+    },
+    {
+     "w": " ini",
+     "s": 9.24,
+     "e": 9.64
+    },
+    {
+     "w": " penyelesaiannya",
+     "s": 9.64,
+     "e": 10.58
+    }
+   ]
+  },
+  {
+   "start": 10.58,
+   "end": 17.04,
+   "text": " Set Keceriaan Kelas 2027, pilih daripada 43 desain yang siap dicetak",
+   "words": [
+    {
+     "w": " Set",
+     "s": 10.58,
+     "e": 11.22
+    },
+    {
+     "w": " Keceriaan",
+     "s": 11.22,
+     "e": 11.98
+    },
+    {
+     "w": " Kelas",
+     "s": 11.98,
+     "e": 12.34
+    },
+    {
+     "w": " 2027,",
+     "s": 12.34,
+     "e": 13.2
+    },
+    {
+     "w": " pilih",
+     "s": 13.6,
+     "e": 14.26
+    },
+    {
+     "w": " daripada",
+     "s": 14.26,
+     "e": 14.64
+    },
+    {
+     "w": " 43",
+     "s": 14.64,
+     "e": 15.12
+    },
+    {
+     "w": " desain",
+     "s": 15.12,
+     "e": 15.92
+    },
+    {
+     "w": " yang",
+     "s": 15.92,
+     "e": 16.16
+    },
+    {
+     "w": " siap",
+     "s": 16.16,
+     "e": 16.64
+    },
+    {
+     "w": " dicetak",
+     "s": 16.64,
+     "e": 17.04
+    }
+   ]
+  },
+  {
+   "start": 17.04,
+   "end": 23.48,
+   "text": " Ada jadual waktu, jadual tugasan, carta organisasi, peraturan kelas dan banyak lagi",
+   "words": [
+    {
+     "w": " Ada",
+     "s": 17.04,
+     "e": 17.66
+    },
+    {
+     "w": " jadual",
+     "s": 17.66,
+     "e": 18.08
+    },
+    {
+     "w": " waktu,",
+     "s": 18.08,
+     "e": 18.32
+    },
+    {
+     "w": " jadual",
+     "s": 18.7,
+     "e": 19.16
+    },
+    {
+     "w": " tugasan,",
+     "s": 19.16,
+     "e": 19.66
+    },
+    {
+     "w": " carta",
+     "s": 20.0,
+     "e": 20.26
+    },
+    {
+     "w": " organisasi,",
+     "s": 20.26,
+     "e": 21.24
+    },
+    {
+     "w": " peraturan",
+     "s": 21.4,
+     "e": 21.94
+    },
+    {
+     "w": " kelas",
+     "s": 21.94,
+     "e": 22.44
+    },
+    {
+     "w": " dan",
+     "s": 22.44,
+     "e": 22.6
+    },
+    {
+     "w": " banyak",
+     "s": 22.6,
+     "e": 23.0
+    },
+    {
+     "w": " lagi",
+     "s": 23.0,
+     "e": 23.48
+    }
+   ]
+  },
+  {
+   "start": 23.48,
+   "end": 26.6,
+   "text": " Bahan tebal, tahan lasak dan kalis air",
+   "words": [
+    {
+     "w": " Bahan",
+     "s": 23.48,
+     "e": 24.34
+    },
+    {
+     "w": " tebal,",
+     "s": 24.34,
+     "e": 24.78
+    },
+    {
+     "w": " tahan",
+     "s": 24.84,
+     "e": 25.26
+    },
+    {
+     "w": " lasak",
+     "s": 25.26,
+     "e": 25.66
+    },
+    {
+     "w": " dan",
+     "s": 25.66,
+     "e": 25.96
+    },
+    {
+     "w": " kalis",
+     "s": 25.96,
+     "e": 26.42
+    },
+    {
+     "w": " air",
+     "s": 26.42,
+     "e": 26.6
+    }
+   ]
+  },
+  {
+   "start": 26.6,
+   "end": 30.02,
+   "text": " Kutip yuran RM2-3 atau guna duit sendiri",
+   "words": [
+    {
+     "w": " Kutip",
+     "s": 26.6,
+     "e": 27.5
+    },
+    {
+     "w": " yuran",
+     "s": 27.5,
+     "e": 27.76
+    },
+    {
+     "w": " RM2",
+     "s": 27.76,
+     "e": 27.94
+    },
+    {
+     "w": "-3",
+     "s": 27.94,
+     "e": 28.36
+    },
+    {
+     "w": " atau",
+     "s": 28.36,
+     "e": 28.8
+    },
+    {
+     "w": " guna",
+     "s": 28.8,
+     "e": 29.68
+    },
+    {
+     "w": " duit",
+     "s": 29.68,
+     "e": 29.84
+    },
+    {
+     "w": " sendiri",
+     "s": 29.84,
+     "e": 30.02
+    }
+   ]
+  },
+  {
+   "start": 30.02,
+   "end": 33.36,
+   "text": " Murid lebih bertanggungjawab menjaga kelas mereka",
+   "words": [
+    {
+     "w": " Murid",
+     "s": 30.02,
+     "e": 31.04
+    },
+    {
+     "w": " lebih",
+     "s": 31.04,
+     "e": 31.24
+    },
+    {
+     "w": " bertanggungjawab",
+     "s": 31.24,
+     "e": 32.34
+    },
+    {
+     "w": " menjaga",
+     "s": 32.34,
+     "e": 32.9
+    },
+    {
+     "w": " kelas",
+     "s": 32.9,
+     "e": 33.16
+    },
+    {
+     "w": " mereka",
+     "s": 33.16,
+     "e": 33.36
+    }
+   ]
+  },
+  {
+   "start": 33.36,
+   "end": 36.5,
+   "text": " Klik beg kuning atau letak dalam troli dulu",
+   "words": [
+    {
+     "w": " Klik",
+     "s": 33.36,
+     "e": 34.26
+    },
+    {
+     "w": " beg",
+     "s": 34.26,
+     "e": 34.4
+    },
+    {
+     "w": " kuning",
+     "s": 34.4,
+     "e": 34.86
+    },
+    {
+     "w": " atau",
+     "s": 34.86,
+     "e": 35.18
+    },
+    {
+     "w": " letak",
+     "s": 35.18,
+     "e": 35.8
+    },
+    {
+     "w": " dalam",
+     "s": 35.8,
+     "e": 35.92
+    },
+    {
+     "w": " troli",
+     "s": 35.92,
+     "e": 36.32
+    },
+    {
+     "w": " dulu",
+     "s": 36.32,
+     "e": 36.5
+    }
+   ]
+  },
+  {
+   "start": 36.5,
+   "end": 40.48,
+   "text": " Kelas ceria, anak murid teruja, cikgu meroket!",
+   "words": [
+    {
+     "w": " Kelas",
+     "s": 36.5,
+     "e": 37.44
+    },
+    {
+     "w": " ceria,",
+     "s": 37.44,
+     "e": 37.78
+    },
+    {
+     "w": " anak",
+     "s": 37.9,
+     "e": 38.34
+    },
+    {
+     "w": " murid",
+     "s": 38.34,
+     "e": 38.68
+    },
+    {
+     "w": " teruja,",
+     "s": 38.68,
+     "e": 38.98
+    },
+    {
+     "w": " cikgu",
+     "s": 39.16,
+     "e": 39.86
+    },
+    {
+     "w": " meroket!",
+     "s": 39.86,
+     "e": 40.48
+    }
+   ]
+  }
+ ]
+}

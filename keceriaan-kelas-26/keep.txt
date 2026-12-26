@@ -1,0 +1,21 @@
+c1 0.00 0.50 . | *Cikgu*,
+c1 0.72 2.94 . | sudah *bersedia*|untuk *2027?*
+c1 3.42 4.54 . | Kelas sudah *dikemas?*
+c1 4.86 6.12 . | Jadual sudah *dibuat?*
+c1 6.50 7.64 . | Hiasan sudah *ada?*
+c1 8.04 9.30 . | Kalau yang terakhir *belum*,
+c1 9.52 10.76 . | ini *penyelesaiannya!*
+c1 11.14 13.66 . | *Set* *Keceriaan*|*Kelas* 2027
+c1 13.96 17.12 . | Pilih daripada *43* design|yang siap *dicetak*.
+c1 17.36 18.40 | Ada *jadual* *waktu*,
+c1 18.40 20.10 | *jadual* *tugasan*,
+c1 20.10 21.62 | *carta* *organisasi*,
+c1 21.62 23.68 . | *peraturan* *kelas*|dan *banyak* *lagi*.
+c1 23.90 26.82 . | Bahan *tebal*,|*tahan* *lasak* dan *kalis* *air*.
+c1 27.04 28.76 . | Kutip yuran *RM2–3*
+c1 29.00 30.38 . | atau guna *duit* *sendiri*.
+c1 30.60 33.70 . | Murid lebih *bertanggungjawab*|menjaga *kelas* mereka.
+c1 34.16 36.72 . | Klik *beg* *kuning*|atau letak dalam *troli* dulu.
+c1 37.22 37.98 | Kelas *Ceria*,
+c1 38.22 39.28 | anak murid *teruja*,
+c1 39.54 40.80 . | cikgu *meroket!*
